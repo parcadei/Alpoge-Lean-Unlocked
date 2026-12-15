@@ -1,0 +1,7 @@
+import P.FiniteBoundOfScaleHypotheses_M80539
+import P.ExistsUniformTraceBound_M78622
+
+namespace GaloisExtensionBounds_1
+theorem zilber_pink_height_bound_of_finite_scale : ArithmeticDifferentials.FiniteScaleHypotheses → PolynomialMethods.bounded_form_zilber_pink_height_bound := fun h => BasicConstructions_4.finite_bound_of_scale_hypotheses_1 h PolynomialMethods.PolynomialSpan_4.AnalyticPolynomial_2.exi_114
+theorem unlikely_intersection_height_of_degree_and_zp : ArithmeticDifferentials.FiniteScaleHypotheses → PolynomialMethods.unlikely_intersection_height_condition := fun h => PolynomialMethods.PolynomialSpan_4.box_parametrization_principle.polynomial_criterion_of_level_bounds (PolynomialMethods.J.padic_complex_valuation_partial_deriv h) (zilber_pink_height_bound_of_finite_scale h)
+end GaloisExtensionBounds_1

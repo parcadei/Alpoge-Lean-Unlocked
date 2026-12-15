@@ -1,0 +1,12 @@
+import P.FiltrationSplitIff_M01579
+import P.ExistsQuarticDuplicationMatrix_M42137
+import P.Cone_M00360
+import P.AnalyticPolynomialBound_M33523
+
+set_option autoImplicit false
+
+namespace SiegelGeometry.Count_1
+
+theorem siegel_polynomial_identity : SiegelGeometry.differential_field_condition_15 := siegel_polynomial_comparison analytic_polynomial_comparison_holds valuation_extension_condition_holds_9 analytic_polynomial_bound
+
+end SiegelGeometry.Count_1

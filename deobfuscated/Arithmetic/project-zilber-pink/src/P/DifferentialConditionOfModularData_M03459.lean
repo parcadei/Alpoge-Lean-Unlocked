@@ -1,0 +1,8 @@
+import P.FieldRangeLeOfRatiosGenerate_M49056
+import P.WeightPairingOfTwistedConjugacy_M52665
+
+namespace PolynomialMethods_1
+open finite_scale_index
+theorem admissible_weight_of_valuation_hypothesis (h : Z.number_field_valuation_hypothesis_1) : admissible_weight.number_field_valuation_hypothesis_1 := h
+theorem differential_condition_of_modular_data (h : Z.analytic_differential_condition_3) : admissible_weight.analytic_differential_condition_3 := h
+end PolynomialMethods_1

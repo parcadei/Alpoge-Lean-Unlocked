@@ -1,0 +1,17 @@
+module
+public import P.UniformSectionFrameBounds_M55377
+public import P.IntermediateFieldConditionHolds_M61622
+public import P.BoundedFrameOfValuationEq_M42100
+public import P.MonicIrreducibleFractionFieldCriterion_M50015
+public import P.EvalAfterPartialSpecialization_M30096
+
+@[expose] public section
+
+noncomputable section
+namespace w_arith.V.EffectiveHeightBounds.exponential_integrability_inequality
+open w_arith.Variants_1.residue_model_polynomial_vector_condition.PolynomialFieldExtensions_2
+
+theorem intermediate_field_condition_holds_4 : section_frame_intermediate_field_condition :=
+  intermediate_polynomial_reduction_holds intermediate_field_condition_holds_6 intermediate_polynomial_condition_holds intermediate_polynomial_bound_holds
+
+end w_arith.V.EffectiveHeightBounds.exponential_integrability_inequality

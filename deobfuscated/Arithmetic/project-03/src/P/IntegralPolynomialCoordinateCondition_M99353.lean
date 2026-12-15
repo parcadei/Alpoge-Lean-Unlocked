@@ -1,0 +1,14 @@
+module
+public import P.AevalSumElim_M64315
+public import P.ExistsQuarticDuplicationMatrix_M04835
+public import P.AbsCoeffHomogenizeLe_M56864
+public import P.HtNatCastLeLog_M66164
+
+@[expose] public section
+
+namespace w_arith.Variants_1.PrimeFamilyCompatibility.RelatedMatrixImages.IntegralPolynomialCoordinates
+
+theorem integral_polynomial_coordinate_condition : w_arith.IntegralPolynomialCoordinates.number_field_extension_of_elimination :=
+  fun hR => polynomial_vanishing (number_field_polynomial_criterion_29 (polynomial_root_condition_1 hR)) number_field_vanishing
+
+end w_arith.Variants_1.PrimeFamilyCompatibility.RelatedMatrixImages.IntegralPolynomialCoordinates

@@ -1,0 +1,11 @@
+import P.NaturalNumberConditionHolds_M21881
+import P.ModelLiftingPrinciples_M41463
+
+namespace w_arith.Flat
+
+theorem slope_one_explicit : SlopeOneExplicit_1 :=
+  One.slope_one_explicit_of_conductor_and_dedekind natural_number_condition_holds conductor_ring_hypotheses LieFactorIsomorphism.model_lifting_principles_1.witt_variable_renaming_of_polynomial_bounds
+
+theorem fixed_degree_inequality : AllDegreesForm_1.Bounded_1.InequalityFixedDegree_1 := One.fixed_degree_inequality_of_slope_one slope_one_explicit
+
+end w_arith.Flat

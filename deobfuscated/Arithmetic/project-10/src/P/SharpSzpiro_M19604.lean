@@ -1,0 +1,95 @@
+module
+public import P.LSeriesConditionOfPolynomial_M16171
+public import P.ComplexLSeriesEstimate_M20853
+public import P.DedekindConditionOfMatrixMeasure_M31822
+public import P.NormComplexGammaLeRealGamma_M96339
+public import P.LseriesConditionOfIntegrability_M32368
+public import P.ComplexDifferentialCondition_M99123
+public import P.CurveLSeriesIntegrability_M77695
+public import P.CardDivisorsLeTwiceSqrt_M86358
+public import P.AnalyticCurveLSeries_M51443
+public import P.FinitePrimeBound_M43732
+public import P.WeierstrassPrimeLSeriesIdentity_M74738
+public import P.FiniteMatrixNormBound_M07781
+public import P.LseriesConditionOfCurveMatrix_M34280
+public import P.WeierstrassHeightPos_M12767
+public import P.WeierstrassFiniteLSeriesFormula_M56128
+public import P.WeierstrassLSeriesIndependence_M42684
+public import P.ComplexHeightIntegerCurve_M57290
+public import P.ComplexCurveHeightPosOfDiscrNeZero_M61510
+public import P.WeierstrassMatrixIndependence_M36643
+public import P.WeierstrassMatrixProperty_M70374
+public import P.AnalyticWeierstrassIndependence_M40224
+public import P.WeierstrassLinearIndependenceHolds_M00798
+public import P.AnalyticWeierstrassConditionHolds_M10162
+public import P.WeierstrassStatement_M74234
+public import P.WeierstrassPolynomialOfLocalCondition_M22159
+
+@[expose] public section
+
+namespace Corollaries_1
+
+open AbcStatement_1
+
+theorem weierstrass_lseries_property : curve_lseries_condition :=
+  l_series_of_invariance complex_l_series_estimate nonnegative_measure_bound
+    (continuity_estimate_holds nonnegative_measure_bound integral_regularity) integral_regularity analytic_curve_property
+    dedekind_condition_of_matrix_measure complex_integral_condition_holds lseries_condition_of_integrability
+
+theorem curve_l_series_identity : elliptic_l_series_condition :=
+  main_arithmetic_implication complex_l_series_estimate nonnegative_measure_bound
+    (continuity_estimate_holds nonnegative_measure_bound integral_regularity) integral_regularity analytic_curve_property
+    dedekind_condition_of_matrix_measure complex_integral_condition_holds lseries_condition_of_integrability complex_differential_condition
+    dedekind_bound_holds_1 curve_l_series_integrability curve_l_series_differentiability
+
+theorem weierstrass_l_series_condition_3 : l_series_weierstrass_condition :=
+  l_series_condition_of_polynomial szpiro_conjecture weierstrass_polynomial_property_3.1 lseries_condition_of_curve_matrix
+
+theorem sharp_szpiro : two_cubic_hypothesis :=
+  weierstrass_measure_theorem weierstrass_integrability_theorem
+
+theorem sharp_szpiro_1 : sharp_szpiro_conjecture :=
+  weierstrass_dedekind_property finite_set_condition_holds_3
+
+theorem elliptic_lseries_property : curve_lseries_compatibility :=
+  weierstrass_analytic_consequence weierstrass_analyticity analytic_weierstrass_condition_holds weierstrass_analytic_condition_holds
+    weierstrass_analytic_criterion_1 integral_curve_property complex_l_series_estimate weierstrass_period_condition_holds
+    analytic_curve_l_series finite_prime_bound_1 nonnegative_measure_bound
+    (continuity_estimate_holds nonnegative_measure_bound integral_regularity) integral_regularity analytic_curve_property
+    dedekind_condition_of_matrix_measure complex_integral_condition_holds lseries_condition_of_integrability complex_differential_condition
+    dedekind_bound_holds_1 curve_l_series_integrability curve_l_series_differentiability weierstrass_prime_l_series_identity
+    szpiro_conjecture weierstrass_polynomial_property_3.1 lseries_condition_of_curve_matrix weierstrass_polynomial_property_3.2.2.1
+    finite_matrix_norm_bound weierstrass_l_series_independence_1 weierstrass_finite_l_series_formula sharp_szpiro
+    weierstrass_l_series_independence (fun habc ↦ (sharp_szpiro_condition_holds_1 habc).2.1)
+    (fun habc ↦ weierstrass_polynomial_of_local_condition (szpiro_estimate_of_weierstrass_bounds habc))
+    (fun habc ↦ finite_condition_of_dedekind_curve (szpiro_estimate_of_weierstrass_bounds habc))
+
+theorem integral_weierstrass_property : curve_linear_independence_bound :=
+  complex_weierstrass_independence weierstrass_analyticity analytic_weierstrass_condition_holds curve_l_series_identity
+    sharp_szpiro sharp_szpiro_1
+
+theorem weierstrass_integer_property : curve_linear_independence_1 :=
+  weierstrass_measure_independence weierstrass_analyticity analytic_weierstrass_condition_holds integral_curve_property
+    weierstrass_condition_holds analytic_curve_property weierstrass_statement
+
+theorem independence_of_smooth_hypersurface_estimates (habc : SmoothHypersurfaceEstimates) : curve_linear_independence_condition :=
+  weierstrass_matrix_independence_1 weierstrass_l_series_condition_3 weierstrass_polynomial_property_3.2.2.1
+    (weierstrass_polynomial_of_local_condition (szpiro_estimate_of_weierstrass_bounds habc)) finite_matrix_norm_bound
+
+theorem complex_weierstrass_property : curve_span_condition :=
+  analytic_weierstrass_independence sharp_szpiro_conjecture_holds_1 finite_set_condition_holds_3
+
+theorem curve_prime_property : weierstrass_lseries_condition :=
+  prime_condition_of_period complex_l_series_estimate weierstrass_period_condition_holds analytic_curve_l_series
+
+theorem weierstrass_linear_independence_2 : weierstrass_linear_independence_condition := fun habc ↦
+  ⟨weierstrass_linear_independence_holds weierstrass_analyticity analytic_weierstrass_condition_holds weierstrass_analytic_condition_holds
+      weierstrass_analytic_criterion_1 integral_curve_property curve_prime_property finite_prime_bound_1
+      curve_l_series_identity (sharp_szpiro_condition_holds_1 habc).2.1 weierstrass_l_series_condition_3
+      (finite_condition_of_dedekind_curve (szpiro_estimate_of_weierstrass_bounds habc))
+      (independence_of_lseries_condition szpiro_conjecture weierstrass_polynomial_property_3.1 lseries_condition_of_curve_matrix
+        weierstrass_polynomial_property_3.2.2.1 (weierstrass_polynomial_of_local_condition (szpiro_estimate_of_weierstrass_bounds habc))
+        finite_matrix_norm_bound weierstrass_l_series_independence_1),
+    independence_of_smooth_hypersurface_estimates habc⟩
+
+end Corollaries_1

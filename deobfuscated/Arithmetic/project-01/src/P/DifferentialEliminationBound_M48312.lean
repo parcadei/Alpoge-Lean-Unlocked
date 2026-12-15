@@ -1,0 +1,6 @@
+import P.AssembleOneEqOne_M73060
+
+namespace ProjectiveTorsion
+theorem rational_matrix_bound_one_zero : ProjectiveVarieties_1.rational_matrix_bound 1 0 := ProjectiveVarieties_1.assemble_one_eq_one
+theorem differential_elimination_bound : ProjectiveVarieties_1.centralizes_rational_vector.LatticeSpanningWitness := ProjectiveVarieties_1.centralizes_rational_vector.differential_elimination_bound
+end ProjectiveTorsion

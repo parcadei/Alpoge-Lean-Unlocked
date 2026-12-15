@@ -1,0 +1,167 @@
+import P.DifferentialNormProperty_M20317
+import P.AnalyticOfSearchEncoding_M38353
+import P.AnalyticDifferentialConditionHolds_M06291
+import P.FiniteBoundOfEncodingAndValuation_M86295
+import P.AnalyticMeasureOfElimination_M02543
+import P.ExistsQuarticDuplicationMatrix_M31201
+import P.NormBoundOfDifferentialEstimates_M06909
+import P.ExistsAlgEquivOfFixedValues_M98740
+import P.MatrixSubmoduleOfAlgebraAndMatrix_M90200
+import P.AdditionFormulaDerivatives_M24797
+import P.AnalyticBoundOfMatrixIndependence_M87780
+import P.AnalyticSubmoduleOfMatrix_M92932
+import P.DifferentiableOfAnalyticSubmodule_M46217
+import P.SplitLieQuotientAdd_M86194
+import P.NormGroupCondition_M68274
+import P.NumberFieldCoordinateConditions_M21440
+import P.FiniteModuleOfContinuousMatrix_M92206
+import P.GradedFractionGenerators_M59171
+import P.FiniteModuleOfMatrixBounds_M18242
+import P.NumberFieldCoordinateConditions_M17280
+import P.ExistsMultipleOfEigenvalueMem_M94519
+import P.ContinuityOfMatrixConditions_M02022
+import P.TendstoOfFlatValuationTransfer_M39513
+import P.ContDiffAtSmulFderivApply_M41050
+import P.ContinuousSesquilinearTranspose_M47141
+import P.ExistsUniformTraceBound_M94887
+import P.ContDiffAtSmulFderivApply_M27702
+import P.ExistsRingMapsWithNilpotentImages_M80311
+import P.OperatorRelationsOfAnticommutation_M51672
+import P.ContDiffAtSmulFderivApply_M08614
+import P.IsTranscendenceBasisSumElim_M42834
+import P.HermitianPairingEqTwiceNormSq_M74892
+import P.FiniteConditionOfRadialContraction_M16031
+import P.TendstoOfFlatValuationTransfer_M92500
+import P.AnalyticMeasureOfContraction_M11809
+import P.AnalyticMeasureOfFiniteCondition_M49443
+import P.ExistsIntermediateFieldDescent_M19946
+import P.DifferentialNormOfIntegrability_M13528
+import P.DifferentialNormOfSmooth_M97726
+import P.FilterDifferentiability_M85653
+import P.PolynomialBoundOfAnalyticHypotheses_M35952
+import P.MatrixBoundsOfEntrywiseApprox_M37190
+import P.LieWordBoundOfInjectiveSumElim_M73514
+import P.MatrixDifferentialOfPolynomialBound_M82559
+import P.EffectiveFormsOfDedekindHypothesis_M69503
+import P.WeightedSumOnCountFibre_M47453
+import P.AnalyticDerivativeOfContinuity_M97138
+import P.DerivAdjointExponentialAdd_M16436
+import P.MatrixNormNonneg_M98320
+import P.PolynomialConditionOfValuedSubspace_M83229
+import P.TendstoOfFlatValuationTransfer_M05188
+import P.MatrixMeasureDifferential_M22801
+import P.ContinuousDifferentialOfPolynomialBoun_M31888
+import P.ExistsUniformLatticeBound_M69950
+import P.ExistsColumnChoiceForDetProduct_M27793
+import P.MeasureDifferentialRegularity_M71596
+import P.MeasureDifferentialContinuity_M50622
+import P.MeasureDifferentialEstimate_M65777
+import P.TendstoOfFlatValuationTransfer_M34276
+import P.FinsetMeasureDifferential_M29506
+import P.ContinuousDifferentialOfHypotheses_M30665
+import P.ExistsBoundedAnnihilatorOfAeval_M85386
+import P.FinrankAdjoinLeCardOfGaloisLabels_M33811
+import P.ExistsQuarticDuplicationMatrix_M39185
+import P.BlockNormalFormOfExtension_M84612
+import P.HeightBoundOfFiniteSetEstimate_M94093
+import P.ExistsNormalizedGenericPoint_M72791
+import P.IntegralOfDerivationValuationBounds_M22910
+import P.ArithmeticAction_M15227
+import P.BlockMemLieAlgebraIff_M98283
+import P.TranslatedCoordinateAddSmul_M65431
+import P.IntertwiningOfRightInverse_M08698
+import P.MapMemFiltrationOfWeightLe_M61738
+import P.ProjectiveImageEstimate_M19079
+import P.ExistsUniformBoundOfSmallSqIntegral_M33203
+import P.LinearIndependenceMatrixCondition_M31788
+import P.ExistsExponentialCountingParameters_M43518
+import P.AnalyticDifferentiabilityOfRankConditi_M25702
+import P.AnalyticMatrixProperty_M73088
+import P.ScaledBallMeanLeIntegral_M27751
+import P.ContinuityOfAnalyticCondition_M73621
+
+namespace ProjectiveVarieties_1.centralizes_rational_vector
+
+theorem exists_complementary_rank_minor : ObservableFiltrationHypotheses where
+  exists_preimage_of_mem_degree_zero := differential_norm_property
+  A1 := analytic_of_search_encoding
+  A2 := analytic_differential_condition_holds_2
+  root_pairing_trichotomy_2 := finite_bound_of_encoding_and_valuation
+  derivative_independence := analytic_measure_of_elimination
+  differential_independence_3 := algebraic_of_analytic_differential
+  local_analytic_sublevel_bound_1 := norm_bound_of_differential_estimates
+  local_section_differentiability_condition := matrix_bound_of_analytic
+  C0 := matrix_submodule_of_algebra_and_matrix
+  C1 := continuous_of_matrix_condition
+  card_common_zeros_le_of_not_dvd := analytic_bound_of_matrix_independence
+  vanishing_of_many_curve_points_2 := analytic_submodule_of_matrix
+  exists_small_kernel_vector_3 := differentiable_of_analytic_submodule
+  vector_submodule_of_matrix := continuous_matrix_of_differential
+  differential_field_condition_11 := norm_group_condition
+  block_matrix_data := continuous_matrix_of_norm_group
+  coordinate_norm_bound_1 := finite_module_of_continuous_matrix
+  differential_field_condition_1 := continuous_matrix_of_finite_module
+  number_field_dedekind_domain_condition_1 := finite_module_of_matrix_bounds
+  analytic_slice_decomposition := matrix_continuity_of_algebra
+  analytic_section_polynomial_bound := matrix_norm_continuity
+  ValuedPolynomialMaps := continuity_of_matrix_conditions
+  LocalCoordinates := finite_matrix_condition_of_continuity
+  period_function_space := continuous_differential
+  extend_with_witnesses := finite_norm_condition_11
+  G2 := continuous_of_continuous_differential
+  assemble_complex_blocks := smooth_of_continuous_differential
+  level_subgroup := matrix_differential_of_smooth
+  bounded_integral_relation_of_rational := polynomial_differential_of_smooth
+  valuation_normalization_condition := smooth_differential_comparison_2
+  coordinate_algebra_intermediate_integrality := power_class_transfer_of_smooth
+  decode_assignment := differential_continuity_of_smoothness
+  E2 := finite_condition_of_radial_contraction_1
+  indexed_polynomial_row := analytic_measure_of_radial_contraction_1
+  finitary_prime_condition := analytic_measure_of_contraction
+  integral_polynomial_hypothesis := analytic_measure_of_finite_condition
+  E6 := uniform_of_contraction_and_encoding
+  E7 := differential_norm_of_integrability
+  E8 := differential_norm_of_smooth
+  vanish_of_mul_vec_eq_zero := filter_differentiability
+  D1 := polynomial_bound_of_analytic_hypotheses
+  D2 := dedekind_of_polynomial_bound
+  number_field_extension_property := effective_discriminant_condition
+  ContinuousDifferential_1 := matrix_differential_of_polynomial_bound
+  PolynomialDifferentials_2 := effective_forms_of_dedekind_hypothesis
+  intermediate_field_property_2 := discriminant_of_dedekind
+  NormContinuity_2 := analytic_derivative_of_continuity_1
+  DifferentialMeasure := exponent_growth_of_differential
+  MeasureContinuity_1 := valued_subspace_of_analytic_derivative
+  ContinuousDifferentiation := polynomial_condition_of_valued_subspace
+  ContinuousIntegral_2 := continuous_differential_of_hypotheses
+  MultiplicativeEstimates := matrix_measure_differential
+  scaled_corrections_mem_valuation_subring := continuous_differential_of_polynomial_bound
+  complex_block_matrix := continuous_differential_of_valued_subspace
+  complex_sequence_estimate := finite_measure_of_differential
+  mutual_dependence_and_separation_1 := measure_differential_regularity
+  continuous_derivative_bound_3 := measure_differential_continuity_1
+  orthogonal_projection_differential_condition := measure_differential_estimate
+  polynomial_matrix_identity_and_normalization := finite_measure_condition_17
+  DifferentiableMaps_2 := finset_measure_differential
+  K1 := continuous_differential_of_hypotheses_1
+  BinaryPolynomial_1 := measure_differential_control
+  finite_place_chordal_distance_properties := norm_filter_of_differential_control
+  height_condition_finitely_generated_subfield := norm_continuity_of_filter_control
+  half_support_integral := block_normal_form_of_extension
+  paired_coordinate_map_2 := height_bound_of_finite_set_estimate
+  special_linear_polynomial_derivative_bound := valuation_growth_of_ideal_bounds
+  polynomial_differential_condition_18 := differential_of_extended_hypotheses
+  T1 := weighted_reindex_of_closed
+  adjoint_translation_formula := frames_of_group_norm_conditions
+  analytic_subfield_condition := finite_measure_of_extended_hypotheses
+  matrix_index_list_1 := finite_bound_of_extended_differentials
+  SmoothCoordinates := finite_matrix_of_extended_differential
+  rational_valuation_subring := finite_differential_measure
+
+theorem padic_complex_valuation_partial_deriv : ReductionAndAtlasHypotheses :=
+  ⟨SmoothHypersurfaces_1.centralizes_rational_vector.matrix_euclidean_coordinates_properties, SmoothHypersurfaces_1.centralizes_rational_vector.linear_independence_matrix_condition, SmoothHypersurfaces_1.centralizes_rational_vector.analytic_differentiability_of_rank_conditions SmoothHypersurfaces_1.centralizes_rational_vector.matrix_euclidean_coordinates_properties SmoothHypersurfaces_1.centralizes_rational_vector.linear_independence_matrix_condition (SmoothHypersurfaces_1.centralizes_rational_vector.matrix_condition_of_derivative_condition SmoothHypersurfaces_1.centralizes_rational_vector.matrix_euclidean_coordinates_properties), SmoothHypersurfaces_1.centralizes_rational_vector.analytic_matrix_property_1,
+    SmoothHypersurfaces_1.centralizes_rational_vector.continuity_of_analytic_condition SmoothHypersurfaces_1.centralizes_rational_vector.analytic_derivative_closure_properties⟩
+
+theorem differential_elimination_bound : LatticeSpanningWitness := exists_complementary_rank_minor.differential_elimination_bound padic_complex_valuation_partial_deriv
+
+end ProjectiveVarieties_1.centralizes_rational_vector

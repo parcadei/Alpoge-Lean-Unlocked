@@ -1,0 +1,11 @@
+import P.AllCountsWithTowerConst_M40022
+import P.HeightBoundOfLogEstimate_M43789
+
+namespace ExplicitBounds_1.CountingFieldsBounds_1.Tow_100
+
+theorem all_counts_with_tower_constant : CountingFieldsBounds_1.AllCountsWith_1 towerConst_1 := all_counts_with_tower_const
+    NumberFieldPolynomials_7.dedekind_domain_field_condition_2.arithmetic_polynomial_condition_holds_15
+
+theorem counts_five_exponentials_1 : CountsFiveExponentials_1 := counts_five_exponentials NumberFieldPolynomials_7.dedekind_domain_field_condition_2.arithmetic_polynomial_condition_holds_15
+
+end ExplicitBounds_1.CountingFieldsBounds_1.Tow_100

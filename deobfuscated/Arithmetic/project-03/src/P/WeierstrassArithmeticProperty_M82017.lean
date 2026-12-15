@@ -1,0 +1,8 @@
+import P.LocalSqErrorCutoffEstimate_M70274
+import P.Points_M58540
+
+namespace w_arith.AbelianHeights_1.intermediate_field_valuation_condition_39
+
+theorem weierstrass_arithmetic_property_1 : weierstrass_arithmetic_condition_11 := weierstrass_arithmetic_condition_11.directional_valuation_bound_of_top weierstrass_arithmetic_condition_11.poi_100 weierstrass_arithmetic_condition_11.exists_map_of_embedding_families
+
+end w_arith.AbelianHeights_1.intermediate_field_valuation_condition_39

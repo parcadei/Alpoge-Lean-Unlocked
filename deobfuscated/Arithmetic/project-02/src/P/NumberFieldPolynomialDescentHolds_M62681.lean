@@ -1,0 +1,20 @@
+module
+public import P.LinearIndependenceAtPrime_M51083
+public import P.FiniteValuationNeOne_M04653
+public import P.NumberFieldLogEstimate_M37780
+public import P.EvalSectionEqFraction_M51393
+public import P.KerCoordinateStrictMonoStep_M88414
+public import P.ExistsUniformTraceBound_M50865
+public import P.WeightEqSumMulMatrix_M14975
+public import P.DerivationMvPolynomialAeval_M95559
+
+@[expose] public section
+
+namespace w_arith.V.AffineRatioCover
+
+theorem chart_fiber : archimedean_place_condition_1 := archimedean_condition_of_pair_and_glue number_field_height_condition_9 number_field_log_estimate_6
+
+theorem number_field_polynomial_descent_holds : number_field_polynomial_descent :=
+  number_field_bound_of_gluing polynomial_adjoin_condition_1 prime_of_homogeneous_gradient_zero_locus polynomial_coordinate_condition_holds_1 regular_differential_of_partial_deriv_condition number_field_polynomial_relation
+
+end w_arith.V.AffineRatioCover

@@ -1,0 +1,9 @@
+import P.ProvedExtendedRiemannHypothesisStateme_M80051
+import P.FieldConditionOfExtendedHypothesis_M53381
+
+namespace ExtendedRiemannHypothesis_1.GeneralLemmas
+
+theorem number_field_extension_theorem_3 : ideal_character_four_coordinate_condition :=
+  Deduction_1.Moc_101.field_condition_of_extended_hypothesis NumberFieldHeightOnePrimes.proved_ExtendedRiemannHypothesis_Statement
+
+end ExtendedRiemannHypothesis_1.GeneralLemmas

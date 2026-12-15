@@ -1,0 +1,56 @@
+module
+public import P.ValuationExtensionOfLocalConditions_M46951
+public import P.ComplexMatrixIdentity_M04399
+public import P.PolynomialEvaluationMul_M15815
+public import P.DifferentialCoverTransform_M66420
+public import P.ValuationIntermediateFieldTheorem_M55754
+public import P.ValuationTowerCompatibility_M74693
+public import P.NumberFieldAlgebraProperty_M73477
+public import P.ValuationReductionInTower_M39280
+public import P.IntermediateValuationExtension_M39941
+public import P.HenselianLocalRingOfEquiv_M97566
+public import P.ComapValuationLtOneIff_M10161
+public import P.HenselianComapFiniteExtension_M89622
+public import P.ValuationMulLtOneOfLeOneOfLtOne_M73144
+public import P.HeightOnePlaceBound_M22537
+public import P.ValuationExtensionConditionHolds_M88744
+public import P.ExistsValuationSubringComapEq_M54267
+public import P.FiniteNumberFieldFamilyTheorem_M02830
+public import P.ValuationMapEqOneOfEqOne_M99904
+public import P.DifferentiableThetaValue_M16334
+public import P.ContinuousDifferentialTransfer_M11749
+public import P.GramFormNeZeroOfAlgebraicIndependent_M32231
+public import P.HenselianLocalRingOfEquiv_M65073
+public import P.PeriodRelationIdealPrime_M90532
+public import P.ValuationSubringExtension_M19541
+public import P.NumberFieldDedekindEstimate_M20751
+public import P.DerivationMemAdjoin_M63894
+public import P.HeightConditionDedekind_M90527
+public import P.ContinuousMatrixSpec_M50149
+public import P.FiniteSupportLogRationalPlaceNorm_M45425
+public import P.MeromorphicDifferentialEstimate_M15962
+public import P.PolynomialEvaluationMul_M85177
+
+@[expose] public section
+
+noncomputable section
+
+namespace w_arith.AbelianHeights_1
+
+theorem polynomial_estimate_of_integral_condition (hIn : dedekind_field_condition_9)
+    (hAlg : ∀ (g M : ℕ) (hM : 0 < M), uniform_model_condition g M hM)
+    (hBC : lang_silverman_constant_base_change_le) : level_log_height_bound :=
+  height_one_comparison hIn continuous_matrix_spec number_field_polynomial_property_holds
+    meromorphic_differential_estimate differential_polynomial_theorem continuous_differential_transfer measure_field_extension_theorem
+    number_field_integrality_condition_holds_3 height_one_place_bound_3
+    (valuation_extension_of_local_conditions intermediate_valuation_extension valuation_extension_condition_verified
+      valuation_extension_condition_holds_20 valuation_extension_property_holds_4
+      intermediate_field_valuation_condition_holds_7 valuation_intermediate_field_theorem
+      valuation_tower_compatibility_1 valuation_transfer_condition_holds
+      valuation_extension_condition_valid valuation_center_property valuation_subring_extension
+      arithmetic_trace_condition_holds)
+    number_field_ideal_estimate_holds number_field_algebra_property number_field_dedekind_estimate
+    height_condition_dedekind number_field_polynomial_theorem_3 analytic_polynomial_theorem
+    complex_matrix_identity lang_silverman_constant_le_log_height_bound dedekind_arithmetic_condition_holds_7 finite_number_field_family_theorem hAlg hBC
+
+end w_arith.AbelianHeights_1

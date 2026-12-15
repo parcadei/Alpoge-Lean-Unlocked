@@ -1,0 +1,116 @@
+module
+public import P.ResidueCongrMul_M02944
+public import P.ResidueCongrMul_M22390
+public import P.BalancedIndicesEstimate_M41961
+public import P.CardLeOfDerivativeLowerBound_M99246
+public import P.AevalEqSumOfSupportSubset_M32989
+public import P.ContDiffClmApplyOfContDiff_M16086
+public import P.AbsMonomialLeSupPow_M22475
+public import P.BinaryValueSupportConditionHolds_M45393
+public import P.BinaryPolynomialValuesHolds_M64686
+public import P.FinitePolynomialSystemEstimate_M81558
+public import P.CastValEqCastHom_M67576
+public import P.UniformPolynomialValueConditionHolds_M53303
+public import P.PeriodSeriesRelation_M53781
+public import P.ExistsSupportPreimageOfPowerSubstituti_M83048
+public import P.PolynomialValueCountBoundHolds_M91026
+public import P.LinearFormsDeterminantBound_M01818
+public import P.PolynomialValueRangeBoundHolds_M87551
+public import P.CastEvalEqEvalMap_M41373
+public import P.PolynomialValueCoverHolds_M30380
+public import P.PolynomialValueControlHolds_M83052
+public import P.PolynomialValueBoundHolds_M63260
+public import P.BinaryValueDensityConditionHolds_M07675
+public import P.FinitePolynomialSystemEstimate_M81947
+public import P.ResidueEvalOfSmallPderiv_M95164
+public import P.PolynomialValueBoundHolds_M40783
+public import P.EventuallySiegelFamilyEstimate_M04208
+public import P.SwapVariablesEval_M89022
+public import P.WeightEqCastFinsuppWeight_M70177
+public import P.PolynomialValuesConjectureHolds_M10701
+public import P.MaxEntryValuationLtInverseBound_M70511
+public import P.PolynomialValueHypothesisHolds_M53822
+public import P.ContDiffClmApplyOfContDiff_M32367
+public import P.TraceDualEmbeddingOrthogonality_M87201
+public import P.SignedTransformBound_M22140
+public import P.ExistsProjectorUnit_M18849
+public import P.ExistsLocalIntegralOfValuationMem_M98326
+public import P.HasDerivAtChartAffineLine_M20918
+public import P.DiscreteOfIntegerCoordinates_M98101
+public import P.ValuationCongruenceOfFixedCoordinates_M29873
+public import P.NumberFieldCoordinateConditions_M08879
+public import P.EllipticRelationDescent_M01170
+public import P.PlaceAeval_M56095
+public import P.PolynomialValuesBoundHolds_M41385
+public import P.ExistsLatticeMatrixBasis_M45988
+public import P.DirichletNatProperty_M32211
+public import P.RationalLocusCountBound_M22772
+public import P.PolynomialValueBoundHolds_M62816
+public import P.DirichletFinsetProperty_M29229
+public import P.ExistsNatPairOfAdmissible_M85500
+public import P.DirichletMultivariateProperty_M97034
+public import P.QuadraticPairingCoefficients_M68029
+public import P.ProjectiveDirichletProperty_M35860
+
+@[expose] public section
+
+namespace w_arith.Deduction_1.BinaryValues_1
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  galois_tower_of_constant_period := galois_tower_of_constant_period
+  polynomial_values_condition_1 := polynomial_values_condition_1
+  rational_block_set := rational_block_set
+  polynomial_values_condition_holds_1 := polynomial_values_condition_holds_1
+  polynomial_values_condition_valid := polynomial_values_condition_valid
+  binary_value_growth_condition_holds := binary_value_growth_condition_holds
+  binary_value_cover_condition_holds := binary_value_cover_condition_holds
+  binary_value_support_condition_holds := binary_value_support_condition_holds
+  binary_polynomial_values_holds := binary_polynomial_values_holds
+  laurent_degree_subgroup := laurent_degree_subgroup
+  polynomial_value_property_holds_1 := polynomial_value_property_holds_1
+  uniform_polynomial_value_condition_holds := uniform_polynomial_value_condition_holds
+  submodule_condition_holds := submodule_condition_holds
+  polynomial_complexity := polynomial_complexity
+  polynomial_value_count_bound_holds := polynomial_value_count_bound_holds
+  polynomial_values_hypothesis_holds := polynomial_values_hypothesis_holds
+  polynomial_value_range_bound_holds := polynomial_value_range_bound_holds
+  binary_value_global_condition_holds := binary_value_global_condition_holds
+  polynomial_value_cover_holds := polynomial_value_cover_holds
+  polynomial_value_control_holds := polynomial_value_control_holds
+  polynomial_value_bound_holds_1 := polynomial_value_bound_holds_1
+  binary_value_density_condition_holds := binary_value_density_condition_holds
+  polynomial_values_pairing_condition_holds := polynomial_values_pairing_condition_holds
+  polynomial_value_uniformity_holds_1 := polynomial_value_uniformity_holds_1
+  polynomial_value_bound_holds_2 := polynomial_value_bound_holds_2
+  transport := eventually_siegel_family_estimate
+  polynomial_value_lower_bound_holds := polynomial_value_lower_bound_holds
+  polynomial_value_uniformity_holds := polynomial_value_uniformity_holds
+  polynomial_values_conjecture_holds := polynomial_values_conjecture_holds
+  polynomial_value_growth_bound_holds := polynomial_value_growth_bound_holds
+  polynomial_value_hypothesis_holds := polynomial_value_hypothesis_holds
+  binary_value_region_condition_holds := binary_value_region_condition_holds
+  valuation_extension_bound_holds_1 := valuation_extension_bound_holds_1
+  dirichlet_polynomial_property_1 := dirichlet_polynomial_property_1
+  parameter := exists_projector_unit
+  polynomial_height_index := polynomial_height_index
+  binary_value_reduction_condition_holds := binary_value_reduction_condition_holds
+  polynomial_value_comparison_holds := polynomial_value_comparison_holds
+  valuation_congruence_of_fixed_coordinates := valuation_congruence_of_fixed_coordinates
+  polynomial_values_condition_holds := polynomial_values_condition_holds
+  binary_value_existence_condition_holds := binary_value_existence_condition_holds
+  polynomial_value_criterion_holds := polynomial_value_criterion_holds
+  polynomial_values_bound_holds := polynomial_values_bound_holds
+  dirichlet_polynomial_criterion := dirichlet_polynomial_criterion
+  dirichlet_nat_property := dirichlet_nat_property
+  dirichlet_polynomial_bound_1 := dirichlet_polynomial_bound_1
+  polynomial_value_bound_holds_3 := polynomial_value_bound_holds_3
+  dirichlet_finset_property := dirichlet_finset_property
+  dirichlet_finite_family := dirichlet_finite_family
+  dirichlet_multivariate_property := dirichlet_multivariate_property
+  dirichlet_polynomial_relation_1 := dirichlet_polynomial_relation_1
+  projective_dirichlet_property := projective_dirichlet_property
+
+theorem independence_bounds_of_model_lifting_jump (J : elimination_value) (K : exists_uniform_sharp_mordell_bound) : NotOntoNat_1 ∧ FewIfBelow_1 ∧ PairingUnique_1 ∧ NoIntPairing_1 :=
+  model_lifting_principles_1.independence_bounds_of_model_lifting_jump J K
+
+end w_arith.Deduction_1.BinaryValues_1

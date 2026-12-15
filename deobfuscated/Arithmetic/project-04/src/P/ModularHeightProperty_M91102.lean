@@ -1,0 +1,13 @@
+import Mathlib
+import P.ValuationNatEqPrimeZpow_M92771
+import P.WeierstrassGlobalBoundHolds_M65659
+import P.EventuallySiegelFamilyEstimate_M70311
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace residue_matrix_condition_6.V
+
+theorem modular_height_property : residue_matrix_condition_6.V.weierstrass_height_condition_16 := residue_matrix_condition_6.V.WeierstrassModel.log_bound_of_weierstrass residue_matrix_condition_6.C.valuation_group_criterion residue_matrix_condition_6.C.weierstrass_global_bound_holds
+
+end residue_matrix_condition_6.V

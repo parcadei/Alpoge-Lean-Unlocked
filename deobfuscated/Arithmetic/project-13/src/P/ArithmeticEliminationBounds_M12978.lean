@@ -1,0 +1,17 @@
+import P.FinitePrimeBound_M28757
+import P.EventualEliminationEstimate_M81070
+import P.ModularPrimeBound_M40226
+import P.AllDegreesModularBound_M79757
+import P.AllDegreesPolynomialBound_M42632
+import P.LocalParameterSubmoduleBound_M82408
+import P.PrimePowerBoundOfMeasureConditions_M58916
+
+namespace w_arith.AllDegreesForm_1.CMFieldProperties_1
+
+theorem arithmetic_elimination_bounds :
+    witt_lift_with_theta_translation ∧ eventual_elimination_bounds ∧ polynomial_family_condition_18 ∧ polynomial_family_estimate_6 ∧ witt_product_bound_of_measure_comparison ∧ homogeneous_system_condition ∧
+      prime_power_bound_of_measure_uniformity :=
+  ⟨WittCoordinates.finite_prime_bound_5, TranslatedFrame.eventual_elimination_estimate, modular_prime_bound, PrimeResidueField.all_degrees_modular_bound, all_degrees_polynomial_bound,
+    finite_submodule_polynomial_bound, PrimeWeights_6.prime_power_bound_of_measure_conditions⟩
+
+end w_arith.AllDegreesForm_1.CMFieldProperties_1

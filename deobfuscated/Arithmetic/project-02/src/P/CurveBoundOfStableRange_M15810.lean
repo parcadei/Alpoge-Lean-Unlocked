@@ -1,0 +1,11 @@
+import P.DivisorFormsIffMordellEstimate_M51456
+import P.PlaneGenusIffIntermediateFieldEquation_M01366
+import P.ModelLiftingPrinciples_M13235
+
+namespace w_arith.SmoothCurve_1
+
+theorem curve_bound_of_stable_range (g n : ℕ) (hyperbolic_of_observable_filtration : 2 < 2 * g + n) : sharp_mordell_two_parameter_condition g n :=
+  field_bound_of_stable_genus dedekind_number_field_condition_25 absolute_value_comparison_of_valuation_growth sharp_mordell_bounds_of_rank_bounds dedekind_number_field_bound_4 sharp_mordell_conjecture_2 eventually_uniform_galois_estimate effective_growth_ack_add_five plane_genus_iff_intermediate_field_equation g n
+    hyperbolic_of_observable_filtration
+
+end w_arith.SmoothCurve_1

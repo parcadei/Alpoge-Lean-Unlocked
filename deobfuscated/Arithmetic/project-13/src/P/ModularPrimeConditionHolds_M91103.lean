@@ -1,0 +1,17 @@
+import P.WeightedMatrixConditionDirectSum_M50401
+import P.LiftedFieldBasisOne_M35071
+import P.LiftedFieldBasisOfWitt_M60068
+import P.LiftedFieldBasisOfWitt_M62413
+import P.LiftedFieldBasisOfWitt_M34899
+import P.LiftedBasisScaleColumn_M14970
+import P.ReindexMul_M78471
+
+namespace w_arith.AllDegreesForm_1.ExactFibreBounds
+open w_arith.AllDegreesForm_1
+
+theorem modular_prime_condition_holds : modular_prime_condition_14 :=
+  prime_residue_condition_of_congruence last_coordinate_identity_holds modular_truncation bounded_residue_weight modular_submodule_property eventually_local_approximation_of_witt_lift
+      modular_matrix_finset_criterion
+    modular_parameter_reduction_holds prime_matrix_residue_theorem prime_congruence
+
+end w_arith.AllDegreesForm_1.ExactFibreBounds

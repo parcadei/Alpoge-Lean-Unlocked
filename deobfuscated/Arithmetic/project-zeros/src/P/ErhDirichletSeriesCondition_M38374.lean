@@ -1,0 +1,11 @@
+import Mathlib
+import P.CubicSplittingHeightData_M33870
+import P.DirichletSeriesConditionOfStronger_M32079
+import P.ExtendedRhDirichletSeriesCondition_M54508
+
+namespace Deduction_1
+
+theorem erh_dirichlet_series_condition : dirichlet_series_condition_1 :=
+  two_operator_vanishing_principle.dirichlet_series_condition_of_stronger extended_rh_dirichlet_series_condition
+
+end Deduction_1

@@ -1,0 +1,11 @@
+import P.PolynomialFamilyEstimate_M83288
+import P.IntermediateFieldConditionHolds_M49842
+import P.SummableNormThetaTerms_M03612
+
+namespace w_arith.AbelianHeights_1
+
+theorem arithmetic_condition_of_symplectic_shift (hC : w_arith.exists_symplectic_action_with_shift.Core.finite_family_finiteness_condition) : number_field_arithmetic_condition_5 :=
+  arithmetic_of_matrix_conditions exists_divisible_level_uniform_real_growth number_field_matrix_property_4
+    (matrix_condition_of_theta_data hC theta_polynomial_condition_4) finite_complex_matrix_condition
+
+end w_arith.AbelianHeights_1

@@ -1,0 +1,91 @@
+module
+public import P.ResultantDerivativeNeZero_M17062
+public import P.ComplexityEqSumOfSupportSubset_M96415
+public import P.SeparableCompXAddConst_M37807
+public import P.PrimePowerRatioBounds_M45160
+public import P.EvalUnivariateLift_M07883
+public import P.AbsEvalLeOfCoeffBound_M82597
+public import P.PrimePowerRatioBounds_M06073
+public import P.CardShiftedRootsLe_M50122
+public import P.PolynomialSieveEstimate_M15945
+public import P.ComputableNatMul_M31733
+public import P.PrimeWeightDifferenceBound_M54190
+public import P.OneLePolynomialBound_M34511
+public import P.PolynomialSquareBound_M79965
+public import P.PrimePolynomialEstimateOfTailBound_M86284
+public import P.PrimePowerRootCountLeNatDegree_M34258
+public import P.UniformPrimeEstimateHolds_M18087
+public import P.FiniteIntegerBound_M90788
+public import P.PolynomialDensityEstimate_M01540
+public import P.MultivariatePolynomialBound_M66713
+public import P.KroneckerPolynomialEstimate_M17744
+public import P.UniformBasisBoundMono_M04814
+public import P.ExistsIntegralDenominator_M73877
+public import P.EvalIntCastMap_M70821
+public import P.AbsEvalLeOfCoeffBound_M01748
+public import P.ExistsNeZeroOfSystem_M43516
+public import P.FinSuccEquivRenameSucc_M03925
+public import P.TotalDegreeRenameInjective_M71127
+public import P.FinSuccEquivRenameSucc_M49527
+public import P.LogHeightNatCastLeFinrankMulLog_M74384
+public import P.AbsIntCastLe_M39651
+public import P.IntegerRingSubfieldCriterion_M67942
+public import P.HeightSubLe_M63495
+public import P.LeRealPowerOfPowLe_M65829
+public import P.DedekindPolynomialCriterion_M02344
+public import P.AbsEvalLeOfCoeffBound_M18932
+public import P.PolynomialFamilyCriterion_M94607
+public import P.DedekindPolynomialEstimate_M37003
+public import P.ComputableNatMul_M46376
+public import P.IdealHypothesisOfSquareParameters_M25550
+public import P.AnalyticBidiscBound_M25985
+public import P.IntNotMemPrimeAbove_M82237
+public import P.MultivariateEliminationBound_M19267
+public import P.FiniteTupleBound_M46276
+
+@[expose] public section
+
+namespace Corollaries_1.power_nonresonance
+
+theorem prime_factor_condition_holds : prime_factor_condition :=
+  prime_polynomial_estimate_of_tail_bound integer_polynomial_absolute_estimate prime_power_root_count_le_nat_degree
+    (uniform_prime_estimate_holds prime_power_root_count_le_nat_degree) finite_integer_bound_1
+    finite_prime_polynomial_estimate integer_polynomial_translate_bound polynomial_prime_factor_estimate
+    prime_polynomial_main_term_bound prime_sieve_condition_2 prime_polynomial_tail_bound
+    polynomial_sieve_estimate_1
+
+theorem prime_polynomial_condition_41 : polynomial_sieve_density_lower_bound :=
+  prime_polynomial_condition_of_height_bound integer_polynomial_absolute_estimate prime_power_root_count_le_nat_degree
+    prime_polynomial_lower_bound
+
+theorem prime_polynomial_condition_39 : prime_polynomial_condition_3 :=
+  prime_polynomial_condition_of_weight_bound prime_factor_condition_holds
+    prime_polynomial_condition_41 prime_weight_difference_bound
+
+theorem prime_polynomial_condition_holds : prime_degree_cutoff_of_uniform_bound :=
+  prime_polynomial_condition_of_square_bound prime_factor_condition_holds
+    polynomial_density_estimate polynomial_square_bound
+
+theorem prime_polynomial_criterion_1 : prime_factor_condition_2 :=
+  prime_polynomial_density_reduction prime_polynomial_condition_holds
+    prime_polynomial_density_estimate
+
+theorem prime_polynomial_local_condition_holds : prime_polynomial_local_condition :=
+  polynomial_bounds_computable_1
+
+theorem number_field_ideal_bound_10 : number_field_ideal_bound_2 :=
+  number_field_bound_of_scaled_roots multivariate_polynomial_bound_8 kronecker_polynomial_estimate
+    dedekind_resultant_condition dedekind_polynomial_criterion_2 schwartz_zippel_bound
+    dedekind_polynomial_condition_1 dedekind_polynomial_reduction
+    dedekind_uniform_basis_condition dedekind_ideal_estimate_1 number_field_absolute_value_estimate_6
+    integer_ring_subfield_criterion number_field_ideal_estimate_1 dedekind_prime_polynomial_bound
+    (uniform_prime_estimate_holds prime_power_root_count_le_nat_degree) finite_integer_bound_1
+    height_one_ideal_criterion_1 height_one_prime_assertion number_field_multivariate_estimate_3
+    number_field_multivariate_reduction dedekind_polynomial_criterion_1 dedekind_basis_bound
+    polynomial_family_criterion multivariate_elimination_bound finite_tuple_bound
+    dedekind_polynomial_estimate_4
+
+theorem ideal_growth_condition_holds : ideal_growth_condition :=
+  finite_parameter_bound_computable
+
+end Corollaries_1.power_nonresonance

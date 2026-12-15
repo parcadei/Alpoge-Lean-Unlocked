@@ -1,0 +1,6 @@
+import P.ExistsComplementaryRankMinor_M60323
+
+namespace CoreRelations
+theorem rational_matrix_bound_base : SmoothHypersurfaces_1.rational_matrix_bound := SmoothHypersurfaces_1.rational_matrix_bound_base
+theorem hyperbolic_of_observable_filtration : SmoothHypersurfaces_1.Hyperbolic_1 := SmoothHypersurfaces_1.hyperbolic_of_observable_filtration
+end CoreRelations

@@ -1,0 +1,30 @@
+module
+public import P.LogarithmicRadicalNonneg_M23691
+public import P.SchemePolynomialCriterion_M49049
+public import P.RegularRingAffineChart_M55452
+public import P.IntegerRingExtensionCriterion_M61601
+public import P.SchemeFieldCriterion_M31211
+public import P.MemBasicOpenIffNotMemPrime_M04790
+public import P.IntegerRingIntermediateFieldBound_M65549
+public import P.GeometricNumberFieldExtension_M90880
+public import P.DedekindIntermediateFieldBound_M27122
+public import P.IntermediateNumberFieldCriterion_M39100
+public import P.AlgebraMatrixCriterion_M82306
+public import P.IntegerRingAlgebraCriterion_M14445
+public import P.NumberFieldCoordinateReduction_M03902
+public import P.NumberFieldBaseCriterion_M79706
+public import P.FiniteValuationNeOne_M96980
+
+@[expose] public section
+
+namespace w_arith.V.SchemeSetting_1
+
+theorem intermediate_number_field_property_holds : abc_field_inequality_of_scheme_condition :=
+  number_field_reduction scheme_polynomial_criterion geometric_polynomial_field_criterion
+    integer_ring_extension_criterion scheme_field_criterion_1
+    scheme_field_extension_bound integer_ring_intermediate_field_bound
+    geometric_number_field_extension dedekind_intermediate_field_bound intermediate_number_field_criterion_1
+    algebra_matrix_criterion integer_ring_algebra_criterion number_field_coordinate_reduction
+    number_field_base_criterion dedekind_logarithmic_bound
+
+end w_arith.V.SchemeSetting_1

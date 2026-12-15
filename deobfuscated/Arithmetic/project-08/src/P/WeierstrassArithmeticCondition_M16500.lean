@@ -1,0 +1,24 @@
+module
+public import P.PeriodLatticeAvoidance_M66501
+public import P.AnalyticIntermediateFieldPolynomialBou_M90905
+public import P.IntermediateFieldPolynomialReduction_M46299
+public import P.LocalLogEstimates_M13413
+public import P.FactorialExponentialBound_M81539
+public import P.MatrixMulRowEqSum_M92351
+public import P.AlgebraicNumbersGalois_M44386
+public import P.TorsionPolynomialSpecialization_M40352
+public import P.LogThetaBound_M04996
+public import P.LogNatLe_M37301
+public import P.WeierstrassBoundOfDerivativeEstimates_M65805
+
+@[expose] public section
+
+namespace Corollaries_1.zilber_pink_conjecture_1
+
+open LogarithmicPolynomialBound in
+theorem weierstrass_arithmetic_condition_30 : weierstrass_arithmetic_principle :=
+  weierstrass_bound_of_derivative_estimates period_lattice_avoidance analytic_intermediate_field_polynomial_bound intermediate_field_polynomial_reduction
+    local_log_estimates intermediate_field_polynomial_identity_1 evaluation_in_intermediate_field_1 galois_intermediate_field_integrality
+    invariant_eval_in_subfield coefficients_mem_intermediate_field derivative_norm_lower_bound_1
+
+end Corollaries_1.zilber_pink_conjecture_1

@@ -1,0 +1,13 @@
+import P.GeneralTypeFiniteSupCondition_M36181
+import P.StageBoundMono_M44305
+import P.IsTermOrderedIsoMulInv_M12143
+
+set_option autoImplicit false
+namespace ArithmeticAlgebra.H
+open finite_scale_index PolynomialMethods
+def geometric_core_condition_1 : Prop := ∀ F S, GradedFractionGenerators F → ExplicitInequalities_1 F S → PolynomialMethods.valuation_reduction_principle F → prime_finset_condition_6.integral_polynomial_condition_21 F → multivariate_polynomial_condition_29.admissible_growth F → AnalyticCoordinates.adjoint_projector_polynomial_family_condition F → AnalyticCoordinates.prime_field_principle F S → period_growth_number_field_polynomial_condition (mem_succ_of_bounded_iteration (mem_succ_of_bounded_iteration F)) S
+theorem arithmetic_height_comparison (abs_sum_mul_le : exists_full_rank_ad_intertwiner) (finite_index_property_of_heights : finite_matrix_index_condition) (cmp : general_type_finite_sup_condition) (con : period_tuple_condition) (iterate_bound_of_admissible_growth : multivariate_valuation_of_matrix_hypotheses) (analytic_condition_of_finset : analytic_condition_of_derivative_continuity) (tgt : finite_matrix_action_condition_1) (h : matrix_index_compatibility) (lm : transformation_condition_1)
+    (integral_specialization_of_prime_condition : AlgebraicPolynomials.period_subspace_preimage_closed 8) (arithmetic_height_condition_of_compatibility : AlgebraicPolynomials.arithmetic_height_compatibility 8) (etale_solution_iff : AdjointGeneratingTriple.graded_fraction_valuation_criterion) (polynomial_generation_condition_holds : AdjointGeneratingTriple.automorphy_bound_of_section_uniqueness) (associated_subspace_eq_span_orbit : PolynomialGrowth.finite_index_condition) (polynomial_growth_of_matrix_bounds : PolynomialGrowth.intermediate_matrix_condition) (growth_field_condition_of_matrix_groups : PolynomialGrowth.bounded_degree_field_for_theta_frame) (height_axioms_of_dependence_1 : PolynomialGrowth.intermediate_field_matrix_condition_5) : geometric_core_condition_1 :=
+  fun F S g n r s d q v => h cmp con lm integral_specialization_of_prime_condition arithmetic_height_condition_of_compatibility _ S (graded_generators_iterate g) (J.explicit_inequalities_mono n fun R _ => iterate_le_iterate_of_le_1 (m := 1) (n := 99) g (by decide) R)
+    (iterate_bound_of_admissible_growth abs_sum_mul_le F S g n r s d) (analytic_condition_of_finset finite_index_property_of_heights etale_solution_iff polynomial_generation_condition_holds associated_subspace_eq_span_orbit polynomial_growth_of_matrix_bounds growth_field_condition_of_matrix_groups height_axioms_of_dependence_1 F S g n q v) (tgt F g r)
+end ArithmeticAlgebra.H

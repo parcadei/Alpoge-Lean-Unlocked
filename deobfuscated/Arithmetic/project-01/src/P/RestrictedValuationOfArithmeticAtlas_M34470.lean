@@ -1,0 +1,8 @@
+import P.IntegralValuationPresentation_M93984
+import P.TenVariableDegreeInduction_M68796
+
+namespace ProjectiveVarieties_1.B
+
+theorem restricted_valuation_of_arithmetic_atlas : ArithmeticAtlasHypotheses → homogeneous_test_restricted_valuation_condition := fun o => paired_coordinate_locus_1.ten_variable_degree_induction o.down
+
+end ProjectiveVarieties_1.B

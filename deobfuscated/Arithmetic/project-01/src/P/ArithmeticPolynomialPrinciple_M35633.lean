@@ -1,0 +1,31 @@
+import P.ExistsPositiveIntegerOfNoCommonZero_M42442
+import P.ArithmeticDegreeBound_M28549
+import P.IntegralityOfSiegelGeneratorStep_M87889
+import P.NumberFieldIntegralityConditionHolds_M37505
+import P.AevalPderivSubst_M88432
+import P.LieWordHeightNonneg_M61257
+import P.BoundedRenameOfLe_M04970
+import P.EffectiveFormBoundMono_M46517
+import P.ExceptionalMono_M43804
+import P.SelectedCoordinateNeZeroOfMinorNeZero_M62757
+import P.TotalDegreeAevalLeOfWeightedHomogeneou_M54235
+import P.FieldPointHeightEstimate_M21955
+import P.PolynomialLogHeightBoundOfUniformBound_M12023
+import P.ExistsChartForParameterFiber_M12980
+import P.EffectiveFormBoundMono_M66408
+import P.EffectiveFormBoundMono_M65878
+import P.ArithmeticFrameCondition_M51960
+import P.NumberFieldValuationOfDimensionBound_M83103
+
+namespace w_arith.FieldPointFunctor
+
+theorem arithmetic_polynomial_principle : dual_number_arithmetic_polynomial_condition :=
+  polynomial_condition_of_complement
+    ⟨arithmetic_degree_bound_3, integrality_of_siegel_generator_step, number_field_integrality_condition_holds_2, number_field_polynomial_descent_2, siegel_generator_lift, multivariate_polynomial_criterion_16, number_field_polynomial_estimate_19,
+      polynomial_evaluation_bound_9, field_point_reduction, number_field_coefficient_bound, field_point_height_estimate⟩
+
+theorem core_condition_holds_1 : abstract_bound_condition :=
+  matrix_field_condition_of_frames
+    ⟨polynomial_log_height_bound_of_uniform_bounds, number_field_height_bound_16, number_field_polynomial_descent_holds, number_field_polynomial_reduction_9, arithmetic_frame_condition_1, number_field_valuation_of_dimension_bound⟩ arithmetic_polynomial_principle
+
+end w_arith.FieldPointFunctor

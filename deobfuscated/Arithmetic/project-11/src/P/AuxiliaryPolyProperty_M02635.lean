@@ -1,0 +1,12 @@
+import P.IterateVerschiebungAdd_M27930
+import P.EvVariable_M79181
+import P.EvalWittCoordinate_M02622
+
+section
+
+namespace ExplicitBounds_1.NumberFieldPolynomials_7.FiltrationBreakpoints
+
+theorem auxiliary_poly_property : substitution_condition_of_polynomial_frame :=
+  witt_coordinate_condition_holds_1 polynomial_system_condition_holds_1 polynomial_filtration_estimate
+
+end ExplicitBounds_1.NumberFieldPolynomials_7.FiltrationBreakpoints

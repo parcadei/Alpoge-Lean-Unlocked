@@ -1,0 +1,13 @@
+module
+public import P.QuotientComplexityBound_M96313
+public import P.ThetaCoordinateDerivativeFormula_M90163
+public import P.AevalCompAlgHom_M46970
+
+@[expose] public section
+
+namespace w_arith.AbelianHeights_1.GradedOperatorExpansion
+
+public theorem reduction_number_field_polynomial_condition : equivariant_radial_contraction_condition :=
+  equivariant_radial_contraction_condition.directional_valuation_bound_of_top equivariant_radial_contraction_condition.quotient_complexity_bound equivariant_radial_contraction_condition.polynomial_complexity_condition_3 equivariant_radial_contraction_condition.polynomial_specialization_12
+
+end w_arith.AbelianHeights_1.GradedOperatorExpansion

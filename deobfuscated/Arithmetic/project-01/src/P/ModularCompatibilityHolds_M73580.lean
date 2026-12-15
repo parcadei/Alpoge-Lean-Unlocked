@@ -1,0 +1,21 @@
+import P.ResidueMatrixOfModularBounds_M03892
+import P.LiftedFieldBasisOne_M68199
+import P.LiftedFieldBasisOne_M29650
+import P.EqOfSquareCornerBounds_M11703
+import P.LiftedFieldBasisOne_M08521
+import P.LiftedBasisOfIsUnitDet_M79035
+import P.EqOfSquareCornerBounds_M91577
+import P.UniformizationUpdateAddMul_M73627
+import P.LiftedBasisOfIsUnitDet_M55859
+import P.PrimeDvdOfZeroWittCoeff_M63975
+import P.LeSpanUniqueBoundedVectors_M39910
+import P.DetElementaryMatrix_M13661
+
+namespace w_arith.AllDegreesForm_1
+open ExactFibreBounds.Fra_100
+
+theorem modular_compatibility_holds : modular_compatibility :=
+  modular_compatibility_of_rank residue_matrix_condition_holds_3 modular_matrix_bound_holds residue_matrix_relation_holds arithmetic_elimination_holds residue_matrix_criterion modular_matrix_criterion_aux modular_matrix_condition_holds_8 modular_matrix_bound_holds_1 residue_matrix_condition_holds_2
+    residue_matrix_condition_holds_7 modular_rank_estimate
+
+end w_arith.AllDegreesForm_1

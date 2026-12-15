@@ -1,0 +1,18 @@
+module
+public import P.PolynomialPrimeEstimate_M17854
+public import P.ToricDedekindCorollary_M55729
+public import P.WeightedHomogeneityOfIntegrality_M67425
+
+@[expose] public section
+
+namespace w_arith.FinitePolynomialEstimates.ExplicitInequalities_1
+open Polynomial
+
+theorem integer_prime_polynomial_condition : polynomial_prime_estimate_2 := by
+  intro f hsep k hk
+  rw [w_arith.FinitePolynomialEstimates.integer_ring_bound_of_prime_weights w_arith.FinitePolynomialEstimates.root_count_is_multiplicative
+    (w_arith.FinitePolynomialEstimates.prime_condition_of_root_mod_prime w_arith.FinitePolynomialEstimates.root_count_is_multiplicative w_arith.FinitePolynomialEstimates.polynomial_factor_mod_prime_spec
+      w_arith.FinitePolynomialEstimates.polynomial_reduction_condition_holds_1 w_arith.FinitePolynomialEstimates.polynomial_root_mod_prime_holds) w_arith.FinitePolynomialEstimates.prime_factor_weight_estimate f hsep k hk]
+  exact Corollaries_1.polynomial_relation_criterion_5 f hsep k hk
+
+end w_arith.FinitePolynomialEstimates.ExplicitInequalities_1

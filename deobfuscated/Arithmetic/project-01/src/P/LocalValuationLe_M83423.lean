@@ -1,0 +1,20 @@
+module
+public import P.EffectiveFormBoundMono_M71476
+public import P.AlgOfSizeNormalizedEval_M55890
+public import P.CyclotomicSizeBound_M81640
+public import P.HeightBoundConstOfBounded_M67925
+public import P.IntegerIntegralityCriterion_M72630
+public import P.DetHomogeneousOfColumnWeights_M76927
+public import P.IntegralCoefficients_M28957
+public import P.PolynomialExpressionBoundMapOfMonomial_M19038
+public import P.ExistsUniformModelThreshold_M01491
+
+namespace w_arith.AbelianHeights_1.GradedOperatorExpansion
+open integral_extension_condition_10 integral_polynomial_condition
+
+public theorem local_valuation_le : local_bound_of_relation_and_growth :=
+  local_bound_of_relation_and_growth.local_valuation_bound_of_elimination local_bound_of_relation_and_growth.exists_framed_cone (integral_extension_of_polynomial_data weighted_norm_mul_le
+    (integral_polynomial_of_extension integral_coefficients integer_integrality_criterion resultant_homogeneity_criterion) derivation_minor_term inverse)
+    valuative_rank_one_bounds_1 polynomial_elimination_condition_holds_7
+
+end w_arith.AbelianHeights_1.GradedOperatorExpansion

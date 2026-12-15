@@ -1,0 +1,37 @@
+import P.EquivariantRadialContractionOfReductio_M94449
+import P.PolynomialConditionOfReduction_M67709
+import P.SearchApproximationOfEffectiveForm_M94124
+import P.IdealLinearIndependenceOfArithmetic_M04675
+import P.GradedWittActionOfReduction_M82926
+import P.ExistsQuarticDuplicationMatrix_M15680
+import P.EvalJacobianMinor_M66999
+import P.ValuationIdealOfReduction_M07142
+import P.CutOutInWeightOfReduction_M77886
+import P.OrderOfEffectiveReduction_M41099
+import P.ProjectiveFormOfReduction_M25031
+import P.IdealValuationOfWeightCutout_M74319
+import P.ExistsComputableGrowthExponent_M11618
+import P.EffectiveHeightTransfer_M40145
+import P.FiniteRingOfReductionAtlas_M67311
+
+namespace ProjectiveVarieties_1.W
+
+theorem effective_reduction_bounds : EffectiveReductionBounds where
+  exists_bihomogeneous_coordinates := equivariant_radial_contraction_of_reduction
+  degBound := polynomial_condition_of_reduction
+  valuation_polynomial_spec := search_approximation_of_effective_form
+  position := ideal_linear_independence_of_arithmetic
+  eventually_filtration_succ_eq := graded_witt_action_of_reduction
+  field_condition_of_witt_action := finite_field_condition_of_reduction
+  valuation_submodule_of_reduction := valuation_submodule_of_radial_contraction
+  ideal_condition_of_reduction := valuation_ideal_of_reduction
+  cut := cut_out_in_weight_of_reduction
+  order := order_of_effective_reduction
+  generator := projective_form_of_reduction
+  ideal_condition_of_weight_cut := ideal_valuation_of_weight_cutout
+  independence_bounds_of_model_lifting_jump := valuation_extension_of_positive_bound
+
+theorem independence_bounds_of_model_lifting_jump : GeometricAuxiliaryHypotheses :=
+  arithmetic_growth_of_auxiliary_bounds padic_complex_valuation_partial_deriv E.effective_height_transfer.primitive_recursive effective_reduction_bounds (E.conductor_level_reduction.ideal_field_condition_2 padic_complex_valuation_partial_deriv E.effective_height_transfer) (finite_ring_of_reduction_atlas padic_complex_valuation_partial_deriv) (E.conductor_level_reduction.computability_condition_14 padic_complex_valuation_partial_deriv E.effective_height_transfer)
+
+end ProjectiveVarieties_1.W

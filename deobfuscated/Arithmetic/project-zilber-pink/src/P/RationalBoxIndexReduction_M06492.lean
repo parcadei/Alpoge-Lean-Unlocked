@@ -1,0 +1,12 @@
+import Mathlib
+import P.LocalCongruenceOfIntertwining_M88791
+import P.MvPolynomialTotalDegreeMapLe_M24355
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace residue_matrix_condition_6.M
+
+theorem rational_box_index_reduction : residue_matrix_condition_6.M.analytic_index_list_1 := residue_matrix_condition_6.M.analytic_index_list_of_polynomial_data residue_matrix_condition_6.E.modular_polynomial_relation
+
+end residue_matrix_condition_6.M

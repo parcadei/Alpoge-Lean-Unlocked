@@ -1,0 +1,33 @@
+import P.ArithmeticAction_M97987
+import P.PrimeQuotientSubstitutionRelations_M14693
+import P.AdjoinTransportedCoordinatesEqTop_M18588
+import P.ExistsFixedTripotentOfIdempotent_M48779
+import P.GroupActionOfLieData_M82215
+import P.ExistsExponentialCountingParameters_M72636
+import P.ExistsChartForParameterFiber_M88500
+import P.MemOfCoordinateExtension_M00794
+import P.ExistsIntegralCommutatorExpansion_M49511
+import P.PolynomialExpressionBoundMapOfMonomial_M06319
+import P.MemOfCoordinateExtension_M05261
+import P.MapAevalEqZeroOfKerLe_M14935
+import P.ExistsAlgEquivOfFixedValues_M91524
+import P.MapAevalEqZeroOfKerLe_M24634
+
+set_option autoImplicit false
+namespace Sym_100.local_derivation_condition
+open PairedCoreConstructions
+
+theorem cont_diff_at_transition : analytic_derivative_criterion := AnalyticDerivatives_1.cont_diff_at_transition (coefficient_norm_of_paired_core ⟨⟩) (polynomial_continuity_of_core ⟨⟩) (continuous_bound_of_paired_core ⟨⟩) (mv_polynomial_matrix_of_core ⟨⟩)
+theorem closed_or_finite_span_obstruction : analytic_differential_condition_15 := MatrixDifferential_2.closed_or_finite_span_obstruction cont_diff_at_transition
+theorem differential_valuation_estimate_1 : extension_separator_and_filtration_conditions := MatrixDerivative_1.adjoin_eq_top_of_generators (coefficient_norm_of_paired_core ⟨⟩) (nondegenerate_matrix_conditions_of_core ⟨⟩) (complex_matrix_of_core ⟨⟩) (siegel_zilber_pink_height_bound ⟨⟩) closed_or_finite_span_obstruction
+  (AbsoluteValueDerivative.period_matrix_positive_and_eigen differential_continuity_condition.local_derivation_condition.logarithmic_size_estimate differential_continuity_condition.local_derivation_condition.arithmeticAction_1 closed_or_finite_span_obstruction) AuxiliaryDefinitions.group_action_of_lie_data
+theorem homogeneous_system_of_integral_extension : etale_solution_specialization_lift := SymplecticSubspaces.adjoint_positivity_criterion (coefficient_norm_of_paired_core ⟨⟩) (exponential_coordinates_of_paired_core ⟨⟩) (polynomial_continuity_of_core_1 ⟨⟩) (mv_polynomial_matrix_of_core ⟨⟩) (root_pairing_trichotomy_of_core ⟨⟩)
+theorem exists_theta_mem_mul_with_smul_identity : local_automorphism_compatibility_criterion := MatrixTopology_1.exists_theta_mem_mul_with_smul_identity (coefficient_norm_of_paired_core ⟨⟩) (exponential_coordinates_of_paired_core ⟨⟩)
+
+theorem admissible_matrix_height_bound_and_comparison : matrix_differential_hypothesis_1 :=
+  MatrixDifferential.adjoin_transported_coordinates_eq_top (coefficient_norm_of_paired_core ⟨⟩) cont_diff_at_transition differential_valuation_estimate_1 (B.is_transcendence_basis_sum_elim (coefficient_norm_of_paired_core ⟨⟩) (exponential_coordinates_of_paired_core ⟨⟩)) homogeneous_system_of_integral_extension exists_theta_mem_mul_with_smul_identity (AnalyticCoordinates_1.exists_homogeneous_of_bounded_polynomial homogeneous_system_of_integral_extension exists_theta_mem_mul_with_smul_identity) (ContinuousMatrices_1.exists_fixed_tripotent_of_idempotent (coefficient_norm_of_paired_core ⟨⟩) homogeneous_system_of_integral_extension)
+    (U.finite_bound_of_valuation_reduction (coefficient_norm_of_paired_core ⟨⟩) (nondegenerate_matrix_conditions_of_core ⟨⟩) (exponential_coordinates_of_paired_core ⟨⟩) (valuation_reduction_of_paired_core ⟨⟩) (binary_relation_polynomials_of_paired_core ⟨⟩) (siegel_field_property_of_paired_core ⟨⟩) homogeneous_system_of_integral_extension)
+    (FiniteSymplecticGroups.uniform_bound_of_auxiliary_estimates (coefficient_norm_of_paired_core ⟨⟩) (nondegenerate_matrix_conditions_of_core ⟨⟩) (period_coordinates_of_paired ⟨⟩) homogeneous_system_of_integral_extension exists_theta_mem_mul_with_smul_identity)
+    (SymplecticLieSubspaces.uniform_bounds_of_local_certificates (coefficient_norm_of_paired_core ⟨⟩) (period_coordinates_of_paired ⟨⟩) (exponential_coordinates_of_paired_core ⟨⟩) (mv_polynomial_matrix_of_core ⟨⟩) homogeneous_system_of_integral_extension)
+
+end Sym_100.local_derivation_condition

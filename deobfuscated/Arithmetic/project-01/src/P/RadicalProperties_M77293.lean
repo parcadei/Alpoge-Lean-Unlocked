@@ -1,0 +1,181 @@
+import P.RadicalModuleHypotheses_M20782
+import P.ExistsContinuousPolynomialDividedDiffe_M10078
+import P.PowMulMemOfSpanMulLe_M80348
+import P.ProjectiveAnalyticCoordinateCondition_M22742
+import P.HomogeneousGradientEstimate_M23145
+import P.EvalMatrixSubst_M95534
+import P.PolynomialExpressionBoundMapOfMonomial_M68655
+import P.ProjectivePolynomialBound_M63102
+import P.NormalizedMomentsOfUniformHypersurface_M56839
+import P.PrimeIdealOfNormalizedMoments_M14194
+import P.ExistsQuarticDuplicationMatrix_M86312
+import P.ProjectivePolynomialOfMoments_M86505
+import P.HomogeneousGradientEstimate_M72033
+import P.TendstoOfFlatValuationTransfer_M28863
+import P.FiniteRingConditionOfAnalytic_M37878
+import P.IndependentTripleOfAnalyticCondition_M31454
+import P.UniformExtensionOfAnalyticPolynomial_M99383
+import P.InvProductPosAndLeInvMulPow_M76026
+import P.PolynomialExpressionBoundMapOfMonomial_M16689
+import P.SeriesEvaluationBaseChangeIff_M34965
+import P.ExistsUniformValuationBoundOfIsAlgebra_M77748
+import P.PolynomialExpressionBoundMapOfMonomial_M31186
+import P.SubmoduleConditionOfPolynomial_M66729
+import P.PolynomialCoordinateBound_M75287
+import P.FiniteFieldOfAnalyticPolynomial_M75913
+import P.HomCongruenceOfTraceNondegenerate_M57565
+import P.IdealSubmoduleOfProjectivePolynomial_M88551
+import P.AevalPderivPolynomialAeval_M82990
+import P.IntegralBoundOfMoments_M67293
+import P.MatrixBoundsOfEntrywiseApprox_M37940
+import P.WeightedSumOnCountFibre_M63641
+import P.MapAevalEqZeroOfKerLe_M96041
+import P.LocalValuationHolds_M25038
+import P.SubmoduleRingCriterion_M94038
+import P.MatrixSubmoduleCondition_M39752
+import P.PrimeDvdOfDerivEqZeroOfResidueEqZero_M49457
+import P.ExistsRankBoundOfValuationLe_M62969
+import P.FieldPropertyOfRadicalModule_M02794
+import P.ValuationFieldOfRadicalModule_M84246
+import P.TangentOfRadicalAndChartPolynomial_M05524
+import P.ExistsSectionDerivativeMatrix_M32655
+import P.EtaleEvalMemMinimalPrime_M66784
+import P.BaseOfValuationConditions_M52855
+import P.TendstoOfFlatValuationTransfer_M70526
+import P.AnalyticMetricOfRegularDerivation_M30970
+import P.ContinuousAtGramOfCoordinates_M76037
+import P.FiniteConditionOfMetricControl_M40238
+import P.PolynomialConditionOfSmoothAndAnalytic_M55597
+import P.ProjectiveFieldOfAnalytic_M44747
+import P.MatrixConditionOfAnalytic_M60149
+import P.DerivationBoundOfRegular_M36172
+import P.DedekindConditionOfValuationBounds_M65907
+import P.MapSumBilinearColumns_M65672
+import P.PrimeSpecializationOfUniformizer_M44824
+import P.PointSubgroupOfValuationConditions_M26629
+import P.ExistsRescaledParameterBounds_M81041
+import P.NumberFieldIntermediateFieldCriterion_M24333
+import P.LocalCongruenceOfIntertwining_M77072
+import P.AnalyticDifferentialOfTangent_M99311
+import P.ValuationComparisonOfLinearForms_M65248
+import P.IdealConditionOfRadicalCriteria_M51007
+import P.ExistsPrimeLeOfDerivativeDetNotMem_M01307
+import P.IntermediateFieldIntegerProperty_M81455
+import P.RadicalCriteriaImplyBinaryCondition_M14939
+import P.FiniteIdealPropertyOfRadical_M77857
+import P.ExistsRescaledParameterBounds_M57557
+import P.ValuationIdealOfLinearIndependent_M70739
+import P.MapAevalEqZeroOfKerLe_M64950
+import P.FilteredValuationUnitOfIdeal_M70578
+import P.FieldExtensionOfAnalyticCoordinates_M03003
+import P.ExistsRightInverseMinorBound_M77386
+import P.TendstoOfFlatValuationTransfer_M96016
+import P.MatrixFieldOfLocalValuation_M55382
+import P.ArithmeticAction_M36160
+import P.MatrixFieldOfLocalValuation_M23605
+import P.StabilityOfFieldConditions_M47208
+import P.ValuationSubmoduleOfChart_M83165
+import P.ValuationFieldOfRadicalStability_M43024
+import P.RowDependenceOrExistsInvertibleMinor_M78304
+import P.ExistsUniversalSupportPolynomial_M56163
+import P.SumVanishesIffOnUniquenessSets_M57484
+import P.SearchBoundsOfLocalConditions_M62343
+import P.ExistsQuarticDuplicationMatrix_M37412
+import P.DedekindConditionOfSearchBounds_M69122
+import P.ExistsExponentialCountingParameters_M07910
+import P.ShafarevichOfGeometricReduction_M92328
+
+namespace ProjectiveVarieties_1
+
+theorem radical_ideal_criterion : RadicalIdealConditions where
+  radical_ideal_condition := projective_analytic_polynomial_condition
+  finite_field_condition_1 := analytic_polynomial_criterion_3
+  finite_ideal_condition_2 := projective_analytic_coordinate_condition
+  ideal_matrix_of_smoothness := analytic_polynomial_of_valuation_extension
+  ideal_field_of_smooth_hypersurface := ideal_field_of_valuation_extension
+  finite_ring_of_ideal_matrix := ring_bound_of_analytic_conditions
+  cramer := projective_polynomial_bound
+  exists_nonsingular_derivative_matrix := normalized_moments_of_uniform_hypersurfaces
+  prime_ideal_of_moment_bounds := prime_ideal_of_normalized_moments
+  radical := analytic_polynomial_condition_of_local_tests
+  local_ratio_and_ne_zero := projective_polynomial_of_moments
+  finite_field_condition_9 := finite_field_bound_of_polynomial_bounds
+  common_zero_eq_zero := polynomial_condition_of_analytic
+  solutions := finite_ring_condition_of_analytic
+  free := independent_triple_of_analytic_condition
+  exists_formally_smooth_localization := uniform_extension_of_analytic_polynomial
+  ideal_field_condition_1 := field_ideal_criterion
+  reg := equivariant_map_of_extension
+  finite_field_of_equivariant_map := equivariant_domain_map_field_condition
+  equivariant_descent := analytic_condition_of_equivariant_map
+  field_of_equivariant_domain_map := finite_field_of_equivariant_map_1
+  finite_submodule_of_smoothness := submodule_condition_of_polynomial
+  finite_field_of_ideal_conditions := field_condition_of_polynomial_bounds
+  finite_field_reduction := finite_field_of_analytic_polynomial
+  residue_field_data := prime_condition_of_equivariant_domain_map
+  ideal_submodule_of_field := ideal_submodule_of_projective_polynomial
+  exists_chart_for_parameter_fiber := analytic_local_section
+  divides := integral_bound_of_moments
+  finite_indices_of_prime_ideals := finite_index_condition_of_integrality
+  finite_indices_of_integral_polynomials := finite_criterion_of_polynomial_condition
+
+theorem radical_properties : DedekindValuationImplications where
+  ring_condition_13 := local_valuation_holds
+  ring_submodule_condition := submodule_ring_criterion
+  matrix_submodule_condition_7 := matrix_submodule_condition_22
+  valuation_integrality_4 := valuation_of_radical_module
+  polynomial_continuity_7 := chart_polynomial_of_radical_module
+  field_valuation_condition_22 := valuation_field_of_radical_module
+  field_ring_condition_4 := field_property_of_radical_module
+  finite_field_condition_2 := finite_field_criterion_of_valuation
+  tangent := tangent_of_radical_and_chart_polynomial
+  valuation_of_hypersurface_lift := valuation_polynomial_condition_of_lift
+  polynomial_valuation_condition_7 := valuation_extension_of_local_hypothesis
+  base := base_of_valuation_conditions
+  dyadic_power_le_rpow := valuation_field_of_hypersurface
+  analytic_metric_condition := analytic_metric_of_regular_derivation
+  coeff_with_one := analytic_field_of_radical_module
+  norm_sub_le_of_small_ball := finite_condition_of_metric_control
+  positive := polynomial_condition_of_smooth_and_analytic
+  ring_condition_of_analytic := projective_field_of_analytic
+  matrix_condition_of_independence := matrix_condition_of_analytic
+  log_two_mul_prod_max_inv_rpow := derivation_bound_of_regular
+  dedekind_ideal_condition_holds_4 := dedekind_condition_of_valuation_bounds
+  core := core_of_valuation_conditions
+  valuation_matrix_of_core := valuation_matrix_of_comparison
+  valuation_condition_of_geometric_reduction := point_subgroup_of_valuation_conditions_1
+  specialise_1 := valuation_of_integral_zero_set_bounds
+  exists_finite_prime_witnesses := number_field_intermediate_field_criterion_3
+  exists_iterate_stable_prime_subset := translated_threshold_of_radical_hypotheses
+  coordinate_ring_quotient_mk := analytic_differential_of_tangent
+
+theorem radical_derivation_hypotheses : RadicalDerivationHypotheses where
+  matrix_linear_independence_4 := matrix_independence_criterion_2
+  ideal_condition_5 := ideal_condition_of_radical_criteria
+  finite_ring_condition := projective_ring_of_radical_ideal_criteria
+  derive := intermediate_field_integer_property_3
+  aeval_aeval_eq_zero_or_pow_mul_unit := radical_criteria_imply_binary_condition
+  constant := finite_ideal_property_of_radical
+  ratio := ideal_field_condition_of_linear_independence
+  ideal_valuation_condition_2 := valuation_ideal_of_linear_independent
+  ideal_valuation_of_independence := ideal_valuation_of_binary_conditions
+  sep := filtered_valuation_unit_of_ideal
+  closure := field_extension_of_analytic_coordinates
+  field_valuation_condition := valuation_extension_of_radical_ideal
+  integral_valuation_condition_7 := valuation_field_of_filtered_unit
+  special_linear_element_1 := matrix_field_of_local_valuation_1
+  witt_transform_of_linear_independent := dedekind_condition_of_local_valuation
+  exists_semisimple_nilpotent_decomposition := matrix_field_of_local_valuation
+  trace_span_of_paired_scalars := stability_of_field_conditions
+  submodule_valuation_of_radical := valuation_submodule_of_chart
+  field_valuation_condition_17 := valuation_field_of_radical_stability
+  integral_ideal_condition_8 := ideal_field_of_stabilizer
+  arithmetic_field_condition := field_condition_of_polynomial_and_subfield_bounds
+  inertia_action_of_finite_order := bounded_sum_of_field_conditions
+  radial_contraction_of_theta_locus := search_bounds_of_local_conditions
+  bounded_representation_of_valuation_tests := ideal_parameter_bound_of_valuation
+  global := dedekind_condition_of_search_bounds
+  OverField_1 := szpiro_of_ideal_bound
+  quantitative_smooth_hypersurfaces := shafarevich_of_geometric_reduction
+
+end ProjectiveVarieties_1

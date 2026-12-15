@@ -1,0 +1,375 @@
+module
+public import P.AdicLiftingEstimate_M29652
+public import P.AnalyticComponentEstimate_M30902
+public import P.ComponentSizeLeAdd_M13717
+public import P.AdicLiftingLogEstimate_M91124
+public import P.FiniteAdicLiftingEstimate_M44457
+public import P.ProductMeasureFst_M12530
+
+@[expose] public section
+
+noncomputable section
+namespace Corollaries_1.SumProduct_1.ExplicitConstantsForm_1
+open Finset Real LogarithmicSums FiniteEnumeration_7 continuous_derivative_condition_2
+open scoped Classical
+
+variable {Ω Ω₁ Ω₂ α β γ δ : Type}
+
+private lemma component_size_nonneg (μ : AdicLiftingConditions Ω) (hμ : μ.adic_lifting_property) (E : Ω → Prop) : 0 ≤ μ.analytic_component_size E :=
+  Finset.sum_nonneg fun ω _ => hμ.1 ω
+
+private lemma component_size_mono_1 (μ : AdicLiftingConditions Ω) (hμ : μ.adic_lifting_property) {E F : Ω → Prop} (h : ∀ ω, E ω → F ω) :
+    μ.analytic_component_size E ≤ μ.analytic_component_size F := by
+  unfold AdicLiftingConditions.analytic_component_size
+  exact Finset.sum_le_sum_of_subset_of_nonneg
+    (fun ω hω => by simp only [Finset.mem_filter] at hω ⊢; exact ⟨hω.1, h ω hω.2⟩) (fun ω _ _ => hμ.1 ω)
+
+private lemma component_size_le_add (μ : AdicLiftingConditions Ω) (hμ : μ.adic_lifting_property) {E F G : Ω → Prop} (h : ∀ ω, G ω → E ω ∨ F ω) :
+    μ.analytic_component_size G ≤ μ.analytic_component_size E + μ.analytic_component_size F := by
+  rw [← FiniteEnumeration_11.event_measure_partition μ E G]
+  exact add_le_add (component_size_mono_1 μ hμ fun ω h' => h'.1)
+    (component_size_mono_1 μ hμ fun ω h' => (h ω h'.2).resolve_left h'.1)
+
+private lemma probability_one_of_complement_nonpos (μ : AdicLiftingConditions Ω) (hμ : μ.adic_lifting_property) (E : Ω → Prop) (h : μ.analytic_component_size (fun ω => ¬ E ω) ≤ 0) :
+    μ.analytic_component_size E = 1 := by
+  have h0 : 0 ≤ μ.analytic_component_size (fun ω => ¬ E ω) := component_size_nonneg μ hμ _
+  have hs : μ.analytic_component_size E + μ.analytic_component_size (fun ω => ¬ E ω) = 1 := by
+    unfold AdicLiftingConditions.analytic_component_size
+    rw [Finset.sum_filter_add_sum_filter_not]
+    exact hμ.2
+  linarith
+
+private lemma sum_level_event_bound (μ : AdicLiftingConditions Ω) (hμ : μ.adic_lifting_property) (Z : Ω → ℤ) (c : Ω → δ)
+    (h_arg_9385 : ∀ l, 2 * μ.analytic_component_size (fun ω => c ω = l ∧ 0 < Z ω) ≤ μ.analytic_component_size fun ω => c ω = l)
+    {B E : Ω → Prop} (hB : ∀ ω, B ω → 0 < Z ω) (hE : ∀ ω, E ω → B ω) :
+    (∑ l ∈ μ.supp.image c, μ.analytic_component_size (fun ω => c ω = l) *
+      log_weight (μ.analytic_component_size (fun ω => c ω = l ∧ E ω) / μ.analytic_component_size (fun ω => c ω = l))) / 2 ≤ μ.joint_information B c := by
+  refine le_trans ?_ (FiniteEnumeration_11.entropy_eq_sum_image μ hμ B c fun l =>
+    le_trans (mul_le_mul_of_nonneg_left (component_size_mono_1 μ hμ fun ω h => ⟨h.2, hB ω h.1⟩) (by norm_num)) (h_arg_9385 l))
+  apply div_le_div_of_nonneg_right _ (by norm_num)
+  apply Finset.sum_le_sum
+  intro l _
+  have hm := component_size_nonneg μ hμ (fun ω => c ω = l)
+  apply mul_le_mul_of_nonneg_left _ hm
+  apply FiniteEnumeration_11.log_weight_mono
+  · exact div_nonneg (component_size_nonneg μ hμ _) hm
+  · exact div_le_div_of_nonneg_right (component_size_mono_1 μ hμ fun ω h => ⟨hE ω h.2, h.1⟩) hm
+  · exact div_le_one_of_le₀ (component_size_mono_1 μ hμ fun ω h => h.2) hm
+
+theorem finite_estimate_of_log_bound (exists_bihomogeneous_coordinates : number_field_arithmetic_condition_2) (ε : ℝ) (hε : 0 < ε) (θ : ℝ) (hθ : 0 < θ)
+    (h_le_327 : θ ≤ 1 / 4) (hW : log_weight_smallness_condition ε θ) : real_parameter_condition ε θ := by
+  have hS := @analytic_component_estimate exists_bihomogeneous_coordinates ε θ h_le_327 hW
+  intro Ω δ γ μ Z V c W hμ hind dif_105 h_arg_9385 hnc r R hR hrR hneg hpos
+  set T := weighted_level_value μ Z c (4 * R) with h_arg_13751
+  set A := weighted_level_value μ Z c R with h_arg_13123
+  set w := μ.analytic_component_size (fun ω => (R : ℤ) < V ω) with h_arg_482
+  have hA : 0 ≤ A := weighted_level_value_nonneg μ hμ Z c R
+  have hw : 0 ≤ w := component_size_nonneg μ hμ _
+  by_contra hlt
+  rw [not_le] at hlt
+  have hT : 0 < T := lt_of_le_of_lt (by positivity) hlt
+  have hR' : (1 : ℝ) ≤ R := by exact_mod_cast hR
+  have h_mem_1210 : ∀ j ∈ range R,
+      ε * T / 2 < μ.joint_information (fun ω => ((2 * R + j : ℕ) : ℝ) + 1 / 2 < (Z ω : ℝ)) W := by
+    intro j hj
+    have hj' : (j : ℝ) + 1 ≤ R := by exact_mod_cast Finset.mem_range.mp hj
+    have hρ : (0 : ℝ) < ((2 * R + j : ℕ) : ℝ) + 1 / 2 := by positivity
+    have hei_109 : T / 2 ≤ μ.joint_information (fun ω => ((2 * R + j : ℕ) : ℝ) + 1 / 2 < (Z ω : ℝ)) c :=
+      sum_level_event_bound μ hμ Z c h_arg_9385 (E := fun ω => ((4 * R : ℝ)) < (Z ω : ℝ))
+        (fun ω h => by
+          have : (0 : ℝ) < Z ω := lt_trans hρ h
+          exact_mod_cast this)
+        (fun ω h => by
+          have : ((2 * R + j : ℕ) : ℝ) + 1 / 2 ≤ 4 * R := by push_cast; linarith
+          exact lt_of_le_of_lt this h)
+    rcases hnc _ hρ with h0 | h1
+    · linarith
+    · have : ε * (T / 2) ≤ ε * μ.joint_information (fun ω => ((2 * R + j : ℕ) : ℝ) + 1 / 2 < (Z ω : ℝ)) c :=
+        mul_le_mul_of_nonneg_left hei_109 hε.le
+      linarith
+  have hsum : ∑ j ∈ range R, μ.joint_information (fun ω => ((2 * R + j : ℕ) : ℝ) + 1 / 2 < (Z ω : ℝ)) W ≤
+      R * (3 * ε / 256 * (A + w) + ε * T / 16) :=
+    hS μ Z V c W hμ hind dif_105 r R hR hrR hneg hpos (ε * T / 16) (by positivity)
+  have h_loc_20391 := Finset.sum_lt_sum_of_nonempty (Finset.nonempty_range_iff.mpr (by omega)) h_mem_1210
+  rw [Finset.sum_const, Finset.card_range, nsmul_eq_mul] at h_loc_20391
+  have h32 : 3 * ε / 256 * (A + w) ≤ 3 * ε / 256 * (32 * T) :=
+    mul_le_mul_of_nonneg_left (by linarith) (by positivity)
+  have height_linear_forms_le : (R : ℝ) * (3 * ε / 256 * (A + w) + ε * T / 16) ≤ R * (7 * (ε * T) / 16) :=
+    mul_le_mul_of_nonneg_left (by linarith) (by positivity)
+  have h_lt_1150 : 0 < (R : ℝ) * (ε * T) := by positivity
+  nlinarith
+
+theorem finite_weight_bound_of_log_bound (exists_bihomogeneous_coordinates : number_field_arithmetic_condition_2) (ε : ℝ) (hε : 0 < ε) (θ : ℝ) (hθ : 0 < θ)
+    (h_le_327 : θ ≤ 1 / 4) (hW : log_weight_smallness_condition ε θ) : real_threshold_condition ε θ := by
+  have hS := @adic_lifting_estimate_1 exists_bihomogeneous_coordinates ε θ hθ h_le_327 hW
+  intro Ω δ γ μ Z V c W hμ hind dif_105 h_arg_9385 hnc hneg hpos
+  set T := weighted_level_value μ Z c 0 with h_arg_13751
+  set w := μ.analytic_component_size (fun ω => 0 < V ω) with h_arg_482
+  have hA : 0 ≤ T := weighted_level_value_nonneg μ hμ Z c 0
+  have hw : 0 ≤ w := component_size_nonneg μ hμ _
+  by_contra hlt
+  rw [not_le] at hlt
+  have hT : 0 < T := lt_of_le_of_lt (by positivity) hlt
+  have hρ : (0 : ℝ) < 1 / 2 := by norm_num
+  have hei_109 : T / 2 ≤ μ.joint_information (fun ω => (1 / 2 : ℝ) < (Z ω : ℝ)) c :=
+    sum_level_event_bound μ hμ Z c h_arg_9385 (E := fun ω => (0 : ℝ) < (Z ω : ℝ))
+      (fun ω h => by
+        have : (0 : ℝ) < Z ω := lt_trans hρ h
+        exact_mod_cast this)
+      (fun ω h => by
+        have h1 : (0 : ℤ) < Z ω := by exact_mod_cast h
+        have : (1 : ℝ) ≤ Z ω := by exact_mod_cast h1
+        linarith)
+  have h_mem_1210 : ε * T / 2 < μ.joint_information (fun ω => (1 / 2 : ℝ) < (Z ω : ℝ)) W := by
+    rcases hnc _ hρ with h0 | h1
+    · linarith
+    · have : ε * (T / 2) ≤ ε * μ.joint_information (fun ω => (1 / 2 : ℝ) < (Z ω : ℝ)) c :=
+        mul_le_mul_of_nonneg_left hei_109 hε.le
+      linarith
+  have h_loc_19963 : (∑ l ∈ μ.supp.image c, μ.analytic_component_size (fun ω => c ω = l) *
+      log_weight (μ.analytic_component_size (fun ω => c ω = l ∧ 0 < Z ω) / μ.analytic_component_size (fun ω => c ω = l))) = T := by
+    rw [h_arg_13751]
+    unfold weighted_level_value
+    simp only [Int.cast_pos]
+  have height_linear_forms_le := hS μ Z V c W hμ hind dif_105 hneg hpos (ε * T / 16) (by positivity)
+  rw [h_loc_19963] at height_linear_forms_le
+  have h32 : 3 * ε / 256 * (T + w) ≤ 3 * ε / 256 * (32 * T) :=
+    mul_le_mul_of_nonneg_left (by linarith) (by positivity)
+  have h_lt_1150 : 0 < ε * T := by positivity
+  linarith
+
+private lemma lt_abs_of_signed_tail {s z t : ℤ} (hs : s = 1 ∨ s = -1) (h : t < s * z ∨ s * z < -t) :
+    (t : ℝ) < |(z : ℝ)| := by
+  have h' : t < z ∨ t < -z := by rcases hs with rfl | rfl <;> rcases h with h | h <;> omega
+  rw [lt_abs]
+  rcases h' with h' | h'
+  · left; exact_mod_cast h'
+  · right; exact_mod_cast h'
+
+private lemma weighted_level_sign_split (μ : AdicLiftingConditions Ω) (X : Ω → ℤ) (lam : Ω → α) (t : ℝ) :
+    weighted_log_sum_1 μ X lam t =
+      weighted_level_value μ (fun ω => 1 * X ω) lam t + weighted_level_value μ (fun ω => -1 * X ω) lam t := by
+  unfold weighted_log_sum_1
+  rw [Finset.sum_pair (by norm_num)]
+  rfl
+
+private lemma tail_mass_le_truncated_statistic (μ₁ : AdicLiftingConditions Ω₁) (μ₂ : AdicLiftingConditions Ω₂) (h₁ : μ₁.adic_lifting_property) (h₂ : μ₂.adic_lifting_property) (X : Ω₁ → ℤ)
+    (Y : Ω₂ → ℤ) (s : ℤ) (hs : s = 1 ∨ s = -1) (t : ℤ) :
+    ((μ₁.witt_filtration_finset_prod μ₂).analytic_component_size (fun ω => s * X ω.1 < -t) ≤ truncated_pair_statistic μ₁ μ₂ X Y t ∧
+      (μ₁.witt_filtration_finset_prod μ₂).analytic_component_size (fun ω => t < s * X ω.1) ≤ truncated_pair_statistic μ₁ μ₂ X Y t) ∧
+    ((μ₁.witt_filtration_finset_prod μ₂).analytic_component_size (fun ω => s * Y ω.2 < -t) ≤ truncated_pair_statistic μ₁ μ₂ X Y t ∧
+      (μ₁.witt_filtration_finset_prod μ₂).analytic_component_size (fun ω => t < s * Y ω.2) ≤ truncated_pair_statistic μ₁ μ₂ X Y t) := by
+  rw [configuration_measure_condition_1.product_measure_fst μ₁ μ₂ h₂ (fun x => s * X x < -t), configuration_measure_condition_1.product_measure_fst μ₁ μ₂ h₂
+      (fun x => t < s * X x),
+    configuration_measure_condition_1.product_component_size_snd μ₁ μ₂ h₁ (fun y => s * Y y < -t), configuration_measure_condition_1.product_component_size_snd μ₁ μ₂ h₁ (fun y => t < s * Y y)]
+  have a₁ := component_size_nonneg μ₁ h₁ (fun x => (t : ℝ) < |(X x : ℝ)|)
+  have a₂ := component_size_nonneg μ₂ h₂ (fun y => (t : ℝ) < |(Y y : ℝ)|)
+  have x₁ := component_size_mono_1 μ₁ h₁ (E := fun x => s * X x < -t) (F := fun x => (t : ℝ) < |(X x : ℝ)|)
+    fun x h => lt_abs_of_signed_tail hs (Or.inr h)
+  have x₂ := component_size_mono_1 μ₁ h₁ (E := fun x => t < s * X x) (F := fun x => (t : ℝ) < |(X x : ℝ)|)
+    fun x h => lt_abs_of_signed_tail hs (Or.inl h)
+  have y₁ := component_size_mono_1 μ₂ h₂ (E := fun y => s * Y y < -t) (F := fun y => (t : ℝ) < |(Y y : ℝ)|)
+    fun y h => lt_abs_of_signed_tail hs (Or.inr h)
+  have y₂ := component_size_mono_1 μ₂ h₂ (E := fun y => t < s * Y y) (F := fun y => (t : ℝ) < |(Y y : ℝ)|)
+    fun y h => lt_abs_of_signed_tail hs (Or.inl h)
+  unfold truncated_pair_statistic
+  exact ⟨⟨by linarith, by linarith⟩, by linarith, by linarith⟩
+
+private lemma signed_first_event_bound (ε : ℝ) (μ₁ : AdicLiftingConditions Ω₁) (μ₂ : AdicLiftingConditions Ω₂) (X : Ω₁ → ℤ) (lam : Ω₁ → α) (Y : Ω₂ → ℤ)
+    (mu : Ω₂ → β) (W : Ω₁ × Ω₂ → γ) (H : joint_lifting_condition ε μ₁ μ₂ X lam Y mu W) (s : ℤ) (hs : s = 1 ∨ s = -1) :
+    (∀ (A : α → ℤ → Prop) (B : ℤ → Prop),
+      (μ₁.witt_filtration_finset_prod μ₂).analytic_component_size (fun ω => A (lam ω.1) (s * X ω.1) ∧ B (s * Y ω.2)) =
+        (μ₁.witt_filtration_finset_prod μ₂).analytic_component_size (fun ω => A (lam ω.1) (s * X ω.1)) * (μ₁.witt_filtration_finset_prod μ₂).analytic_component_size (fun ω => B (s * Y ω.2))) ∧
+    (μ₁.witt_filtration_finset_prod μ₂).observable_dependence W (fun ω => (lam ω.1, s * X ω.1 + s * Y ω.2)) ∧
+    (∀ l, 2 * (μ₁.witt_filtration_finset_prod μ₂).analytic_component_size (fun ω => lam ω.1 = l ∧ 0 < s * X ω.1) ≤
+      (μ₁.witt_filtration_finset_prod μ₂).analytic_component_size fun ω => lam ω.1 = l) ∧
+    (∀ ρ : ℝ, 0 < ρ → (μ₁.witt_filtration_finset_prod μ₂).joint_information (fun ω => ρ < ((s * X ω.1 : ℤ) : ℝ)) (fun ω => lam ω.1) = 0 ∨
+      ε * (μ₁.witt_filtration_finset_prod μ₂).joint_information (fun ω => ρ < ((s * X ω.1 : ℤ) : ℝ)) (fun ω => lam ω.1) <
+        (μ₁.witt_filtration_finset_prod μ₂).joint_information (fun ω => ρ < ((s * X ω.1 : ℤ) : ℝ)) W) := by
+  obtain ⟨h₁, h₂, hm₁, -, hW, hn₁, -⟩ := H
+  refine ⟨fun A B => ?_, fun ω hω ω' h_loc_10146 h => ?_, fun l => ?_, fun ρ hρ => ?_⟩
+  · rw [configuration_measure_condition_1.product_event_measure μ₁ μ₂ (fun x => A (lam x) (s * X x)) (fun y => B (s * Y y)),
+      configuration_measure_condition_1.product_measure_fst μ₁ μ₂ h₂ (fun x => A (lam x) (s * X x)),
+      configuration_measure_condition_1.product_component_size_snd μ₁ μ₂ h₁ (fun y => B (s * Y y))]
+  · have := hW ω hω ω' h_loc_10146 h
+    simp only [Prod.mk.injEq] at this ⊢
+    exact ⟨this.1, by linear_combination s * this.2.2⟩
+  · rw [configuration_measure_condition_1.product_measure_fst μ₁ μ₂ h₂ (fun x => lam x = l ∧ 0 < s * X x),
+      configuration_measure_condition_1.product_measure_fst μ₁ μ₂ h₂ (fun x => lam x = l)]
+    exact hm₁ l s hs
+  · rw [configuration_measure_condition_1.joint_information_product_fst μ₁ μ₂ h₂ (fun x => ρ < ((s * X x : ℤ) : ℝ)) lam]
+    exact hn₁ s ρ hs hρ
+
+private lemma signed_second_event_bound (ε : ℝ) (μ₁ : AdicLiftingConditions Ω₁) (μ₂ : AdicLiftingConditions Ω₂) (X : Ω₁ → ℤ) (lam : Ω₁ → α) (Y : Ω₂ → ℤ)
+    (mu : Ω₂ → β) (W : Ω₁ × Ω₂ → γ) (H : joint_lifting_condition ε μ₁ μ₂ X lam Y mu W) (s : ℤ) (hs : s = 1 ∨ s = -1) :
+    (∀ (A : β → ℤ → Prop) (B : ℤ → Prop),
+      (μ₁.witt_filtration_finset_prod μ₂).analytic_component_size (fun ω => A (mu ω.2) (s * Y ω.2) ∧ B (s * X ω.1)) =
+        (μ₁.witt_filtration_finset_prod μ₂).analytic_component_size (fun ω => A (mu ω.2) (s * Y ω.2)) * (μ₁.witt_filtration_finset_prod μ₂).analytic_component_size (fun ω => B (s * X ω.1))) ∧
+    (μ₁.witt_filtration_finset_prod μ₂).observable_dependence W (fun ω => (mu ω.2, s * Y ω.2 + s * X ω.1)) ∧
+    (∀ l, 2 * (μ₁.witt_filtration_finset_prod μ₂).analytic_component_size (fun ω => mu ω.2 = l ∧ 0 < s * Y ω.2) ≤
+      (μ₁.witt_filtration_finset_prod μ₂).analytic_component_size fun ω => mu ω.2 = l) ∧
+    (∀ ρ : ℝ, 0 < ρ → (μ₁.witt_filtration_finset_prod μ₂).joint_information (fun ω => ρ < ((s * Y ω.2 : ℤ) : ℝ)) (fun ω => mu ω.2) = 0 ∨
+      ε * (μ₁.witt_filtration_finset_prod μ₂).joint_information (fun ω => ρ < ((s * Y ω.2 : ℤ) : ℝ)) (fun ω => mu ω.2) <
+        (μ₁.witt_filtration_finset_prod μ₂).joint_information (fun ω => ρ < ((s * Y ω.2 : ℤ) : ℝ)) W) := by
+  obtain ⟨h₁, h₂, -, hm₂, hW, -, hn₂⟩ := H
+  refine ⟨fun A B => ?_, fun ω hω ω' h_loc_10146 h => ?_, fun l => ?_, fun ρ hρ => ?_⟩
+  · have e : (fun ω : Ω₁ × Ω₂ => A (mu ω.2) (s * Y ω.2) ∧ B (s * X ω.1)) =
+        fun ω => B (s * X ω.1) ∧ A (mu ω.2) (s * Y ω.2) := funext fun ω => propext and_comm
+    rw [e, configuration_measure_condition_1.product_event_measure μ₁ μ₂ (fun x => B (s * X x)) (fun y => A (mu y) (s * Y y)),
+      configuration_measure_condition_1.product_measure_fst μ₁ μ₂ h₂ (fun x => B (s * X x)),
+      configuration_measure_condition_1.product_component_size_snd μ₁ μ₂ h₁ (fun y => A (mu y) (s * Y y)), mul_comm]
+  · have := hW ω hω ω' h_loc_10146 h
+    simp only [Prod.mk.injEq] at this ⊢
+    exact ⟨this.2.1, by linear_combination s * this.2.2⟩
+  · rw [configuration_measure_condition_1.product_component_size_snd μ₁ μ₂ h₁ (fun y => mu y = l ∧ 0 < s * Y y),
+      configuration_measure_condition_1.product_component_size_snd μ₁ μ₂ h₁ (fun y => mu y = l)]
+    exact hm₂ l s hs
+  · rw [configuration_measure_condition_1.joint_information_product_snd μ₁ μ₂ h₁ (fun y => ρ < ((s * Y y : ℤ) : ℝ)) mu]
+    exact hn₂ s ρ hs hρ
+
+private lemma first_level_window_bound {ε θ : ℝ} (hD : real_parameter_condition ε θ) (μ₁ : AdicLiftingConditions Ω₁) (μ₂ : AdicLiftingConditions Ω₂) (X : Ω₁ → ℤ)
+    (lam : Ω₁ → α) (Y : Ω₂ → ℤ) (mu : Ω₂ → β) (W : Ω₁ × Ω₂ → γ) (H : joint_lifting_condition ε μ₁ μ₂ X lam Y mu W) (s : ℤ)
+    (hs : s = 1 ∨ s = -1) (r R : ℕ) (hR : 1 ≤ R) (hrR : (r : ℝ) ≤ θ * R) (ht : truncated_pair_statistic μ₁ μ₂ X Y r ≤ θ) :
+    weighted_level_value μ₁ (fun x => s * X x) lam (4 * R) ≤
+      (weighted_level_value μ₁ (fun x => s * X x) lam R + weighted_level_value μ₂ (fun y => s * Y y) mu R) / 32 := by
+  obtain ⟨i, d, m, n⟩ := signed_first_event_bound ε μ₁ μ₂ X lam Y mu W H s hs
+  have h₁ := H.1
+  have h₂ := H.2.1
+  obtain ⟨-, hneg, hpos⟩ := tail_mass_le_truncated_statistic μ₁ μ₂ h₁ h₂ X Y s hs r
+  rw [Int.cast_natCast] at hneg hpos
+  have key := hD (μ₁.witt_filtration_finset_prod μ₂) (fun ω => s * X ω.1) (fun ω => s * Y ω.2) (fun ω => lam ω.1) W
+    (configuration_measure_condition_1.adic_lifting_product μ₁ μ₂ h₁ h₂) i d m n r R hR hrR (hneg.trans ht) (hpos.trans ht)
+  rw [configuration_measure_condition_1.weighted_level_product_fst μ₁ μ₂ h₂ (fun x => s * X x) lam,
+    configuration_measure_condition_1.weighted_level_product_fst μ₁ μ₂ h₂ (fun x => s * X x) lam,
+    configuration_measure_condition_1.product_component_size_snd μ₁ μ₂ h₁ (fun y => (R : ℤ) < s * Y y)] at key
+  have w₁ : μ₂.analytic_component_size (fun y => (R : ℤ) < s * Y y) ≤ μ₂.analytic_component_size (fun y => (R : ℝ) < ((s * Y y : ℤ) : ℝ)) :=
+    component_size_mono_1 μ₂ h₂ fun y h => by exact_mod_cast h
+  have w₂ := configuration_measure_condition_1.tail_measure_le_weighted_level μ₂ h₂ (fun y => s * Y y) mu R
+  linarith
+
+private lemma second_level_window_bound {ε θ : ℝ} (hD : real_parameter_condition ε θ) (μ₁ : AdicLiftingConditions Ω₁) (μ₂ : AdicLiftingConditions Ω₂) (X : Ω₁ → ℤ)
+    (lam : Ω₁ → α) (Y : Ω₂ → ℤ) (mu : Ω₂ → β) (W : Ω₁ × Ω₂ → γ) (H : joint_lifting_condition ε μ₁ μ₂ X lam Y mu W) (s : ℤ)
+    (hs : s = 1 ∨ s = -1) (r R : ℕ) (hR : 1 ≤ R) (hrR : (r : ℝ) ≤ θ * R) (ht : truncated_pair_statistic μ₁ μ₂ X Y r ≤ θ) :
+    weighted_level_value μ₂ (fun y => s * Y y) mu (4 * R) ≤
+      (weighted_level_value μ₂ (fun y => s * Y y) mu R + weighted_level_value μ₁ (fun x => s * X x) lam R) / 32 := by
+  obtain ⟨i, d, m, n⟩ := signed_second_event_bound ε μ₁ μ₂ X lam Y mu W H s hs
+  have h₁ := H.1
+  have h₂ := H.2.1
+  obtain ⟨⟨hneg, hpos⟩, -⟩ := tail_mass_le_truncated_statistic μ₁ μ₂ h₁ h₂ X Y s hs r
+  rw [Int.cast_natCast] at hneg hpos
+  have key := hD (μ₁.witt_filtration_finset_prod μ₂) (fun ω => s * Y ω.2) (fun ω => s * X ω.1) (fun ω => mu ω.2) W
+    (configuration_measure_condition_1.adic_lifting_product μ₁ μ₂ h₁ h₂) i d m n r R hR hrR (hneg.trans ht) (hpos.trans ht)
+  rw [configuration_measure_condition_1.weighted_level_product_snd μ₁ μ₂ h₁ (fun y => s * Y y) mu,
+    configuration_measure_condition_1.weighted_level_product_snd μ₁ μ₂ h₁ (fun y => s * Y y) mu,
+    configuration_measure_condition_1.product_measure_fst μ₁ μ₂ h₂ (fun x => (R : ℤ) < s * X x)] at key
+  have w₁ : μ₁.analytic_component_size (fun x => (R : ℤ) < s * X x) ≤ μ₁.analytic_component_size (fun x => (R : ℝ) < ((s * X x : ℤ) : ℝ)) :=
+    component_size_mono_1 μ₁ h₁ fun x h => by exact_mod_cast h
+  have w₂ := configuration_measure_condition_1.tail_measure_le_weighted_level μ₁ h₁ (fun x => s * X x) lam R
+  linarith
+
+private lemma first_signed_tail_bound {ε θ : ℝ} (int_109 : real_threshold_condition ε θ) (μ₁ : AdicLiftingConditions Ω₁) (μ₂ : AdicLiftingConditions Ω₂) (X : Ω₁ → ℤ)
+    (lam : Ω₁ → α) (Y : Ω₂ → ℤ) (mu : Ω₂ → β) (W : Ω₁ × Ω₂ → γ) (H : joint_lifting_condition ε μ₁ μ₂ X lam Y mu W) (s : ℤ)
+    (hs : s = 1 ∨ s = -1) (ht : truncated_pair_statistic μ₁ μ₂ X Y 0 ≤ θ) :
+    weighted_level_value μ₁ (fun x => s * X x) lam 0 ≤
+      (weighted_level_value μ₁ (fun x => s * X x) lam 0 + weighted_level_value μ₂ (fun y => s * Y y) mu 0) / 32 := by
+  obtain ⟨i, d, m, n⟩ := signed_first_event_bound ε μ₁ μ₂ X lam Y mu W H s hs
+  have h₁ := H.1
+  have h₂ := H.2.1
+  obtain ⟨-, hneg, hpos⟩ := tail_mass_le_truncated_statistic μ₁ μ₂ h₁ h₂ X Y s hs 0
+  simp only [Int.cast_zero, neg_zero] at hneg hpos
+  have key := int_109 (μ₁.witt_filtration_finset_prod μ₂) (fun ω => s * X ω.1) (fun ω => s * Y ω.2) (fun ω => lam ω.1) W
+    (configuration_measure_condition_1.adic_lifting_product μ₁ μ₂ h₁ h₂) i d m n (hneg.trans ht) (hpos.trans ht)
+  rw [configuration_measure_condition_1.weighted_level_product_fst μ₁ μ₂ h₂ (fun x => s * X x) lam,
+    configuration_measure_condition_1.product_component_size_snd μ₁ μ₂ h₁ (fun y => 0 < s * Y y)] at key
+  have w₁ : μ₂.analytic_component_size (fun y => 0 < s * Y y) ≤ μ₂.analytic_component_size (fun y => (0 : ℝ) < ((s * Y y : ℤ) : ℝ)) :=
+    component_size_mono_1 μ₂ h₂ fun y h => by exact_mod_cast h
+  have w₂ := configuration_measure_condition_1.tail_measure_le_weighted_level μ₂ h₂ (fun y => s * Y y) mu 0
+  linarith
+
+private lemma second_signed_tail_bound {ε θ : ℝ} (int_109 : real_threshold_condition ε θ) (μ₁ : AdicLiftingConditions Ω₁) (μ₂ : AdicLiftingConditions Ω₂) (X : Ω₁ → ℤ)
+    (lam : Ω₁ → α) (Y : Ω₂ → ℤ) (mu : Ω₂ → β) (W : Ω₁ × Ω₂ → γ) (H : joint_lifting_condition ε μ₁ μ₂ X lam Y mu W) (s : ℤ)
+    (hs : s = 1 ∨ s = -1) (ht : truncated_pair_statistic μ₁ μ₂ X Y 0 ≤ θ) :
+    weighted_level_value μ₂ (fun y => s * Y y) mu 0 ≤
+      (weighted_level_value μ₂ (fun y => s * Y y) mu 0 + weighted_level_value μ₁ (fun x => s * X x) lam 0) / 32 := by
+  obtain ⟨i, d, m, n⟩ := signed_second_event_bound ε μ₁ μ₂ X lam Y mu W H s hs
+  have h₁ := H.1
+  have h₂ := H.2.1
+  obtain ⟨⟨hneg, hpos⟩, -⟩ := tail_mass_le_truncated_statistic μ₁ μ₂ h₁ h₂ X Y s hs 0
+  simp only [Int.cast_zero, neg_zero] at hneg hpos
+  have key := int_109 (μ₁.witt_filtration_finset_prod μ₂) (fun ω => s * Y ω.2) (fun ω => s * X ω.1) (fun ω => mu ω.2) W
+    (configuration_measure_condition_1.adic_lifting_product μ₁ μ₂ h₁ h₂) i d m n (hneg.trans ht) (hpos.trans ht)
+  rw [configuration_measure_condition_1.weighted_level_product_snd μ₁ μ₂ h₁ (fun y => s * Y y) mu,
+    configuration_measure_condition_1.product_measure_fst μ₁ μ₂ h₂ (fun x => 0 < s * X x)] at key
+  have w₁ : μ₁.analytic_component_size (fun x => 0 < s * X x) ≤ μ₁.analytic_component_size (fun x => (0 : ℝ) < ((s * X x : ℤ) : ℝ)) :=
+    component_size_mono_1 μ₁ h₁ fun x h => by exact_mod_cast h
+  have w₂ := configuration_measure_condition_1.tail_measure_le_weighted_level μ₁ h₁ (fun x => s * X x) lam 0
+  linarith
+
+private lemma mass_zero_eq_one (μ : AdicLiftingConditions Ω) (hμ : μ.adic_lifting_property) (X : Ω → ℤ) (lam : Ω → α)
+    (h₁ : weighted_level_value μ (fun ω => 1 * X ω) lam 0 ≤ 0) (h₂ : weighted_level_value μ (fun ω => -1 * X ω) lam 0 ≤ 0) :
+    μ.analytic_component_size (fun ω => X ω = 0) = 1 := by
+  apply probability_one_of_complement_nonpos μ hμ
+  have p₁ := configuration_measure_condition_1.tail_measure_le_weighted_level μ hμ (fun ω => 1 * X ω) lam 0
+  have p₂ := configuration_measure_condition_1.tail_measure_le_weighted_level μ hμ (fun ω => -1 * X ω) lam 0
+  have := component_size_le_add μ hμ (E := fun ω => (0 : ℝ) < ((1 * X ω : ℤ) : ℝ))
+    (F := fun ω => (0 : ℝ) < ((-1 * X ω : ℤ) : ℝ)) (G := fun ω => ¬ X ω = 0) fun ω h => by
+      rcases lt_or_gt_of_ne h with h | h
+      · right
+        have : (X ω : ℝ) < 0 := by exact_mod_cast h
+        push_cast
+        linarith
+      · left
+        have : (0 : ℝ) < X ω := by exact_mod_cast h
+        push_cast
+        linarith
+  linarith
+
+theorem adic_product_estimate (exists_bihomogeneous_coordinates : number_field_arithmetic_condition_2) (ε : ℝ) (hε : 0 < ε) (θ : ℝ) (hθ : 0 < θ)
+    (h_le_327 : θ ≤ 1 / 4) (hW : log_weight_smallness_condition ε θ) :
+    ∀ {Ω₁ Ω₂ α β γ : Type} (μ₁ : AdicLiftingConditions Ω₁) (μ₂ : AdicLiftingConditions Ω₂) (X : Ω₁ → ℤ) (lam : Ω₁ → α) (Y : Ω₂ → ℤ) (mu : Ω₂ → β)
+      (W : Ω₁ × Ω₂ → γ),
+    joint_lifting_condition ε μ₁ μ₂ X lam Y mu W →
+    (truncated_pair_statistic μ₁ μ₂ X Y 0 ≤ θ → (μ₁.witt_filtration_finset_prod μ₂).analytic_component_size (fun ω => X ω.1 = 0 ∧ Y ω.2 = 0) = 1) ∧
+    ∀ r R : ℕ, 1 ≤ r → truncated_pair_statistic μ₁ μ₂ X Y r ≤ θ → (r : ℝ) ≤ θ * R →
+      weighted_log_sum_1 μ₁ X lam (4 * R) + weighted_log_sum_1 μ₂ Y mu (4 * R) ≤
+        (weighted_log_sum_1 μ₁ X lam R + weighted_log_sum_1 μ₂ Y mu R) / 8 := by
+  have hD := @finite_estimate_of_log_bound exists_bihomogeneous_coordinates ε hε θ hθ h_le_327 hW
+  have int_109 := @finite_weight_bound_of_log_bound exists_bihomogeneous_coordinates ε hε θ hθ h_le_327 hW
+  intro Ω₁ Ω₂ α β γ μ₁ μ₂ X lam Y mu W H
+  have h₁ := H.1
+  have h₂ := H.2.1
+  have hp : (1 : ℤ) = 1 ∨ (1 : ℤ) = -1 := Or.inl rfl
+  have hn : (-1 : ℤ) = 1 ∨ (-1 : ℤ) = -1 := Or.inr rfl
+  refine ⟨fun ht => ?_, fun r R hr ht hrR => ?_⟩
+  · have ht' : truncated_pair_statistic μ₁ μ₂ X Y 0 ≤ θ := ht
+    have a₁ := first_signed_tail_bound int_109 μ₁ μ₂ X lam Y mu W H 1 hp ht'
+    have a₂ := first_signed_tail_bound int_109 μ₁ μ₂ X lam Y mu W H (-1) hn ht'
+    have b₁ := second_signed_tail_bound int_109 μ₁ μ₂ X lam Y mu W H 1 hp ht'
+    have b₂ := second_signed_tail_bound int_109 μ₁ μ₂ X lam Y mu W H (-1) hn ht'
+    have c₁ := weighted_level_value_nonneg μ₁ h₁ (fun x => 1 * X x) lam 0
+    have c₂ := weighted_level_value_nonneg μ₁ h₁ (fun x => -1 * X x) lam 0
+    have d₁ := weighted_level_value_nonneg μ₂ h₂ (fun y => 1 * Y y) mu 0
+    have d₂ := weighted_level_value_nonneg μ₂ h₂ (fun y => -1 * Y y) mu 0
+    rw [configuration_measure_condition_1.product_event_measure μ₁ μ₂ (fun x => X x = 0) (fun y => Y y = 0),
+      mass_zero_eq_one μ₁ h₁ X lam (by linarith) (by linarith),
+      mass_zero_eq_one μ₂ h₂ Y mu (by linarith) (by linarith), one_mul]
+  · have h_le_4756 : θ ≤ θ := le_rfl
+    have ht' : truncated_pair_statistic μ₁ μ₂ X Y r ≤ θ := ht.trans h_le_4756
+    have h_loc_11751 : (r : ℝ) ≤ θ * R := hrR.trans (mul_le_mul_of_nonneg_right h_le_4756 (Nat.cast_nonneg R))
+    have hR : 1 ≤ R := by
+      have h1 : (1 : ℝ) ≤ r := by exact_mod_cast hr
+      have h4 : θ * R ≤ 1 / 4 * R := mul_le_mul_of_nonneg_right h_le_327 (Nat.cast_nonneg R)
+      have : (1 : ℝ) ≤ R := by linarith
+      exact_mod_cast this
+    have a₁ := first_level_window_bound hD μ₁ μ₂ X lam Y mu W H 1 hp r R hR h_loc_11751 ht'
+    have a₂ := first_level_window_bound hD μ₁ μ₂ X lam Y mu W H (-1) hn r R hR h_loc_11751 ht'
+    have b₁ := second_level_window_bound hD μ₁ μ₂ X lam Y mu W H 1 hp r R hR h_loc_11751 ht'
+    have b₂ := second_level_window_bound hD μ₁ μ₂ X lam Y mu W H (-1) hn r R hR h_loc_11751 ht'
+    have c₁ := weighted_level_value_nonneg μ₁ h₁ (fun x => 1 * X x) lam R
+    have c₂ := weighted_level_value_nonneg μ₁ h₁ (fun x => -1 * X x) lam R
+    have d₁ := weighted_level_value_nonneg μ₂ h₂ (fun y => 1 * Y y) mu R
+    have d₂ := weighted_level_value_nonneg μ₂ h₂ (fun y => -1 * Y y) mu R
+    rw [weighted_level_sign_split, weighted_level_sign_split, weighted_level_sign_split, weighted_level_sign_split]
+    linarith
+
+end Corollaries_1.SumProduct_1.ExplicitConstantsForm_1

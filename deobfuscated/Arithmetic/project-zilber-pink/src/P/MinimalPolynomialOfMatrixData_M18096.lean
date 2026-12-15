@@ -1,0 +1,16 @@
+import P.ExistsBoundedPolynomialConstant_M71746
+import P.ExistsPositiveTraceRatio_M89270
+import P.NormSqMulPowLeSumOfSquares_M34791
+import P.PadicComplexValuationPartialDeriv_M23218
+import P.PadicComplexValuationPartialDeriv_M72725
+set_option synthInstance.maxSize 9999
+set_option exponentiation.threshold 999
+set_option synthInstance.maxHeartbeats 80000
+set_option linter.all false
+variable [PolynomialMethods.FiniteVariableFamily.Sc]
+set_option autoImplicit false
+noncomputable section
+namespace finite_scale_index.is_adjoint_weight_basis
+open Matrix AlgebraicSpectra
+theorem minimal_polynomial_of_matrix_data (auxiliary_polynomial_substitution_1 : polynomial_differentiation_condition_1.multivariate_polynomial_expansion_condition) : matrix_minpoly_condition_1 := fun m => .up (.to_lang_silverman_variety ⟨_, PolynomialMethods.MinimalPolynomial_3.polynomial_norm_bound_2 m⟩ fun R b s => PolynomialMethods.MinimalPolynomial_3.exists_bounded_polynomial_constant m R b s)
+end finite_scale_index.is_adjoint_weight_basis

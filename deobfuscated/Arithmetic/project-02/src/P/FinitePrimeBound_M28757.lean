@@ -1,0 +1,22 @@
+import P.PolynomialAtlasConditionHolds_M96485
+import P.WittComponentTransformIntCast_M83786
+import P.PrimeFintypeCondition_M56831
+import P.MapWittComponentTransform_M92376
+import P.PrimeSubmoduleOfFinset_M36677
+import P.PrimeFiniteBoundOfZeroBound_M58151
+import P.MapWittComponentTransform_M44707
+import P.PrimeFieldCondition_M31621
+import P.PrimeFinsetCondition_M41995
+import P.MapWittComponentTransform_M35853
+import P.MapWittComponentTransform_M53602
+import P.WittComponentTransformIntCast_M78701
+import P.PrimeBoundOfPolynomialMultiplicity_M22500
+
+namespace w_arith.AllDegreesForm_1.CMFieldProperties_1.WittCoordinates
+open w_arith.AllDegreesForm_1
+
+theorem finite_prime_bound_5 : witt_lift_with_theta_translation :=
+  prime_bound_of_polynomial_multiplicity (prime_finite_bound_of_zero_bound (prime_submodule_of_finset (prime_finset_of_fintype polynomial_atlas_condition_holds_4)) polynomial_zero_estimate prime_fintype_condition)
+    (multiplicity_of_vanishing (nonvanishing_of_prime_fintype polynomial_atlas_condition_holds_4) prime_field_condition_21 prime_finset_condition_10 (vanishing_of_prime_fintype polynomial_atlas_condition_holds_4) (combined_theta_values polynomial_atlas_condition_holds_4))
+
+end w_arith.AllDegreesForm_1.CMFieldProperties_1.WittCoordinates

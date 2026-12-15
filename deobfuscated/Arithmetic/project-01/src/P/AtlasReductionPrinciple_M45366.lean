@@ -1,0 +1,13 @@
+import P.IntegralValuationPresentation_M93984
+import P.SmallRangeSequence_M91970
+
+open w_arith w_arith.Hyperbolic_1
+
+namespace ProjectiveVarieties_1.B
+
+structure AtlasReductionPrinciple : Prop where
+  valuation_field_condition_28 : Log_1.valuation_subalgebra_condition → SmoothHypersurfaces_1.valuation_comparison_condition_8 → valuation_cover_by_derivation_stable_algebras
+  valuation_of_intermediate_field : dyadic_derivation_condition.finite_pair_condition → SmoothHypersurfaces_1.valuation_comparison_condition_8 → valuation_log_derivative_decomposition
+  finite_bound_of_marked_family : dyadic_derivation_condition.bombieri_lang_conjecture → SmoothHypersurfaces_1.valuation_subring_finite_subcover → MarkedSubalgebraFamily → log_derivative_expansion_with_integrality → dedekind_arithmetic_condition_58
+
+end ProjectiveVarieties_1.B

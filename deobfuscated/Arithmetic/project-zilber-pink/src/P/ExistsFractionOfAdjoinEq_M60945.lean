@@ -1,0 +1,31 @@
+import P.PairedCoreHypotheses_M72674
+import P.IsIntegralOfPrimeLocalTests_M52667
+import P.ExistsBaseCoordinatesOfGaloisStableLin_M68341
+import P.ExistsExponentialCountingParameters_M65480
+import P.ExistsComplementaryRankMinor_M43258
+import P.CompatibleValuationSmul_M82615
+import P.ExistsGeneratorsAndDerivations_M83318
+
+set_option autoImplicit false
+namespace PolynomialMethods.F.box_parametrization_principle
+open CoreConstructions
+variable (o : PairedCoreHypotheses)
+include o
+theorem adjoint_relation_of_comparison : matrix_descent_condition_1 := finite_scale_index.local_approximation_bound.M.field_matrix_of_valuation_condition (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (module_condition_of_paired_core_1 o) (finite_field_condition_of_core_2 o)
+theorem homogeneous_quotient_span_eq_iff : field_tower_condition_1 := finite_scale_index.finite_family_element.M.field_differential_of_height (lie_trace_nondegenerate_of_core o) (polynomial_matrix_property_of_paired_core o) (analytic_matrix_condition_of_paired_core_2 o) (finite_scale_index_property o) (finite_field_condition_of_core_2 o) (admissible_forms_of_paired_core_1 o) (complex_norm_condition_of_paired_core o)
+  (finite_field_condition_of_paired_core_2 o) (siegel_finiteness_of_paired_core o) (exists_symplectic_shift_of_paired_core o) (adjoint_relation_of_comparison o) (adjoint_mem_and_neg_eigenvalue_of_paired_core o)
+theorem chain_of_injective_reindexing : intermediate_field_matrix_condition_19 := PolynomialDifferentiation_1.modular_matrix_intermediate_field_condition (canonical_heights_of_paired_core_1 o) (valuation_reduction_of_paired_core_1 o) (paired_core_implies_box_condition o)
+theorem map_aeval_eq_zero_of_ker_le : field_matrix_condition := finite_scale_index.fib_100.descends_to_subfield.field_differential_of_projectors (siegel_condition_of_paired_core_1 o) (prime_level_of_paired_core o) (canonical_heights_of_paired_core_1 o) (polynomial_matrix_property_of_paired_core o) (module_condition_of_paired_core_1 o) (continuous_polynomial_condition_of_paired_core o)
+  (polynomial_of_paired_core o) (adjoint_relation_of_comparison o) (approximation_of_paired_core o) (chain_of_injective_reindexing o) (finite_field_condition_of_core_2 o) (intersection_height_of_paired_core o)
+theorem projection_sum_smul_eq_self : PolynomialMatrix_4.finite_family_element.K.ThetaLevelHypotheses := ⟨siegel_condition_of_paired_core o, siegel_condition_of_paired_core_1 o, complex_norm_condition_of_paired_core o, finite_field_condition_of_paired_core_2 o, prime_level_of_paired_core o, siegel_finiteness_of_paired_core o, exists_symplectic_shift_of_paired_core o, binary_polynomial_of_paired_core o, chordal_distance_properties_of_core o, admissible_complex_tuple_of_core o, siegel_field_condition_of_core o⟩
+theorem exists_fraction_of_adjoin_eq : projective_image_growth_condition_1 := valuation_comparison_of_linear_forms (projection_sum_smul_eq_self o) (canonical_heights_of_paired_core_1 o) (module_condition_of_paired_core_1 o) (valuation_condition_of_paired_core_1 o) (paired_core_implies_box_condition o) (approximation_of_paired_core o) (box_approximation_of_paired o)
+  (dehomogenization_coeff_of_paired_core o) (finite_scale_index.finite_family_element.M.matrix_extension_of_metric_bound (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (polynomial_matrix_property_of_paired_core o) (finite_field_condition_of_core_2 o) (adjoint_relation_of_comparison o) (homogeneous_quotient_span_eq_iff o))
+theorem common_zero_iff_of_span_eq : intermediate_field_condition_7 := PeriodGrowthBounds.intermediate_matrix_of_differentiability (analytic_polynomial_comparison_of_core o) (finite_scale_index_property o) (number_field_of_paired_core_1 o) (finite_index_condition_of_paired_core o) (analytic_differential_of_paired_core o) (analytic_exponential_of_paired_core o)
+  (analytic_differentiability_of_paired_core_1 o)
+theorem complex_of_rooted_direction_system (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.theta_relations_field_condition S := intermediate_field_of_paired_core_2 o S (theta_admissible_of_paired_core o S) (weighted_degree_of_even_theta o S) (polynomial_core_of_paired_core o S)
+theorem bounded_doubled_coordinates (dyadic_quadratic_valuation_bound : exists_compatible_level_operators) : Uniform_1 := Nonempty.elim (valuative_matrix_of_paired_core o) fun S =>
+  valuation_descent_of_reduction (exists_fraction_of_adjoin_eq o) (chain_of_injective_reindexing o) (differential_condition_of_paired_core o) (map_aeval_eq_zero_of_ker_le o) (PolynomialDifferentiation_1.field_matrix_product_transfer (constraint_indicator_of_paired_core o) (adjoint_relation_of_comparison o)) (common_zero_iff_of_span_eq o) dyadic_quadratic_valuation_bound (complex_of_rooted_direction_system o S)
+theorem dyadic_quadratic_valuation_bound : exists_compatible_level_operators := exists_generators_and_derivations (canonical_heights_of_paired_core_1 o) (box_approximation_of_paired_core_1 o) (approximation_of_paired_core o) (box_approximation_of_paired_core o) (finite_fiber_closure_of_paired o) (box_approximation_of_paired o)
+omit o in
+theorem exists_uniform_eventual_bound (h : ArithmeticDifferential.FiniteScaleHypotheses) : Uniform_1 := bounded_doubled_coordinates ⟨h.valuation_subring_coordinate_criterion, h.ch⟩ (dyadic_quadratic_valuation_bound ⟨h.valuation_subring_coordinate_criterion, h.ch⟩)
+end PolynomialMethods.F.box_parametrization_principle

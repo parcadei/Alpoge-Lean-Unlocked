@@ -1,0 +1,18 @@
+import P.ExistsFullRootPresentation_M36729
+import P.EventuallyExistsAlgebraicModel_M30260
+import P.ExistsBoundedDegreeMap_M43601
+import P.ExistsBoundedPowerExpansion_M52717
+import P.FgAdjoinAndIsTranscendenceBasis_M72879
+import P.LieTargetUnique_M69195
+import P.QuasiperiodicLiftOfEmbeddingData_M76520
+import P.PrimePolynomialOfDegreeBound_M47511
+import P.ScaleConstraintOfFiberHypotheses_M91880
+import P.ConjugateProjectorIntertwining_M00190
+import P.ExistsUniversalSupportPolynomial_M90589
+import P.TendstoOfFlatValuationTransfer_M83568
+
+namespace finite_scale_index.bounded_affine_hypersurface_realization
+theorem norm_bound_of_height (a : SiegelGeometry.F.complex_automorphism_orbit_laws) : minimal_polynomial_descent := minimal_polynomial_condition_5 finite_scale_index.LT.A.move finite_scale_index.bounded_affine_hypersurface_realization.T.exists_bounded_power_expansion arithmetic_function_family_of_intertwining eventually_exists_algebraic_model exists_bounded_degree_map (S.quasiperiodic_lift_of_embedding_data arithmetic_function_family_of_intertwining) (LT.A.mat_100 a) (LT.A.fg_adjoin_and_is_transcendence_basis a)
+  (S.prime_polynomial_of_degree_bound (LT.A.exists_common_valuation_denominator a) (LT.A.mat_100 a)) S.scale_constraint_of_fiber_hypotheses S.gen S.exists_universal_support_polynomial
+theorem matrix_extension_of_height (a : SiegelGeometry.F.complex_automorphism_orbit_laws) : polynomial_differentiation_condition_1.matrix_extension_hypothesis := conjugate_projector_intertwining (norm_bound_of_height a)
+end finite_scale_index.bounded_affine_hypersurface_realization

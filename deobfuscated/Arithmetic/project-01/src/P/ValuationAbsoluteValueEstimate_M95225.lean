@@ -1,0 +1,14 @@
+import Mathlib
+import P.ToFApply_M25412
+import P.DifferentialPolynomialConditionHolds_M66196
+import P.LocalCongruenceOfIntertwining_M76239
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace EllipticFunctionArithmetic.H
+
+theorem valuation_absolute_value_estimate_1 : EllipticFunctionArithmetic.H.valuation_absolute_value_bound_2 :=
+  EllipticFunctionArithmetic.H.valuation_absolute_value_bound_1 EllipticFunctionArithmetic.H.differential_polynomial_condition_holds_3 EllipticFunctionArithmetic.H.differential_polynomial_independence_holds EllipticFunctionArithmetic.H.elliptic_locally_admissible
+
+end EllipticFunctionArithmetic.H

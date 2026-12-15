@@ -1,0 +1,8 @@
+import P.RadicalModuleHypotheses_M20782
+import P.SumPullbackEqOfBilinearFormEq_M40416
+
+namespace ProjectiveVarieties_1
+
+theorem matrix_condition_of_analytic : RadicalModuleHypotheses → SmoothHypersurfaces_1.vector_family_size_laws_and_bound → analytic_curve_with_prescribed_derivation → evaluation_derivative_linear_combination → valuation_growth_condition_10 := fun k => mv_polynomial_continuity_condition.prime_specialization_of_uniformizer k.matrix_action_on_polynomial k.exists_ratio_generators
+
+end ProjectiveVarieties_1

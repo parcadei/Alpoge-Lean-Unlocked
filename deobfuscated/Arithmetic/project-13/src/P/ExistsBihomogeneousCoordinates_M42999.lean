@@ -1,0 +1,23 @@
+import P.SumShiftedStepsEqSumIntegerSteps_M95293
+import P.CommonZeroBoundOfNotDvd_M63555
+import P.PrimeMatrixMeasureBound_M93672
+import P.UniformPolynomialPrimeEstimate_M80397
+import P.LocalAverageMem_M08191
+import P.EqZeroOfDerivationRelation_M28645
+import P.PrimeLocalPairingNonneg_M10183
+import P.SumIocSplit_M27997
+import P.PrimeNotMemOfNotDvd_M94310
+import P.PrimeMeasureEstimate_M71543
+import P.AbsBSubLe_M65945
+import P.MaximalIdealAdd_M56371
+
+namespace w_arith.E.BlockNormalForm
+
+theorem exists_bihomogeneous_coordinates : LatticeSpanningWitness :=
+  prime_measure_bound_of_common_zeros divisibility_of_box_dimension common_zero_bound_of_not_dvd prime_matrix_measure_bound prime_measure_bound_holds
+      adjoint_membership_and_neg_eigenvalue
+    adjoint_translation_identity adjoint_generating_triple multivariate_polynomial_condition_holds_7 finite_prime_condition_holds subobject_comparison_mono_and_pairing_bounds prime_measure_estimate
+        extension_with_witnesses
+    smooth_transition_le_gradient_with_error
+
+end w_arith.E.BlockNormalForm

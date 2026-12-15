@@ -1,0 +1,10 @@
+import P.AbcBoundsOfLogEstimate_M29491
+import P.LogarithmicBoundConditionHolds_M61177
+
+namespace w_arith
+
+theorem abc_core_bound : AbcStatement_1.arithmetic_estimate_condition := (triple_place_condition.abc_bounds_of_log_estimate Variants_1.ResidueBasisLifts.logarithmic_bound_condition_holds).1
+
+theorem abc_auxiliary_bound : AbcStatement_1.uniform_arithmetic_condition_1 := (triple_place_condition.abc_bounds_of_log_estimate Variants_1.ResidueBasisLifts.logarithmic_bound_condition_holds).2
+
+end w_arith

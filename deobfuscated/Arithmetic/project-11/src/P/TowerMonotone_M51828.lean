@@ -1,0 +1,276 @@
+import P.ModelLiftingPrinciples_M62208
+import P.ExistsAlgebraicallyClosedLift_M01412
+import P.GenusPairingDegreeBudget_M02420
+
+section
+
+noncomputable section
+
+namespace ExplicitBounds_1.CountingFieldsBounds_1.Tow_100.absolute_value_criterion_1
+open _root_.AbcStatement_1
+
+theorem add_tower_le_tower_add (h y c : ℕ) : tower_1 h y + c ≤ tower_1 h (y + c) := by
+  induction h with
+  | zero => exact le_rfl
+  | succ h ih =>
+    show 2 ^ tower_1 h y + c ≤ 2 ^ tower_1 h (y + c)
+    have key : ∀ a b : ℕ, 0 < a → c + 1 ≤ b → a + c ≤ a * b := fun a b ha hb => by nlinarith
+    calc 2 ^ tower_1 h y + c ≤ 2 ^ tower_1 h y * 2 ^ c :=
+          key _ _ (Nat.two_pow_pos _) Nat.lt_two_pow_self
+      _ = 2 ^ (tower_1 h y + c) := (pow_add _ _ _).symm
+      _ ≤ 2 ^ tower_1 h (y + c) := Nat.pow_le_pow_right two_pos ih
+
+theorem tower_monotone (h : ℕ) {y y' : ℕ} (hy : y ≤ y') : tower_1 h y ≤ tower_1 h y' := by
+  obtain ⟨c, rfl⟩ := Nat.exists_eq_add_of_le hy
+  exact (Nat.le_add_right _ c).trans (add_tower_le_tower_add h y c)
+
+theorem self_pow_le_two_pow_sq (g : ℕ) : g ^ g ≤ 2 ^ (g * g) := by
+  rw [pow_mul]
+  exact Nat.pow_le_pow_left Nat.lt_two_pow_self.le g
+
+theorem field_count_constant_lt_two_pow (g : ℕ) : CountingFieldsBounds_1.field_counting_reduction.genus_pairing_degree_budget g < 2 ^ (g + 4) ^ 2 := by
+  unfold CountingFieldsBounds_1.field_counting_reduction.genus_pairing_degree_budget ArithmeticCoefficients.pairing_degree_bound
+  have hP : g + 1 ≤ 2 ^ g := Nat.lt_two_pow_self
+  have hQ : g ^ g ≤ (2 ^ g) ^ g := Nat.pow_le_pow_left Nat.lt_two_pow_self.le g
+  have hsq : (g + 4) ^ 2 = g * g + g * 8 + 16 := by ring
+  have parabolic_lie_automorphism_exp_of_nilpotent_ad : 2 ^ (g + 4) ^ 2 = (2 ^ g) ^ g * (2 ^ g) ^ 8 * 2 ^ 16 := by
+    rw [hsq, pow_add, pow_add, pow_mul, pow_mul]
+  rw [parabolic_lie_automorphism_exp_of_nilpotent_ad]
+  generalize 2 ^ g = P at hP hQ ⊢
+  have hP1 : 1 ≤ P := by omega
+  have h_loc_3705 : 1 ≤ P ^ g := Nat.one_le_pow _ _ hP1
+  have h3 : (g + 1) ^ 3 ≤ P ^ 8 := (Nat.pow_le_pow_left hP 3).trans
+      (Nat.pow_le_pow_right hP1 (by norm_num))
+  have h_le_5742 : P ≤ P ^ 8 := by simpa using Nat.pow_le_pow_right hP1 (show 1 ≤ 8 by norm_num)
+  have h1 : g ^ g * (g + 1) ≤ P ^ g * P ^ 8 := Nat.mul_le_mul hQ (hP.trans h_le_5742)
+  have h_loc_9582 : P ^ 8 ≤ P ^ g * P ^ 8 := Nat.le_mul_of_pos_left _ h_loc_3705
+  have h_lt_382 : (2 : ℕ) ^ 16 = 65536 := by norm_num
+  rw [h_lt_382]
+  generalize g ^ g * (g + 1) = a at h1 ⊢
+  generalize (g + 1) ^ 3 = b at h3 ⊢
+  generalize P ^ g * P ^ 8 = X at h1 h_loc_9582 ⊢
+  omega
+
+theorem prime_power_window_aux_bounds (g A : ℕ) (hA : A = tower_1 5 (6 * (g + 4) ^ 4 + 24)) :
+    (3 ^ A + 1) ^ (g ^ g) ≤ tower_1 6 (7 * (g + 4) ^ 4) := by
+  have hy : 6 * (g + 4) ^ 4 + 24 + (1 + g * g) ≤ 7 * (g + 4) ^ 4 := by
+    have h4 : (g + 4) ^ 4 = (g + 4) ^ 2 * (g + 4) ^ 2 := by ring
+    have h2 : g * g + 16 ≤ (g + 4) ^ 2 := by nlinarith
+    have h_lt_382 : 16 * (g + 4) ^ 2 ≤ (g + 4) ^ 2 * (g + 4) ^ 2 := Nat.mul_le_mul_right _ (by omega)
+    rw [h4]
+    generalize (g + 4) ^ 2 = Z at h2 h_lt_382 ⊢
+    generalize Z * Z = W at h_lt_382 ⊢
+    omega
+  generalize 6 * (g + 4) ^ 4 + 24 = y at hy hA
+  generalize 7 * (g + 4) ^ 4 = y' at hy
+  have integral_polynomial_hypothesis_of_aux_conditions : A = 2 ^ tower_1 4 y := hA
+  have eval_zero_combination_eq_sq : tower_1 6 y' = 2 ^ tower_1 5 y' := rfl
+  have h_loc_1147 : tower_1 5 y' = 2 ^ tower_1 4 y' := rfl
+  have hT : tower_1 4 y + (1 + g * g) ≤ tower_1 4 y' := (add_tower_le_tower_add 4 y _).trans (tower_monotone 4 hy)
+  rw [eval_zero_combination_eq_sq, h_loc_1147, integral_polynomial_hypothesis_of_aux_conditions]
+  generalize tower_1 4 y = B at hT
+  generalize tower_1 4 y' = B' at hT
+  have neg_three_quarters_lt_im : 3 ^ 2 ^ B + 1 ≤ 4 ^ 2 ^ B :=
+    Nat.pow_lt_pow_left (by norm_num : 3 < 4) (Nat.two_pow_pos B).ne'
+  have h4 : (4 ^ 2 ^ B) ^ (g ^ g) = 2 ^ (2 * (2 ^ B * g ^ g)) := by
+    rw [show (4 : ℕ) = 2 ^ 2 by norm_num, ← pow_mul, ← pow_mul]
+  have hgg : 2 * (2 ^ B * g ^ g) ≤ 2 ^ B' := by
+    calc 2 * (2 ^ B * g ^ g) ≤ 2 ^ 1 * (2 ^ B * 2 ^ (g * g)) :=
+          Nat.mul_le_mul_left _ (Nat.mul_le_mul_left _ (self_pow_le_two_pow_sq g))
+      _ = 2 ^ (B + (1 + g * g)) := by rw [← pow_add, ← pow_add]; ring_nf
+      _ ≤ 2 ^ B' := Nat.pow_le_pow_right two_pos hT
+  calc (3 ^ 2 ^ B + 1) ^ (g ^ g) ≤ (4 ^ 2 ^ B) ^ (g ^ g) := Nat.pow_le_pow_left neg_three_quarters_lt_im _
+    _ = 2 ^ (2 * (2 ^ B * g ^ g)) := h4
+    _ ≤ 2 ^ 2 ^ B' := Nat.pow_le_pow_right two_pos hgg
+
+end ExplicitBounds_1.CountingFieldsBounds_1.Tow_100.absolute_value_criterion_1
+
+namespace ExplicitBounds_1.CountingFieldsBounds_1.Tow_100
+open _root_.NumberField Module CountingFields_1 _root_.AbcStatement_1
+  CountingFieldsBounds_1.Tow_100.absolute_value_criterion_1
+
+theorem absolute_value_criterion_2 : absolute_value_criterion_1 := by
+  intro discriminant generated count g d con_105 m M hm hmM
+  classical
+  cases d with
+  | zero =>
+    have hS : {K : Subfields_1 | finrank ℚ K.1 = 0 ∧ (discr K.1).natAbs ≤ M ∧
+        ∀ p : ℕ, p.Prime → (p : ℤ) ∣ discr K.1 → p ∣ m} = ∅ := by
+      ext K
+      simp only [Set.mem_ofPred_eq, Set.mem_empty_iff_false, iff_false, not_and]
+      intro h
+      exact absurd h (Module.finrank_pos).ne'
+    rw [hS]
+    refine ⟨Set.finite_empty, ?_⟩
+    rw [Set.ncard_empty, Nat.cast_zero]
+    exact mul_nonneg (Nat.cast_nonneg _) (Real.rpow_nonneg (Nat.cast_nonneg _) _)
+  | succ n =>
+    set N : ℕ := Fintype.card (Fin (n + 1) → Fin (n + 1)) with hN
+    have hg0 : 0 < g := by omega
+    have hn : n ≤ g := by omega
+    have h_loc_19305 : N ≤ g ^ g := by
+      have hN' : N = (n + 1) ^ (n + 1) := by
+        simp only [hN, Fintype.card_pi, Finset.prod_const, Finset.card_univ, Fintype.card_fin]
+      rw [hN']
+      exact (Nat.pow_le_pow_left con_105 _).trans (Nat.pow_le_pow_right hg0 con_105)
+    have hcs : CountingFieldsBounds_1.field_counting_reduction.genus_pairing_degree_budget g < 2 ^ (g + 4) ^ 2 :=
+        absolute_value_criterion_1.field_count_constant_lt_two_pow g
+    have h_le_7064 : N * (g + 1) < 2 ^ (g + 4) ^ 2 := by
+      have : N * (g + 1) ≤ CountingFieldsBounds_1.field_counting_reduction.genus_pairing_degree_budget g := by
+        unfold CountingFieldsBounds_1.field_counting_reduction.genus_pairing_degree_budget
+        exact (Nat.mul_le_mul_right _ h_loc_19305).trans
+            ((Nat.le_add_right _ (2 * g)).trans (Nat.le_add_right _ _))
+      omega
+    have h_loc_20160 : ArithmeticCoefficients.pairing_degree_bound (n + 1) ≤
+        ArithmeticCoefficients.pairing_degree_bound g := by
+      unfold ArithmeticCoefficients.pairing_degree_bound
+      exact Nat.mul_le_mul_left 16 (Nat.pow_le_pow_left (by omega) 3)
+    have h_mem_802 : 2 * (n + 1) + ArithmeticCoefficients.pairing_degree_bound (n + 1) < 2 ^ (g + 4) ^ 2 :=
+        by
+      have : 2 * (n + 1) + ArithmeticCoefficients.pairing_degree_bound (n + 1) ≤
+          CountingFieldsBounds_1.field_counting_reduction.genus_pairing_degree_budget g := by
+        unfold CountingFieldsBounds_1.field_counting_reduction.genus_pairing_degree_budget
+        omega
+      omega
+    have h_loc_15499 : ((2 ^ (g + 4) ^ 2 : ℕ) : ℝ) = (2 : ℝ) ^ (g + 4) ^ 2 := by push_cast; rfl
+    have hS1 : (1 : ℝ) ≤ (2 : ℝ) ^ (g + 4) ^ 2 := one_le_pow₀ (by norm_num)
+    obtain ⟨A, hA⟩ : ∃ A, A = tower_1 5 (6 * (g + 4) ^ 4 + 24) := ⟨_, rfl⟩
+    have h_le_4869 : 1 ≤ A := by
+      rw [hA, show tower_1 5 (6 * (g + 4) ^ 4 + 24) = 2 ^ tower_1 4 (6 * (g + 4) ^ 4 + 24) from rfl]
+      exact Nat.one_le_two_pow
+    have hM1 : (1 : ℝ) ≤ M := by exact_mod_cast (le_trans hm hmM)
+    have first_period_eq : (0 : ℝ) < M := by linarith
+    have h_le_2254 : 0 ≤ Real.log M := Real.log_nonneg hM1
+    set J : ℝ := (A : ℝ) + Real.log M with blo_104
+    have hA1 : (1 : ℝ) ≤ A := by exact_mod_cast h_le_4869
+    have h_le_1544 : 1 + Real.log M ≤ J := by rw [blo_104]; linarith
+    have h_loc_16765 : ((tower_1 5 (6 * (g + 4) ^ 4 + 24) : ℕ) : ℝ) ≤ J := by
+      rw [← hA, blo_104]; linarith
+    have h_loc_10918 : (m : ℝ) ≤ Real.exp J := by
+      have h1 : (m : ℝ) ≤ M := by exact_mod_cast hmM
+      have h2 : Real.exp (Real.log M) = M := Real.exp_log first_period_eq
+      have h3 : Real.exp (Real.log M) ≤ Real.exp J := Real.exp_le_exp.mpr (by linarith)
+      linarith
+    set P : Subfields_1 → Prop := fun K => finrank ℚ K.1 = n + 1 ∧ (discr K.1).natAbs ≤ M ∧
+      ∀ p : ℕ, p.Prime → (p : ℤ) ∣ discr K.1 → p ∣ m with hP
+    have hgen : ∀ K : Subfields_1, P K → ∃ α : (Fin (n + 1) → Fin (n + 1)) → K.1,
+        IntermediateField.adjoin ℚ (Set.range α) = ⊤ ∧ ∀ π, α π = 0 ∨
+          ∃ z, NumberFieldIdeals_1.IntegralConjugateFamily m π z ∧ ‖z‖ ≤ Real.exp ((2 : ℝ) ^ (g + 4) ^ 2 * J) ∧
+            z 0 = NumberFieldIdeals_1.indexed_field_extension_principle.exists_algebraically_closed_lift K (α π) := by
+      intro K hK
+      obtain ⟨hd, hD, hp⟩ := hK
+      obtain ⟨α, hα, stable_subspace_of_commuting_span⟩ := generated n K.1 (NumberFieldIdeals_1.indexed_field_extension_principle.exists_algebraically_closed_lift K) m hd
+        (fun x => discriminant K.1 (NumberFieldIdeals_1.indexed_field_extension_principle.exists_algebraically_closed_lift K) m x hp)
+      refine ⟨α, hα, fun π => ?_⟩
+      rcases stable_subspace_of_commuting_span π with h0 | ⟨z, hz, hme_111, h_loc_8439⟩
+      · exact Or.inl h0
+      · refine Or.inr ⟨z, hz, le_trans hme_111 (Real.exp_le_exp.mpr ?_), h_loc_8439⟩
+        have hD1 := NumberFieldIdeals_1.indexed_field_extension_principle.one_le_abs_discr_1 K.1
+        have h_loc_17611 : |(discr K.1 : ℝ)| ≤ M := by
+          rw [← Int.cast_abs, Int.abs_eq_natAbs]
+          exact_mod_cast hD
+        have exh_100 : Real.log |(discr K.1 : ℝ)| ≤ Real.log M := Real.log_le_log (by linarith) h_loc_17611
+        have hle_124 : 0 ≤ Real.log |(discr K.1 : ℝ)| := Real.log_nonneg hD1
+        have h_lt_496 : ((2 * (n + 1) + ArithmeticCoefficients.pairing_degree_bound (n + 1) : ℕ) : ℝ) ≤ (2
+            : ℝ) ^ (g + 4) ^ 2 := by
+          rw [← h_loc_15499]; exact_mod_cast h_mem_802.le
+        calc ((2 * (n + 1) + ArithmeticCoefficients.pairing_degree_bound (n + 1) : ℕ) : ℝ) * (1 +
+            Real.log |(discr K.1 : ℝ)|)
+            ≤ (2 : ℝ) ^ (g + 4) ^ 2 * (1 + Real.log |(discr K.1 : ℝ)|) :=
+              mul_le_mul_of_nonneg_right h_lt_496 (by linarith)
+          _ ≤ (2 : ℝ) ^ (g + 4) ^ 2 * J := mul_le_mul_of_nonneg_left (by linarith) (by positivity)
+    choose α h_loc_15816 h_arg_200 using hgen
+    let γ : Subfields_1 → (Fin (n + 1) → Fin (n + 1)) → ℂ := fun K π =>
+      if h : P K then NumberFieldIdeals_1.indexed_field_extension_principle.exists_algebraically_closed_lift K (α K h π) else 0
+    have hinj : Set.InjOn γ {K | P K} := by
+      intro K₁ h₁ K₂ h₂ hg
+      have h₁' : P K₁ := h₁
+      have h₂' : P K₂ := h₂
+      have com_102 : (fun π => (α K₁ h₁' π : AlgebraicClosure ℚ)) = fun π =>
+          (α K₂ h₂' π : AlgebraicClosure ℚ) := by
+        funext π
+        have := congrFun hg π
+        have e₁ : γ K₁ π = NumberFieldIdeals_1.indexed_field_extension_principle.exists_algebraically_closed_lift K₁ (α K₁ h₁' π) := dite_eq_left h₁'
+        have e₂ : γ K₂ π = NumberFieldIdeals_1.indexed_field_extension_principle.exists_algebraically_closed_lift K₂ (α K₂ h₂' π) := dite_eq_left h₂'
+        rw [e₁, e₂] at this
+        exact NumberFieldIdeals_1.indexed_field_extension_principle.algebraic_closure_embedding.toRingHom.injective this
+      apply Subtype.ext
+      rw [NumberFieldIdeals_1.indexed_field_extension_principle.field_eq_adjoin_generators K₁ _ (h_loc_15816 K₁ h₁'),
+          NumberFieldIdeals_1.indexed_field_extension_principle.field_eq_adjoin_generators K₂ _ (h_loc_15816 K₂ h₂'), com_102]
+    set E : ℝ := Real.exp (J / (2 : ℝ) ^ (g + 4) ^ 2) with hE
+    have hbound : ∀ t : Finset Subfields_1, ↑t ⊆ {K | P K} → (t.card : ℝ) ≤ (E + 1) ^ N := by
+      intro t ht
+      let T : (Fin (n + 1) → Fin (n + 1)) → Finset ℂ := fun π => (t.image fun K => γ K π).erase 0
+      have hT : ∀ π, ((T π).card : ℝ) ≤ E := by
+        intro π
+        refine count g n m π J (T π) hn h_loc_16765 hm h_loc_10918 fun y hy => ?_
+        simp only [T, Finset.mem_erase, Finset.mem_image] at hy
+        obtain ⟨hy0, K, hK, rfl⟩ := hy
+        have hPK : P K := ht hK
+        simp only [γ, dite_eq_left hPK] at hy0 ⊢
+        rcases h_arg_200 K hPK π with h0 | ⟨z, hz, hme_111, h_loc_8439⟩
+        · exact absurd (by rw [h0, map_zero] :
+                             NumberFieldIdeals_1.indexed_field_extension_principle.exists_algebraically_closed_lift K (α K hPK π) = 0) hy0
+        · exact ⟨z, hz, hme_111, h_loc_8439⟩
+      have hsub : t.image γ ⊆ Fintype.piFinset fun π => insert 0 (T π) := by
+        intro y hy
+        obtain ⟨K, hK, rfl⟩ := Finset.mem_image.mp hy
+        rw [Fintype.mem_piFinset]
+        intro π
+        by_cases h0 : γ K π = 0
+        · rw [h0]; exact Finset.mem_insert_self _ _
+        · exact Finset.mem_insert_of_mem (Finset.mem_erase.mpr ⟨h0, Finset.mem_image_of_mem _ hK⟩)
+      have hcard : t.card = (t.image γ).card :=
+        (Finset.card_image_of_injOn (fun K₁ h₁ K₂ h₂ => hinj (ht h₁) (ht h₂))).symm
+      have h1 : ((t.image γ).card : ℝ) ≤ ∏ π, ((insert 0 (T π)).card : ℝ) := by
+        have := Finset.card_le_card hsub
+        rw [Fintype.card_piFinset] at this
+        exact_mod_cast this
+      have h2 : ∏ π, ((insert 0 (T π)).card : ℝ) ≤ ∏ h_arg_6281 : Fin (n + 1) → Fin (n + 1), (E + 1) := by
+        refine Finset.prod_le_prod₀ (fun π _ => Nat.cast_nonneg _) fun π _ => ?_
+        have := Finset.card_insert_le (0 : ℂ) (T π)
+        have h3 : ((insert 0 (T π)).card : ℝ) ≤ (T π).card + 1 := by exact_mod_cast this
+        linarith [hT π]
+      rw [Finset.prod_const, Finset.card_univ, ← hN] at h2
+      rw [hcard]
+      linarith
+    set R : ℝ := (M : ℝ) ^ (1 / (2 : ℝ) ^ (g + 4) ^ 2) with hR
+    have hR1 : 1 ≤ R := Real.one_le_rpow hM1 (by positivity)
+    have h_le_4774 : Real.exp A ≤ (3 : ℝ) ^ A := by
+      rw [← mul_one (A : ℝ), Real.exp_nat_mul]
+      exact pow_le_pow_left₀ (Real.exp_pos 1).le (Real.exp_one_lt_d9.le.trans (by norm_num)) A
+    have h_loc_7890 : E + 1 ≤ ((3 : ℝ) ^ A + 1) * R := by
+      have hsplit : J / (2 : ℝ) ^ (g + 4) ^ 2 =
+          A / (2 : ℝ) ^ (g + 4) ^ 2 + Real.log M * (1 / (2 : ℝ) ^ (g + 4) ^ 2) := by
+        rw [blo_104, add_div, mul_one_div]
+      have h_loc_3737 : Real.exp (Real.log M * (1 / (2 : ℝ) ^ (g + 4) ^ 2)) = R := by
+        rw [hR, Real.rpow_def_of_pos first_period_eq]
+      have hAs : (A : ℝ) / (2 : ℝ) ^ (g + 4) ^ 2 ≤ A := div_le_self (by linarith) hS1
+      have h1 : E ≤ (3 : ℝ) ^ A * R := by
+        rw [hE, hsplit, Real.exp_add, h_loc_3737]
+        exact mul_le_mul_of_nonneg_right ((Real.exp_le_exp.mpr hAs).trans h_le_4774) (by linarith)
+      have h2 : ((3 : ℝ) ^ A + 1) * R = (3 : ℝ) ^ A * R + R := by ring
+      rw [h2]
+      exact add_le_add h1 hR1
+    have parabolic_lie_automorphism_exp_of_nilpotent_ad : (1 / (2 : ℝ) ^ (g + 4) ^ 2) * N ≤ 1 / ((g : ℝ) + 1) := by
+      have h_loc_22321 : (N : ℝ) * ((g : ℝ) + 1) ≤ (2 : ℝ) ^ (g + 4) ^ 2 := by
+        rw [← h_loc_15499]; exact_mod_cast h_le_7064.le
+      rw [one_div_mul_eq_div, div_le_div_iff₀ (by positivity) (by positivity)]
+      linarith
+    have h_mem_710 : R ^ N ≤ (M : ℝ) ^ (1 / ((g : ℝ) + 1)) := by
+      rw [hR, ← Real.rpow_natCast, ← Real.rpow_mul first_period_eq.le]
+      exact Real.rpow_le_rpow_of_exponent_le hM1 parabolic_lie_automorphism_exp_of_nilpotent_ad
+    have hconst : ((3 : ℝ) ^ A + 1) ^ N ≤ (tower_1 6 (7 * (g + 4) ^ 4) : ℕ) := by
+      have h1 : (3 ^ A + 1) ^ N ≤ (3 ^ A + 1) ^ (g ^ g) := Nat.pow_le_pow_right (Nat.succ_pos _) h_loc_19305
+      have h2 : (3 ^ A + 1) ^ N ≤ tower_1 6 (7 * (g + 4) ^ 4) := h1.trans
+          (absolute_value_criterion_1.prime_power_window_aux_bounds g A hA)
+      exact_mod_cast h2
+    apply NumberFieldIdeals_1.indexed_field_extension_principle.at_most_of_finset_card_le
+    intro t ht
+    refine le_trans (hbound t ht) ?_
+    calc (E + 1) ^ N ≤ (((3 : ℝ) ^ A + 1) * R) ^ N := pow_le_pow_left₀ (by positivity) h_loc_7890 N
+      _ = ((3 : ℝ) ^ A + 1) ^ N * R ^ N := mul_pow _ _ _
+      _ ≤ (tower_1 6 (7 * (g + 4) ^ 4) : ℕ) * (M : ℝ) ^ (1 / ((g : ℝ) + 1)) :=
+          mul_le_mul hconst h_mem_710 (pow_nonneg (zero_le_one.trans hR1) N) (Nat.cast_nonneg _)
+
+end ExplicitBounds_1.CountingFieldsBounds_1.Tow_100

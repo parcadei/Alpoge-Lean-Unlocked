@@ -1,0 +1,8 @@
+import P.BihomogeneousAtlasHypotheses_M32477
+import P.PolynomialExpressionBoundMapOfMonomial_M49510
+
+namespace ProjectiveVarieties_1.D
+
+theorem valuation_criterion_of_dedekind_hypotheses : DedekindValuationHypotheses → B.log_derivative_expansion_with_integrality → prime_power_window_valuation_condition := fun o f => scaled_corrections_mem_valuation_subring.exists_prime_le_of_derivative_det_not_mem o.smooth_hypersurface_condition_1 f
+
+end ProjectiveVarieties_1.D

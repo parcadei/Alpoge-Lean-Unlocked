@@ -1,0 +1,41 @@
+import P.ModelLiftingPrinciples_M09580
+import P.NormalizedInverseMono_M82109
+import P.CoeffMemRing_M27358
+import P.EffectiveFormBoundMono_M59393
+import P.MapMap_M83774
+import P.ExceptionalMono_M40423
+import P.LocalApproximationOfPlaceBounds_M99796
+import P.WeightedNormMulLe_M24452
+import P.LaurentAevalEqZeroIff_M48867
+import P.EffectiveFormBoundMono_M01415
+import P.HasDerivAtChartAffineLine_M46305
+import P.IterateDominatesQuadratic_M61254
+import P.FgAdjoinAndIsTranscendenceBasis_M10198
+import P.MulMonoMemSpan_M76651
+import P.EffectiveFormBoundMono_M36047
+import P.TorusApproximationOfLinearMaps_M60036
+import P.ExistsBoundedCounterexampleCondition_M61284
+
+namespace w_arith.PolynomialLinearAlgebra_1.Genus_1.real_matrix_finite_family_condition
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  polynomial_compatibility_9 := integral_polynomial_condition_holds_1
+  log_exp_condition := normalized_inverse_data_closure
+  compatibility_condition_11 := base_hypothesis_holds
+  polynomial_of_log_exp := polynomial_reduction_result
+  base_condition_5 := polynomial_auxiliary_result
+  zero := height_set_admissible
+  triple_place_family_bound_lt_tower := finite_log_bound_of_estimate_holds
+  trunc := integral_polynomial_spec
+  auxiliary_condition_33 := pair_decomposition_property
+  base_condition_24 := finite_bound_holds
+  base_condition_16 := matrix_finset_condition
+  auxiliary_condition_4 := core_generation_theorem
+  polynomial_of_finite_log_bound := polynomial_bound_principle
+  polynomial_of_integral_data := polynomial_growth_property
+  polynomial_of_ring_conditions := polynomial_auxiliary_condition_1
+  exists_universal_chart_overlap := polynomial_system_reduction
+
+theorem exists_universal_chart_overlap : polynomial_system_property := model_lifting_principles_1.top OppositeUnipotentFactorization.eli_100.specializes_to_endomorphism_polynomial OppositeUnipotentFactorization.eli_100
+
+end w_arith.PolynomialLinearAlgebra_1.Genus_1.real_matrix_finite_family_condition

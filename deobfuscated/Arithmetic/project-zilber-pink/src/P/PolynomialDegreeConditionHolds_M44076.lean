@@ -1,0 +1,18 @@
+module
+
+public import P.SiegelTransformActionLaws_M48005
+public import P.FiniteTypeOfOpenFiberPoint_M20817
+public import P.QuadraticFormLowerBound_M37766
+
+set_option autoImplicit false
+
+@[expose] public section
+
+noncomputable section
+
+namespace w_arith.AbelianHeights_1
+
+theorem polynomial_degree_condition_holds : mv_polynomial_degree_condition_6 :=
+  FiniteMatrixOperators.DisjointConjugateSupports.symplectic_positivity_of_matrix FiniteMatrixOperators.DisjointConjugateSupports.exists_reduced_triangular_decomposition_1
+
+end w_arith.AbelianHeights_1

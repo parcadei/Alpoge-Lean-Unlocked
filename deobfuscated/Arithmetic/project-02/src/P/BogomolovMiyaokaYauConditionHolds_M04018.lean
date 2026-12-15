@@ -1,0 +1,8 @@
+import P.DifferentialMembershipIff_M16073
+import P.BmyConditionOfGeometricAndDedekindHyps_M52224
+
+namespace w_arith.ValuedFieldExtensions_5.SchemeSetting_1
+
+theorem bogomolov_miyaoka_yau_condition_holds : majorant_bogomolov_miyaoka_yau_condition := bmy_condition_of_geometric_and_dedekind_hyps rational_functional_value (geometric_inequality_of_normal_level rational_functional_value) dedekind_field_condition_holds_16
+
+end w_arith.ValuedFieldExtensions_5.SchemeSetting_1

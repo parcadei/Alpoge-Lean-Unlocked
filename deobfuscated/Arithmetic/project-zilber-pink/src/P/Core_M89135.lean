@@ -1,0 +1,7 @@
+import P.ContDiffAndPolynomialOfLinearGenerator_M90223
+import P.DetComplexityBound_M94200
+
+set_option autoImplicit false
+namespace PolynomialMethods.K.box_parametrization_principle
+theorem flat : mul_vec_preimage_with_coefficients_in_set := BoundedLieFiltration.flat norm_pairing_le_of_orthogonal arithmetic_valuation_condition_holds
+end PolynomialMethods.K.box_parametrization_principle

@@ -1,0 +1,6 @@
+import P.RadicalModuleHypotheses_M20782
+import P.AlgebraicRelationOfCofiniteSpecializat_M74661
+
+namespace ProjectiveVarieties_1
+theorem finite_ideal_property_of_radical : RadicalIdealCriteria → number_field_ideal_hypothesis_2 := fun k => finite_prime_condition.prime_specialization_of_uniformizer k.sat k.field
+end ProjectiveVarieties_1

@@ -1,0 +1,9 @@
+import P.PrimitiveRecursionCondition_M79687
+import P.LogResidueNorm_M68960
+import P.ExistsHomogeneousExtension_M82765
+
+namespace w_arith.E.MultiplicativeMajorantFamily
+
+def computability_condition_2 : Prop := primitive_recursion_condition_2 → primitive_recursion_condition_1 → Computable ExplicitBounds_1.ArithmeticCoefficients.scaled_sum_of_pairing_degree_bounds
+
+end w_arith.E.MultiplicativeMajorantFamily

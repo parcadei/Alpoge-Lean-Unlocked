@@ -1,0 +1,9 @@
+import P.PrimePowerConditionOfResidueConditions_M39488
+import P.SiegelUniformizationUnitShear_M96003
+
+namespace w_arith.E.ResidueIndices.InseparableResidueComparison.sharp_mordell_bound_1
+open w_arith.E.ResidueIndices
+
+theorem curve_parameter_bound_transfer : initial_comparison_hypothesis := fun _ _ _ => InseparableResidueComparison.PrimeResidues_7.sharp_mordell_estimate
+
+end w_arith.E.ResidueIndices.InseparableResidueComparison.sharp_mordell_bound_1

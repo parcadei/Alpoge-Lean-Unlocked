@@ -1,0 +1,8 @@
+import P.IterateGrowthBounds_M33989
+import P.ValuationTupleEquivalent_M89610
+import P.ExistsRingMapsWithNilpotentImages_M05921
+
+set_option autoImplicit false
+namespace UniformPoints_1.W
+def intermediate_field_continuity_condition : Prop := IntegralPolynomialRelations_3.valuation_tuple_number_field_condition_1 → general_type_finite_sup_condition
+end UniformPoints_1.W

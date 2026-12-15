@@ -1,0 +1,5 @@
+'DedekindConjectureProofE.dedekind_zeta_eq_of_ring_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DedekindConjectureProofE.dedekind_zeta_compositum_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DedekindConjectureProofE.dedekind_zeta_compositum_identity_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DedekindConjectureProofE.exists_entire_zeta_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DedekindConjectureProofE.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]

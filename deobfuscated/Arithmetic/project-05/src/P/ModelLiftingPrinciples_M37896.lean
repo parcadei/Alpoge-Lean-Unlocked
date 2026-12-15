@@ -1,0 +1,72 @@
+module
+public import P.FinitePolynomialSystemEstimate_M77587
+public import P.ExistsNearbyValueWithBoundedFinset_M95838
+public import P.PrimeIdealExtensionStep_M65473
+public import P.ExistsQuarticDuplicationMatrix_M76556
+public import P.PolynomialRelationOfIndependentSubfami_M24024
+public import P.EvalOfNestedRelation_M77824
+public import P.LinearIndependenceOfConstantsField_M35523
+public import P.ExistsNearbyValueWithBoundedFinset_M32604
+public import P.ExistsUniformTraceBound_M47266
+public import P.MapAevalAeval_M90786
+public import P.InjectiveOfDetNeZero_M67539
+public import P.SpecializesToEndomorphismPolynomial_M27760
+public import P.CoeffShiftTotalDegree_M80414
+public import P.AlgebraicMemValuationSubring_M54614
+public import P.CoeffDerivativeInner_M57809
+public import P.ExistsIntegralPolynomialSimpleRoot_M23341
+public import P.IntegralityOfPowerRelations_M27508
+public import P.ValueDirectSumGeLogCard_M90567
+public import P.EnergyGapLePerturbedNormSq_M68705
+public import P.FiniteDimensionalOfAlgebraicSubextensi_M62889
+public import P.SectionDerivativeMatrixNeZero_M22670
+public import P.MapAevalAeval_M21465
+public import P.CoprimeCurveDegreeCriterion_M65511
+public import P.HasDerivAtChartAffineLine_M43608
+public import P.ExistsRingModelOfGaloisRatFunc_M50050
+public import P.PolynomialMapOfCoefficients_M30054
+public import P.SubmoduleIntermediateFieldProperty_M18889
+public import P.EvalEqQuadraticRemainder_M79627
+public import P.MemOfCoordinateExtension_M46415
+public import P.MemOfCoordinateExtension_M54773
+
+@[expose] public section
+
+namespace w_arith.Deduction_1.RationalValues_1
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  finite_polynomial_system_estimate := finite_polynomial_system_estimate
+  polynomial_property_of_mv_polynomial := polynomial_property_of_mv_polynomial
+  weight_sequence_bounds := weight_sequence_bounds
+  fueter_polya_criterion_of_elimination := fueter_polya_criterion_of_elimination
+  integral_subfield_property := integral_subfield_property
+  prime_absolute_value_condition_holds_1 := prime_absolute_value_condition_holds_1
+  linear_independence_of_constants_field := linear_independence_of_constants_field
+  matrix_family_coordinate_derivation := matrix_family_coordinate_derivation
+  prime_independence_condition_holds_1 := prime_independence_condition_holds_1
+  intermediate_polynomial_property_2 := intermediate_polynomial_property_2
+  quotient_finrank_eq_nat_degree := quotient_finrank_eq_nat_degree
+  taylor := exists_eval_sub_eq_sum
+  polynomial_ideal_property_3 := polynomial_ideal_property_3
+  fueter_polya_of_jacobian_and_packing := fueter_polya_of_jacobian_and_packing
+  ideal_polynomial_criterion := ideal_polynomial_criterion
+  simple := exists_integral_polynomial_simple_root
+  specialise_1 := specialise_1
+  finite_exceptional_fibers_of_packing := finite_exceptional_fibers_of_packing
+  lift := lift
+  placewise_absolute_value_bound_holds_1 := placewise_absolute_value_bound_holds_1
+  frame_index_map := frame_index_map
+  polynomial_direction_of_matrix_independence := polynomial_direction_of_matrix_independence
+  subfield_valuation_property := subfield_valuation_property
+  valuation_bound_of_frame_holds := valuation_bound_of_frame_holds
+  cover := exists_ring_model_of_galois_rat_func
+  independent := theta_differentiability_estimate
+  submodule_intermediate_field_property := submodule_intermediate_field_property
+  exists_relation_nonzero_mod_residue := exists_relation_nonzero_mod_residue
+  integral_extension_property_2 := integral_extension_property_2
+  bivariate_eval_term := bivariate_eval_term
+
+theorem no_rat_pairing_of_compatible_structure : fueter_polya_reduction → rational_vector_condition → is_compatible_complex_structure → NoRatPairing_1 :=
+  model_lifting_principles_1.top
+
+end w_arith.Deduction_1.RationalValues_1

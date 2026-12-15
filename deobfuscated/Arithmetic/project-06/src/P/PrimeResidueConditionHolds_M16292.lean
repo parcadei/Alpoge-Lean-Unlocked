@@ -1,0 +1,16 @@
+import P.EvenThetaBoundOfResidueCondition_M07228
+import P.LiftedFieldBasisOfWitt_M14212
+import P.UnitActionInverseProduct_M81403
+import P.LiftedFieldBasisOfWitt_M54008
+import P.UniformizationReindex_M26610
+import P.WeightedFamilyInitialValue_M36140
+import P.ExistsIndependentSubfamilySpanEq_M24025
+
+namespace w_arith.AllDegreesForm_1.ExactFibreBounds
+open w_arith.AllDegreesForm_1
+
+theorem prime_residue_condition_holds_5 : prime_residue_condition_8 :=
+  prime_residue_of_height_one_bound nonzero_mod_prime unit_mod_prime square_mod_prime prime_modular_relation prime_residue_identity_2
+    prime_modular_criterion
+
+end w_arith.AllDegreesForm_1.ExactFibreBounds

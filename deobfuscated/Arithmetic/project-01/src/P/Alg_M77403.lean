@@ -1,0 +1,20 @@
+import P.Core_M98206
+import P.CoefficientDegreeCondition_M05632
+import P.SumPullbackEqOfBilinearFormEq_M58490
+import P.DerivationResidueSet_M93614
+import P.PrimeFieldElementCondition_M46760
+import P.AbsNormSpanNatCast_M27523
+import P.MemRangeOfFiniteAutomorphismOrbit_M11823
+import P.ExistsAlgClosedValuationExtension_M76893
+import P.SubstitutionAdditionLaw_M29070
+import P.ExistsBoundedReductionOfLocalBounds_M65448
+import P.EquivariantCoordinateAlgebra_M95339
+
+namespace AlgebraicNumberExtensions
+
+open int_106 (Alg_100)
+open scoped BigOperators
+
+instance : Algebra.IsAlgebraic ℚ Alg_100 := AlgebraicClosure.isAlgebraic ℚ
+
+end AlgebraicNumberExtensions

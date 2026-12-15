@@ -1,0 +1,27 @@
+import P.MemWeightFiltrationMono_M35531
+import P.PrimeSubmoduleBound_M80970
+import P.PolynomialDegreeCriterion_M57411
+import P.SiegelGeometryOfAnalyticData_M67647
+import P.EvalCompRename_M21405
+import P.MemZeroLocusIff_M09696
+import P.MapAevalInt_M37946
+import P.ExistsValuationAdaptedCoordinates_M05060
+import P.MemWeightFiltrationOfLe_M58091
+import P.CoeffValuationNonneg_M50418
+import P.IdempotentBlockPolynomialNeZero_M75735
+import P.MemBinaryPadicWeightFiltrationOfLe_M40448
+import P.TotalDegreeSumLe_M05198
+import P.LinearFactorOfKerLe_M82742
+import P.MemWeightFiltrationOfLe_M04267
+import P.SubmoduleMulMono_M14841
+import P.ProdErasePowComm_M64894
+
+namespace w_arith.A
+
+theorem prime_matrix_condition_of_aux : w_arith.translated_modular_norm.number_field_polynomial_condition_17 :=
+  invariant_polynomial_relation polynomial_degree_criterion polynomial_coordinate_theorem multivariate_polynomial_expansion exists_lift_of_mem_joint_weight_filtration
+    (prime_submodule_bound_2 polynomial_coordinate_theorem prime_substitution_condition prime_polynomial_condition_6 prime_submodule_criterion_1 exists_lift_of_mem_joint_weight_filtration prime_arithmetic_criterion
+      prime_polynomial_criterion_7)
+    polynomial_support_condition_holds_2 constant_degree_atlas polynomial_coordinate_bound_1 polynomial_filtration_property prime_submodule_condition_2 univariate_reduction
+
+end w_arith.A

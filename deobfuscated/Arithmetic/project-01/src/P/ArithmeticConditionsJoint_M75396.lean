@@ -1,0 +1,16 @@
+import P.ContinuousPolynomialFamilyCriterion_M57590
+import P.EvalScaleOfHomogeneous_M26535
+import P.ExistsDoublePeriodOfThetaDataEquivalen_M50539
+import P.ThetaFrameEqPeriodFrameDiv_M53034
+import P.ExistsAffineThetaDataEquivalence_M98720
+
+namespace NumberFieldEmbeddings_1
+
+open w_arith.AbelianHeights_1
+
+theorem arithmetic_conditions_joint : level_two_theta_cone_by_homogeneous_equations ∧ independent_theta_polynomial_card_bound ∧ polynomial_relation_condition_28 ∧ model_measure_condition ∧
+    multivariate_polynomial_condition_2 ∧ exists_double_period_translation_1 ∧ polynomial_atlas_condition_10 ∧ arithmetic_measure_condition_2 :=
+  ⟨polynomial_coordinate_criterion_3, continuous_polynomial_family_criterion, polynomial_elimination_criterion_3, theta_polynomial_condition_1, exists_affine_theta_data_equivalence,
+    exists_double_period_of_theta_data_equivalent, polynomial_family_criterion_1, polynomial_elimination_of_local_conditions⟩
+
+end NumberFieldEmbeddings_1

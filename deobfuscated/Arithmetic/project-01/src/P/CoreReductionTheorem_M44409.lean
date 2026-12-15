@@ -1,0 +1,14 @@
+module
+public import P.DerivationMvPolynomialAeval_M33390
+public import P.LinearIndependentDifferentials_M40397
+public import P.SumPowPrimeEqSumPowAdd_M61884
+
+@[expose] public section
+
+noncomputable section
+namespace w_arith.AbelianHeights_1.Dual
+
+public theorem core_reduction_theorem : admissibility_base_condition :=
+  integral_presentation_of_lifted_basis.logarithmic_scale_bounds_1 integral_presentation_of_lifted_basis.field_valuation_condition_12 integral_presentation_of_lifted_basis.valuation_polynomial_bound_7
+
+end w_arith.AbelianHeights_1.Dual

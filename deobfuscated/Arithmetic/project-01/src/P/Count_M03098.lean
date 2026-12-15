@@ -1,0 +1,134 @@
+import P.RadicalProperties_M40653
+import P.ValuationGrowthHypotheses_M66577
+import P.PderivSumPowers_M68208
+import P.PolynomialRelationOfEvenTheta_M11799
+import P.ArithmeticGrowthOfAuxiliaryBounds_M40018
+import P.BlockNormalForm_M16881
+import P.ArithmeticPolynomialPrinciple_M35633
+import P.ExistsUniformValuationBoundOfIsAlgebra_M23594
+import P.ContinuousOfMatrixCondition_M91094
+import P.AnalyticBoundOfMatrixIndependence_M68795
+import P.DefinableVectorCombination_M22110
+import P.DifferentiableOfAnalyticSubmodule_M30179
+import P.RankCorrectionBound_M83883
+import P.InterfieldOfCoreHypotheses_M86620
+import P.PolynomialTransferProperty_M85460
+import P.PowMulMemOfSpanMulLe_M71501
+import P.PolynomialBoundOfArithmeticCondition_M77020
+import P.EtaleSolutionProductRatio_M37304
+import P.PolynomialBoundOfAnalyticHypotheses_M63288
+import P.DedekindOfPolynomialBound_M33297
+import P.ExistsAdjoinCoeffsOfValuationCover_M84458
+import P.ContDiffAtSmulFderivApply_M01892
+import P.DiscriminantOfDedekind_M27228
+import P.ExistsQuarticDuplicationMatrix_M43889
+import P.LieWordBoundOfInjectiveSumElim_M53858
+import P.ContDiffClmApplyOfContDiff_M57433
+import P.ExistsExponentialCountingParameters_M32924
+import P.HeightOneOfDedekindConditions_M84907
+import P.ExistsExponentialCountingParameters_M89066
+import P.HeightOneBoundOfDiscriminant_M27496
+import P.ExistsExponentialCountingParameters_M86420
+import P.ExistsExponentialCountingParameters_M54145
+import P.FiniteBoundOfDedekindPrime_M53166
+import P.ExistsExponentialCountingParameters_M72386
+import P.ExistsAnalyticInverseAdd_M03796
+import P.PolynomialConditionOfNormalLevel_M10769
+import P.PolynomialConditionOfNormalLevel_M57375
+import P.ExistsBoundedIrreducibleCover_M30588
+import P.ExistsUniformAdjointResidualBound_M76371
+import P.ContinuityOfDifferential_M36241
+import P.PolynomialOfNormalLevel_M05926
+import P.NotCountableImageBall_M88165
+import P.ValuationOfAbsFinite_M48032
+import P.ValuationOfDedekindPolynomial_M95947
+import P.MaxEntryValuationLtInverseBound_M08119
+import P.HeightBoundOfFiniteSetEstimate_M59521
+import P.ContDiffAtSmulFderivApply_M76842
+import P.ExistsRightInverseMinorBound_M07620
+
+namespace SmoothHypersurfaces_1.EffectiveForm_1
+
+theorem conductor_level_reduction : ConductorLevelReduction where
+  C0 := matrix_submodule_of_algebra_and_matrix
+  C1 := continuous_of_matrix_condition
+  card_common_zeros_le_of_not_dvd := analytic_bound_of_matrix_independence
+  vanishing_of_many_curve_points_2 := analytic_submodule_of_matrix
+  exists_small_kernel_vector_3 := differentiable_of_analytic_submodule
+  curve_point_bound_3 := effective_valuation_condition
+  degree_bound_of_mem_box_1 := interfield_of_core_hypotheses
+  exists_small_irreducible_factor_set_1 := polynomial_transfer_property
+  curve_critical_locus_bound := chain_completeness_of_height_transfer
+  polynomial_elimination_condition_11 := polynomial_bound_of_arithmetic_condition_1
+  padic_field_derivation := dedekind_field_condition_valid
+  D1 := polynomial_bound_of_analytic_hypotheses
+  D2 := dedekind_of_polynomial_bound
+  number_field_extension_property := effective_discriminant_condition
+  PolynomialDifferentials_2 := effective_forms_of_dedekind_hypothesis
+  intermediate_field_property_2 := discriminant_of_dedekind
+  complex_submonoid := polynomial_condition_of_local_extension
+  ValuationRing_1 := matrix_bound_of_valuation_extension
+  ExtensionMatrix := norm_group_estimate
+  NumberFieldPlaces_2 := valuation_condition_of_field_extension
+  number_field_integer_eq := height_one_of_dedekind_conditions
+  LocalHeight_1 := discriminant_bound_of_matrix_bound
+  ideal_norm_property := height_one_bound_of_discriminant
+  arithmetic_polynomial_eq := shafarevich_finiteness_of_norm_bound
+  computation_eq_1 := szpiro_of_height_one_bound
+  ArithmeticIntegers := finite_bound_of_dedekind_prime
+  FinitePolynomialBoxes := count_of_szpiro
+
+theorem level_displacement : LevelDisplacementHypotheses where
+  entry_condition := arithmetic_geometry_of_subgroup
+  has_maximal_galois_displacement := polynomial_condition_of_normal_level
+  weighted_value_condition := polynomial_condition_of_normal_level_1
+  galois_extension_condition_3 := finite_level_of_normal_subgroup
+  CoordinateDifferentiation := finite_index_bound_of_polynomial_conditions
+  ContinuousDerivatives_1 := continuity_of_differential
+  IntegralSpecialization_1 := polynomial_of_normal_level
+  RecursiveMeasure := degree_of_chain_completeness
+
+theorem valuation_axioms_hold : ValuationExtensionAxioms :=
+  have a := explicit_bounds
+  have x := atlas_reduction
+  have l := radical_properties
+  ⟨x.hypersurface_valuation_condition_4 a.compactness, x.hypersurface_valuation_condition_2 a.intermediate_field_polynomial_law,
+    x.number_field_valuation_condition_18 a.bombieri_lang_condition_holds_3 (x.reg a.evaluation l.smooth_hypersurface_condition_1) x.field_valuation_condition_10, x.chart_submodule_1 a.scheme_criterion_1 l.smooth_hypersurface_condition_1,
+    x.finite_valuation_condition_15 a.dominating_transcendence_basis_holds a.auxiliary_condition_2
+      (x.matrix_submodule_structure a.local_trivialization_of_constant_fibers a.analytic_measure_law a.continuous_polynomial_condition_33 a.polynomial_condition_8 l.smooth_hypersurface_condition_1) (x.log_continuity_1 a.analytic_matrix_condition_11)
+      (x.below a.base_condition_25 a.initial_condition_6 (x.exists_bounded_rational_representation a.auxiliary_condition_26)) x.bounded_forms⟩
+
+theorem independence_bounds_of_model_lifting_jump : shafarevich_finiteness_condition_2 ∧ shafarevich_finiteness_2 ∧ Szpiro_1 ∧ Count_1 :=
+  have l := radical_properties
+  arithmetic_growth_of_auxiliary_bounds polynomial_relation_of_even_theta normal_level_subgroup chart_primitive_recursive_1 level_displacement conductor_level_reduction (analytic_of_regularity w_arith.dyadic_derivation_condition.global_valuation_condition_holds explicit_bounds.compactness)
+    (valuation_of_dedekind_polynomial matrix_submodule_of_algebra_and_matrix continuous_of_matrix_condition (polynomial_bound_of_arithmetic_condition_1 continuous_of_matrix_condition) (valuation_of_abs_finite (differentiable_of_analytic_submodule continuous_of_matrix_condition)) w_arith.FieldPointFunctor.arithmetic_polynomial_principle) (point_subgroup_of_valuation_conditions rational_matrix_bound_base l valuation_axioms_hold)
+    l.multivariate_polynomial_condition_12 (l.valuation_of_polynomial_condition l.multivariate_polynomial_condition_12) l.valuation_integrality_4 l.height_one_condition_4 l.logarithmic_height_condition_8 (l.valuation_of_polynomial l.multivariate_polynomial_condition_12)
+    (l.traceDual l.height_one_condition_4) l.number_field_condition_36
+
+theorem effective_shafarevich_finiteness : shafarevich_finiteness_condition_2 := independence_bounds_of_model_lifting_jump.1
+theorem effective_hypersurface_shafarevich_finiteness : shafarevich_finiteness_2 := independence_bounds_of_model_lifting_jump.2.1
+theorem OverField_1 : Szpiro_1 := independence_bounds_of_model_lifting_jump.2.2.1
+theorem count_1 : Count_1 := independence_bounds_of_model_lifting_jump.2.2.2
+theorem exists_finite_invariant_extension : complex_matrix_condition_4 :=
+  height_bound_of_finite_set_estimate matrix_submodule_of_algebra_and_matrix radical_properties.multivariate_polynomial_condition_12 (block_normal_form_of_extension radical_properties.multivariate_polynomial_condition_12) (finite_bound_of_dedekind_prime radical_properties.logarithmic_height_condition_8) effective_shafarevich_finiteness
+theorem valuation_growth_of_auxiliary_bounds : ValuationGrowthHypotheses :=
+  have l := radical_properties
+  have exists_subst_hom_preserving_constant := l.multivariate_polynomial_condition_12
+  have ge := l.exists_iterate_stable_prime_subset (l.intermediate_field_of_log_bound l.valuation_integrality_4 exists_subst_hom_preserving_constant (l.valuation_of_polynomial_condition exists_subst_hom_preserving_constant) (point_subgroup_of_valuation_conditions rational_matrix_bound_base l valuation_axioms_hold) valuation_axioms_hold.number_field_valuation_condition_18 l.logarithmic_height_condition_8
+    (l.specialise_1 exists_subst_hom_preserving_constant l.eventually_transfer_to_alg_closed_fields l.logarithmic_height_condition_8 l.sizeRoot_1))
+  valuation_growth_of_ideal_bounds exists_subst_hom_preserving_constant l.height_one_condition_4 (l.valuation_of_polynomial exists_subst_hom_preserving_constant) l.integer_ring_data (l.bounded_representation_of_valuation_tests exists_subst_hom_preserving_constant l.height_one_condition_4 l.logarithmic_height_condition_8 (l.exists_scaled_form_with_bounded_sum l.valuation_integrality_4 exists_subst_hom_preserving_constant l.height_one_condition_4)
+    (l.valuation_of_polynomial exists_subst_hom_preserving_constant) (l.matrix_of_polynomial_condition exists_subst_hom_preserving_constant) (l.exists_supported_symplectic_reduction l.height_one_condition_4 (l.dualBasis l.reduced) (l.traceDual l.height_one_condition_4) l.number_field_condition_36)
+    l.galois_condition_2 ge)
+
+end SmoothHypersurfaces_1.EffectiveForm_1
+
+namespace SmoothHypersurfaces_1.EffectiveCase_1
+
+theorem effective_shafarevich_finiteness : shafarevich_finiteness_condition_2 := EffectiveForm_1.effective_shafarevich_finiteness
+theorem effective_hypersurface_shafarevich_finiteness : shafarevich_finiteness_2 := EffectiveForm_1.effective_hypersurface_shafarevich_finiteness
+theorem OverField_1 : Szpiro_1 := EffectiveForm_1.OverField_1
+theorem count_1 : Count_1 := EffectiveForm_1.count_1
+theorem exists_finite_invariant_extension : complex_matrix_condition_4 := EffectiveForm_1.exists_finite_invariant_extension
+theorem valuation_growth_of_auxiliary_bounds : ValuationGrowthHypotheses := EffectiveForm_1.valuation_growth_of_auxiliary_bounds
+
+end SmoothHypersurfaces_1.EffectiveCase_1

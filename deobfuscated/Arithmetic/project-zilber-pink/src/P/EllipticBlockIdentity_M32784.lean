@@ -1,0 +1,14 @@
+import Mathlib
+import P.PolynomialExpressionBoundMapOfMonomial_M76553
+import P.AdmissibleFormsIdentity_M23129
+import P.EvalMapEqEvalRingHom_M09520
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace EllipticFunctionArithmetic.E
+
+theorem elliptic_block_identity : EllipticFunctionArithmetic.E.double_block_equiv :=
+  EllipticFunctionArithmetic.E.double_block_equiv_of_admissible_forms EllipticFunctionArithmetic.I.admissible_forms_identity EllipticFunctionArithmetic.E.complex_basic_locus_finite_and_descends
+
+end EllipticFunctionArithmetic.E

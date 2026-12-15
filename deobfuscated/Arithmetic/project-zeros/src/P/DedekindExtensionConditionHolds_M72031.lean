@@ -1,0 +1,12 @@
+import P.ArtinHolomorphyOfPlaceAndMeasure_M13623
+import P.DedekindZetaEqExpGaloisSeries_M13345
+
+namespace ExtendedRiemannHypothesis_1.BasicData_1
+
+theorem dedekind_field_condition_holds_11 : dedekind_field_condition_4 :=
+  RelativeTrace.dedekind_field_condition_of_artin_holomorphy Closed_1.artin_holomorphy_of_place_and_measure
+
+theorem dedekind_extension_condition_holds_6 : dedekind_extension_condition_3 :=
+  RelativeTrace.dedekind_extension_of_artin_holomorphy Closed_1.artin_holomorphy_of_place_and_measure
+
+end ExtendedRiemannHypothesis_1.BasicData_1

@@ -1,0 +1,9 @@
+import P.ExistsTeichmullerExpansionModPow_M48322
+import P.LocalPrimeConditionOfGluing_M54798
+
+noncomputable section
+namespace w_arith.AllDegreesForm_1.ExactFibreBounds.discriminant_error_bound
+
+def prime_list_of_finset : Prop := exists_teichmuller_expansion_mod_pow → prime_family_condition_4
+
+end w_arith.AllDegreesForm_1.ExactFibreBounds.discriminant_error_bound

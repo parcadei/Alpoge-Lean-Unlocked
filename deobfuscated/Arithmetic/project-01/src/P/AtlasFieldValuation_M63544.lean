@@ -1,0 +1,9 @@
+import P.IntegralValuationPresentation_M93984
+import P.RowDependenceOrExistsInvertibleMinor_M40080
+set_option autoImplicit false
+
+namespace ProjectiveVarieties_1.B
+
+theorem atlas_field_valuation : ArithmeticAtlasHypotheses → valuation_representation_condition := fun o => exists_small_irreducible_factor_set_1.small o.smooth_hypersurface_condition_1
+
+end ProjectiveVarieties_1.B

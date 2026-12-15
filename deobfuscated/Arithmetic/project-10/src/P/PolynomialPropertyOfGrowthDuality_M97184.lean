@@ -1,0 +1,18 @@
+module
+public import P.WeightedFiltrationMonotone_M35972
+public import P.ContDiffClmApplyOfContDiff_M74472
+public import P.PolynomialIdentityHolds_M85256
+public import P.PolynomialGrowthCondition_M27353
+public import P.WittConditionBaseChange_M05372
+public import P.ExistsNonzeroIntegerSpecialization_M67862
+public import P.MemBinaryPadicWeightFiltrationOfLe_M02223
+
+@[expose] public section
+
+namespace w_arith.V.local_taylor_congruence
+
+theorem polynomial_property_of_growth_duality (growth_duality_hypotheses_of_size_bounds : w_arith.exists_symplectic_action_with_shift.cartier_image_condition.GrowthDualityHypotheses) : exists_filtered_scaled_etale_chart :=
+  polynomial_property_of_compatible_family growth_duality_hypotheses_of_size_bounds support_coefficient_filtration_holds intermediate_field_integrality_condition.local_taylor_congruence_1 polynomial_identity_holds_2 polynomial_growth_condition_50 polynomial_system_estimate polynomial_matrix_condition
+    polynomial_arithmetic_property
+
+end w_arith.V.local_taylor_congruence

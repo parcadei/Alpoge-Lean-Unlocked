@@ -1,0 +1,7 @@
+import P.ExistsBoundedRadicalCertificate_M02337
+import P.TendstoOfFlatValuationTransfer_M29500
+set_option autoImplicit false
+
+namespace SmoothHypersurfaces_1.centralizes_rational_vector
+theorem differential_continuity_of_smoothness : ValuationIntegralityCriterion := ContinuousMeasure_12.all
+end SmoothHypersurfaces_1.centralizes_rational_vector

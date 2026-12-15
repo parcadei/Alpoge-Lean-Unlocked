@@ -1,0 +1,58 @@
+module
+public import P.PolynomialBoundOfAuxiliaryEstimates_M59814
+public import P.CoordinateHeightLeAffineHeight_M25586
+public import P.NumberFieldFinsetEstimate_M93900
+public import P.FinitePolynomialHeightBound_M34085
+public import P.NumberFieldPolynomialBound_M29107
+public import P.FiniteIndexPrinciple_M23974
+public import P.LatticeConditionEmpty_M02649
+public import P.LatticeConditionEmpty_M79586
+public import P.ExistsNonsingularSpanningMinor_M10051
+public import P.InjectiveOfDetNeZero_M08899
+public import P.FinitePolynomialEstimate_M49736
+public import P.PrimeReductionPolynomialEstimate_M51177
+public import P.NatAbsLePowTwoOfExpBound_M19330
+public import P.PeriodicOffsetSpec_M23489
+public import P.FiniteFamilyPolynomialBound_M28843
+public import P.MultivariateBoundHolds_M03813
+public import P.PrimrecIntNatAbs_M21452
+public import P.ComputableNatMul_M86000
+public import P.FiniteLatticeFunctionCriterion_M15224
+public import P.PolynomialWeightBound_M62714
+public import P.FormHeightNonneg_M32365
+public import P.FinitePolynomialHeightCondition_M71592
+
+@[expose] public section
+
+namespace w_arith.Roth_1.Subspace_1
+
+theorem number_field_multivariate_criterion_1 : number_field_auxiliary_condition :=
+  multivariate_estimate_of_group_bound number_field_extension_criterion_10 number_field_finset_estimate_3 finite_polynomial_height_bound
+    number_field_polynomial_bound_6 finite_index_principle group_relation_property
+    number_field_multivariate_estimate_4
+
+theorem binary_parameter_polynomial_condition (A : ℕ → ℕ → ℕ) : binary_auxiliary_bound A :=
+  polynomial_bound_of_height_condition A finite_index_principle (multivariate_height_condition_8 A)
+    (finite_polynomial_height_condition A)
+
+theorem unary_parameter_polynomial_condition (A : ℕ → ℕ) : unary_auxiliary_bound A :=
+  polynomial_bound_of_auxiliary_estimates_1 A finite_rank_bound finite_dimension_condition_holds finite_polynomial_estimate
+    prime_reduction_polynomial_estimate finite_index_principle (arithmetic_complexity_condition_holds A) finite_family_property_1
+    (finite_family_polynomial_bound A) (multivariate_bound_holds_1 A)
+
+theorem multivariate_arithmetic_estimate : uniform_auxiliary_condition :=
+  uniform_polynomial_bound_19 finite_rank_bound finite_dimension_condition_holds finite_polynomial_estimate
+    prime_reduction_polynomial_estimate finite_index_principle arithmetic_complexity_condition_holds finite_family_property_1
+    finite_family_polynomial_bound multivariate_bound_holds_1
+
+theorem number_field_polynomial_property_10 : number_field_polynomial_condition_100 :=
+  effective_polynomial_bound_1 finite_rank_bound finite_dimension_condition_holds finite_polynomial_estimate
+    prime_reduction_polynomial_estimate finite_index_principle arithmetic_complexity_condition_holds finite_family_property_1
+    finite_family_polynomial_bound multivariate_bound_holds_1 computable_prime_system_bound computable_combinatorial_bound
+
+theorem number_field_polynomial_test_1 : number_field_polynomial_criterion_38 :=
+  polynomial_criterion_of_weight_bound number_field_extension_criterion_10 number_field_finset_estimate_3 finite_polynomial_height_bound
+    number_field_polynomial_bound_6 finite_index_principle group_relation_property
+    number_field_multivariate_estimate_4 finite_lattice_function_criterion polynomial_weight_bound_2
+
+end w_arith.Roth_1.Subspace_1

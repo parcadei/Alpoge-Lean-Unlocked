@@ -1,0 +1,35 @@
+module
+public import P.DedekindCurveOfIntegralData_M17841
+public import P.SzpiroPairingConditionHolds_M86726
+public import P.RadicalDvdPairProduct_M38705
+public import P.PeriodQuadraticExpansion_M38734
+public import P.SzpiroConjectureHolds_M72165
+public import P.PeriodQuadraticExpansion_M90241
+public import P.SzpiroConjecture_M15763
+public import P.DedekindWeierstrassTheorem_M63382
+public import P.DedekindWeierstrassEstimate_M85078
+public import P.WeierstrassArithmeticCondition_M72575
+public import P.DedekindWeierstrassEstimate_M09533
+public import P.DedekindWeierstrassCriterion_M72441
+
+@[expose] public section
+
+namespace Corollaries_1
+
+theorem dedekind_weierstrass_property_6 : szpiro_condition_4 :=
+  dedekind_curve_of_integral_data szpiro_pairing_condition_holds weierstrass_integral_model_1 weierstrass_estimate
+
+theorem szpiro_estimate_of_weierstrass_bounds : szpiro_estimate_1 :=
+  curve_bound_of_integrality szpiro_pairing_condition_holds szpiro_conjecture_holds_1 dedekind_weierstrass_property_5
+
+theorem dedekind_weierstrass_statement : szpiro_growth_of_hypersurface_estimates :=
+  dedekind_estimate_of_integrality szpiro_pairing_condition_holds szpiro_conjecture_holds_1 szpiro_conjecture
+    dedekind_weierstrass_theorem_2 dedekind_weierstrass_estimate
+
+theorem szpiro_conjecture_holds : szpiro_conjecture_7 :=
+  szpiro_of_local_estimates dedekind_weierstrass_statement weierstrass_arithmetic_condition_19
+
+theorem weierstrass_of_smooth_hypersurface_estimates : AbcStatement_1.SmoothHypersurfaceEstimates → szpiro_uniformity_condition :=
+  curve_estimate_of_smooth_hypersurfaces dedekind_weierstrass_statement dedekind_weierstrass_estimate_1
+
+end Corollaries_1

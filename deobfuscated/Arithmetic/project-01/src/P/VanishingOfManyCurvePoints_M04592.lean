@@ -1,0 +1,14 @@
+import Mathlib
+import P.ExistsFiniteFieldParameters_M45035
+import P.MulMemLatticeIffSmulEqZero_M52327
+import P.ExistsCountableCompatibleExtension_M87864
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace EllipticFunctionArithmetic.C
+
+theorem vanishing_of_many_curve_points : EllipticFunctionArithmetic.C.vanishing_of_many_curve_points_2 :=
+  EllipticFunctionArithmetic.C.curve_vanishing_of_box_dimension EllipticFunctionArithmetic.G.intermediate_field_linear_bound EllipticFunctionArithmetic.C.exists_box_divisor_of_rational_span
+
+end EllipticFunctionArithmetic.C

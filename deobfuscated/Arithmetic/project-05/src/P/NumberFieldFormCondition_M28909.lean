@@ -1,0 +1,16 @@
+import P.FinsumOverFiberEqBaseAddIte_M06603
+import P.GradientNeZeroOfEvalEqZero_M51531
+import P.GradientNeZeroOfEvalEqZero_M23165
+import P.WeightedEulerIdentity_M92899
+import P.ExistsFilteredMatrixFamily_M74959
+import P.TopFormCoeff_M84518
+import P.DegreePosOfHomogeneousZero_M44849
+
+namespace w_arith.witt_homogeneous_certificate
+
+open discriminant_error_bound
+
+theorem number_field_form_condition : polynomial_condition_of_eval_height_bound := fun h =>
+  number_field_polynomial_estimate_26 h tangent_dim_le_one number_field_polynomial_identity number_field_polynomial_criterion_36 multivariate_number_field_condition plane_curve_height_estimate
+
+end w_arith.witt_homogeneous_certificate

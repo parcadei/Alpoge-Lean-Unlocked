@@ -1,0 +1,98 @@
+import P.ComputableIteratedDegreeBound_M83104
+import P.ZeroFamilyAdmissible_M37779
+import P.BlockSizeSpec_M62478
+import P.UniformParameterBoundsMono_M24045
+import P.BoundIndex_M76392
+import P.EffectiveFormBoundMono_M43903
+import P.ExistsFiniteBihomogeneousRelations_M49503
+import P.DegreeCostLeIterate_M81935
+import P.PolynomialCostLeIterate_M98475
+import P.EvaluationHeightEstimate_M87668
+import P.MinpolyBoundOfPolynomialBound_M04839
+import P.FieldLiftingAndDegree_M55010
+import P.AbsoluteValueBounds_M00879
+import P.ModelLiftingPrinciples_M08106
+import P.PrimeAbsoluteValueConditionHolds_M44038
+import P.PolynomialReductionConditionHolds_M62306
+
+namespace w_arith.Variants_1.residue_model_polynomial_vector_condition.AlgebraicComputation
+open w_arith.V.EffectiveHeightBounds
+
+theorem polynomial_lifting_principles : PolynomialLiftingPrinciples where
+  mono := wronskian_product_bounds_mono_1
+  values := extended_weight_bound
+  lift := exponential_integrability_inequality.intermediate_field_condition_holds_4
+  cut := exponential_integrability_inequality.subfield_descent_1
+  exists_chart_for_parameter_fiber := exponential_integrability_inequality.number_field_extension_condition_holds_11
+  next := exponential_integrability_inequality.number_field_specialization_bound_2
+  kernel := exponential_integrability_inequality.intermediate_number_field_1
+  relative := exponential_integrability_inequality.number_field_generator_estimate
+  push := exponential_integrability_inequality.algebraic_bound_lifting_holds
+  global_valuation_condition_holds_1 := HeightTransfer_1.arithmetic_field_condition_holds_1
+  root := HeightTransfer_1.absolute_value_comparison_of_theta_locus
+  minpoly := HeightTransfer_1.archimedean_bound_holds_1
+  is_algebraic_of_is_integral_adjoin := HeightTransfer_1.number_field_abs_comparison
+  factor := HeightTransfer_1.number_field_abs_estimate_1
+  simple := HeightTransfer_1.absolute_height_condition_holds_1
+  extend := HeightTransfer_1.absolute_value_restriction_2
+  transfer := HeightTransfer_1.field_absolute_bound_of_lift
+  exists_integral_tuple_of_valuation_bounds := HeightTransfer_1.number_field_absolute_bound_holds
+  exists_relation_nonzero_mod_residue := HeightTransfer_1.product_formula_condition_holds
+  expansion := HeightTransfer_1.number_field_absolute_value_law_1
+  pivot := is_surjective_mod_prime.PlaneCurveAtInfinity.prime_matrix_estimate_2
+  absolute_value_extension_estimate := is_surjective_mod_prime.PlaneCurveAtInfinity.prime_value_bound
+  prime_abs_value_condition_1 := is_surjective_mod_prime.PlaneCurveAtInfinity.prime_absolute_value_condition_holds_2
+  prime_absolute_value_condition_1 := is_surjective_mod_prime.PlaneCurveAtInfinity.prime_extension_estimate
+  prime_absolute_value_condition_5 := is_surjective_mod_prime.PlaneCurveAtInfinity.prime_comparison_bound
+  exists_large_parameter_threshold := is_surjective_mod_prime.PlaneCurveAtInfinity.prime_absolute_value_bound_holds
+  presentation_relation := is_surjective_mod_prime.PlaneCurveAtInfinity.prime_height_estimate
+  local_exponent_sum_sub_correction := is_surjective_mod_prime.PlaneCurveAtInfinity.prime_abs_value_condition_holds
+  level := is_surjective_mod_prime.PlaneCurveAtInfinity.finite_log_estimate_6
+  dichotomy := is_surjective_mod_prime.PlaneCurveAtInfinity.prime_absolute_value_condition_holds_1
+  commuting := MatrixImplicationChain.PlaneCurveAtInfinity.matrix_polynomial_criterion
+  wronskian := MatrixImplicationChain.PlaneCurveAtInfinity.polynomial_estimate_holds_2
+  differential_membership_iff := MatrixImplicationChain.PlaneCurveAtInfinity.polynomial_relation_corollary
+  minpoly_polynomial_condition := MatrixImplicationChain.PlaneCurveAtInfinity.polynomial_bound_corollary
+  degree := MatrixImplicationChain.PlaneCurveAtInfinity.multivariate_estimate_holds
+  exi_130 := MatrixImplicationChain.PlaneCurveAtInfinity.polynomial_elimination_condition_holds_6
+  minpoly_auxiliary_condition := MatrixImplicationChain.PlaneCurveAtInfinity.polynomial_criterion_holds_3
+  evaluation_at_injective_places := MatrixImplicationChain.PlaneCurveAtInfinity.polynomial_degree_bound_holds_3
+  leading := MatrixImplicationChain.PlaneCurveAtInfinity.finite_field_family_holds
+  order := MatrixImplicationChain.PlaneCurveAtInfinity.polynomial_comparison_holds
+  complex_matrix_reduction_consequences := MatrixImplicationChain.PlaneCurveAtInfinity.mvpoly_relation_holds
+  projection_mul_transport_absorb := MatrixImplicationChain.PlaneCurveAtInfinity.polynomial_criterion_holds_1
+  split := MatrixImplicationChain.PlaneCurveAtInfinity.polynomial_matrix_property_1
+  gate := MatrixImplicationChain.PlaneCurveAtInfinity.mvpoly_specialization_holds
+  quotient := MatrixImplicationChain.PlaneCurveAtInfinity.height_polynomial_estimate
+  space := MatrixImplicationChain.PlaneCurveAtInfinity.polynomial_reduction_condition_holds_3
+  tower_1 := Moc_101.polynomial_evaluation
+  number_field_extension_data := Moc_101.num_102
+  sum := Moc_101.ideal_polynomial_estimate
+
+theorem adjoin_height_bounds : AdjoinHeightConditions where
+  level := exponential_integrability_inequality.intermediate_field_degree_estimate
+  adjoin := exponential_integrability_inequality.number_field_intermediate_result
+  finite_submodule_data := is_surjective_mod_prime.PlaneCurveAtInfinity.finite_submodule_property_2
+  height := is_surjective_mod_prime.PlaneCurveAtInfinity.prime_norm_estimate_2
+  mono := is_surjective_mod_prime.PlaneCurveAtInfinity.prime_absolute_value_formula
+  step := is_surjective_mod_prime.PlaneCurveAtInfinity.prime_absolute_value_condition_holds_3
+  exists_large_parameter_threshold := number_field_submodule_criterion_1
+  free := number_field_polynomial_criterion_41
+  exists_uniform_bound_of_induction := evaluation_height_estimate
+  pole := Moc_101.polynomial_field_bound_2
+  tower_1 := Moc_101.log_exp_polynomial_bound
+  base := exponential_integrability_inequality.subfield_degree_condition_holds_1
+  minpoly := Moc_101.number_field_minpoly_criterion_1
+  minimal_polynomial_condition_11 := Moc_101.arithmetic_polynomial_bound_holds_5
+  frames := Moc_101.algebraic_coordinate_condition_holds
+  quot := Moc_101.arithmetic_polynomial_condition_holds_8
+  valuation_monomial_lt_comparison := Moc_101.number_field_polynomial_condition_31
+  field := Moc_101.bounded_extension_condition_holds
+  number_field_polynomial_condition_33 := Moc_101.arithmetic_coordinate_property_holds
+  height_bound_of_error_estimate := Moc_101.degree_height_of_rational_solution
+
+theorem minimal_polynomial_degree_bound (gate : w_arith.V.EffectiveForm_1.effective_faltings_coset_bound) : minimal_polynomial_growth_condition iterated_degree_bound_2 :=
+  degree_bound_of_block_condition bound_index polynomial_lifting_principles adjoin_height_bounds w_arith.V.EffectiveForm_1.section_field_1 (minpoly_bound_of_polynomial_bound gate) zero_family_admissible
+    block_size_spec
+
+end w_arith.Variants_1.residue_model_polynomial_vector_condition.AlgebraicComputation

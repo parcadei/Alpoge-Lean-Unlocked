@@ -1,0 +1,21 @@
+import P.WeierstrassLocalConditionHolds_M99810
+import P.PointedExtensionBound_M92122
+import P.ExistsGramFormOfSmoothCoordinates_M55338
+import P.FinitePlaceOrderNatCastNonneg_M29428
+import P.PowerBoundOfExponentCases_M53611
+import P.WeightOfColumnSums_M78755
+import P.SummableThetaNorm_M88384
+import P.ModularDiscriminantEstimate_M64623
+import P.ExponentialPeriodAndFourthPower_M75575
+import P.EquivOfTranscendenceBases_M44671
+import P.TorsionCongruenceDivisible_M02981
+
+namespace Corollaries_1
+
+open w_arith.Variants_1.is_surjective_mod_prime
+
+theorem dedekind_curve_relation : weierstrass_reduction_of_modular_torsion :=
+  weierstrass_local_condition_holds integral_weierstrass_condition_holds weierstrass_integrality_6 dedekind_curve_estimate weierstrass_reduction_4 good_reduction_of_analytic_condition
+    modular_continuity_property field_algebra_criterion_1 norm_conjugate_entry_le prime_residue_estimate_1 modular_discriminant_estimate
+
+end Corollaries_1

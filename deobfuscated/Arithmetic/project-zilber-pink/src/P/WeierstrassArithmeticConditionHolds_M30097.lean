@@ -1,0 +1,12 @@
+import Mathlib
+import P.BoundedAlgebraicCorrespondence_M91985
+import P.BoundedEliminantAdd_M94408
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace residue_matrix_condition_6.WeierstrassPolynomials_1
+
+theorem weierstrass_arithmetic_condition_holds_3 : residue_matrix_condition_6.WeierstrassPolynomials_1.WeierstrassModel_3.weierstrass_arithmetic_condition := weierstrass_polynomial_property_holds weierstrass_algebraic_relation
+
+end residue_matrix_condition_6.WeierstrassPolynomials_1

@@ -1,0 +1,143 @@
+module
+public import P.SpecializedWeierstrassInequality_M69547
+public import P.ArithmeticComparisonCondition_M18146
+public import P.IndependenceCriterionOfSzpiro_M69851
+public import P.ReciprocalDoubleSuccEqHalf_M75246
+public import P.WeierstrassDifferentialEstimate_M11929
+public import P.CardDivisorsLeTwiceSqrt_M12177
+public import P.ComputableNatMul_M52345
+public import P.ComplexHeightIntegerCurve_M73454
+public import P.LevelRpowBound_M80950
+public import P.WeierstrassDifferentialBound_M50645
+public import P.LogTwoMulSqLeThirdPowerBound_M34120
+public import P.ComputableNatMul_M50662
+public import P.ComplexCurveHeightPosOfDiscrNeZero_M22540
+public import P.CurveMeasureEstimate_M58700
+public import P.WeierstrassPeriodIndependence_M49243
+public import P.WeierstrassLinearIndependence_M34207
+public import P.ConductorEqProdPrimeFactorsOfCoprime_M13540
+public import P.NormComplexGammaLeRealGamma_M03240
+public import P.WeierstrassMatrixMeasure_M34074
+public import P.ExpNatLeThreePow_M52480
+public import P.WeierstrassMeasureEstimate_M37926
+public import P.PrimeWeierstrassIndependence_M81283
+public import P.LevelRpowBound_M92796
+public import P.WeierstrassAnalyticMeasure_M92204
+public import P.ExpBoundOfScaleSeparation_M77767
+public import P.WeierstrassFiniteMatrixMeasure_M31709
+public import P.WeierstrassHeightEqRealMax_M98362
+public import P.WeierstrassMeasureIdentity_M61507
+public import P.ExistsAffinePointTransform_M08592
+public import P.WeierstrassDifferentialIdentity_M43114
+public import P.WeierstrassHeightPos_M73422
+public import P.WeierstrassLinearIndependenceCriterion_M82886
+public import P.ComputableNatMul_M99605
+public import P.CurveLinearIndependenceProperty_M15946
+public import P.GloballyMinimalOfCoprime_M38884
+public import P.CurveDifferentialEstimate_M65811
+public import P.WeierstrassMeasureConditionHolds_M11181
+public import P.WeierstrassMeasureMatrixBound_M22222
+public import P.ArithmeticProjectorCondition_M22359
+public import P.SharpSzpiro_M19604
+public import P.CurvePropertyOfSlashStabilizer_M30851
+
+@[expose] public section
+
+namespace Corollaries_1
+
+open AbcStatement_1
+
+theorem curve_measure_bound_valid : weierstrass_bound_condition iterated_elliptic_curve_count_bound :=
+  weierstrass_measure_of_group_condition curve_measure_estimate_1 weierstrass_measure_matrix_bound
+    weierstrass_measure_identity nonnegative_measure_bound
+    (continuity_estimate_holds nonnegative_measure_bound integral_regularity)
+    (bivariate_polynomial_condition_holds number_field_polynomial_bound_holds (derivative_condition_of_continuous_measure integral_regularity))
+
+theorem integer_curve_measure_property : uniform_curve_bound_condition measure_scale_5 :=
+  modular_relation_measure_estimate weierstrass_matrix_measure weierstrass_log_measure weierstrass_analytic_measure
+    weierstrass_finite_matrix_measure weierstrass_measure_condition_holds weierstrass_measure_estimate meromorphic_weierstrass_condition_holds
+    meromorphic_matrix_condition_holds meromorphic_analytic_condition_holds modular_relation_vanishes weierstrass_meromorphic_criterion
+    gamma_one_coset_bound weierstrass_pole_condition integral_curve_condition weierstrass_period_condition_holds weierstrass_curve_condition
+
+theorem weierstrass_measure_integrality : curve_measure_estimate_family arithmetic_growth_function :=
+  integral_estimate_of_weierstrass_measure weierstrass_measure_log_bound integer_curve_measure_property curve_measure_bound_valid
+    weierstrass_analyticity analytic_weierstrass_condition_holds weierstrass_condition_holds weierstrass_statement
+
+theorem real_computability_of_dedekind_estimate (h_loc_18029 : arithmetic_projector_condition) : real_computation_condition :=
+  weierstrass_analytic_coefficient_estimate computable_real_height_bound integer_curve_measure_property
+    curve_measure_bound_valid h_loc_18029 weierstrass_analyticity analytic_weierstrass_condition_holds weierstrass_analytic_criterion_1
+    weierstrass_condition_holds weierstrass_statement
+
+theorem curve_derivative_bound_valid : uniform_weierstrass_bound derivative_index :=
+  weierstrass_derivative_comparison weierstrass_differential_estimate weierstrass_differential_estimate_1 weierstrass_differential_identity_1
+    effective_differential_estimate weierstrass_differential_bound_2 weierstrass_l_series_differential_condition
+    curve_measure_estimate_1 curve_measure_bound_valid complex_l_series_estimate nonnegative_measure_bound
+    (continuity_estimate_holds nonnegative_measure_bound integral_regularity) integral_regularity
+
+theorem weierstrass_differential_integrality : curve_derivative_bound_family rank_growth_bound :=
+  integral_bound_of_sharp_szpiro weierstrass_complex_differential_estimate curve_derivative_bound_valid weierstrass_analyticity
+    analytic_weierstrass_condition_holds sharp_szpiro sharp_szpiro_1
+
+theorem weierstrass_linear_independence_of_effectivity (h_loc_3734 : szpiro_bound_of_natural_inequalities) (h_arg_9440 : finite_weierstrass_condition_1)
+    (h_loc_21809 : weierstrass_effectivity) : weierstrass_linear_independence_1 :=
+  independence_of_uniform_natural_bounds curve_linear_independence_property curve_independence_estimate_1 finite_weierstrass_independence
+    prime_weierstrass_independence weierstrass_period_independence curve_differential_estimate
+    curve_derivative_bound_valid integer_curve_measure_property h_loc_3734 h_arg_9440 h_loc_21809 szpiro_pairing_condition_holds
+    szpiro_conjecture_holds_1 szpiro_conjecture weierstrass_polynomial_property_3.1 weierstrass_polynomial_property_3.2.2.1
+    finite_matrix_norm_bound
+    weierstrass_analyticity analytic_weierstrass_condition_holds weierstrass_analytic_condition_holds weierstrass_analytic_criterion_1
+    curve_prime_property sharp_szpiro
+
+theorem linear_independence_of_effectivity (h_loc_3734 : szpiro_bound_of_natural_inequalities) (h_arg_9440 : finite_weierstrass_condition_1)
+    (h_loc_21809 : weierstrass_effectivity) : curve_linear_relation_condition :=
+  independence_of_natural_estimates curve_linear_independence_property curve_independence_estimate_1
+    weierstrass_linear_independence_criterion weierstrass_linear_independence curve_differential_estimate
+    curve_derivative_bound_valid integer_curve_measure_property h_loc_3734 h_arg_9440 h_loc_21809 szpiro_pairing_condition_holds
+    szpiro_conjecture_holds_1 szpiro_conjecture weierstrass_polynomial_property_3.1 weierstrass_polynomial_property_3.2.2.1
+    finite_matrix_norm_bound weierstrass_analyticity analytic_weierstrass_condition_holds weierstrass_analytic_condition_holds
+    weierstrass_analytic_criterion_1 curve_prime_property
+
+theorem linear_independence_of_dedekind_bounds (h_loc_18029 : arithmetic_projector_condition) (h_loc_3734 : szpiro_bound_of_natural_inequalities)
+    (h_arg_9440 : finite_weierstrass_condition_1) (h_loc_21809 : weierstrass_effectivity) : curve_span_condition_1 :=
+  independence_of_curve_conditions weierstrass_matrix_independence (real_computability_of_dedekind_estimate h_loc_18029)
+    (weierstrass_linear_independence_of_effectivity h_loc_3734 h_arg_9440 h_loc_21809) weierstrass_condition_of_lseries weierstrass_analyticity
+    curve_multivariate_property weierstrass_analytic_criterion_1
+    (curve_property_of_slash_stabilizer weierstrass_analytic_condition_holds gamma_zero_prime_power_matrix_permutation
+      (differentiability_continuity_property slash_invariant_sum_of_translates) slash_stabilizer_equivalence)
+
+theorem computability_properties :
+    computable_real_bound_1 ∧ differential_estimate_condition_2 ∧ curve_basis_condition :=
+  ⟨computable_nat_bound, effective_curve_condition, primitive_recursive_construction_2⟩
+
+theorem log_estimate_of_szpiro (h_loc_20711 : period_ratio_numerator_bound) : l_series_growth_condition :=
+  weierstrass_l_series_condition_1 h_loc_20711 curve_multivariate_property
+    (curve_property_of_slash_stabilizer weierstrass_analytic_condition_holds gamma_zero_prime_power_matrix_permutation
+      (differentiability_continuity_property slash_invariant_sum_of_translates) slash_stabilizer_equivalence)
+    complex_l_series_estimate weierstrass_analyticity
+
+theorem lseries_property_of_number_field (h_arg_10509 : szpiro_bound_condition_4) : l_series_analytic_condition := weierstrass_conductor_formula h_arg_10509
+
+theorem log_estimate_of_differential_conditions (h_arg_10951 : cusp_form_derivative_bound_at_one) (h_arg_11423 : szpiro_condition_1) (residue_constant_3 : entire_derivative_bound_at_one)
+    (h_loc_7044 : weierstrass_size_twelfth_root_bound) : l_series_uniform_condition :=
+  weierstrass_l_series_estimate h_arg_10951 h_arg_11423 residue_constant_3 h_loc_7044 sharp_szpiro sharp_szpiro_1
+    curve_multivariate_property
+    (curve_property_of_slash_stabilizer weierstrass_analytic_condition_holds gamma_zero_prime_power_matrix_permutation
+      (differentiability_continuity_property slash_invariant_sum_of_translates) slash_stabilizer_equivalence)
+    complex_l_series_estimate weierstrass_analyticity analytic_weierstrass_condition_holds
+
+theorem finite_set_condition_4 : curve_lseries_condition_1 := weierstrass_height_comparison_1 weierstrass_polynomial_property_3.1
+
+theorem weierstrass_lseries_condition_holds : l_series_estimate_condition :=
+  conductor_discriminant_estimate szpiro_pairing_condition_holds szpiro_conjecture_holds_1 szpiro_conjecture
+    dedekind_weierstrass_theorem_2
+
+theorem weierstrass_independence_of_effectivity (h_arg_9440 : finite_weierstrass_condition_1) (h_loc_21809 : weierstrass_effectivity) :
+    weierstrass_independence :=
+  weierstrass_independence_of_finite_condition finite_set_condition_4 h_arg_9440 h_loc_21809 szpiro_pairing_condition_holds
+    szpiro_conjecture_holds_1
+
+theorem independence_criterion_of_szpiro_1 (h_arg_12815 : point_height_bound_in_terms_of_regulator) (h_arg_9440 : finite_weierstrass_condition_1) (h_loc_21809 : weierstrass_effectivity) :
+    weierstrass_independence_criterion :=
+  independence_criterion_of_szpiro h_arg_12815 h_arg_9440 h_loc_21809 szpiro_pairing_condition_holds szpiro_conjecture_holds_1
+
+end Corollaries_1

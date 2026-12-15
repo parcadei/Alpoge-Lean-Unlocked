@@ -1,0 +1,12 @@
+import Mathlib
+import P.LocalCongruenceOfIntertwining_M88791
+import P.ExistsBoundedReductionOfLocalBounds_M02295
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace residue_matrix_condition_6.X
+
+theorem finite_sum_identity : residue_matrix_condition_6.X.sum_finite_place_le_height := residue_matrix_condition_6.X.sum_finite_place_le_height_of_bounds residue_matrix_condition_6.E.modular_polynomial_relation
+
+end residue_matrix_condition_6.X

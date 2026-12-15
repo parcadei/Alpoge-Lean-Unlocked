@@ -1,0 +1,62 @@
+module
+public import P.WeierstrassCurveOfJParameter_M49856
+public import P.CurvePolynomialIdentity_M67166
+public import P.WeierstrassPolynomialIdentity_M05391
+public import P.WeierstrassPrimeSeriesCriterion_M22289
+public import P.WeierstrassPolynomialOfAnalytic_M00433
+public import P.WeierstrassParameterCriterion_M20752
+public import P.ShortWeierstrassReduction_M76740
+public import P.WeierstrassPolynomialRelation_M96983
+public import P.WeierstrassPrimeFinsetProperty_M77098
+public import P.WeierstrassPolynomialRelation_M30336
+public import P.TorsionParameterIdentity_M78745
+public import P.ShortCurveCFour_M88341
+public import P.ExistsAffineTorsionMultiple_M70923
+public import P.LaurentSeriesMapInjective_M20008
+public import P.RationalFunctionCriterion_M29576
+public import P.WeierstrassRatTransformSub_M09879
+public import P.SingularChartDiscriminantCriterion_M52697
+public import P.WeierstrassIndependenceProperty_M01131
+public import P.EllipticReductionCriterion_M41719
+public import P.WeierstrassCurveConditionHolds_M69214
+public import P.ExistsPeriodEndomorphism_M47382
+public import P.SharpSzpiroConjectureHolds_M47446
+public import P.WeierstrassConditionHolds_M56077
+
+@[expose] public section
+
+namespace Corollaries_1
+
+private theorem serre_uniformity_2 : serre_uniformity_question_1 :=
+  weierstrass_condition_holds_1 sharp_szpiro_conjecture_holds_1
+
+private theorem elliptic_prime_criterion : torsion_product_discriminant_identity :=
+  weierstrass_polynomial_property
+    (weierstrass_independence_property weierstrass_condition_of_lseries serre_uniformity_2
+      (serre_uniformity_bound_holds sharp_szpiro_conjecture_holds_1))
+
+private theorem weierstrass_prime_criterion_5 : quotient_curve_invariants_at_special_j :=
+  prime_curve_property serre_uniformity_2
+
+private theorem prime_field_property_6 : elliptic_prime_bound_1 :=
+  curve_polynomial_criterion prime_field_matrix_bound weierstrass_prime_criterion_5
+    elliptic_prime_criterion prime_curve_criterion rational_derivative_criterion
+    rational_function_criterion field_polynomial_identity_1 rational_function_field_criterion
+    rational_polynomial_criterion
+
+private theorem prime_field_criterion_2 : elliptic_polynomial_condition :=
+  weierstrass_polynomial_identity_8 prime_field_matrix_bound
+    (weierstrass_polynomial_relation_7 weierstrass_prime_finset_property
+      (elliptic_reduction_criterion weierstrass_curve_condition_holds))
+    (weierstrass_polynomial_relation_2 elliptic_prime_criterion)
+
+private theorem prime_field_relation_1 : elliptic_polynomial_bound :=
+  weierstrass_prime_series_criterion elliptic_prime_criterion
+    (weierstrass_parameter_criterion prime_field_matrix_bound weierstrass_prime_criterion_5
+      prime_field_property_6)
+
+theorem prime_field_result : local_curve_hypothesis :=
+  curve_polynomial_identity prime_field_criterion_2 prime_field_relation_1
+    weierstrass_polynomial_criterion_3
+
+end Corollaries_1

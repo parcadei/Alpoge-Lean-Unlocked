@@ -1,0 +1,17 @@
+module
+public import P.NumberRingFactorizationOfLocalData_M90984
+public import P.PolynomialIdealCriterion_M15725
+public import P.DedekindDomainConditionHolds_M69543
+public import P.FormallySmoothQuotientMap_M84462
+public import P.HeightOneNormBound_M99019
+public import P.DedekindFactorizationConditionHolds_M73065
+
+@[expose] public section
+
+namespace w_arith.AbelianHeights_1.Neron_1
+
+public theorem number_ring_factorization_holds : number_ring_factorization :=
+  number_ring_factorization.number_ring_factorization_of_local_data number_ring_factorization.polynomial_ideal_criterion number_ring_factorization.dedekind_domain_condition_holds_2 number_ring_factorization.dedekind_extension_condition_holds_2
+    number_ring_factorization.height_one_norm_bound number_ring_factorization.dedekind_factorization_condition_holds
+
+end w_arith.AbelianHeights_1.Neron_1

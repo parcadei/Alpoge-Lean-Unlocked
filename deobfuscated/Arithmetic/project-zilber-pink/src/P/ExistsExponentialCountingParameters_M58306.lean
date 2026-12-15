@@ -1,0 +1,204 @@
+module
+public import P.Cone_M68587
+public import P.TangentMinorCrossIdentity_M83340
+import P.MeasureComplFundamentalInterval_M70446
+
+@[expose] public section
+open Filter Topology MeasureTheory
+open scoped NNReal BigOperators
+noncomputable section
+namespace Ari_102.Pri_101.OrthogonalIdempotentDecomposition_1
+open PrimeLocalAnalysis hiding tangent_minor_cross_identity
+open number_field_zeta_condition.scale_lift_block_sum_laws
+
+variable {p : ℕ} {U : Set ℝ} {η l μ : ℝ} {g : ℝ → ℝ≥0}
+
+instance is_finite_measure_real_line : IsFiniteMeasure (rea_101 p) := by
+  refine isFiniteMeasure_withDensity
+    (ne_top_of_le_ne_top (b := ∫⁻ _ in Set.Ico (1 : ℝ) p, 1) (by simp) ?_)
+  exact setLIntegral_mono' measurableSet_Ico fun μ hμ =>
+    ENNReal.ofReal_le_one.2 (inv_le_one_of_one_le₀ hμ.1)
+
+theorem measure_compl_fundamental_interval : rea_101 p (Set.Ico 1 (p : ℝ))ᶜ = 0 :=
+  withDensity_absolutelyContinuous _ _ (ae_restrict_mem measurableSet_Ico)
+
+theorem almost_everywhere_avoids_countable_set {s : Set ℝ} (hs : s.Countable) : ∀ᵐ μ ∂rea_101 p, μ ∉ s :=
+  (withDensity_absolutelyContinuous _ _).ae_le (ae_restrict_of_ae (hs.ae_notMem _))
+
+theorem lo_lt_specialization (hη : 0 < η) (hl : 0 < l) : lo η l < specialize_at_vanishing_parameter η l := by
+  unfold lo specialize_at_vanishing_parameter; nlinarith
+
+theorem window_endpoints_bounds (hη : 0 < η) (hl : 0 < l) (h : exists_group_factorization η l ⊆ Set.Ioo 2 (p / 2 : ℝ)) :
+    2 ≤ lo η l ∧ specialize_at_vanishing_parameter η l ≤ p / 2 :=
+  (Set.Ioo_subset_Ioo_iff (lo_lt_specialization hη hl)).1 h
+
+theorem elimination_data_of_window_bounds (hp : 7 ≤ p) (hη : 0 < η) (complex_coordinates : η < 1 / 4) (hl : 0 < l)
+    (h : 2 ≤ lo η l ∧ specialize_at_vanishing_parameter η l ≤ p / 2) : HomogeneousEliminationData p η l := by
+  unfold lo specialize_at_vanishing_parameter at h
+  exact ⟨hp, hη, complex_coordinates, by nlinarith [h.1], by nlinarith [h.2]⟩
+
+theorem sum_window_indicator_of_mem {Λ : Finset ℝ} (hd : ∀ l ∈ Λ, ∀ l' ∈ Λ, l < l' → specialize_at_vanishing_parameter η l ≤ lo η l')
+    (c : ℝ → ℝ≥0) (hl : l ∈ Λ) (hμ : μ ∈ exists_group_factorization η l) : (∑ l ∈ Λ, c l • window_indicator η l) μ = c l := by
+  rw [Finset.sum_apply, Finset.sum_eq_single_of_mem l hl]
+  · simp [window_indicator, hμ]
+  intro l' hl' ne
+  have out : μ ∉ exists_group_factorization η l' := fun h => by
+    rcases ne.lt_or_gt with lt | lt
+    · linarith [hd l' hl' l hl lt, hμ.1, h.2]
+    · linarith [hd l hl l' hl' lt, hμ.2, h.1]
+  simp [window_indicator, out]
+
+theorem sum_window_indicator_of_not_mem {Λ : Finset ℝ} (c : ℝ → ℝ≥0) (hμ : ∀ l ∈ Λ, μ ∉ exists_group_factorization η l) :
+    (∑ l ∈ Λ, c l • window_indicator η l) μ = 0 := by
+  rw [Finset.sum_apply]
+  exact Finset.sum_eq_zero fun l hl => by simp [window_indicator, hμ l hl]
+
+def exists_exponential_counting_parameters (p : ℕ) (η : ℝ) : ℕ := ⌈p / (tangent_minor_cross_identity η - 1)⌉₊
+open Classical in
+def eli_100 (p : ℕ) (U : Set ℝ) (η : ℝ) : Finset ℝ :=
+  ((Finset.range (exists_exponential_counting_parameters p η)).image (exists_balanced_affine_rescaling 1 η 2)).filter fun l => exists_group_factorization η l ⊆ U
+def con_101 (p : ℕ) (U : Set ℝ) (η : ℝ) (g : ℝ → ℝ≥0) : ℝ → ℝ≥0 :=
+  ∑ l ∈ eli_100 p U η, g (lo η l) • window_indicator η l
+
+open Classical in
+theorem factorization_subset_of_mem (hl : l ∈ eli_100 p U η) : exists_group_factorization η l ⊆ U := (Finset.mem_filter.1 hl).2
+
+open Classical in
+theorem exists_center_of_proper_1 (hl : l ∈ eli_100 p U η) : ∃ k, exists_balanced_affine_rescaling 1 η 2 k = l := by
+  obtain ⟨k, -, hk⟩ := Finset.mem_image.1 (Finset.mem_filter.1 hl).1
+  exact ⟨k, hk⟩
+
+theorem lift_eq_zero_outside (hμ : μ ∉ U) : con_101 p U η g μ = 0 :=
+  sum_window_indicator_of_not_mem (fun l => g (lo η l)) fun _ hl h => hμ (factorization_subset_of_mem hl h)
+
+section scale_radius_condition_1
+variable (hη : 0 < η) (complex_coordinates : η < 1 / 4)
+include hη complex_coordinates
+
+theorem pos_of_mem_prime_set (hl : l ∈ eli_100 p U η) : 0 < l := by
+  obtain ⟨k, rfl⟩ := exists_center_of_proper_1 hl
+  have := pow_pos (zero_lt_one.trans (small_parameter_bounds hη complex_coordinates).1) k
+  exact div_pos (by linarith) (by linarith)
+
+theorem unique_elimination_index : ∀ l ∈ eli_100 p U η, ∀ l' ∈ eli_100 p U η, l < l' → specialize_at_vanishing_parameter η l ≤ lo η l' := by
+  intro l hl l' hl' lt
+  obtain ⟨k, rfl⟩ := exists_center_of_proper_1 hl
+  obtain ⟨k', rfl⟩ := exists_center_of_proper_1 hl'
+  rw [balanced_rescaling_succ, lo_balanced_rescaling complex_coordinates]
+  refine mul_le_mul_of_nonneg_left (pow_le_pow_right₀ (small_parameter_bounds hη complex_coordinates).1.le ?_) (by norm_num)
+  exact (balanced_rescaling_strict_mono (θ := 1) (by norm_num) hη complex_coordinates two_pos).lt_iff_lt.1 lt
+
+theorem separated_prime_scales_of_interval (hp : 7 ≤ p) (hU : U ⊆ Set.Ioo 2 (p / 2 : ℝ)) :
+    PrimeResidueMeasures.SeparatedPrimeScales p η (eli_100 p U η) :=
+  ⟨fun _ hl => elimination_data_of_window_bounds hp hη complex_coordinates (pos_of_mem_prime_set hη complex_coordinates hl)
+    (window_endpoints_bounds hη (pos_of_mem_prime_set hη complex_coordinates hl) ((factorization_subset_of_mem hl).trans hU)), unique_elimination_index hη complex_coordinates⟩
+
+theorem prime_le_exponential_bound : (p : ℝ) ≤ tangent_minor_cross_identity η ^ exists_exponential_counting_parameters p η := by
+  have r := (small_parameter_bounds hη complex_coordinates).1
+  have hn := (div_le_iff₀ (sub_pos.2 r)).1 (Nat.le_ceil ((p : ℝ) / (tangent_minor_cross_identity η - 1)))
+  have hb := one_add_mul_le_pow (a := tangent_minor_cross_identity η - 1) (by linarith) (exists_exponential_counting_parameters p η)
+  rw [add_sub_cancel] at hb
+  unfold exists_exponential_counting_parameters at hb ⊢
+  linarith
+
+theorem exists_nearby_point_realizing_lift (hμ : μ ∈ Set.Ioo 2 (p / 2 : ℝ)) (off : ∀ k : ℕ, μ ≠ 2 * tangent_minor_cross_identity η ^ k)
+    (ball : Metric.closedBall μ (η * μ) ⊆ U) : ∃ x, dist x μ ≤ η * μ ∧ con_101 p U η g μ = g x := by
+  obtain ⟨r1, r2, -⟩ := small_parameter_bounds hη complex_coordinates
+  obtain ⟨k, val_151, valuation_condition_of_analytic_hypotheses⟩ := exists_nat_pow_near (x := μ / 2) (by linarith [hμ.1]) r1
+  have below : 2 * tangent_minor_cross_identity η ^ k < μ := lt_of_le_of_ne (by linarith) (off k).symm
+  have len : 1 * 2 * tangent_minor_cross_identity η ^ (k + 1) - 1 * 2 * tangent_minor_cross_identity η ^ k ≤ η * μ := by
+    rw [pow_succ]; nlinarith [pow_pos (zero_lt_one.trans r1) k]
+  have mem : μ ∈ exists_group_factorization η (exists_balanced_affine_rescaling 1 η 2 k) := by
+    rw [exists_group_factorization, lo_balanced_rescaling complex_coordinates, balanced_rescaling_succ]; exact ⟨by linarith, by linarith⟩
+  have sub : exists_group_factorization η (exists_balanced_affine_rescaling 1 η 2 k) ⊆ U := fun x hx => by
+    rw [exists_group_factorization, lo_balanced_rescaling complex_coordinates, balanced_rescaling_succ] at hx
+    refine ball (Metric.mem_closedBall.2 ?_)
+    rw [Real.dist_eq, abs_le]; constructor <;> linarith [hx.1, hx.2]
+  have norm_lt_one_of_trace_bounds : k < exists_exponential_counting_parameters p η := by
+    by_contra h
+    linarith [pow_le_pow_right₀ r1.le (not_lt.1 h), prime_le_exponential_bound hη complex_coordinates (p := p), hμ.2,
+      (p.cast_nonneg : (0 : ℝ) ≤ p)]
+  refine ⟨lo η (exists_balanced_affine_rescaling 1 η 2 k), ?_,
+    sum_window_indicator_of_mem (unique_elimination_index hη complex_coordinates) (fun l => g (lo η l)) ?_ mem⟩
+  · rw [lo_balanced_rescaling complex_coordinates, Real.dist_eq, abs_le]; constructor <;> linarith
+  · classical exact Finset.mem_filter.2 ⟨Finset.mem_image.2 ⟨k, Finset.mem_range.2 norm_lt_one_of_trace_bounds, rfl⟩, sub⟩
+
+theorem witt_level_representation_bound (hU : U ⊆ Set.Ioo 2 (p / 2 : ℝ)) {C : ℝ≥0} (hC : ∀ x ∈ Set.Ico (1 : ℝ) p, g x ≤ C)
+    (μ : ℝ) : con_101 p U η g μ ≤ C := by
+  by_cases h : ∃ l ∈ eli_100 p U η, μ ∈ exists_group_factorization η l
+  · obtain ⟨l, hl, hμ⟩ := h
+    have e := window_endpoints_bounds hη (pos_of_mem_prime_set hη complex_coordinates hl) ((factorization_subset_of_mem hl).trans hU)
+    have lie_hom_of_commutator := lo_lt_specialization hη (pos_of_mem_prime_set hη complex_coordinates hl)
+    exact (show con_101 p U η g μ = g (lo η l) from
+      sum_window_indicator_of_mem (unique_elimination_index hη complex_coordinates) _ hl hμ).trans_le (hC _ ⟨by linarith, by linarith⟩)
+  · simp only [not_exists, not_and] at h
+    exact (show con_101 p U η g μ = 0 from sum_window_indicator_of_not_mem _ h).trans_le zero_le
+
+end scale_radius_condition_1
+
+def relation_term_weight (n : ℕ) : ℝ := 1 / (n + 1) / 5
+theorem relation_weight_pos (n : ℕ) : 0 < relation_term_weight n := by unfold relation_term_weight; positivity
+
+theorem relation_weight_lt_quarter (n : ℕ) : relation_term_weight n < 1 / 4 := by
+  have : 1 / ((n : ℝ) + 1) ≤ 1 :=
+    div_le_one_of_le₀ (by linarith [n.cast_nonneg (α := ℝ)]) (by positivity)
+  unfold relation_term_weight; linarith
+
+theorem relation_weight_tendsto_zero : Tendsto relation_term_weight atTop (𝓝 0) := by
+  show Tendsto (fun n : ℕ => 1 / ((n : ℝ) + 1) / 5) atTop (𝓝 0)
+  simpa using tendsto_one_div_add_atTop_nhds_zero_nat.div_const (5 : ℝ)
+
+theorem indexed_valuation_bound (hU : IsOpen U) (hU' : U ⊆ Set.Ioo 2 (p / 2 : ℝ)) (hg : Continuous g)
+    (off : ∀ n k : ℕ, μ ≠ 2 * tangent_minor_cross_identity (relation_term_weight n) ^ k) :
+    Tendsto (fun n => con_101 p U (relation_term_weight n) g μ) atTop (𝓝 (U.indicator g μ)) := by
+  by_cases hμU : μ ∈ U
+  swap
+  · simp only [Set.indicator_of_notMem hμU, lift_eq_zero_outside hμU]; exact tendsto_const_nhds
+  rw [Set.indicator_of_mem hμU, Metric.tendsto_nhds]
+  intro ε hε
+  obtain ⟨r, hr, hball⟩ := Metric.isOpen_iff.1 hU μ hμU
+  obtain ⟨δ, hδ, h_le_5167⟩ := Metric.continuous_iff.1 hg μ ε hε
+  have small : Tendsto (fun n => relation_term_weight n * μ) atTop (𝓝 0) := by
+    simpa using relation_weight_tendsto_zero.mul_const μ
+  filter_upwards [small.eventually (gt_mem_nhds (lt_min hδ hr))] with n hn
+  obtain ⟨x, hx, he⟩ := exists_nearby_point_realizing_lift (g := g) (relation_weight_pos n) (relation_weight_lt_quarter n) (hU' hμU) (off n)
+    ((Metric.closedBall_subset_ball (hn.trans_le (min_le_right _ _))).trans hball)
+  rw [he]; exact h_le_5167 x (hx.trans_lt (hn.trans_le (min_le_left _ _)))
+
+variable [Fact p.Prime]
+theorem lift_measurable_bounded_on_interval : measurable_bounded_on_fundamental_interval p (con_101 p U η g) :=
+  Finset.sum_induction _ (measurable_bounded_on_fundamental_interval p) (fun _ _ h h' => h.add h') (measurable_bounded_on_fundamental_interval.const 0)
+    fun l _ => (window_indicator_measurable_bounded_1 η l).smul _
+
+theorem tendsto_integral_rescaled_step (hU : IsOpen U) (hU' : U ⊆ Set.Ioo 2 (p / 2 : ℝ)) (hg : Continuous g)
+    (hg' : measurable_bounded_on_fundamental_interval p g) :
+    Tendsto (fun n => ∫ μ, ((U.indicator g μ : ℝ≥0) - con_101 p U (relation_term_weight n) g μ : ℝ) ^ 2 ∂rea_101 p)
+      atTop (𝓝 0) := by
+  obtain ⟨C, hC⟩ := hg'.2
+  have hC' : ∀ x ∈ Set.Ico (1 : ℝ) p, g x ≤ C := fun x hx => hC ⟨x, hx, rfl⟩
+  have ha : ∀ μ, U.indicator g μ ≤ C := fun μ => Set.indicator_apply_le'
+    (fun h => hC' μ ⟨by linarith [(hU' h).1], by linarith [(hU' h).1, (hU' h).2]⟩) fun _ => zero_le
+  rw [show 𝓝 (0 : ℝ) = 𝓝 (∫ _, (0 : ℝ) ∂rea_101 p) by simp]
+  refine tendsto_integral_of_dominated_convergence (fun _ => (C : ℝ) ^ 2) (fun n => ?_)
+    (integrable_const _) (fun n => ae_of_all _ fun μ => ?_) ?_
+  · exact (((hg.measurable.indicator hU.measurableSet).coe_nnreal_real.sub
+      (lift_measurable_bounded_on_interval (p := p)).1.coe_nnreal_real).pow_const 2).aestronglyMeasurable
+  · have a := NNReal.coe_le_coe.2 (ha μ)
+    have b := NNReal.coe_le_coe.2 (witt_level_representation_bound (relation_weight_pos n) (relation_weight_lt_quarter n) hU' hC' μ)
+    rw [Real.norm_eq_abs, abs_of_nonneg (sq_nonneg _)]
+    exact sq_le_sq' (by linarith [NNReal.coe_nonneg (U.indicator g μ)])
+      (by linarith [NNReal.coe_nonneg (con_101 p U (relation_term_weight n) g μ)])
+  · filter_upwards [almost_everywhere_avoids_countable_set (p := p)
+      (Set.countable_range fun q : ℕ × ℕ => 2 * tangent_minor_cross_identity (relation_term_weight q.1) ^ q.2)] with μ hμ
+    have t := NNReal.tendsto_coe.2 (indexed_valuation_bound hU hU' hg fun n k h => hμ ⟨(n, k), h.symm⟩)
+    simpa using ((tendsto_const_nhds (x := ((U.indicator g μ : ℝ≥0) : ℝ))).sub t).pow 2
+
+theorem exists_cell_measure_of_steps (hp : 7 ≤ p) (hU : IsOpen U) (hU' : U ⊆ Set.Ioo 2 (p / 2 : ℝ))
+    (hg : Continuous g) (hg' : measurable_bounded_on_fundamental_interval p g) {ε : ℝ} (hε : 0 < ε) :
+    ∃ (η : ℝ) (Λ : Finset ℝ), η < ε ∧ PrimeResidueMeasures.SeparatedPrimeScales p η Λ ∧ (∀ l ∈ Λ, exists_group_factorization η l ⊆ U) ∧
+      ∫ μ, ((U.indicator g μ : ℝ≥0) - (∑ l ∈ Λ, g (lo η l) • window_indicator η l) μ : ℝ) ^ 2 ∂rea_101 p < ε := by
+  obtain ⟨n, h1, h2⟩ := ((relation_weight_tendsto_zero.eventually (gt_mem_nhds hε)).and
+    ((tendsto_integral_rescaled_step hU hU' hg hg').eventually (gt_mem_nhds hε))).exists
+  exact ⟨relation_term_weight n, _, h1, separated_prime_scales_of_interval (relation_weight_pos n) (relation_weight_lt_quarter n) hp hU', fun _ => factorization_subset_of_mem, h2⟩
+
+end Ari_102.Pri_101.OrthogonalIdempotentDecomposition_1

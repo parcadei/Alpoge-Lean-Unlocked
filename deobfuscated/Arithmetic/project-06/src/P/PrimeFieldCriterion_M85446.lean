@@ -1,0 +1,15 @@
+import P.FgAdjoinAndIsTranscendenceBasis_M80410
+import P.DisjointCoordinateFieldCriterion_M46323
+import P.ExistsBalancedResidue_M60835
+import P.CoeffCoefficientDerivative_M91837
+import P.CoeffCoefficientDerivative_M39218
+import P.ExistsCoeffwiseDivision_M08978
+import P.ExistsCoeffwiseDivision_M73433
+
+namespace w_arith.IntegralPoints_1
+
+theorem prime_field_criterion_3 : polynomial_ideal_condition := prime_field_condition_of_auxiliary_bounds D.number_field_polynomial_hypothesis_holds_3 (exists_balanced_residue disjoint_coordinate_field_criterion) prime_field_polynomial_property prime_field_integrality_property
+
+theorem prime_field_condition_16 : prime_polynomial_degree_condition_2 := prime_field_condition_of_number_field D.number_field_polynomial_hypothesis_holds_3
+
+end w_arith.IntegralPoints_1

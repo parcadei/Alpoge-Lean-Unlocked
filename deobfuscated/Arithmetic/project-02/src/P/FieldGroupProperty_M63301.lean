@@ -1,0 +1,15 @@
+import P.BlockEvaluationBound_M44527
+import P.PolynomialPropertyOfSubmodule_M48324
+import P.Submod_Nat_M47154
+import P.Cone_M16245
+import P.EnergyGapLePerturbedNormSq_M71888
+import P.FinsumOverFiberEqBaseAddIte_M15625
+import P.EventuallyTransferToAlgClosedFields_M04461
+import P.ContDiffClmApplyOfContDiff_M20735
+
+namespace w_arith.ValuedFieldExtensions_5.FiniteScaleParameters
+
+theorem field_group_property : radial_contraction_quadratic_inequality :=
+  block_evaluation_bound index exists_mul_representative first finsum_over_fiber_eq_base_add_ite eventually_transfer_to_alg_closed_fields energy_gap_le_perturbed_norm_sq polynomial_property_of_submodule
+
+end w_arith.ValuedFieldExtensions_5.FiniteScaleParameters

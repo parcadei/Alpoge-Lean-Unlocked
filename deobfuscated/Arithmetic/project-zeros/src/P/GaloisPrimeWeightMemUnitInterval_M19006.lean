@@ -1,0 +1,106 @@
+module
+public import P.MemPrimeValuationSet_M45037
+public import P.DistLeOfRareResidueError_M33057
+public import P.GaloisPrimeWeightCondition_M48539
+public import P.KerMaximalAndLiesOver_M07723
+public import P.PrimeSumScaleBound_M17167
+
+@[expose] public section
+
+open scoped BigOperators NumberField
+noncomputable section
+namespace com_125.Field.Quantitative_1.GaloisOrbits_1
+open com_125.Field com_125.Field.Quantitative_1
+
+variable {L : Type} [Field L] [NumberField L] [IsGalois ℚ L]
+
+theorem weighted_prime_scale_difference_bound {c m vr Z : ℝ} {sh : ℕ → ℝ} (hc : 0 < c) (hm : 1 ≤ m) (h_loc_306 : 0 < vr)
+    (h_loc_20222 : ∀ p, 0 ≤ sh p ∧ sh p ≤ 1) :
+    ∑ p ∈ Finset.Iic ⌊Z⌋₊ with p.Prime, sh p * Real.log p *
+        (prime_scale_1 (m ^ 2 / p) / m ^ 2 - prime_scale_1 (vr * m ^ 2 / p) / (vr * m ^ 2)) ≤
+      ∑ P ∈ (Finset.Icc ⌈8 * c * m⌉₊ ⌊Z⌋₊).subtype Nat.Prime, sh (P : ℕ) * Real.log ((P : ℕ) : ℝ) *
+        (prime_scale_1 (m ^ 2 / ((P : ℕ) : ℝ)) / m ^ 2 -
+          prime_scale_1 (vr * m ^ 2 / ((P : ℕ) : ℝ)) / (vr * m ^ 2)) +
+        16 * c * (4 + 2 * Real.log m) / m := by
+  set κ := prime_scale_1 with h_loc_12486
+  set N := ⌈8 * c * m⌉₊ with hN
+  have par_101 : 0 < m ^ 2 := by positivity
+  rw [Finset.sum_subtype_eq_sum_filter (f := fun p : ℕ => sh p * Real.log (p : ℝ) *
+    (κ (m ^ 2 / (p : ℝ)) / m ^ 2 - κ (vr * m ^ 2 / (p : ℝ)) / (vr * m ^ 2)))]
+  rw [← Finset.sum_filter_add_sum_filter_not ((Finset.Iic ⌊Z⌋₊).filter Nat.Prime) (fun p => N ≤ p)]
+  have e1 : ((Finset.Iic ⌊Z⌋₊).filter Nat.Prime).filter (fun p => N ≤ p) =
+      (Finset.Icc N ⌊Z⌋₊).filter Nat.Prime := by
+    ext p
+    simp only [Finset.mem_filter, Finset.mem_Icc, Finset.mem_Iic]
+    tauto
+  rw [e1]
+  have h_loc_18716 := com_125.sum_small_prime_weights_le (κ := κ)
+    (fun y hy => ⟨prime_scale_nonneg hy.le, prime_scale_le_log hy⟩) hc hm
+  have hsub : ((Finset.Iic ⌊Z⌋₊).filter Nat.Prime).filter (fun p => ¬ N ≤ p) ⊆
+      (Finset.Ioo 0 N).filter Nat.Prime := by
+    intro p hp
+    simp only [Finset.mem_filter, Finset.mem_Ioo, Finset.mem_Iic, not_le] at hp ⊢
+    exact ⟨⟨hp.1.2.pos, hp.2⟩, hp.1.2⟩
+  have h2 : ∑ p ∈ ((Finset.Iic ⌊Z⌋₊).filter Nat.Prime).filter (fun p => ¬ N ≤ p),
+      sh p * Real.log (p : ℝ) * (κ (m ^ 2 / (p : ℝ)) / m ^ 2 - κ (vr * m ^ 2 / (p : ℝ)) / (vr * m ^ 2)) ≤
+      ∑ p ∈ (Finset.Ioo 0 N).filter Nat.Prime, Real.log (p : ℝ) * (κ (m ^ 2 / (p : ℝ)) / m ^ 2) := by
+    refine le_trans (Finset.sum_le_sum fun p _ => ?_) (Finset.sum_le_sum_of_subset_of_nonneg hsub ?_)
+    · have val_151 : 0 ≤ κ (m ^ 2 / (p : ℝ)) / m ^ 2 :=
+        div_nonneg (prime_scale_nonneg (by positivity)) par_101.le
+      have valuation_condition_of_analytic_hypotheses : 0 ≤ κ (vr * m ^ 2 / (p : ℝ)) / (vr * m ^ 2) :=
+        div_nonneg (prime_scale_nonneg (by positivity)) (by positivity)
+      have hl := Real.log_natCast_nonneg p
+      have hs := h_loc_20222 p
+      nlinarith [mul_nonneg (mul_nonneg hs.1 hl) valuation_condition_of_analytic_hypotheses, mul_nonneg (sub_nonneg.2 hs.2) (mul_nonneg hl val_151)]
+    · intro p _ _
+      exact mul_nonneg (Real.log_natCast_nonneg p)
+        (div_nonneg (prime_scale_nonneg (by positivity)) par_101.le)
+  linarith
+
+theorem galois_prime_weight_mem_unit_interval (σ : L ≃ₐ[ℚ] L) (p : ℕ) : 0 ≤ galois_prime_weight L σ p ∧ galois_prime_weight L σ p ≤ 1 := by
+  obtain ⟨h_ne_zero_710, h_loc_10928, -⟩ := galois_prime_weight_condition L
+  exact ⟨h_ne_zero_710 σ p, (Finset.single_le_sum (fun c _ => h_ne_zero_710 c p) (Finset.mem_univ σ)).trans (h_loc_10928 p)⟩
+
+theorem exists_place_over_exceptional_prime {q : Nat.Primes} (hq : (q : ℕ) ∈ exceptional_primes L) : ∃ p : PadicComplexValuation L, p.1.P = q := by
+  have hlo_168 : Num_100 L q := by
+    obtain ⟨-, h1⟩ := hq
+    unfold galois_prime_weight at h1
+    split_ifs at h1 with h
+    · exact h.2
+    · exact absurd h1 (by norm_num)
+  haveI : Fact (q : ℕ).Prime := ⟨q.2⟩
+  have hc := card_residue_maps_eq_finrank (L := L) (q : ℕ) hlo_168
+  have hpos : 0 < Nat.card (𝓞 L →+* AlgebraicClosure (ZMod (q : ℕ))) := by
+    rw [hc]; exact Module.finrank_pos
+  obtain ⟨ι⟩ := (Nat.card_pos_iff.1 hpos).1
+  exact ⟨⟨⟨q, ι⟩, hlo_168⟩, rfl⟩
+
+theorem sum_galois_prime_weight_eq (w : FlatUltrafilterModel L) (σ : L ≃ₐ[ℚ] L) (S : Finset Nat.Primes) (f : Nat.Primes → ℝ) :
+    ∑ p ∈ galois_prime_places σ S, w.log_place_weight p * f p.1.P = ∑ P ∈ S, galois_prime_weight L σ (P : ℕ) * Real.log (P : ℕ) * f P := by
+  rw [← sum_galois_places_by_prime σ S f]
+  refine Finset.sum_congr rfl fun p _ => ?_
+  have hd : (Fintype.card w.D : ℝ) = Module.finrank ℚ L := by
+    exact_mod_cast (Module.finrank_eq_card_basis w.b).symm
+  simp only [Ext.log_place_weight, hd]
+
+theorem sixteen_mul_top_le_mul_hi {c m M a r hi top Q : ℝ} (hc1 : 1 ≤ c) (hm0 : 0 < m) (hmM : m * M = a) (ha0 : 0 < a)
+    (hr : r ≤ 2) (hhi : M / c ≤ hi) (htop : r * a = top) (hQ : 32 * c * m ≤ Q) : 16 * top ≤ Q * hi := by
+  have hc0 : (0 : ℝ) < c := by linarith
+  have first_period_eq : 0 ≤ M := by
+    by_contra h
+    push_neg at h
+    nlinarith
+  have e1 : 32 * c * m * (M / c) = 32 * a := by rw [← hmM]; field_simp
+  have e2 : 32 * c * m * (M / c) ≤ Q * hi :=
+    mul_le_mul hQ hhi (div_nonneg first_period_eq hc0.le) (le_trans (mul_nonneg (by linarith) hm0.le) hQ)
+  have spe_100 : r * a ≤ 2 * a := mul_le_mul_of_nonneg_right hr ha0.le
+  rw [← htop]; linarith
+
+theorem place_bound_div_scaled_power_le_one {infinite_place_bounds_1 j₀ m : ℝ} {c : ℕ} (hc : 1 ≤ c) (hm : 2 ≤ m) (hj : 0 < j₀) (hκ : infinite_place_bounds_1 ≤ m) :
+    infinite_place_bounds_1 * j₀ / (j₀ * m ^ c) ≤ 1 := by
+  rw [div_le_one (by positivity)]
+  have e1 : m ≤ m ^ c := le_self_pow₀ (by linarith) (by omega)
+  have spe_100 := mul_le_mul_of_nonneg_right (hκ.trans e1) hj.le
+  linarith
+
+end com_125.Field.Quantitative_1.GaloisOrbits_1

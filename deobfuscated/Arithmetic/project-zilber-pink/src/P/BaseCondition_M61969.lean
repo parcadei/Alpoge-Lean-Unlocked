@@ -1,0 +1,14 @@
+import P.HomogeneousFamilyOfGrowthDuality_M21434
+import P.PlaceSelectionHeightInequality_M39165
+
+noncomputable section
+namespace w_arith.Variants_1.number_field_valuation_comparison_condition_1
+open w_arith.AllDegreesForm_1.height_bound_with_error
+
+def base_hypothesis : Prop := polynomial_bound_lift → ExplicitInequalities_1.polynomial_bound_lift
+
+def arithmetic_hypothesis_3 : Prop := homogeneous_family_of_growth_duality → ExplicitInequalities_1.arithmetic_polynomial_condition_of_lift
+
+def base_condition : Prop := polynomial_condition_of_effective_lift → ExplicitInequalities_1.polynomial_condition_of_effective_lift
+
+end w_arith.Variants_1.number_field_valuation_comparison_condition_1

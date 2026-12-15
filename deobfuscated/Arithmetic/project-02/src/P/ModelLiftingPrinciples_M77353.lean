@@ -1,0 +1,30 @@
+import P.CoeLaurentSmul_M84532
+import P.IntegerIntegralityProperty_M06938
+import P.BoundedDegreeRepresentation_M11039
+import P.ValueShift_M55073
+import P.UniversalPolynomialMapEqSpecialization_M73535
+import P.MeromorphicAnalyticCriterion_M67769
+import P.ValueShift_M55526
+import P.DifferentialExtensionBound_M85540
+import P.PointExtOfAffineGerms_M86909
+import P.CoprimeKerOfNe_M17410
+import P.ContinuousDifferentialOfDerivationCond_M04032
+import P.WeightedScaleEval_M91044
+
+namespace w_arith.PolynomialLinearAlgebra_1.valuation_operator_compatibility.PolynomialSpecialization_7
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  equivariant_plane_polynomial := plane_polynomial_specialization_principle
+  finrank_quotient_eq_index := integer_integrality_property
+  meromorphic_condition_1 := meromorphic_polynomial_continuation
+  meromorphicity := meromorphic_analytic_relation
+  valuation_growth_of_transcendental := exists_separating_transcendental
+  meromorphic_analytic_condition := meromorphic_analytic_criterion
+  analyticity_1 := meromorphic_analytic_bound
+  transport := matrix_continuity_of_valuation
+  central := meromorphic_analytic_condition_1
+  intermediate_field_differentiability := differential_extension_bound
+  differential_compatibility_2 := differential_field_condition_holds
+  continuous_ring_of_finite_data := continuous_differential_of_derivation_conditions
+
+end w_arith.PolynomialLinearAlgebra_1.valuation_operator_compatibility.PolynomialSpecialization_7

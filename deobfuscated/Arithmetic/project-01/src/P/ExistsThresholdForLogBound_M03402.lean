@@ -1,0 +1,49 @@
+import P.GlobalPairingComparison_M19753
+import P.StepEqOnUnitInterval_M38488
+import P.WeightParityOfDerivationExtension_M27560
+import P.RelativeWeightInvariant_M38871
+import P.LocalSubspaceMassEq_M94577
+import P.PrimeOperatorSupBound_M14961
+import P.MeasureBoundOfDegreeDefect_M89303
+import P.ScaleExpressionNonneg_M50312
+import P.LocalPairingOfPrimeBound_M45883
+import P.SummableLogMeasureOfDistribution_M78190
+import P.IntegerMatrixToFieldCastIntMatrix_M53495
+import P.ScaleRadiusConditionMapResidue_M71012
+import P.ExistsMaskedBilinearBound_M38490
+import P.BoundOfDisjointPrimeSupports_M26553
+import P.LogMulPrimeDiscrepancyNonneg_M57696
+import P.NaturalPrimeCriterion_M89011
+import P.EqZeroOfDerivationRelation_M35203
+import P.FinitePolynomialSystemEstimate_M90930
+import P.NumberFieldMeasureTheorem_M07396
+import P.PrimeNormBoundHolds_M85192
+import P.PrimeIndexEstimate_M41461
+import P.IndexedMeasurePrimePowerWindow_M75743
+import P.SublatticeFamilyTransform_M05628
+import P.LogQuadraticBound_M42322
+import P.LocalImageBot_M80107
+import P.NumberFieldPrimeProperty_M28719
+import P.NumberFieldPrimeConditionHolds_M32153
+import P.PrimeLogWeightBoundHolds_M77668
+
+namespace w_arith.AllDegreesForm_1.EquivariantRadialContraction
+open w_arith.AllDegreesForm_1.NumberFieldPrimeSets
+
+theorem exists_threshold_for_log_bound : measure_bound_condition :=
+  Box.measure_bound_of_degree_defect
+    (Box.binary_degree_defect_of_summable
+      (PrimePlace.arithmetic_prime_of_bounds PrimePlace.prime_distribution_holds (PrimePlace.finite_prime_bound_of_distribution PrimePlace.prime_distribution_holds) PrimePlace.number_field_prime_bound_holds)
+      ArithmeticPrimeBounds.prime_measure_theorem (Box.local_pairing_of_prime_bound PrimePlace.number_field_prime_bound_holds) (Box.summable_log_measure_of_distribution PrimePlace.prime_distribution_holds))
+    (Box.measure_of_binary_sum
+      (Box.binary_sum_of_local_step (Box.local_step_of_summable (Box.summable_log_measure_of_distribution PrimePlace.prime_distribution_holds))
+        (Box.local_pairing_of_prime_bound PrimePlace.number_field_prime_bound_holds)))
+
+theorem prime_condition_for_number_fields : number_field_prime_condition_28 :=
+  global_pairing_comparison exists_threshold_for_log_bound (local_meet_of_box ⟨ArithmeticPrimeBounds.prime_measure_theorem, ArithmeticPrimeBounds.number_field_measure_theorem, Box.sup_inf_comparison_bounds⟩) number_field_norm_estimate_1
+    coordinate_comparison_1 prime_distribution_condition_holds prime_norm_condition_holds_1 prime_local_weight_smul_eq_neg_mul (PrimePlace.prime_log_of_measure exists_threshold_for_log_bound)
+    ArithmeticPrimeBounds.natural_prime_criterion ArithmeticPrimeBounds.prime_local_weight_increment_le prime_index_estimate PrimePlace.prime_size_bound CompleteStrictRank.logarithmic_partition_size number_field_prime_size_estimate
+    CompleteStrictRank.number_field_prime_property NumberFieldPrimeMeasures.prime_decomposition NumberFieldPrimeMeasures.ideal_count_estimate NumberFieldPrimeMeasures.prime_field_estimate_2 PrimeDistributions.finite_prime_family_condition_holds
+    PrimeDistributions.prime_nat_bound PrimeDistributions.prime_nat_estimate
+
+end w_arith.AllDegreesForm_1.EquivariantRadialContraction

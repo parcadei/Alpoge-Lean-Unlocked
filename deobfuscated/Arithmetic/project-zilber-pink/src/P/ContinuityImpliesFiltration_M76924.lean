@@ -1,0 +1,3 @@
+import P.ValuationSpecializationOfIntegralGener_M71708
+
+theorem PolynomialMethods_1.continuity_implies_filtration (c : finite_scale_index.holds_after_finite_extension.differential_continuity_condition_36) : finite_scale_index.polynomial_differential_condition_15.polynomial_filtration_condition_2 := finite_scale_index.polynomial_differential_condition_15.T.top c

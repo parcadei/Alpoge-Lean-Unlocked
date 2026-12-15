@@ -1,0 +1,29 @@
+module
+public import P.PrimeCoefficientProductRelation_M87902
+public import P.FiniteDerivationApply_M73991
+public import P.MatrixFieldCriterion_M99743
+public import P.FieldRingCondition_M07186
+public import P.WeightParityOfFiniteSteps_M08071
+public import P.ScaleWeightedNorm_M65053
+public import P.FieldRingProperty_M39492
+
+@[expose] public section
+
+namespace w_arith.AbelianHeights_1.GradedOperatorExpansion
+
+open valuation_level_condition PolynomialAlgebra_1 projective_chart_coordinate_regularity
+
+public theorem polynomial_relation_condition_holds_1 : projective_chart_coordinate_regularity :=
+  polynomial_system_comparison field_ring_condition_holds_1 specialization_data_of_unit
+    (exists_compatible_root_translation_morphism field_ring_condition_holds_2 ring_algebra_criterion_2 polynomial_method_condition_holds)
+    (submodule_polynomial_condition field_ring_condition_holds_2)
+    (matrix_polynomial_criterion_1 field_ring_condition_holds_2) field_submodule_property
+    (matrix_polynomial_criterion_3 polynomial_system_theorem ring_algebra_criterion_2)
+    (matrix_polynomial_condition_holds polynomial_system_theorem) (polynomial_ideal_result field_ring_condition_holds_1)
+    (polynomial_ideal_property_2 (polynomial_ideal_result field_ring_condition_holds_1))
+    (submodule_polynomial_criterion field_ring_condition_holds_2)
+    (finite_polynomial_relation polynomial_fiber_condition_holds polynomial_coordinate_space_holds)
+    (polynomial_condition_of_divisor_spaces multivariate_relation_condition_holds local_divisor_spaces_2 polynomial_method_condition_holds) polynomial_system_theorem
+    (finite_field_condition_of_matrix matrix_field_criterion field_ring_condition_7) field_ring_compatibility_5 field_reduction_criterion_2
+
+end w_arith.AbelianHeights_1.GradedOperatorExpansion

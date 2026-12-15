@@ -1,0 +1,13 @@
+import P.LieWordBoundOfInjectiveSumElim_M39211
+import P.PolynomialCriterionOfLevelBounds_M76786
+
+set_option autoImplicit false
+
+namespace differentiable_function_integral_estimate.J
+open SiegelGeometry BasicData
+
+theorem polynomial_criterion_of_level_bounds : bounded_equivariant_filtration_presentation :=
+  ProjectiveVarieties_1.polynomial_criterion_of_level_bounds PolynomialMatrix_4.projection_sum_smul_eq_self PolynomialMatrix_4.J.exists_bounded_generating_system (valuation_growth_of_paired_core ⟨⟩) (complex_matrix_identities ⟨⟩) (complex_matrix_hypotheses_of_core ⟨⟩) PolynomialMatrix_4.C.finite_analytic_criterion analytic_submodule_compatibility bracket_map_of_fixed_vector.alg number_field_polynomial_spec_2 lie_102
+    (polynomial_arithmetic_of_auxiliary_conditions lie_102)
+
+end differentiable_function_integral_estimate.J

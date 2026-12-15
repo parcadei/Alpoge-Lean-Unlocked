@@ -1,0 +1,49 @@
+import P.InvMemOfResidueNeZero_M66819
+import P.FgOfAdjoinRatiosEqTop_M08716
+import P.LevelLeOfParameterSubset_M64884
+import P.ArithmeticSchemeConditionHolds_M66449
+import P.ValuationComparisonOfLinearForms_M75919
+import P.ExistsQuarticDuplicationMatrix_M99176
+import P.LinearIndependentSmulGenerator_M05830
+import P.IntermediateFieldValuationCriterion_M90948
+import P.ScaledSpanPowMulMem_M94814
+import P.ExistsNonzeroGenericPoint_M23396
+import P.SchemeIntegralityProperty_M49201
+import P.AlgebraicRelationOfCofiniteSpecializat_M13283
+import P.WeightedNormMulLe_M22189
+import P.ValuationRestrictionConditionHolds_M29102
+import P.PolynomialPropertyOfValuation_M15676
+import P.ExistsLocalChartCoefficients_M40827
+import P.ExistsChartForParameterFiber_M91935
+import P.IntegerIntegralCriterion_M82216
+import P.BoundedMultiplierOfCellBounds_M80926
+import P.LocalValuationProperty_M45880
+import P.SchemeValuationProperty_M09100
+import P.NumberFieldSchemeValuationCondition_M89407
+import P.ProdLinearCombinationsEqDetSmul_M49670
+
+namespace w_arith.ValuedFieldExtensions_5.SchemeSetting_1
+
+theorem valuation_specialization (k : NormalLevelSubgroup) : ArithmeticLevelConditions :=
+  have int := scheme_integrality_property k
+  have number_field_subextension_condition_holds_1 := polynomial_property_of_valuation k int
+  have local_orbit_comparison := arithmetic_scheme_condition_holds k int
+  have h_loc_8424 := number_field_valuation_condition_holds_19 k
+  have sec := polynomial_condition_of_dedekind_domain k dedekind_arithmetic_condition_holds_2 h_loc_8424
+  have exists_kernel_vector_or_bounded_multiplier := intermediate_differential_of_valuation k sec (valuation_on_intermediate_field k) (ideal_height_condition_holds_1 k.integral_factor_of_commuting_transform)
+  have ind := valuation_matrix_property dedekind_arithmetic_condition_holds_2
+  have exists_bounded_specializations := intermediate_field_valuation_criterion_9 k (dedekind_of_number_field_valuation k.integral_factor_of_commuting_transform) (dedekind_condition_of_intermediate_field k.integral_factor_of_commuting_transform)
+  have h_loc_1097 := integer_integral_property k int number_field_subextension_condition_holds_1 local_orbit_comparison sec
+  ⟨k, valuation_of_absolute_value k dedekind_arithmetic_condition_holds_2, scheme_valuation_property_2 dedekind_arithmetic_condition_holds_2 exists_bounded_specializations (local_valuation_property_2 k),
+    number_field_scheme_valuation_condition dedekind_arithmetic_condition_holds_2 exists_kernel_vector_or_bounded_multiplier (dedekind_valuation_bound k h_loc_8424 (valuation_restriction_condition_holds_3 k.integral_factor_of_commuting_transform dedekind_arithmetic_condition_holds_2) sec) ind exists_bounded_specializations matrix_bound_of_pos (local_valuation_property_2 k), h_loc_1097, exists_kernel_vector_or_bounded_multiplier, ind,
+    nat_field_of_integers dedekind_arithmetic_condition_holds_2 ind, exists_bounded_specializations, matrix_bound_of_pos, dedekind_condition_of_number_field_valuation k.integral_factor_of_commuting_transform, scheme_valuation_condition_2 k, integer_integral_criterion k int number_field_subextension_condition_holds_1 local_orbit_comparison sec exists_kernel_vector_or_bounded_multiplier h_loc_1097⟩
+
+theorem normal_level_submodule_property (k : NormalLevelSubgroup) : bogomolov_miyaoka_yau_condition_1 := (valuation_specialization k).normal_level_submodule_property
+
+theorem normal_level_submodule (k : NormalLevelSubgroup) : tripotent_bogomolov_miyaoka_yau_condition := arithmetic_level_bound (valuation_specialization k)
+
+theorem log_bound_of_normal_level (k : NormalLevelSubgroup) : number_field_ideal_condition_33 := logarithmic_property_of_index (valuation_specialization k)
+
+theorem dedekind_bound_of_normal_level (k : NormalLevelSubgroup) : chern_number_inequality := dedekind_property_of_level (valuation_specialization k)
+
+end w_arith.ValuedFieldExtensions_5.SchemeSetting_1

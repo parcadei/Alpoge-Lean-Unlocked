@@ -1,0 +1,12 @@
+import P.StatementOfZetaCondition_M87109
+import P.ArithmeticPlaceHypotheses_M26845
+
+namespace Ari_102.CompatibleLevelOperators
+end Ari_102.CompatibleLevelOperators
+open Ari_102.CompatibleLevelOperators
+
+namespace Deduction_1.Moc_101
+
+theorem cubic_splitting_height_data_1 : Deduction_1.CubicSplittingHeightData := Deduction_1.cubic_splitting_height_of_zeta com_125.dedekind_zeta_condition
+
+end Deduction_1.Moc_101

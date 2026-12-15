@@ -1,0 +1,23 @@
+import P.FiniteSymplecticActionCondition_M41243
+import P.LangBoundOfArithmetic_M23424
+import P.ArithmeticPolynomialOfBounds_M02286
+import P.ArithmeticConditionsJoint_M75396
+
+namespace w_arith.AbelianHeights_1
+
+theorem exists_uniform_level_for_multiples : polynomial_condition_over_number_field_1 :=
+  arithmetic_polynomial_of_bounds NumberFieldEmbeddings_1.arithmetic_conditions_joint.1 NumberFieldEmbeddings_1.arithmetic_conditions_joint.2.1
+
+theorem lang_silverman : lang_silverman_constant_discr_bound :=
+  lang_bound_of_arithmetic finite_symplectic_action_condition_2 exists_uniform_level_for_multiples
+
+theorem number_field_polynomial_condition_holds_8 : number_field_polynomial_condition_130 :=
+  number_field_condition_of_arithmetic_polynomial finite_symplectic_action_condition_2 exists_uniform_level_for_multiples
+
+theorem dedekind_field_condition_holds_12 : lang_silverman_bound_by_bad_primes :=
+  dedekind_field_of_arithmetic_polynomial finite_symplectic_action_condition_2 exists_uniform_level_for_multiples
+
+theorem dedekind_arithmetic : theta_height_bound_by_prime_set_height :=
+  dedekind_arithmetic_of_finite_action finite_symplectic_action_condition_2
+
+end w_arith.AbelianHeights_1

@@ -1,0 +1,9 @@
+import P.FiniteListCondition_M08194
+
+noncomputable section
+namespace w_arith.E.PrimeListAlgorithms.InseparableResidueComparison
+open Ari_102
+open Ari_102.Pri_101 (BoundedLatticePairs RationalUltrascale)
+open Ari_102.Pri_101.prime_power_bound_condition (matrix_list_prod_bound)
+
+end w_arith.E.PrimeListAlgorithms.InseparableResidueComparison

@@ -1,0 +1,55 @@
+import P.ExistsSiegelCombinationMatrix_M92087
+import P.IntermediateFieldValuationEstimate_M59362
+import P.MajorantIterateMono_M94181
+import P.EffectiveFormBoundedMono_M47828
+import P.FieldEstimateOfBombieriLang_M09363
+import P.KrullDimLeOfTrdegLe_M54799
+import P.ResidueEvalEqZeroIff_M40402
+import P.IntermediatePolynomialValuationBound_M49542
+import P.PrimrecMul_M72790
+import P.ResidueCongrMul_M76159
+import P.ComputableSumRange_M56221
+import P.AddTwoLeWindow_M13262
+import P.EffectiveFormBoundMono_M98729
+import P.ValuedPolynomialEstimate_M46084
+import P.ExistsHomogeneousDotProduct_M40082
+import P.ExistsDifferentialExpansion_M99060
+import P.ExistsSmoothProperIntegralModel_M20155
+import P.HasTrdegOverRatOfNumberField_M98780
+import P.BombieriLangConditionHolds_M31601
+import P.DerivationVanishesOnBaseField_M11986
+import P.InvMemLocalRing_M33793
+import P.RegularOnOfSubset_M50308
+import P.RegularRingOfLocalization_M52868
+import P.IntegralValuationStatement_M78236
+import P.BombieriBoundConditionHolds_M41032
+import P.FieldAlgebraConditionHolds_M67662
+import P.PrimeIdealValuationCondition_M21119
+import P.FiniteTypeFieldCondition_M09392
+import P.Jump_M35996
+import P.EffectiveFormBombieriLangHeight_M29224
+import P.EffectiveFormBoundMono_M09560
+import P.ComputabilityPrinciple_M64258
+
+namespace w_arith.V.SchemeSetting_1
+
+theorem polynomial_and_computability_conditions (hW : NumberFieldProjectiveHeights.derivation_valuation_condition) :
+    exists_passing_height_index_test ∧ ∀ h, bombieri_lang_bound_condition h :=
+  number_field_multivariate_criterion_2 bombieri_lang_height_bound_5 height_search_primrec finite_nat_bound_computable
+    (intermediate_field_valuation_estimate (polynomial_valuation_criterion_6 integral_algebraic_criterion)
+      intermediate_polynomial_valuation_bound)
+    (integral_extension_polynomial_bound (valued_polynomial_estimate bombieri_lang_height_bound_5))
+    number_field_valuation_comparison number_field_valuation_estimate_7 integral_intermediate_field_criterion number_field_polynomial_reduction_6
+    number_field_valuation_condition_162 field_valuation_principle w_arith.V.FieldExtensionData.finite_type_field_condition has_trdeg_over_rat_of_number_field
+    bombieri_lang_condition_holds_1 bombieri_lang_conjecture_holds_2
+    (prime_valuation_of_algebra_conditions regularity_of_integral_ideals integral_valuation_statement
+      bombieri_bound_condition_holds bombieri_lang_hypothesis_holds field_algebra_condition_holds
+      prime_ideal_valuation_condition)
+    bombieri_lang_hypothesis_holds w_arith.V.EffectiveForm_1.polynomial_presentation_property w_arith.V.EffectiveForm_1.effective_form_bombieri_lang_height
+    w_arith.Variants_1.residue_model_polynomial_vector_condition.MinimalPolynomial_1.computable_field_condition_holds w_arith.V.EffectiveForm_1.Field.archimedean_bound_holds hW
+
+theorem bombieri_lang_of_derivation_valuation (hW : NumberFieldProjectiveHeights.derivation_valuation_condition) : bombieri_lang_conjecture_6 :=
+  have h := polynomial_and_computability_conditions hW
+  bombieri_lang_conjecture_7 _ (h.2 h.1).2.2
+
+end w_arith.V.SchemeSetting_1

@@ -1,0 +1,101 @@
+import P.IntermediateFieldOfArithmeticAtlas_M24965
+import P.FieldValuationOfIntermediateValuation_M30985
+import P.AtlasFiniteIndexCondition_M65506
+import P.EvalWeightedHomogeneousScale_M28382
+import P.ValuationExtensionOfArithmeticAtlas_M13794
+import P.AtlasRestrictedFieldValuation_M44937
+import P.BoundedArithmeticThetaOfAtlas_M01184
+import P.LocalBoundMatrixImage_M25112
+import P.AtlasFiniteTypeCondition_M43150
+import P.ValuationBoundWeightedFamily_M64732
+import P.MatrixConditionOfFiniteCoordinates_M66445
+import P.ValuationBoundWeightedFamily_M96517
+import P.MatrixValuationOfFiniteAlgebra_M91090
+import P.SpecOfArithmeticAtlas_M98209
+import P.ValuedExtensionBoundOfSpec_M98968
+import P.RestrictedValuationOfArithmeticAtlas_M34470
+import P.PolynomialConditionOfRestrictedValuati_M54410
+import P.FieldAlgebraOfValuedExtension_M34758
+import P.ValuationMatrixOfAlgebra_M02233
+import P.ValuationPolynomialOfArithmeticAtlas_M18425
+import P.ValuationLevelOfPolynomialCondition_M57183
+import P.ValuationDescentOfLevel_M79165
+import P.AtlasFieldValuation_M63544
+import P.ValuationBoundWeightedFamily_M31902
+import P.ValuationFieldConditionOfArithmeticAtl_M08088
+import P.DedekindNumberFieldConditionHolds_M77023
+import P.DedekindArithmeticOfAtlas_M03067
+import P.ExistsNormalizedGenericPoint_M42127
+import P.FiniteFieldConditionOfDedekind_M77552
+import P.HomogeneousSystemOfIntegralExtension_M43802
+import P.LocalEquationPairOfAtlas_M67602
+import P.AtlasFiniteFieldCondition_M70441
+import P.NumberFieldPolynomialOfLocalEquations_M93914
+import P.ValuationBoundWeightedFamily_M47020
+import P.IdealConditionOfArithmeticAtlas_M25353
+import P.AevalPreservesCongruence_M66281
+import P.SzpiroOfIdealBound_M47194
+import P.GeometricReductionOfSzpiro_M65394
+import P.ValuationExtensionOfArithmeticAtlas_M11165
+import P.AnalyticDerivativeBoundOfAtlas_M59608
+import P.FiniteIndexOfIntermediateValuation_M38424
+import P.IdealAlgebraOfFiniteIndex_M38782
+import P.ValuationConditionOfArithmeticAtlas_M06076
+import P.PowDvdOfMemSupSpan_M58076
+import P.ExistsMultipleOfEigenvalueMem_M45666
+import P.ValuationComparisonOfSmoothness_M99791
+import P.ArithmeticAtlasHypotheses_M42616
+import P.EventuallyConstantAdjoinOfUltralimit_M87929
+
+namespace ProjectiveVarieties_1.B
+
+theorem radical_properties : DedekindValuationImplications where
+  intermediate_valuation_condition_60 := intermediate_field_of_arithmetic_atlas
+  intermediate_integer_eq := field_valuation_of_intermediate_valuation
+  index_identity_eq := atlas_finite_index_condition
+  ring_index_eq := atlas_intermediate_valuation
+  ideal_finset_identity := valuation_extension_of_arithmetic_atlas_1
+  analytic_continuity_eq := atlas_restricted_field_valuation
+  dom := bounded_arithmetic_theta_of_atlas
+  core_identity := projective_valuation_of_theta
+  ring_compatibility_1 := atlas_finite_type_condition
+  polynomial_formula_eq := atlas_finite_coordinates
+  finset_index_eq_1 := matrix_condition_of_finite_coordinates
+  polynomial_valuation_eq_1 := finite_algebra_of_coordinate_conditions
+  polynomial_valuation_aux_eq := matrix_valuation_of_finite_algebra
+  spec := spec_of_arithmetic_atlas
+  drop := valued_extension_bound_of_spec
+  descend := restricted_valuation_of_arithmetic_atlas
+  derivation_vanishes_on_generated_field := polynomial_condition_of_restricted_valuation
+  intermediate_integer_aux_eq := field_algebra_of_valued_extension
+  structural_identity_eq := valuation_matrix_of_algebra
+  adapt := valuation_polynomial_of_arithmetic_atlas
+  exists_etale_factorization_1 := valuation_level_of_polynomial_condition
+  valuation_criterion_of_integral_separable := valuation_descent_of_level
+  valuation_representation_condition_holds := atlas_field_valuation
+  nat_formula_eq := finite_valuation_of_descent
+  triple_frame_value := valuation_field_condition_of_arithmetic_atlas
+  polynomial_identity_10 := atlas_number_field_polynomial
+  finite_field_condition_10 := dedekind_arithmetic_of_atlas
+  finite_prime_condition_9 := atlas_finite_prime_condition
+  prime_ring_identity_1 := finite_field_condition_of_dedekind
+  polynomial_spec := polynomial_condition_of_finite_field
+  exists_quotient_derivation_det := local_equation_pair_of_atlas
+  core_spec := atlas_finite_field_condition
+  aux_polynomial_formula_eq := number_field_polynomial_of_local_equations
+  number_field_valuation_eq := number_field_of_polynomial_conditions
+  finite_integer_eq := ideal_condition_of_arithmetic_atlas
+  dedekind_field_eq := height_one_of_prime_ideal_conditions
+  OverField_1 := szpiro_of_ideal_bound
+  pointwise_stabilizer_1 := geometric_reduction_of_szpiro
+  natural_valuation_spec := valuation_extension_of_arithmetic_atlas
+  dual_analytic_derivative_bound := analytic_derivative_bound_of_atlas
+  finite_submodule_identity := finite_index_of_intermediate_valuation
+  matrix_identity := ideal_algebra_of_finite_index
+  valuation_identity_1 := valuation_condition_of_arithmetic_atlas
+  height_one_condition := height_one_of_ideal_algebra
+  quantitative_smooth_hypersurfaces := shafarevich_of_geometric_reduction
+
+theorem valuation_condition_of_geometric_reduction : valuation_unit_test_condition := point_subgroup_of_valuation_conditions arithmetic_atlas_hypotheses radical_properties polynomial_span_condition_holds (valuation_comparison_of_smoothness SmoothHypersurfaces_1.explicit_bounds.scheme_criterion_1 padic_complex_valuation_partial_deriv.smooth_hypersurface_condition_1)
+
+end ProjectiveVarieties_1.B

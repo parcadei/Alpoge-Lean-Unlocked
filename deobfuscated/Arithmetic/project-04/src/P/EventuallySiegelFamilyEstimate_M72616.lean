@@ -1,0 +1,125 @@
+module
+
+public import P.ResidueDerivationData_M13863
+public import P.ExLeExpMul_M88908
+
+@[expose] public section
+
+open Filter Topology MeasureTheory
+open scoped NNReal ENNReal BigOperators
+noncomputable section
+namespace Ari_102.PrimeLocalAnalysis.polynomial_point_condition
+open MetricCone
+
+variable {A : DenseRationalPlaceSystem} {d : SubspaceDegree A} {C : ℝ} {n C₀ : ℕ}
+
+theorem siegel_estimate_mono {s : Sc} {𝒮 : Inv_100 A n C₀ s} {x} {z ε ε' D D' : ℝ} (h : siegel_family_estimate d 𝒮 x z ε D) (hε : ε ≤ ε')
+    (hD : D ≤ D') : siegel_family_estimate d 𝒮 x z ε' D' := fun L hL =>
+  let ⟨y, hy, hl⟩ := h L hL
+  ⟨y, hy.mono le_rfl hD, hl.mono hε hε⟩
+
+theorem scale_index_log_bounds {z : ℝ} (hz : 0 ≤ z) :
+    1 ≤ nat_floor_exp_half z ∧ z / 2 - 1 ≤ Real.log (nat_floor_exp_half z) ∧ Real.log (nat_floor_exp_half z) ≤ z / 2 := by
+  have h₁ : 1 ≤ Real.exp (z / 2) := Real.one_le_exp (by linarith)
+  have hQ : 1 ≤ nat_floor_exp_half z := Nat.le_floor (by exact_mod_cast h₁)
+  have hQ' : (1 : ℝ) ≤ nat_floor_exp_half z := by exact_mod_cast hQ
+  refine ⟨hQ, ?_, (Real.log_le_iff_le_exp (by linarith)).2 (Nat.floor_le (by linarith))⟩
+  rw [Real.le_log_iff_exp_le (by linarith), Real.exp_sub, div_le_iff₀ (Real.exp_pos 1)]
+  have h₂ : Real.exp (z / 2) < nat_floor_exp_half z + 1 := Nat.lt_floor_add_one _
+  nlinarith [Real.add_one_le_exp 1]
+
+variable (hA : UniformBoxBounds d C) (h₀ : 10 ≤ C₀)
+include hA h₀
+
+theorem eventually_siegel_family_estimate : ∀ᶠ s : Sc in valuation_bound_of_canonical_data, ∀ (𝒮 : Inv_100 A n C₀ s) x (y : A.M.F) (L : characteristic_locus → ℤ) (z ς e ε D : ℝ),
+    (∀ p, Eqv (x p) ∧ Le (x p) (witt_lift_matrix_condition (𝒮 p).W)) → s.FinitePlacePairing n C₀ ≤ z → locus_weight_bound s.J z L → IsRat d y (s.t + 1) D →
+    CompatibleReductionLift 𝒮 ς e y x L → ς ≤ ε → e + s.inu_100 1 ≤ ε → siegel_family_estimate d 𝒮 x z ε D := by
+  filter_upwards [exists_uniform_siegel_bound_1 (A := A) (n := n) h₀ 1, locus_weight_bound.lie_representation_subquotient n (C₀ := C₀) (by omega)]
+    with s mab_100 lie_representation_subquotient 𝒮 x y L z ς e ε D hx hz hL hy hl h_arg_11528 he L' hL'
+  obtain ⟨g, hg⟩ := hL.conj hL'
+  exact ⟨g • y, hy.g hA g,
+    (mab_100 𝒮 ς e _ x _ L' hx (lie_representation_subquotient z L' hz hL') hg (hl.g (fun p => (hx p).1) hL.exists_column_choice_for_det_product g)).mono h_arg_11528 he⟩
+
+theorem exists_eventual_arithmetic_bound (C₁ : ℕ) : ∃ C' : ℕ, ∀ᶠ s : Sc in valuation_bound_of_canonical_data, ∀ (𝒮 : Inv_100 A n C₀ s) (j : ℕ) (α z ς e ε D : ℝ) (L : characteristic_locus → ℤ)
+    (w : A.M.F) (u : ∀ p, (𝒮 p).W.M.F), j < n → α ∈ Set.Icc (0 : ℝ) 1 → s.FinitePlacePairing n C₀ ≤ z → locus_weight_bound s.J z L →
+    IsRat d w (s.lam ^ C₁) D → D ≤ 2 * s.J ^ 2 → (hol_101 ς fun p => dist (A.map_105 p.1 w) ((𝒮 p).exi_102 (u p)) ≤ e) →
+    (∀ p E, prime_power_residue_family_condition s E L → dist (filtration_level_condition_bounded_filtration_map L (u p)) ((𝒮 p).T.EquivariantPeriodMap j α E) ≤ s.inu_100 1) →
+    ς + s.inu_100 1 ≤ ε → e + 4 * s.inu_100 1 ≤ ε → ε ≤ 1 / 2 →
+    siegel_family_estimate d 𝒮 (fun p => (𝒮 p).T.EquivariantPeriodMap j α) z ε (D + s.lam ^ C') := by
+  obtain ⟨C', h_loc_10773⟩ := exists_eventual_scale_bound (n := n) hA h₀ (C₁ + 1)
+  refine ⟨C', ?_⟩
+  filter_upwards [h_loc_10773, exists_integrable_prime_family (n := n) hA h₀ 1, eventually_siegel_family_estimate (n := n) hA h₀, locus_weight_bound.lie_representation_subquotient n (C₀ := C₀) (by omega),
+    eventually_pos_and_antitone, eventually_number_field_approximation, eventually_weighted_shift_le n 0 1, eventually_le_scale_parameter 1]
+    with s h_loc_10773 h_le_3629 trace_bound_of_entry_bounds lie_representation_subquotient ⟨_, eval_append_rename_right, pos, anti⟩ hw hn hl 𝒮 j α z ς e ε D L w u hj hα hz hL log_height_rat_cast_le_1 hD mab_100 hu h_arg_11528 he hε
+  have inu_100 : s.inu_100 (C₁ + 1) ≤ s.inu_100 1 := anti (by omega)
+  have hw₀ : 0 ≤ det_scaled_evaluations_eq_smul s.weight_pairing_of_twisted_conjugacy := by linarith [hw.half_le_step, hw.pos]
+  obtain ⟨w', h_loc_14826, -, h_loc_10644⟩ := h_loc_10773 𝒮 L w _ D u hL.exists_column_choice_for_det_product log_height_rat_cast_le_1 (pow_le_pow_right₀ hl (by omega)) hD
+  have lift : CompatibleReductionLift 𝒮 (ς + s.inu_100 1) (e + 2 * s.inu_100 1) w' (fun p => (𝒮 p).T.EquivariantPeriodMap j α) L :=
+    (mab_100.eve_100 h_loc_10644).mono (by linarith) fun p ⟨h₁, h₂⟩ E hE => by
+      have h₃ := hu p E hE
+      rw [← (𝒮 p).dist_embedding_eq] at h₃
+      linarith [dist_triangle (A.map_105 p.1 w') ((𝒮 p).exi_102 (filtration_level_condition_bounded_filtration_map L (u p))) ((𝒮 p).exi_102 ((𝒮 p).T.EquivariantPeriodMap j α E))]
+  have unit : √(n * det_scaled_evaluations_eq_smul s.weight_pairing_of_twisted_conjugacy) ≤ 1 := by
+    have h₁ : s.eval_append_rename_right 1 ≤ 1 := by simpa [Sc.eval_append_rename_right] using eval_append_rename_right (Nat.zero_le 1)
+    have h₂ : n * det_scaled_evaluations_eq_smul s.weight_pairing_of_twisted_conjugacy ≤ n * s.eval_append_rename_right 2 := by gcongr; exact hw.abs_entry_list_prod_le
+    rw [pow_zero, mul_one] at hn
+    exact Real.sqrt_le_one.2 (by linarith)
+  obtain ⟨y, hy, hlift⟩ := h_le_3629 𝒮 _ _ _ _ w' _ L (fun p E hE => ⟨((𝒮 p).T.interpolation_sq_bound j hj α hα E hE).1,
+    (period_map_norm_le _ hj hα hw₀ hE).trans unit, ((equivariant_period_map_filtration _ hj hα).preserved_under_nonneg_shift E hE).mul_volume_ball_le_lintegral_of_circle_average⟩) (lie_representation_subquotient z L hz hL) (by linarith)
+    (by linarith [pos 1]) h_loc_14826 lift
+  exact trace_bound_of_entry_bounds 𝒮 _ y L z _ _ ε _ (fun p => ⟨(equivariant_period_map_filtration _ hj hα).eqv, period_map_le _ hj hα⟩) hz hL hy hlift h_arg_11528 (by linarith)
+
+theorem exists_auxiliary_constant (C₁ : ℝ) (κ : ℕ) : ∃ C' : ℕ, ∀ᶠ s : Sc in valuation_bound_of_canonical_data, ∀ (𝒮 : Inv_100 A n C₀ s) (j k : ℕ), j < n → 5 ≤ k →
+    k ≤ 2 * s.t ^ κ → ∀ α z ε₁ ε₂ D₁ D₂ : ℝ, 30 * s.FinitePlacePairing n C₀ ≤ z → z ≤ C₁ * s.J → 1 / 2 ≤ α → α ≤ 1 →
+    siegel_family_estimate d 𝒮 (fun p => (𝒮 p).T.EquivariantPeriodMap j α) (z / 2 + s.FinitePlacePairing n C₀) ε₁ D₁ →
+    siegel_family_estimate d 𝒮 (fun p => (𝒮 p).T.G j) (z - Real.log (nat_floor_exp_half z)) ε₂ D₂ →
+    k * (ε₁ + ε₂) ≤ √(det_scaled_evaluations_eq_smul s.weight_pairing_of_twisted_conjugacy) / (16 * √n * √s.t) → D₁ ≤ s.J ^ 2 / 2 → D₂ ≤ s.J ^ 2 / 2 →
+    siegel_family_estimate d 𝒮 (fun p => (𝒮 p).T.EquivariantPeriodMap j (α - 1 / k)) z (ε₁ + ε₂ + 2 * s.weight_pairing_of_twisted_conjugacy * √(det_scaled_evaluations_eq_smul s.weight_pairing_of_twisted_conjugacy) / k + s.eval_append_rename_right (κ + 5))
+      (D₁ + D₂ + s.finsum_over_fiber_eq_base_add_ite * Real.log (nat_floor_exp_half z) + s.lam ^ C') := by
+  rcases Nat.eq_zero_or_pos n with rfl | hn
+  · exact ⟨0, .of_forall fun _ _ _ _ hj => absurd hj (Nat.not_lt_zero _)⟩
+  obtain ⟨c₁, hlo_133⟩ := exists_eventual_measure_bound (n := n) hA h₀ C₁ κ
+  obtain ⟨c₂, h_loc_874⟩ := exists_eventual_arithmetic_bound (n := n) hA h₀ 4
+  refine ⟨c₁ + c₂ + 1, ?_⟩
+  filter_upwards [hlo_133, h_loc_874, shifted_exponentials_ne n (C₀ := C₀) (by omega), dense_prime_measure_estimate n h₀ 1, locus_weight_bound.lie_representation_subquotient n (C₀ := C₀) (by omega),
+    eventually_pairing_and_power_bounds n (C₀ := C₀) (by omega), scale_separation_estimates hn κ, eventually_half_inv_le_sqrt_and_sqrt_le_inv, eventually_number_field_approximation, eventually_scaled_lower_bound, eventually_scale_multiple_le 16 (κ + 5), eventually_pos_and_antitone,
+    aeval_bind_of_aeval_eq 2 κ, eventually_mul_pow_le_scale 2 c₁, eventually_mul_pow_le_scale (2 * C₁) 1, eventually_scale_bounds, eval_threshold_atom 8, eventually_prime_weight_pos h₀]
+    with s hlo_133 h_loc_874 h_mem_558 hloc lie_representation_subquotient ⟨hΔ, _⟩ ⟨ultrascale_sqrt_bound, _⟩ ⟨_, hlo_119⟩ hw ⟨_, slope⟩ hti ⟨_, eval_append_rename_right, pos, _⟩ hκ hc₁ hC₁
+      ⟨_, core_of_structural_hypotheses, h_le_2706⟩ ht h_le_6114 𝒮 j k hj hk prime_condition_of_integral_matrix α z ε₁ ε₂ D₁ D₂ hz hzJ hα hα' h₁ h₂ hε h_le_6526 h_loc_679
+  have hk' : (5 : ℝ) ≤ k := by exact_mod_cast hk
+  have blo_104 : 8 ≤ s.J := ht.trans (core_of_structural_hypotheses.trans h_le_2706)
+  obtain ⟨hQ, -, exh_100⟩ := scale_index_log_bounds (show 0 ≤ z by linarith)
+  have hk₀ : (0 : ℝ) ≤ 1 / k := by positivity
+  have hk₁ : (1 : ℝ) / k ≤ 1 / 5 := by gcongr
+  have m₁ : α - 1 / k ∈ Set.Icc (0 : ℝ) 1 := ⟨by linarith, by linarith⟩
+  have m₂ : (1 : ℝ) / k ∈ Set.Icc (0 : ℝ) 1 := ⟨hk₀, by linarith⟩
+  have product_mem_shifted_level := exp_satisfies_measure_bound (J := s.J) (z := z / 2 + s.FinitePlacePairing n C₀) (by linarith) (by linarith) 0
+  have sY := exp_satisfies_measure_bound (J := s.J) (z := z - Real.log (nat_floor_exp_half z)) (by linarith) (by linarith) 1
+  obtain ⟨witt_pullback, hg, hle_121⟩ := h_mem_558 z 0 1 hz fun h => zero_ne_one (congrArg Prod.snd h)
+  choose g hg using fun v : Fin k => hg (prime_ideal_extension_step k v) (by
+    simpa [prime_ideal_extension_step] using (Nat.cast_le.2 v.2.le).trans (prime_condition_of_integral_matrix.trans hκ))
+  choose E' hle_121 using hle_121
+  choose E₁ E₂ eventually_norm_sub_fderiv_le_second_variable mab_100 hu using fun p => hloc p (𝒮 p).W ((𝒮 p).T.EquivariantPeriodMap j (α - 1 / k)) ((𝒮 p).T.EquivariantPeriodMap j (1 / k)) _ _
+    (nat_floor_exp_half z) (E' p) (equivariant_period_map_filtration _ hj m₁) (equivariant_period_map_filtration _ hj m₂) (period_map_le _ hj m₁) (period_map_le _ hj m₂) product_mem_shifted_level.exists_column_choice_for_det_product sY.exists_column_choice_for_det_product
+    (lie_representation_subquotient z _ (by linarith) witt_pullback) (hle_121 p).1 (hle_121 p).2.1 (hle_121 p).2.2
+  obtain ⟨y₁, r₁, l₁⟩ := h₁ _ product_mem_shifted_level
+  obtain ⟨y₂, r₂, l₂⟩ := h₂ _ sY
+  obtain ⟨w, log_height_rat_cast_le_1, h_loc_10644⟩ := hlo_133 𝒮 j k (nat_floor_exp_half z) α ε₁ ε₂ D₁ D₂ ⟨_, _, product_mem_shifted_level.exists_column_choice_for_det_product, sY.exists_column_choice_for_det_product, y₁, y₂, r₁, r₂, l₁, l₂, g, E₁, E₂,
+    eventually_norm_sub_fderiv_le_second_variable, fun p v => filtration_exceptional_set_bound (by linarith) (eventually_norm_sub_fderiv_le_second_variable p) (mab_100 p) (hg v)⟩ hj hk prime_condition_of_integral_matrix hQ (by linarith) hα hα' hε h_le_6526 h_loc_679
+  have hw₁ : 0 ≤ 2 * s.weight_pairing_of_twisted_conjugacy * √(det_scaled_evaluations_eq_smul s.weight_pairing_of_twisted_conjugacy) / k := by have := hw.pos; positivity
+  refine siegel_estimate_mono (h_loc_874 𝒮 j _ z _ _ _ _ _ w _ hj m₁ (by linarith) witt_pullback log_height_rat_cast_le_1 ?_ h_loc_10644 hu (by linarith [pos 1])
+    (by linarith) ?_) le_rfl (by linarith [add_powers_le_large_power (show 2 ≤ s.lam by linarith) c₁ c₂])
+  · have h₃ : s.finsum_over_fiber_eq_base_add_ite * Real.log (nat_floor_exp_half z) ≤ s.lam * (C₁ * s.J) :=
+      mul_le_mul slope (by linarith) (Real.log_natCast_nonneg _) (by linarith)
+    have h₄ : 2 * C₁ * s.lam ^ 1 * s.J ≤ s.J * s.J := by gcongr
+    nlinarith
+  · have inv : s.t⁻¹ ≤ 8⁻¹ := by gcongr
+    have h₃ : s.eval_append_rename_right (κ + 5) ≤ s.t⁻¹ := by simpa [Sc.eval_append_rename_right] using eval_append_rename_right (show 1 ≤ κ + 5 by omega)
+    have h₄ := le_mul_of_one_le_left (add_nonneg (exception_bound_nonneg l₁ h_le_6114) (exception_bound_nonneg l₂ h_le_6114))
+      (show (1 : ℝ) ≤ k by linarith)
+    have h₅ : 2 * s.weight_pairing_of_twisted_conjugacy * √(det_scaled_evaluations_eq_smul s.weight_pairing_of_twisted_conjugacy) / k ≤ 2 * (1 / 4) * 8⁻¹ / 1 := by
+      gcongr
+      exacts [hw.small.le, hlo_119.trans inv, by linarith]
+    linarith
+
+end Ari_102.PrimeLocalAnalysis.polynomial_point_condition

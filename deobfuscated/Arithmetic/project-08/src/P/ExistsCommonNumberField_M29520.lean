@@ -1,0 +1,341 @@
+module
+public import P.LocalWeierstrassOfUniformityAndReducti_M94103
+public import P.AdicClosureAbsEqSpectralNorm_M00015
+public import P.ExistsLocalUniformCrt_M44597
+public import P.AbsAddEqLeftOfLt_M99402
+
+@[expose] public section
+
+namespace Corollaries_1
+namespace local_weierstrass_of_uniformity_and_reduction
+
+open IsDedekindDomain NumberField WeierstrassCurve Module Matrix
+open scoped Classical
+
+private def plucker_coordinates {p : ℕ} (x y : Fin 2 → ZMod p) : ZMod p := x 0 * y 1 - x 1 * y 0
+
+private theorem map_zmod_smul_eq_val_smul {p : ℕ} [Fact p.Prime] (f : (Fin 2 → ZMod p) →+ (Fin 2 → ZMod p))
+    (k : ZMod p) (x : Fin 2 → ZMod p) : f (k • x) = k • f x := by
+  obtain ⟨n, rfl⟩ := ZMod.natCast_zmod_surjective k
+  rw [Nat.cast_smul_eq_nsmul, Nat.cast_smul_eq_nsmul, map_nsmul]
+
+private theorem plucker_scaled_vec_mul {p : ℕ} (t : ZMod p) (x y : Fin 2 → ZMod p)
+    (M : Matrix (Fin 2) (Fin 2) (ZMod p)) :
+    plucker_coordinates (![x 0, t * x 1] ᵥ* M) (![y 0, t * y 1] ᵥ* M) = t * plucker_coordinates x y * M.det := by
+  simp [plucker_coordinates, Matrix.vecMul, dotProduct, Fin.sum_univ_two, Matrix.det_fin_two]; ring
+
+private theorem exists_common_number_field {p : ℕ} [Fact p.Prime] {G : Type} [AddCommGroup G]
+    (e₁ : (Fin 2 → ZMod p) →+ G) (h₁ : Function.Injective e₁)
+    (h₁' : ∀ T : G, p • T = 0 → T ∈ e₁.range) (e₂ : (Fin 2 → ZMod p) →+ G) (φ : G →+ G) :
+    ∃ f : (Fin 2 → ZMod p) →+ (Fin 2 → ZMod p), ∀ a, e₁ (f a) = φ (e₂ a) := by
+  have hmem : ∀ a, ∃ b, e₁ b = φ (e₂ a) := by
+    intro a
+    apply h₁'
+    have : p • a = 0 := by funext i; simp
+    rw [← map_nsmul, ← map_nsmul, this, map_zero, map_zero]
+  choose g hg using hmem
+  refine ⟨{ toFun := g, map_zero' := h₁ ?_, map_add' := fun a b => h₁ ?_ }, hg⟩
+  · rw [hg, map_zero, map_zero, map_zero]
+  · rw [hg, map_add e₂, map_add φ, map_add e₁, hg, hg]
+
+private theorem exists_torsion_bound_parameters (p : ℕ) (hp : p.Prime) (h_le_6587 : 20 ≤ p) :
+    ∃ n s k, torsion_bound_condition_1 p n s k := by
+  have h2 : p % 2 = 1 := by
+    by_contra h
+    have := hp.eq_one_or_self_of_dvd 2 (Nat.dvd_of_mod_eq_zero (by omega))
+    omega
+  have h3 : p % 3 ≠ 0 := by
+    intro h
+    have := hp.eq_one_or_self_of_dvd 3 (Nat.dvd_of_mod_eq_zero h)
+    omega
+  unfold torsion_bound_condition_1
+  have h_loc_9582 : p % 8 = 1 ∨ p % 8 = 3 ∨ p % 8 = 5 ∨ p % 8 = 7 := by omega
+  have h_loc_24669 : p % 3 = 1 ∨ p % 3 = 2 := by omega
+  rcases h_loc_24669 with h_loc_24669 | h_loc_24669
+  · rcases h_loc_9582 with h_loc_9582 | h_loc_9582 | h_loc_9582 | h_loc_9582
+    · exact ⟨7, 17, 10, by omega, by omega, by omega⟩
+    · exact ⟨13, 17, 10, by omega, by omega, by omega⟩
+    · exact ⟨19, 17, 10, by omega, by omega, by omega⟩
+    · exact ⟨1, 17, 10, by omega, by omega, by omega⟩
+  · rcases h_loc_9582 with h_loc_9582 | h_loc_9582 | h_loc_9582 | h_loc_9582
+    · exact ⟨7, 1, 2, by omega, by omega, by omega⟩
+    · exact ⟨13, 1, 2, by omega, by omega, by omega⟩
+    · exact ⟨19, 1, 2, by omega, by omega, by omega⟩
+    · exact ⟨1, 1, 2, by omega, by omega, by omega⟩
+
+section Loop
+
+variable {K : Type} [Field K] (v : AbsoluteValue K ℝ) (AffineLieDomainMap : WeierstrassCurve K)
+
+private theorem local_height_zero_1 (h : absolute_value_weierstrass_curve_condition v AffineLieDomainMap) : local_point_height v AffineLieDomainMap 0 = 1 := by
+  have : √(v AffineLieDomainMap.b₈) ≤ 1 := Real.sqrt_le_one.mpr h.2.2.2.1.le
+  simp [local_point_height, this]
+
+private theorem local_height_bounds_1 (h : absolute_value_weierstrass_curve_condition v AffineLieDomainMap) (P : AffineLieDomainMap.toAffine.Point) :
+    √(v AffineLieDomainMap.b₈) ≤ local_point_height v AffineLieDomainMap P ∧ local_point_height v AffineLieDomainMap P ≤ 1 ∧ 0 < local_point_height v AffineLieDomainMap P := by
+  have h_loc_9582 : 0 < v AffineLieDomainMap.b₈ := (v.pos_iff).mpr h.2.2.2.2
+  have hs : √(v AffineLieDomainMap.b₈) ≤ 1 := Real.sqrt_le_one.mpr h.2.2.2.1.le
+  refine ⟨le_max_right _ _, max_le (min_le_right _ _) hs, ?_⟩
+  exact (Real.sqrt_pos.mpr h_loc_9582).trans_le (le_max_right _ _)
+
+variable (hL : serre_uniformity_4) (wed_100 : IsNonarchimedean v) (h : absolute_value_weierstrass_curve_condition v AffineLieDomainMap)
+include hL wed_100 h
+
+private theorem local_height_add_eq (P Q : AffineLieDomainMap.toAffine.Point) (hQ : local_point_height v AffineLieDomainMap Q = 1) :
+    local_point_height v AffineLieDomainMap (P + Q) = local_point_height v AffineLieDomainMap P := by
+  obtain ⟨hs, hs1, hs0⟩ := local_height_bounds_1 v AffineLieDomainMap h P
+  have h_loc_11455 := hL K v AffineLieDomainMap wed_100 h P Q _ 1 rfl hQ.symm
+  have h_loc_9582 : v AffineLieDomainMap.b₈ / (local_point_height v AffineLieDomainMap P * 1) ≤ local_point_height v AffineLieDomainMap P * 1 := by
+    rw [mul_one, div_le_iff₀ hs0]
+    have := mul_le_mul hs hs (Real.sqrt_nonneg _) hs0.le
+    rwa [Real.mul_self_sqrt (v.nonneg _)] at this
+  rw [min_eq_left hs1, max_eq_right hs1, div_one, max_eq_left h_loc_9582, mul_one] at h_loc_11455
+  have hm : local_point_height v AffineLieDomainMap (P + Q) ∈
+      ({local_point_height v AffineLieDomainMap (P + Q), local_point_height v AffineLieDomainMap (P - Q)} : Multiset ℝ) := by simp
+  rw [h_loc_11455] at hm
+  simpa using hm
+
+private theorem local_point_height_neg (Q : AffineLieDomainMap.toAffine.Point) :
+    local_point_height v AffineLieDomainMap (-Q) = local_point_height v AffineLieDomainMap Q := by
+  obtain ⟨hs, hs1, hs0⟩ := local_height_bounds_1 v AffineLieDomainMap h Q
+  have h_loc_11455 := hL K v AffineLieDomainMap wed_100 h 0 Q 1 _ (local_height_zero_1 v AffineLieDomainMap h).symm rfl
+  have h_loc_9582 : v AffineLieDomainMap.b₈ / (1 * local_point_height v AffineLieDomainMap Q) ≤ 1 * local_point_height v AffineLieDomainMap Q := by
+    rw [one_mul, div_le_iff₀ hs0]
+    have := mul_le_mul hs hs (Real.sqrt_nonneg _) hs0.le
+    rwa [Real.mul_self_sqrt (v.nonneg _)] at this
+  rw [min_eq_right hs1, max_eq_left hs1, div_one, max_eq_left h_loc_9582, one_mul] at h_loc_11455
+  have hm : local_point_height v AffineLieDomainMap (0 - Q) ∈
+      ({local_point_height v AffineLieDomainMap (0 + Q), local_point_height v AffineLieDomainMap (0 - Q)} : Multiset ℝ) := by simp
+  rw [h_loc_11455] at hm
+  simpa using hm
+
+private theorem local_height_add_or_sub_eq_one (P Q : AffineLieDomainMap.toAffine.Point)
+    (hPQ : local_point_height v AffineLieDomainMap P = local_point_height v AffineLieDomainMap Q) :
+    local_point_height v AffineLieDomainMap (P + Q) = 1 ∨ local_point_height v AffineLieDomainMap (P - Q) = 1 := by
+  obtain ⟨-, -, hs0⟩ := local_height_bounds_1 v AffineLieDomainMap h P
+  have h_loc_11455 := hL K v AffineLieDomainMap wed_100 h P Q _ _ rfl rfl
+  rw [← hPQ, min_self, max_self, div_self hs0.ne'] at h_loc_11455
+  have hm : (1 : ℝ) ∈ ({1, max (local_point_height v AffineLieDomainMap P * local_point_height v AffineLieDomainMap P)
+      (v AffineLieDomainMap.b₈ / (local_point_height v AffineLieDomainMap P * local_point_height v AffineLieDomainMap P))} : Multiset ℝ) := by simp
+  rw [← h_loc_11455] at hm
+  simp at hm
+  rcases hm with hm | hm
+  · exact Or.inl hm.symm
+  · exact Or.inr hm.symm
+
+end Loop
+
+variable {F : Type} [Field F] [NumberField F]
+
+omit [NumberField F] in
+private theorem galois_action_x_rep (W : WeierstrassCurve F)
+    (σ : AlgebraicClosure F ≃ₐ[F] AlgebraicClosure F) (P : weierstrass_representation_space W) :
+    (galois_action_on_points W σ P).xRep 0 = σ (P.xRep 0) := by
+  cases P with
+  | zero =>
+    rw [show (Affine.Point.zero : weierstrass_representation_space W) = 0 from rfl, map_zero]
+    simp
+  | some h => simp [galois_action_on_points, WeierstrassCurve.Affine.Point.map_some]
+
+
+private theorem scalar_action_of_commutative {p : ℕ} [Fact p.Prime] (f : (Fin 2 → ZMod p) →+ (Fin 2 → ZMod p))
+    (hf : ∀ a, ∃ c : ZMod p, f a = c • a) : ∃ c : ZMod p, ∀ a, f a = c • a := by
+  obtain ⟨c₀, h₀⟩ := hf ![1, 0]
+  obtain ⟨c₁, h₁⟩ := hf ![0, 1]
+  obtain ⟨c₂, h₂⟩ := hf (![1, 0] + ![0, 1])
+  rw [map_add, h₀, h₁] at h₂
+  have e₀ := congrFun h₂ 0
+  have e₁ := congrFun h₂ 1
+  simp at e₀ e₁
+  refine ⟨c₀, fun a => ?_⟩
+  have ha : a = a 0 • (![1, 0] : Fin 2 → ZMod p) + a 1 • ![0, 1] := by
+    funext i; fin_cases i <;> simp
+  rw [ha, map_add, map_zmod_smul_eq_val_smul, map_zmod_smul_eq_val_smul, h₀, h₁, e₀, e₁]
+  funext i; fin_cases i <;> simp <;> ring
+
+private theorem plucker_coordinates_smul_1 {p : ℕ} (c : ZMod p) (x y : Fin 2 → ZMod p) :
+    plucker_coordinates (c • x) (c • y) = c * c * plucker_coordinates x y := by
+  simp [plucker_coordinates]; ring
+
+open WeierstrassIntegralModel WeierstrassGoodReduction WeierstrassLocalModel in
+theorem dedekind_weierstrass_condition_holds_1 : local_weierstrass_of_uniformity_and_reduction := by
+  intro hL h_subset_27 h_loc_17789 h_loc_22745 h_arg_3568 h_arg_8610 hMod F _ _ W p K hΔ hp h_le_7115 hK h_loc_23654 h_mem_2305
+  obtain ⟨w, hw, h_loc_4901⟩ := h_loc_23654
+  have : Fact p.Prime := ⟨hp⟩
+  have hp0 : (p : F) ≠ 0 := Nat.cast_ne_zero.mpr hp.ne_zero
+  have h_lt_466 : 0 < finite_place_order w (p : F) := by
+    have h1 : w.valuation F (p : F) ≠ 0 := by simpa using hp0
+    have h2 := hw
+    rw [← WithZero.exp_log h1, ← WithZero.exp_zero, WithZero.exp_lt_exp] at h2
+    unfold finite_place_order; omega
+  have hj : finite_place_order w (jInv_1 W) < 0 := by
+    have h1 : w.valuation F (jInv_1 W) ≠ 0 := fun h => by rw [h] at h_loc_4901; exact absurd h_loc_4901 (by simp)
+    have h2 := h_loc_4901
+    rw [← WithZero.exp_log h1, ← WithZero.exp_zero, WithZero.exp_lt_exp] at h2
+    unfold finite_place_order; omega
+  have h_loc_1026 : 0 < finrank F K := Module.finrank_pos
+  have h_loc_10630 : 0 < finrank ℚ F := Module.finrank_pos
+  have he := finite_place_order_prime_le w p hp
+  by_contra hcon
+  push Not at hcon
+  have h_le_4739 : (12 : ℤ) * finrank F K * finrank ℚ F < p := by exact_mod_cast hcon
+  obtain ⟨v, wed_100, h_loc_12629, h_loc_2301⟩ := exists_nonarchimedean_extension_1 w p hp hw
+  set N : ℝ := (Ideal.absNorm w.asIdeal : ℝ) with h_loc_22791
+  have hN1 : 1 < N := by
+    have := NumberField.HeightOneSpectrum.one_lt_absNorm w
+    rw [h_loc_22791]; exact_mod_cast this
+  have hj0 : jInv_1 W ≠ 0 := by
+    intro h; rw [h] at hj; simp [finite_place_order] at hj
+  have h_loc_9170 : v (algebraMap F _ (jInv_1 W)) = N ^ (-finite_place_order w (jInv_1 W)) := h_loc_12629 _ hj0
+  have hvp : v (p : AlgebraicClosure F) = N ^ (-finite_place_order w (p : F)) := by
+    rw [← h_loc_12629 _ hp0, map_natCast (algebraMap F (AlgebraicClosure F))]
+  have h_lt_309 : 1 < v (algebraMap F _ (jInv_1 W)) := by rw [h_loc_9170]; exact one_lt_zpow₀ hN1 (by omega)
+  obtain ⟨eventually_zero_of_wronskian_eq_zero, mem_subfield_of_algebraic_sequence, r, h_ne_zero_829, hu2, ind_103, h_loc_20886, e, lie_bracket_eq_zero_of_ne⟩ := exists_local_uniform_crt h_subset_27 v wed_100 W hΔ h_lt_309
+  have hoff : ∃ T : weierstrass_representation_space eventually_zero_of_wronskian_eq_zero, p • T = 0 ∧
+      local_point_height v (eventually_zero_of_wronskian_eq_zero.baseChange (AlgebraicClosure F)) T ≠ 1 := by
+    by_contra szp_100
+    push Not at szp_100
+    have h := uniformity_of_serre_question h_loc_17789 v wed_100 eventually_zero_of_wronskian_eq_zero h_ne_zero_829 ind_103 p (by omega) szp_100
+    have h_loc_17330 : v (algebraMap F (AlgebraicClosure F) eventually_zero_of_wronskian_eq_zero.Δ) = N ^ (finite_place_order w (jInv_1 W)) := by
+      rw [eq_inv_of_mul_eq_one_left h_loc_20886, h_loc_9170, _root_.zpow_neg, inv_inv]
+    rw [hvp, h_loc_17330, ← zpow_natCast, ← zpow_natCast, ← _root_.zpow_mul, ← _root_.zpow_mul,
+      zpow_le_zpow_iff_right₀ hN1] at h
+    have e1 : ((p - 1 : ℕ) : ℤ) = (p : ℤ) - 1 := by
+      rw [Nat.cast_sub (by omega)]; simp
+    have e2 : ((p ^ 2 - 1 : ℕ) : ℤ) = (p : ℤ) ^ 2 - 1 := by
+      rw [Nat.cast_sub (Nat.one_le_pow _ _ hp.pos)]; simp
+    push_cast [Nat.cast_mul, e1, e2] at h
+    have hpos : (0 : ℤ) < (p : ℤ) - 1 := by have := hp.one_lt; omega
+    have h3 : ((p : ℤ) ^ 2 - 1) * (-finite_place_order w (jInv_1 W)) ≤ 12 * finite_place_order w (p : F) := by
+      by_contra h4
+      push Not at h4
+      nlinarith
+    have h5 : ((p : ℤ) ^ 2 - 1) ≤ ((p : ℤ) ^ 2 - 1) * (-finite_place_order w (jInv_1 W)) := by
+      have : (0 : ℤ) ≤ (p : ℤ) ^ 2 - 1 := by nlinarith
+      nlinarith
+    have abv_100 : (1 : ℤ) ≤ finrank F K := by exact_mod_cast h_loc_1026
+    nlinarith
+  obtain ⟨adjoint_relation_of_local_coordinates, h_arg_1904, adj_101⟩ := hoff
+  set AffineLieDomainMap := eventually_zero_of_wronskian_eq_zero.baseChange (AlgebraicClosure F) with h_loc_23711
+  have hx : ∀ X : weierstrass_representation_space W, X ≠ 0 → (e.symm X).xRep 0 =
+      (X.xRep 0 - algebraMap F _ r) / algebraMap F _ mem_subfield_of_algebraic_sequence := by
+    intro X hX
+    have h := lie_bracket_eq_zero_of_ne (e.symm X) (by simpa using hX)
+    rw [e.apply_symm_apply] at h
+    have hu : algebraMap F (AlgebraicClosure F) mem_subfield_of_algebraic_sequence ≠ 0 := by simpa using hu2
+    rw [h]; field_simp; ring
+  have hinv : ∀ σ : AlgebraicClosure F ≃ₐ[F] AlgebraicClosure F, (∀ y, v (σ y) = v y) →
+      ∀ P, local_point_height v AffineLieDomainMap (e.symm (galois_action_on_points W σ P)) = local_point_height v AffineLieDomainMap (e.symm P) := by
+    intro σ hσ P
+    by_cases hP : P = 0
+    · rw [hP, map_zero]
+    have h_loc_19612 : galois_action_on_points W σ P ≠ 0 := by
+      intro h
+      apply hP
+      cases P with
+      | zero => rfl
+      | some hP' => simp [galois_action_on_points, WeierstrassCurve.Affine.Point.map_some] at h
+    have h_loc_17434 : (e.symm (galois_action_on_points W σ P)).xRep 0 = σ ((e.symm P).xRep 0) := by
+      rw [hx _ h_loc_19612, hx _ hP, galois_action_x_rep, map_div₀, map_sub, σ.commutes, σ.commutes]
+    unfold local_point_height
+    rw [h_loc_17434, hσ]
+  obtain ⟨n, s, k, h_loc_3528⟩ := exists_torsion_bound_parameters p hp h_le_7115
+  obtain ⟨κ, hκ⟩ := h_arg_3568 n h_loc_3528.1
+  obtain ⟨ρ, hρ⟩ := h_arg_8610 p (by omega)
+  have : Algebra.IsAlgebraic ℚ (AlgebraicClosure F) := Algebra.IsAlgebraic.trans ℚ F _
+  let ι : AlgebraicClosure F →+* ℂ :=
+    (IsAlgClosed.lift (M := ℂ) (R := ℚ) (S := AlgebraicClosure F)).toRingHom
+  have hc : ι (algebraMap F _ W.c₄) ^ 3 ≠ ι (algebraMap F _ W.c₆) ^ 2 := by
+    intro h
+    have hrel := congrArg (fun x => ι (algebraMap F (AlgebraicClosure F) x)) W.c_relation
+    simp only [map_mul, map_sub, map_pow, map_ofNat] at hrel
+    rw [h, sub_self, mul_eq_zero] at hrel
+    rcases hrel with h' | h'
+    · norm_num at h'
+    · exact hΔ (by simpa using h')
+  obtain ⟨τ, μ, -, orbit_height, -⟩ := hMod _ _ hc
+  obtain ⟨eg, pair_eq_code_of_equality, ζ, hbg, -, hζ, hact⟩ := h_loc_22745 F W p n s k κ ρ ι τ μ hΔ (by omega) h_loc_3528 hκ hρ orbit_height
+  have h_loc_16132 : ζ ^ p = 1 := by
+    apply ι.injective
+    rw [map_pow, hζ, ← AddChar.map_nsmul_eq_pow, map_one ι]
+    simp
+  have : NeZero p := ⟨hp.ne_zero⟩
+  have hζ1 : ζ ≠ 1 := by
+    intro h
+    have h' := hζ
+    rw [h, map_one, ← AddChar.map_zero_eq_one (ZMod.stdAddChar (N := p))] at h'
+    exact one_ne_zero (ZMod.injective_stdAddChar h').symm
+  let S : AddSubgroup (Fin 2 → ZMod p) :=
+    { carrier := {a | local_point_height v AffineLieDomainMap (e.symm (eg a)) = 1}
+      add_mem' := fun {a b} ha hb => by
+        simp only [Set.mem_ofPred_eq, map_add] at *
+        rw [local_height_add_eq v AffineLieDomainMap hL wed_100 ind_103 _ _ hb, ha]
+      zero_mem' := by simp [local_height_zero_1 v AffineLieDomainMap ind_103]
+      neg_mem' := fun {a} ha => by
+        simp only [Set.mem_ofPred_eq, map_neg] at *
+        rw [local_point_height_neg v AffineLieDomainMap hL wed_100 ind_103, ha] }
+  have h_mem_2308 : ∀ a, a ∈ S ↔ local_point_height v AffineLieDomainMap (e.symm (eg a)) = 1 := fun a => Iff.rfl
+  obtain ⟨a₀, ha₀⟩ := hbg.2 (e adjoint_relation_of_local_coordinates) (by rw [← map_nsmul, h_arg_1904, map_zero])
+  have h_loc_18261 : a₀ ∉ S := by
+    rw [h_mem_2308, ha₀, e.symm_apply_apply]
+    exact adj_101
+  have eval2_smul_of_is_homogeneous : ∀ (c : ZMod p) (a : Fin 2 → ZMod p), a ∈ S → c • a ∈ S := by
+    intro c a ha
+    obtain ⟨m, rfl⟩ := ZMod.natCast_zmod_surjective c
+    rw [Nat.cast_smul_eq_nsmul]; exact S.nsmul_mem ha m
+  have hfix : ∀ σ ∈ K.fixingSubgroup, (∀ y, v (σ y) = v y) → σ ζ = ζ := by
+    intro σ h_loc_20373 hσ
+    obtain ⟨t, g, h_loc_11317, hg, -⟩ := hact σ
+    obtain ⟨f, hf⟩ := exists_common_number_field eg hbg.1 hbg.2 eg (galois_action_on_points W σ)
+    have h_loc_17868 : ∀ a, ∃ c : ZMod p, f a = c • a := by
+      intro a
+      have hpa : p • eg a = 0 := by
+        rw [← map_nsmul]
+        have : p • a = 0 := by funext i; simp
+        rw [this, map_zero]
+      obtain ⟨m, hm⟩ := AddSubgroup.mem_zmultiples_iff.mp (h_mem_2305 σ h_loc_20373 (eg a) hpa)
+      refine ⟨(m : ZMod p), hbg.1 ?_⟩
+      rw [hf, ← hm, Int.cast_smul_eq_zsmul, map_zsmul]
+    obtain ⟨c, hc⟩ := scalar_action_of_commutative f h_loc_17868
+    have projection_intertwines_matrix : (c - 1) • a₀ ∈ S ∨ (c + 1) • a₀ ∈ S := by
+      have heq : local_point_height v AffineLieDomainMap (e.symm (eg (f a₀))) =
+          local_point_height v AffineLieDomainMap (e.symm (eg a₀)) := by
+        rw [hf, hinv σ hσ]
+      rcases local_height_add_or_sub_eq_one v AffineLieDomainMap hL wed_100 ind_103 _ _ heq with h1 | h1
+      · right
+        rw [h_mem_2308, add_smul, one_smul, ← hc, map_add, map_add]
+        exact h1
+      · left
+        rw [h_mem_2308, sub_smul, one_smul, ← hc, map_sub, map_sub]
+        exact h1
+    have hc1 : c = 1 ∨ c = -1 := by
+      rcases projection_intertwines_matrix with h | h
+      · left
+        by_contra h1
+        apply h_loc_18261
+        have := eval2_smul_of_is_homogeneous (c - 1)⁻¹ _ h
+        rwa [smul_smul, inv_mul_cancel₀ (sub_ne_zero.mpr h1), one_smul] at this
+      · right
+        by_contra h1
+        apply h_loc_18261
+        have h2 : c + 1 ≠ 0 := fun h3 => h1 (eq_neg_of_add_eq_zero_left h3)
+        have := eval2_smul_of_is_homogeneous (c + 1)⁻¹ _ h
+        rwa [smul_smul, inv_mul_cancel₀ h2, one_smul] at this
+    have hfg : ∀ a, f a = ![a 0, t * a 1] ᵥ* g.1 := by
+      intro a
+      apply hbg.1
+      rw [hf, hg]
+    have ht : c * c = t := by
+      have h1 := plucker_scaled_vec_mul t ![1, 0] ![0, 1] g.1
+      rw [← hfg, ← hfg, hc, hc, plucker_coordinates_smul_1, Matrix.SpecialLinearGroup.det_coe] at h1
+      simpa [plucker_coordinates] using h1
+    have mem_base_of_mem_dvr_localizations : t = 1 := by
+      rw [← ht]; rcases hc1 with h | h <;> simp [h]
+    rw [h_loc_11317, mem_base_of_mem_dvr_localizations, ZMod.val_one, pow_one]
+  have h1 := h_loc_2301 K hK ζ h_loc_16132 hζ1 hfix
+  have abv_100 : (1 : ℤ) ≤ finrank F K := by exact_mod_cast h_loc_1026
+  have h7 : (1 : ℤ) ≤ finrank ℚ F := by exact_mod_cast h_loc_10630
+  nlinarith
+
+end local_weierstrass_of_uniformity_and_reduction
+end Corollaries_1

@@ -1,0 +1,12 @@
+import P.SharpMordellBoundAtTwentyFour_M48912
+import P.ExistsFieldModelOfSaturation_M11767
+
+namespace w_arith.SmoothCurve_1
+open PolynomialLinearAlgebra_1
+
+theorem mordell_bound_spec : chain_growth_condition (mordell_bound_1 24) :=
+  growth_condition_of_sharp_mordell_bound exists_field_model_of_saturation sharp_mordell_conjecture_holds_2 sharp_mordell_bound_at_twenty_four
+
+theorem number_field_bound_9 : mordell_point_bound_condition := number_field_property_of_size_bound mordell_bound_spec
+
+end w_arith.SmoothCurve_1

@@ -1,0 +1,20 @@
+import Mathlib
+import P.IntegralOfMemAlgebraicClosure_M90652
+import P.IntermediateFieldPolynomialResult_M09605
+import P.VanishingOfManyCurvePoints_M04592
+import P.ExistsQuarticDuplicationMatrix_M43908
+import P.ExistsCountableCompatibleExtension_M87864
+import P.MulMemLatticeIffSmulEqZero_M52327
+import P.DetDenNeZero_M11879
+import P.EllipticFunctionFieldProperty_M03001
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace EllipticFunctionArithmetic.C
+
+theorem minimal_polynomial_of_integral_coordinates (h_loc_20689 : EllipticFunctionArithmetic.galois_integral_coordinate) : cm_self_relation_level_bound :=
+  intermediate_field_polynomial_relation_8 (pair_matrix_of_galois_coordinate h_loc_20689) vanishing_of_many_curve_points exists_small_kernel_vector elliptic_period_function_space_1 EllipticFunctionArithmetic.G.intermediate_field_linear_bound EllipticFunctionArithmetic.J.polynomial_matrix_of_modular_independence h_loc_20689
+    elliptic_function_field_property
+
+end EllipticFunctionArithmetic.C

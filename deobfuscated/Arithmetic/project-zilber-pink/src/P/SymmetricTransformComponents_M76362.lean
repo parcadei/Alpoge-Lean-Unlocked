@@ -1,0 +1,37 @@
+import P.OneLeValuationOfIntegralRatios_M43168
+import P.IterateGrowthBounds_M96838
+import P.EtaleSolutionProductRatio_M95798
+import P.DistLeOfRareResidueError_M26480
+import P.ShiftedCommutatorSandwichEqZero_M91179
+import P.ExistsUniformTraceBound_M90885
+import P.MatrixSubmoduleBoundCombined_M06975
+import P.ExistsNonzeroMinorAndLargerVanish_M10970
+import P.ExistsChartForParameterFiber_M95823
+import P.ComplexStructureFactorIdentities_M72852
+import P.EvalAppendRenameRight_M42602
+import P.IsIntegralOfPrimeLocalTests_M64697
+import P.IterationProdLeAckermann_M94266
+import P.ExistsExponentialCountingParameters_M67857
+import P.ExistsFractionOfAdjoinEq_M60945
+
+set_option autoImplicit false
+namespace PolynomialMethods.adjoint_mem_and_neg_eigenvalue.box_parametrization_principle
+open CoreConstructions AnalyticCoordinates
+variable (o : PairedCoreHypotheses)
+include o
+theorem symmetric_transform_components : analytic_derivative_condition_23 := AnalyticLinearMaps.symmetric_transform_components (lie_norm_of_paired_core o) (lie_data_of_core o)
+theorem mid : exists_locus_preserving_involution := AnalyticLinearMaps.mid (lie_norm_of_paired_core o) (lie_data_of_core o) (idempotent_component_hom_of_paired_core o) (real_matrix_condition_of_paired_core o)
+theorem analytic_bound_of_height_hypotheses : global_valuation_condition_6 := PolynomialMatrixEvaluation_2.analytic_bound_of_height_hypotheses (continuity_of_paired_core_1 o) (symmetric_transform_components o) (mid o)
+theorem top : adjoint_mem_and_neg_eigenvalue.polynomial_filtration_condition_2 :=
+  have k := bounded_span_condition.shifted_commutator_sandwich_eq_zero (number_field_of_paired_core_1 o) (box_approximation_of_paired_core o)
+  adjoint_mem_and_neg_eigenvalue.AnalyticCoordinates_2.top (finite_extension_differential_of_paired_core o) one_le_valuation_of_integral_ratios DifferentialCalculus.scaled_span_pow_mul_mem
+    (AnalyticDerivatives_2.lift (finite_extension_differential_of_paired_core o) (card_common_zeros_le o) (differentiability_of_paired_core o) fun D => ⟨(box_approximation_of_paired_core o D).2.2.1, (box_approximation_of_paired_core o D).1⟩) PeriodIsogenyData.exists_universal_support_polynomial
+    (AnalyticDifferentiation_6.not_adjoint_spectral_of_saturation ⟨analytic_matrix_condition_of_paired_core_2 o, finite_scale_index_property o, finite_scale_index.N.ContinuousMatrix.exp_ad_mul_vec, finite_extension_differential_of_paired_core o⟩)
+    (MatrixEntryBound.mem_of_iterate_smul_relation k bounded_span_condition.exists_bounded_homogeneous_matrix (bounded_span_condition.eval_weighted_scaling k (analytic_bound_of_height_hypotheses o)) (MatrixPolynomialMethods.low_weight_matrix_action (analytic_bound_of_height_hypotheses o) k bounded_span_condition.exists_bounded_homogeneous_matrix)) finite_condition_of_even_theta valuation_one_of_integrality_criterion
+    (AbsoluteValueDerivatives.analytic_continuity_of_elimination (canonical_heights_of_paired_core_1 o) (approximation_of_paired_core o) (siegel_polynomial_elimination_of_paired_core o) MatrixPolynomialMethods.real_bound_of_theta_relations)
+theorem explicit_constants_of_polynomial_condition (a : graded_system_of_generated_function_algebra) : ExplicitConstantsForm_1 := Nonempty.elim (valuative_matrix_of_paired_core o) fun S =>
+  F.adjoint_translation_formula.intermediate_field_matrix_condition_10 (F.box_parametrization_principle.map_aeval_eq_zero_of_ker_le o) (F.box_parametrization_principle.exists_fraction_of_adjoin_eq o) (F.PolynomialDifferentiation_1.field_matrix_product_transfer (constraint_indicator_of_paired_core o) (F.box_parametrization_principle.adjoint_relation_of_comparison o)) (F.box_parametrization_principle.dyadic_quadratic_valuation_bound o) ⟨S, F.box_parametrization_principle.complex_of_rooted_direction_system o S⟩
+    (AnalyticCoordinates.analytic_continuation_of_modular_index (top o) PolynomialMatrix.analytic_polynomial_condition_60 a (analytic_bound_of_height_hypotheses o) (PolynomialMatrixEvaluation_2.polynomial_condition_of_valuation_data (analytic_ball_condition_of_paired_core o) (analytic_matrix_condition_of_paired_core_1 o)
+      (analytic_matrix_of_core o) (valuation_reduction_of_paired_core_1 o) (extension_condition_of_paired_core o) (paired_core_implies_box_condition o) (polynomial_family_condition_of_paired_core o)
+      (analytic_bound_of_height_hypotheses o)) (F.box_parametrization_principle.chain_of_injective_reindexing o) (differential_condition_of_paired_core o))
+end PolynomialMethods.adjoint_mem_and_neg_eigenvalue.box_parametrization_principle

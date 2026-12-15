@@ -1,0 +1,19 @@
+module
+public import P.DifferentialContinuityConditionHolds_M27063
+public import P.MatrixGroupConditionHolds_M48801
+public import P.PolynomialDegreeConditionHolds_M23091
+public import P.PolynomialDegreeConditionHolds_M44076
+public import P.ComplexMatrixProperty_M89219
+
+@[expose] public section
+
+namespace w_arith.AbelianHeights_1
+
+theorem exists_symplectic_period_reduction : multivariate_polynomial_condition_70 :=
+  polynomial_degree_condition_holds_9 matrix_group_condition_holds polynomial_degree_condition_holds
+    complex_matrix_property_1
+
+theorem continuous_integral_condition_holds : period_relation_integral_continuity_condition :=
+  continuous_integral_of_polynomial_conditions_1 matrix_group_condition_holds exists_symplectic_period_reduction
+
+end w_arith.AbelianHeights_1

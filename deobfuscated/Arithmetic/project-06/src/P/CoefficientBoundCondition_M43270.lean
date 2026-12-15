@@ -1,0 +1,31 @@
+module
+public import P.FiniteHeightBound_M28887
+public import P.ArithmeticSpecialization_M44687
+
+@[expose] public section
+
+noncomputable section
+namespace w_arith.exists_symplectic_action_with_shift.ExplicitInequalities_1
+open w_arith.exists_symplectic_action_with_shift.Core w_arith.exists_symplectic_action_with_shift.IntegralPolynomialModel_1
+
+def coefficient_bound_condition_1 : Prop := UniformSectionFrameBounds cardinality_bound_at_three degree_growth_condition
+def series_bound_condition : Prop :=
+  intermediate_field_integrality_condition_3 → arithmetic_point_stability → integral_extension_condition_2 → integral_subfield_condition_2 → coefficient_bound_condition_1 → UniformSectionFrameBounds finite_height_bound is_field_bound
+def core_hypothesis_27 : Prop :=
+  arithmetic_point_stability → intermediate_field_integrality_condition_3 → integral_extension_condition_8 → integral_extension_condition_61 → UniformSectionFrameBounds cardinality_bound_at_three integral_growth_condition
+def auxiliary_condition_35 : Prop :=
+  intermediate_field_integrality_2 → arithmetic_point_stability → integral_extension_condition_61 → intermediate_integrality_condition → UniformSectionFrameBounds cardinality_bound_at_three integral_complexity_bound
+def comparison_hypothesis_3 : Prop :=
+  arithmetic_point_stability → intermediate_field_integrality_condition_3 → integral_extension_condition_8 → integral_extension_condition_61 → intermediate_integrality_condition → UniformSectionFrameBounds cardinality_bound_at_three fraction_field_image_integral_growth_condition
+def uniformity_condition_2 : Prop := intermediate_integrality_condition → UniformSectionFrameBounds cardinality_bound_at_three fraction_field_image_integral_growth_condition → UniformSectionFrameBounds finite_height_bound FilteredUnitFamily
+def existence_hypothesis_4 : Prop :=
+  intermediate_field_integrality_2 → arithmetic_point_stability → intermediate_field_integrality_condition_3 → integral_extension_condition_2 → integral_subfield_condition_2 → intermediate_field_integrality_condition → integral_extension_condition_8 → integral_extension_condition_61 →
+    UniformSectionFrameBounds cardinality_bound_at_three integral_growth_condition → UniformSectionFrameBounds finite_height_bound field_extension_growth_condition_2
+def compatibility_condition_6 : Prop :=
+  intermediate_field_integrality_2 → arithmetic_point_stability → intermediate_field_integrality_condition_3 → integral_extension_condition_2 → integral_subfield_condition_2 → intermediate_field_integrality_condition → integral_extension_condition_8 → integral_extension_condition_61 →
+    UniformSectionFrameBounds cardinality_bound_at_four is_number_ring_bound
+def boundedness_hypothesis_2 : Prop :=
+  UniformSectionFrameBounds finite_height_bound is_field_bound → nonempty_coordinate_derivations → UniformSectionFrameBounds cardinality_bound_at_three integral_complexity_bound → intermediate_integrality_condition → UniformSectionFrameBounds finite_height_bound field_extension_growth_condition_2 →
+    UniformSectionFrameBounds finite_height_bound FilteredUnitFamily → UniformSectionFrameBounds iteration_cutoff growth_majorant_condition
+
+end w_arith.exists_symplectic_action_with_shift.ExplicitInequalities_1

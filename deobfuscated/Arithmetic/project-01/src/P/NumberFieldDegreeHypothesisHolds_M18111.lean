@@ -1,0 +1,70 @@
+module
+public import P.WeierstrassBoundOfNaturalInequality_M05588
+public import P.ComputableMulAdd_M10287
+public import P.LogRatioBounds_M11935
+public import P.WeierstrassCondition_M88186
+public import P.DedekindPrimeSetCondition_M47223
+public import P.ComplexHeightIntegerCurve_M81217
+public import P.DedekindCurveFiniteSetProperty_M29978
+public import P.LogAbsDiscriminantNonneg_M68303
+public import P.PolynomialBoundLtExp_M65524
+public import P.ArithmeticProjectorOfSzpiro_M78566
+public import P.PeriodQuadraticExpansion_M60080
+public import P.PrimrecNatPow_M84440
+public import P.ComputableMulAdd_M59046
+public import P.DedekindNumberFieldEstimate_M73389
+public import P.WeierstrassHeightEqRealMax_M41947
+public import P.WeierstrassDedekindCondition_M15774
+public import P.PeriodQuadraticExpansion_M03646
+public import P.WeierstrassNumberFieldIdealCondition_M20432
+public import P.DedekindNumberFieldConditionHolds_M01537
+public import P.DedekindIntegralityOfArithmeticProject_M03572
+public import P.NumberFieldRealIntegerBound_M56776
+
+@[expose] public section
+
+namespace Corollaries_1
+
+theorem number_field_height_hypothesis_holds : number_field_height_hypothesis := dedekind_bound_of_arithmetic_condition dedekind_real_integer_estimate
+
+theorem number_field_degree_hypothesis_holds : number_field_degree_hypothesis :=
+  number_field_estimate_of_local_condition dedekind_number_field_estimate_1
+
+theorem arithmetic_projector_condition_holds : arithmetic_projector_condition :=
+  dedekind_arithmetic_reduction arithmetic_projector_of_szpiro
+
+theorem dedekind_condition_holds_1 : szpiro_constant_of_natural_inequality :=
+  dedekind_condition_of_local_bounds arithmetic_projector_of_szpiro dedekind_integrality_of_arithmetic_projector
+
+theorem arithmetic_ideal_condition_holds : szpiro_bound_of_natural_inequality :=
+  arithmetic_ideal_condition_of_local_bounds arithmetic_projector_of_szpiro dedekind_integrality_of_arithmetic_projector
+
+theorem number_field_integrality_hypothesis_holds : number_field_integrality_hypothesis :=
+  dedekind_reduction dedekind_curve_finite_set_property
+
+theorem number_field_bound_condition_holds : szpiro_bound_of_natural_inequalities := number_field_bound_transfer curve_ideal_finite_set_condition
+
+theorem dedekind_ideal_condition_holds_3 : uniform_szpiro_of_natural_inequality :=
+  dedekind_bound_of_combined_estimates dedekind_prime_set_condition arithmetic_projector_of_szpiro
+    number_field_real_integer_bound
+
+theorem arithmetic_extension_condition_holds : szpiro_parameter_bounds_of_etale_solution :=
+  arithmetic_bound_of_integral_condition dedekind_number_field_condition_holds_5
+
+theorem number_field_integrality_holds_1 : sharp_szpiro_and_j_height_of_sharp_inequality :=
+  number_field_integrality_of_dedekind_condition weierstrass_number_field_ideal_condition
+
+theorem uniform_number_field_bound_holds : szpiro_exponent_bounds_of_etale_solution :=
+  dedekind_estimate_transfer dedekind_weierstrass_arithmetic
+
+theorem dedekind_extension_condition_holds_8 : generalized_szpiro_of_sharp_inequality :=
+  dedekind_extension_of_arithmetic_condition curve_dedekind_number_field_property
+
+theorem local_height_condition_holds_2 : bad_place_j_height_of_abc_bounds :=
+  number_field_condition_of_joint_bounds dedekind_number_field_condition_holds_5 weierstrass_dedekind_condition_2
+
+theorem real_weierstrass_property : weierstrass_growth_condition_1 :=
+  weierstrass_estimate_of_real_bounds weierstrass_condition_5 real_weierstrass_condition_5
+    weierstrass_real_estimate
+
+end Corollaries_1

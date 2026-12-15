@@ -1,0 +1,13 @@
+import P.CorrespondenceGrowthConditions_M22197
+import P.FieldBoundOfSeparation_M22724
+
+set_option autoImplicit false
+
+namespace differentiable_function_integral_estimate.J
+open SiegelGeometry BasicData
+
+theorem subgroup_of_coordinate_polynomial : is_admissible_matrix.galois_equivariant_correspondence_growth.lattice_spanning_of_ratio_criterion :=
+  is_admissible_matrix.galois_equivariant_correspondence_growth.G.field_bound_of_separation (differential_generating_system_of_paired_core ⟨⟩) (lie_trace_nondegeneracy_of_paired_core ⟨⟩) (lie_normalizer_of_paired_core ⟨⟩) (is_admissible_matrix.PointedDifferentialAlgebra.special_linear_dimension_bound) (matrix_submodule_of_analytic_compatibility) (finite_place_chordal_distance_properties.matrix_condition_of_trace
+    (lie_trace_nondegeneracy_of_paired_core ⟨⟩) polynomial_matrix_analytic_property) (polynomial_matrix_conditions.2.2.2.2.2.1) (polynomial_matrix_analytic_property) (finite_submodule_property_1)
+
+end differentiable_function_integral_estimate.J

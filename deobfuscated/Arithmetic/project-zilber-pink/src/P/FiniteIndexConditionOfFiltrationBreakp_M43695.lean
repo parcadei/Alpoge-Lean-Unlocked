@@ -1,0 +1,5 @@
+import P.FiniteScaleTransferElim_M69385
+import P.FiniteIndexConditionOfFiltrationBreakp_M18176
+
+theorem GaloisExtensionBounds_1.finite_index_condition_of_filtration_breakpoints : ArithmeticDifferentials.FiniteScaleHypotheses → PolynomialMethods.finite_index_condition_23 := fun h =>
+  BasicConstructions_4.finite_scale_transfer_elim h fun F ok al => PolynomialMethods.PolynomialPresentation.box_parametrization_principle.finite_index_condition_of_filtration_breakpoints (PolynomialMethods.J.padic_complex_valuation_partial_deriv h) F ok al (BasicConstructions_4.finite_scale_estimate h)

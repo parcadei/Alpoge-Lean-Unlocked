@@ -1,0 +1,33 @@
+import P.ProjectiveMatrixCriterion_M43147
+import P.LocalAbsoluteValueBoundHolds_M50827
+import P.LaurentSeriesEvaluationHolds_M79763
+import P.LaurentSeriesParameterEq_M02827
+import P.DetComplexMulReal_M61699
+import P.MarkedSubalgebraFamilyOfReduction_M95138
+import P.ModelLiftingPrinciples_M09580
+import P.FieldExtensionStatement_M93178
+import P.ChartGoodLocusHolds_M11409
+import P.CoeffAlgebraMapLaurent_M12557
+import P.CoeffMapAddHom_M71949
+import P.AlgebraMapLaurentSeries_M89606
+import P.NumberFieldAbsoluteValueProperty_M38717
+import P.LogHeightConditionMono_M47025
+import P.NumberFieldAbsoluteValueBound_M63451
+
+namespace w_arith.PolynomialLinearAlgebra_1.valuation_operator_compatibility.LocalGermData
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  field_condition_13 := field_extension_statement
+  clear := chart_good_locus_holds
+  absolute_value_condition_49 := number_field_place_estimate
+  archimedean_bound_11 := archimedean_series_estimate
+  absolute_value_compatibility_3 := number_field_absolute_value_bound_12
+  absolute_value_compatibility_4 := number_field_absolute_value_property_11
+  absolute_value_condition_7 := number_field_absolute_value_bound_11
+  absolute_value_bound_35 := number_field_absolute_value_bound_38
+
+theorem polynomial_and_valuation_bounds : global_absolute_value_bound ∧ genus_rank_bound_of_pointed_mordell :=
+  model_lifting_principles_1.top Genus_1.OppositeUnipotentFactorization.eli_100 (DifferentialExactness.projective_matrix_criterion Genus_1.OppositeUnipotentFactorization.eli_100) DifferentialExactness.local_absolute_value_bound_holds_1 DifferentialExactness.laurent_series_evaluation_holds
+    DifferentialExactness.laurent_series_parameter_eq DifferentialExactness.matrix_valuation_estimate DifferentialExactness.marked_subalgebra_family_of_reduction
+
+end w_arith.PolynomialLinearAlgebra_1.valuation_operator_compatibility.LocalGermData

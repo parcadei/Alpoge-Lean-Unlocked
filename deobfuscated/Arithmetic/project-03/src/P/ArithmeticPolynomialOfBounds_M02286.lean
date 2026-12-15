@@ -1,0 +1,26 @@
+import P.ArithmeticPolynomialOfAuxiliaryConditi_M17582
+import P.ExistsSymplecticPeriodReduction_M79796
+import P.PolynomialDimensionBoundPos_M05114
+import P.EvalSmulOfHomogeneousTernary_M65570
+import P.ExistsDoublePeriodOfThetaDataEquivalen_M38272
+import P.ExistsAffineThetaDataEquivalence_M33785
+import P.ThetaFrameEqPeriodFrameDiv_M47009
+
+namespace w_arith.AbelianHeights_1
+
+theorem arithmetic_polynomial_of_bounds (h_loc_2340 : level_two_theta_cone_by_homogeneous_equations)
+    (hCD : independent_theta_polynomial_card_bound) : polynomial_condition_over_number_field_1 :=
+  arithmetic_of_integral_and_measure h_loc_2340 continuous_integral_condition_holds hCD
+    CoordinateMap.exists_double_period_of_theta_data_equivalent CoordinateMap.exists_affine_theta_data_equivalence
+    CoordinateMap.differentiability_holds CoordinateMap.linear_independence_condition_holds
+    CoordinateMap.differential_polynomial_theorem_1 arithmetic_measure_bound
+    polynomial_map_estimate
+
+theorem arithmetic_polynomial_bound_of_degree_bounds (h_loc_2340 : level_two_theta_cone_by_homogeneous_equations)
+    (hBD : polynomial_relation_condition_28) : polynomial_condition_over_number_field_1 :=
+  arithmetic_polynomial_of_auxiliary_conditions h_loc_2340 hBD CoordinateMap.exists_double_period_of_theta_data_equivalent
+    CoordinateMap.exists_affine_theta_data_equivalence CoordinateMap.differentiability_holds
+    CoordinateMap.linear_independence_condition_holds CoordinateMap.differential_polynomial_theorem_1
+    arithmetic_measure_bound polynomial_map_estimate
+
+end w_arith.AbelianHeights_1

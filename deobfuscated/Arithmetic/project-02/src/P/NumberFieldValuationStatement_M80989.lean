@@ -1,0 +1,29 @@
+import P.EventuallyPlaneIntegralEstimate_M75181
+import P.Scheme_M29356
+import P.WronskianBoundsOfGroupData_M96234
+import P.UniformBoundsOfEquivariantMap_M75626
+import P.ExistsMarkedCurveFamily_M97499
+
+namespace w_arith.ValuedFieldExtensions_5
+
+open SmoothCenterResolutionWithNormalizedGap
+
+theorem number_field_valuation_statement : valuation_index_of_ramification_bound :=
+  UniformTestBounds.done scheme_absolute_value_data (valuation_growth_of_auxiliary_bounds scheme_absolute_value_data change).has_100 (EquivariantVectorCovectorFamily.geometric_valuation_extension exists_marked_curve_family.2.2.1 exists_marked_curve_family.2.2.2.1 exists_marked_curve_family.2.2.2.2)
+
+theorem dedekind_number_field_bound : dedekind_norm_condition_20 := UniformTestBounds.eventually_plane_integral_estimate number_field_valuation_statement eventually_plane_integral_estimate
+
+theorem dedekind_extension_bound : smooth_curve_height_threshold := UniformTestBounds.OverField_1 number_field_valuation_statement OverField_1
+
+theorem ideal_norm_bound_7 : curve_height_threshold_with_discriminant := UniformTestBounds.wronskian_bounds_of_group_data number_field_valuation_statement ideal_norm_of_number_field_data
+
+theorem number_field_extension_3 : finite_curve_family_cover := UniformTestBounds.exists_finite_generators_affine_image number_field_valuation_statement field_bound_of_arithmetic_estimate
+
+theorem height_one_criterion : dedekind_norm_condition_28 :=
+  UniformTestBounds.dedekind_norm_condition_of_witt_hypotheses (valuation_growth_of_auxiliary_bounds scheme_absolute_value_data change) exists_map_of_projective_relations.place_algebra_condition exists_marked_curve_family.1 exists_marked_curve_family.2.1 exists_marked_curve_family.2.2.1 exists_marked_curve_family.2.2.2.1 exists_marked_curve_family.2.2.2.2
+
+theorem height_one_bound : dedekind_field_condition_105 := UniformTestBounds.exists_marked_curve_family height_one_criterion
+
+theorem absolute_bound_of_arithmetic_curve : number_field_absolute_value_condition_3 := UniformTestBounds.absolute_bound_of_arithmetic_curve scheme_absolute_value_data
+
+end w_arith.ValuedFieldExtensions_5

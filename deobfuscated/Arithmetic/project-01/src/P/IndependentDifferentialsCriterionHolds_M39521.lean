@@ -1,0 +1,20 @@
+import Mathlib
+import P.GrowthConditionCongr_M25400
+import P.LogRatioBounds_M40715
+import P.ExistsQuarticDuplicationMatrix_M28201
+import P.LocalAnalyticSublevelBound_M98662
+import P.LinearCombinationVanishesOnBall_M78437
+import P.AuxiliaryPolynomialBoundsMono_M16718
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace EllipticFunctionArithmetic.A
+
+theorem finite_differential_condition_4 : independent_differentials_bound := elliptic_differential_criterion_1 finite_differential_criterion local_analytic_sublevel_bound elliptic_finite_type_condition elliptic_finite_family_property
+
+theorem independent_differentials_criterion_holds : independent_differentials_criterion := finite_derivative_bound_of_sublevel local_analytic_sublevel_bound elliptic_derivative_condition
+
+theorem differential_independence_condition_4 : differential_basis_condition_4 := independent_differentials_criterion_holds
+
+end EllipticFunctionArithmetic.A

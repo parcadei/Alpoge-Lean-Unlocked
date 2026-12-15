@@ -1,0 +1,9 @@
+import P.ContDiffAndPolynomialOfLinearGenerator_M60878
+set_option autoImplicit false
+
+namespace UniformPoints_1.FieldArithmetic_3
+
+theorem exists_limit_polynomial_system (rel : UniformPoints_1.siegel_family_number_field_valuation_condition) (uniform_points_of_measure_bound : UniformPoints_1.number_field_polynomial_bound_16) (uniform_points_criterion : UniformPoints_1.field_polynomial_hypothesis) (exists_homogeneous_of_bounded_polynomial : UniformBounds_1.dehomogenization_coeff_spec_1) (finite_bound_of_analytic_condition : UniformBounds_1.etale_solution_closure_laws) (wd : SmoothHypersurfaces_1.EffectiveForm_1.dedekind_arithmetic_condition_11) : UniformPoints_1.bounded_rational_parameter_existence :=
+  BoundedPolynomialRelation.exists_limit_polynomial_system rel uniform_points_of_measure_bound uniform_points_criterion exists_homogeneous_of_bounded_polynomial finite_bound_of_analytic_condition wd
+
+end UniformPoints_1.FieldArithmetic_3

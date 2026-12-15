@@ -1,0 +1,5 @@
+import P.FourDimensionalMomentBound_M57917
+import P.ModPrimeSurjectivityOfLargePrime_M43875
+
+theorem weierstrass_number_field_bound : elliptic_arithmetic_condition :=
+  w_arith.siegel_family_valued_extension_condition.matrix_subgroup_condition.number_field_curve_bound_of_reduction Corollaries_1.weierstrass_field_estimate_1

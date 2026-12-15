@@ -1,0 +1,13 @@
+import P.BlockEvaluationBound_M12395
+import P.FieldRangeLeOfRatiosGenerate_M56600
+import P.PowerSeriesMapOfDerivations_M81503
+import P.ApproximateRatioBound_M70537
+import P.ContDiffClmApplyOfContDiff_M67921
+import P.ApproximateRatioBound_M29023
+
+namespace w_arith.ValuedFieldExtensions_5.valued_extension_condition
+
+theorem arithmetic_and_polynomial_implications : AbsoluteValueExtensionLaws → SpectralCoordinateHypotheses → DifferentialExactnessHypotheses → Core → ideal_bound_condition_2 → (is_arithmetic_subgroup → dedekind_weight_condition_2) ∧ (approximation_bound_of_polynomial_direction → polynomial_height_condition_9) :=
+  block_evaluation_bound homogeneous_equations_exist rational_specialization_exists arithmetic_polynomial_result finite_polynomial_height_estimate reconstruction_hypothesis_holds
+
+end w_arith.ValuedFieldExtensions_5.valued_extension_condition

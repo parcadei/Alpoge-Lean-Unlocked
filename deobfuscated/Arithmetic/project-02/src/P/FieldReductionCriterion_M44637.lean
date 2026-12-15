@@ -1,0 +1,10 @@
+import P.FieldCompatibilityCondition_M34928
+import P.MinpolyBoundOfPolynomialBound_M04839
+import P.EffectiveFaltingsCosetBoundHolds_M40077
+
+namespace w_arith.Variants_1.residue_model_polynomial_vector_condition.MinimalPolynomial_1
+
+theorem field_reduction_criterion_1 : field_generation_compatibility_condition := fun G hG hO G' hle =>
+  w_arith.V.EffectiveHeightBounds.minpoly_bound_of_polynomial_bound w_arith.Variants_1.residue_model_polynomial_vector_condition.AlgebraicComputation.effective_faltings_coset_bound_holds_1 G G' ⟨hG, hle⟩ hO
+
+end w_arith.Variants_1.residue_model_polynomial_vector_condition.MinimalPolynomial_1

@@ -1,0 +1,20 @@
+import P.MemSupMultiplesIff_M70776
+import P.ConstantH_M44363
+import P.PrimeResidueConditionHolds_M77259
+import P.PrimeModularRelation_M29501
+import P.ModularExponentialCriterion_M59175
+import P.PrimeResidueClassEstimate_M62582
+import P.PrimeResidueConditionHolds_M00409
+
+noncomputable section
+namespace w_arith.E
+open Ari_102
+
+theorem prime_residue_condition_holds_4 : prime_residue_condition_7 :=
+  ⟨FlatUltrafilterModel.prime_residue_condition_holds_6, FlatUltrafilterModel.modular_sum_bound_1, FlatUltrafilterModel.prime_modular_estimate_1, FlatUltrafilterModel.residue_sum_condition, FlatUltrafilterModel.modular_count_estimate, FlatUltrafilterModel.prime_residue_regularity_holds, FlatUltrafilterModel.prime_residue_uniformity_holds,
+      FlatUltrafilterModel.prime_natural_bound,
+    FlatUltrafilterModel.prime_arithmetic_bound, FlatUltrafilterModel.prime_finset_condition_holds_1, FlatUltrafilterModel.prime_modular_criterion_1, FlatUltrafilterModel.prime_residue_condition_holds_14, FlatUltrafilterModel.prime_finset_theorem,
+        FlatUltrafilterModel.modular_exponential_criterion,
+    FlatUltrafilterModel.prime_residue_class_estimate⟩
+
+end w_arith.E

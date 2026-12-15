@@ -1,0 +1,105 @@
+module
+public import P.SieveCountBound_M28414
+
+@[expose] public section
+
+noncomputable section
+namespace w_arith.FinitePolynomialEstimates
+
+namespace moebius_power_divisor_sieve_identity
+
+open ArithmeticFunction
+
+def prime_pair_bound_1 (k m : ℕ) : ℕ := ∏ p ∈ m.primeFactors with p ^ k ∣ m, p
+
+theorem prime_factors_power_radical (k m : ℕ) :
+    (prime_pair_bound_1 k m).primeFactors = {p ∈ m.primeFactors | p ^ k ∣ m} :=
+  Nat.primeFactors_prod fun _ hp => Nat.prime_of_mem_primeFactors (Finset.mem_filter.1 hp).1
+
+theorem prime_factor_product_ne_zero (k m : ℕ) : prime_pair_bound_1 k m ≠ 0 :=
+  Finset.prod_ne_zero_iff.2 fun _ hp =>
+    (Nat.prime_of_mem_primeFactors (Finset.mem_filter.1 hp).1).ne_zero
+
+theorem prod_prime_powers_dvd {k m : ℕ} (s : Finset ℕ) (hprime : ∀ p ∈ s, p.Prime)
+    (hdvd : ∀ p ∈ s, p ^ k ∣ m) : ∏ p ∈ s, p ^ k ∣ m := by
+  induction s using Finset.induction_on with
+  | empty => simp
+  | insert a s ha ih =>
+    rw [Finset.prod_insert ha]
+    have hcop : (a ^ k).Coprime (∏ p ∈ s, p ^ k) := by
+      refine Nat.Coprime.prod_right fun p hp => Nat.Coprime.pow _ _ ?_
+      refine (Nat.coprime_primes (hprime a (Finset.mem_insert_self a s))
+        (hprime p (Finset.mem_insert_of_mem hp))).2 ?_
+      rintro rfl
+      exact ha hp
+    exact hcop.mul_dvd_of_dvd_of_dvd (hdvd a (Finset.mem_insert_self a s))
+      (ih (fun p hp => hprime p (Finset.mem_insert_of_mem hp))
+        (fun p hp => hdvd p (Finset.mem_insert_of_mem hp)))
+
+theorem power_radical_pow_dvd (k m : ℕ) : prime_pair_bound_1 k m ^ k ∣ m := by
+  unfold prime_pair_bound_1
+  rw [← Finset.prod_pow]
+  exact prod_prime_powers_dvd _ (fun _ hp => Nat.prime_of_mem_primeFactors (Finset.mem_filter.1 hp).1)
+    (fun _ hp => (Finset.mem_filter.1 hp).2)
+
+theorem squarefree_dvd_power_radical {k m d : ℕ} (hk : 1 ≤ k) (hm : m ≠ 0) (hd : Squarefree d)
+    (hdk : d ^ k ∣ m) : d ∣ prime_pair_bound_1 k m := by
+  rw [← Nat.prod_primeFactors_of_squarefree hd]
+  refine Finset.prod_dvd_prod_of_subset _ _ _ fun p hp => ?_
+  have hpk : p ^ k ∣ m := (pow_dvd_pow_of_dvd (Nat.dvd_of_mem_primeFactors hp) k).trans hdk
+  refine Finset.mem_filter.2 ⟨Nat.mem_primeFactors.2 ⟨Nat.prime_of_mem_primeFactors hp, ?_, hm⟩, hpk⟩
+  exact (dvd_pow_self p (by omega)).trans hpk
+
+theorem power_radical_eq_one_iff {k m : ℕ} (hk : 1 ≤ k) (hm : m ≠ 0) :
+    prime_pair_bound_1 k m = 1 ↔ ∀ p : ℕ, p.Prime → ¬ p ^ k ∣ m := by
+  have h := prime_factors_power_radical k m
+  constructor
+  · intro h1 p hp hpk
+    have hmem : p ∈ {p ∈ m.primeFactors | p ^ k ∣ m} :=
+      Finset.mem_filter.2 ⟨Nat.mem_primeFactors.2 ⟨hp, (dvd_pow_self p (by omega)).trans hpk, hm⟩, hpk⟩
+    rw [← h, h1] at hmem
+    simp at hmem
+  · intro hno
+    have hempty : (prime_pair_bound_1 k m).primeFactors = ∅ := by
+      rw [h, Finset.filter_eq_empty_iff]
+      exact fun p hp => hno p (Nat.prime_of_mem_primeFactors hp)
+    rcases Nat.primeFactors_eq_empty.1 hempty with h0 | h1
+    · exact absurd h0 (prime_factor_product_ne_zero k m)
+    · exact h1
+
+theorem sum_moebius_divisors (n : ℕ) : ∑ d ∈ n.divisors, moebius d = if n = 1 then 1 else 0 := by
+  rw [← coe_mul_zeta_apply, moebius_mul_coe_zeta, one_apply]
+
+end moebius_power_divisor_sieve_identity
+
+open moebius_power_divisor_sieve_identity ArithmeticFunction in
+theorem prime_reduction : moebius_power_divisor_sieve_identity := by
+  intro k n B hk hn hB
+  have hm : n.natAbs ≠ 0 := Int.natAbs_ne_zero.2 hn
+  have hcast : ∀ d : ℕ, ((d : ℕ) : ℤ) ^ k ∣ n ↔ d ^ k ∣ n.natAbs := fun d => by
+    rw [← Int.natCast_dvd]; push_cast; rfl
+  have hsub : (prime_pair_bound_1 k n.natAbs).divisors ⊆
+      {d ∈ Finset.Icc 1 B | ((d : ℕ) : ℤ) ^ k ∣ n} := by
+    intro d hd
+    have h_le_7366 := Nat.dvd_of_mem_divisors hd
+    have hdk : d ^ k ∣ n.natAbs := (pow_dvd_pow_of_dvd h_le_7366 k).trans (power_radical_pow_dvd k n.natAbs)
+    have has_matrix_derivative_at_ratio : 0 < d := Nat.pos_of_mem_divisors hd
+    have hle : d ≤ n.natAbs :=
+      (Nat.le_self_pow (by omega) d).trans (Nat.le_of_dvd (Nat.pos_of_ne_zero hm) hdk)
+    exact Finset.mem_filter.2 ⟨Finset.mem_Icc.2 ⟨has_matrix_derivative_at_ratio, hle.trans hB⟩, (hcast d).2 hdk⟩
+  have house_zero_2 : ∀ d ∈ {d ∈ Finset.Icc 1 B | ((d : ℕ) : ℤ) ^ k ∣ n},
+      d ∉ (prime_pair_bound_1 k n.natAbs).divisors → moebius d = 0 := by
+    intro d hd hnot
+    by_contra hμ
+    have hsq := moebius_ne_zero_iff_squarefree.1 hμ
+    have hdk := (hcast d).1 (Finset.mem_filter.1 hd).2
+    exact hnot (Nat.mem_divisors.2 ⟨squarefree_dvd_power_radical hk hm hsq hdk, prime_factor_product_ne_zero k n.natAbs⟩)
+  rw [← Finset.sum_subset hsub house_zero_2, sum_moebius_divisors]
+  have hiff : prime_pair_bound_1 k n.natAbs = 1 ↔ prime_power_condition_2 k n := by
+    rw [power_radical_eq_one_iff hk hm]
+    refine ⟨fun h => ⟨hn, fun p hp hpk => h p hp ((hcast p).1 (by exact_mod_cast hpk))⟩,
+      fun h p hp hpk => h.2 p hp ?_⟩
+    exact_mod_cast (hcast p).2 hpk
+  by_cases h : prime_power_condition_2 k n <;> simp [h, hiff]
+
+end w_arith.FinitePolynomialEstimates

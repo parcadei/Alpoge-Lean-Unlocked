@@ -1,0 +1,174 @@
+module
+public import P.UniformLengthDegreeBounds_M99186
+
+@[expose] public section
+
+noncomputable section
+
+namespace w_arith.AbelianHeights_1
+
+open MvPolynomial
+
+private lemma coeff_eval_eq_weighted_component {σ : Type*} (w : σ → ℕ) (G : σ → ℂ) (p : MvPolynomial σ ℚ)
+    (m : ℕ) :
+    (aeval (fun i => Polynomial.C (G i) * Polynomial.X ^ w i) p).coeff m =
+      aeval G (weightedHomogeneousComponent w m p) := by
+  classical
+  induction p using MvPolynomial.induction_on' with
+  | monomial d r =>
+    have height_bound_prod : (d.prod fun i k => (Polynomial.C (G i) * Polynomial.X ^ w i) ^ k) =
+        Polynomial.C (d.prod fun i k => G i ^ k) * Polynomial.X ^ Finsupp.weight w d := by
+      simp only [Finsupp.prod, mul_pow, Finset.prod_mul_distrib, ← pow_mul, map_prod,
+        Polynomial.C_pow, Finset.prod_pow_eq_pow_sum, Finsupp.weight_apply, Finsupp.sum,
+        smul_eq_mul, mul_comm]
+    rw [aeval_monomial, height_bound_prod, Polynomial.algebraMap_apply, ← mul_assoc, ← Polynomial.C_mul,
+      Polynomial.coeff_C_mul_X_pow]
+    split_ifs with h
+    · rw [(isWeightedHomogeneous_monomial w d r h.symm).weightedHomogeneousComponent_same,
+        aeval_monomial]
+    · rw [(isWeightedHomogeneous_monomial w d r rfl).weightedHomogeneousComponent_ne m h, map_zero]
+  | add p p' hp hp' => rw [map_add, Polynomial.coeff_add, hp, hp', map_add, map_add]
+
+private lemma weighted_eval_coeff_sum {σ : Type*} (w : σ → ℕ) (G : σ → ℂ) (e : ℕ) (V : ℂ)
+    (q : Polynomial (MvPolynomial σ ℚ))
+    (h : ∀ t : ℂ, t ≠ 0 →
+      q.eval₂ (aeval (fun i => t ^ w i * G i)).toRingHom (t ^ e * V) = 0) :
+    ∑ k ∈ Finset.range (q.natDegree + 1),
+      aeval G (weightedHomogeneousComponent w (e * (q.natDegree - k)) (q.coeff k)) * V ^ k =
+        0 := by
+  have scaled_root_bound : ∀ t : ℂ, t ≠ 0 → (q.eval₂
+      (aeval (fun i => Polynomial.C (G i) * Polynomial.X ^ w i)).toRingHom
+      (Polynomial.C V * Polynomial.X ^ e)).IsRoot t := by
+    intro t ht
+    rw [Polynomial.IsRoot.def, ← h t ht, ← Polynomial.coe_evalRingHom, Polynomial.hom_eval₂]
+    congr 1
+    · apply MvPolynomial.ringHom_ext
+      · intro r
+        simp only [RingHom.comp_apply, AlgHom.toRingHom_eq_coe, RingHom.coe_coe, aeval_C,
+          Polynomial.coe_evalRingHom, Polynomial.algebraMap_apply, Polynomial.eval_C]
+      · intro i
+        simp only [RingHom.comp_apply, AlgHom.toRingHom_eq_coe, RingHom.coe_coe, aeval_X,
+          Polynomial.coe_evalRingHom, Polynomial.eval_mul, Polynomial.eval_C, Polynomial.eval_pow,
+          Polynomial.eval_X]
+        rw [mul_comm]
+    · rw [Polynomial.coe_evalRingHom, Polynomial.eval_mul, Polynomial.eval_C, Polynomial.eval_pow,
+        Polynomial.eval_X, mul_comm]
+  have house_zero_2 := Polynomial.eq_zero_of_infinite_isRoot _
+    ((Set.finite_singleton (0 : ℂ)).infinite_compl.mono fun t ht => scaled_root_bound t ht)
+  have hcoeff := congrArg (fun p : Polynomial ℂ => p.coeff (e * q.natDegree)) house_zero_2
+  simp only [Polynomial.coeff_zero] at hcoeff
+  rw [← hcoeff, Polynomial.eval₂_eq_sum_range, Polynomial.finsetSum_coeff]
+  refine Finset.sum_congr rfl fun k hk => ?_
+  have analytic_bound_of_normalizer_reduction : k ≤ q.natDegree := Finset.mem_range_succ_iff.mp hk
+  rw [mul_pow, ← Polynomial.C_pow, ← pow_mul, ← mul_assoc, Polynomial.coeff_mul_X_pow']
+  split_ifs with hle
+  · rw [Polynomial.coeff_mul_C, ← Nat.mul_sub, AlgHom.toRingHom_eq_coe, RingHom.coe_coe,
+      coeff_eval_eq_weighted_component]
+  · exact absurd (Nat.mul_le_mul_left e analytic_bound_of_normalizer_reduction) hle
+
+private lemma exists_bounded_integer_lift {σ : Type*} (N : ℕ) (p : MvPolynomial σ ℚ)
+    (hp : ∀ d, (p.coeff d).den ∣ N) (a : ℕ) :
+    ∃ r : MvPolynomial σ ℤ, map (algebraMap ℤ ℚ) r = C ((N : ℚ) ^ (a + 1)) * p := by
+  have hmem : C ((N : ℚ) ^ (a + 1)) * p ∈ Set.range (map (algebraMap ℤ ℚ)) := by
+    rw [mem_range_map_iff_coeffs_subset]
+    intro x hx
+    obtain ⟨d, -, rfl⟩ := mem_coeffs_iff.mp hx
+    obtain ⟨k, hk⟩ := hp d
+    have hN : (N : ℚ) = (p.coeff d).den * k := by exact_mod_cast hk
+    refine ⟨(N : ℤ) ^ a * k * (p.coeff d).num, ?_⟩
+    rw [coeff_C_mul, eq_intCast]
+    push_cast
+    rw [← Rat.den_mul_eq_num, pow_succ, hN]
+    ring
+  obtain ⟨r, hr⟩ := hmem
+  exact ⟨r, hr⟩
+
+private lemma weighted_homogeneous_of_map {σ : Type*} {w : σ → ℕ} {m : ℕ}
+    {r : MvPolynomial σ ℤ} (h : (map (algebraMap ℤ ℚ) r).IsWeightedHomogeneous w m) :
+    r.IsWeightedHomogeneous w m := by
+  intro d hd
+  apply h
+  rw [coeff_map, eq_intCast]
+  exact_mod_cast hd
+
+private lemma polynomial_condition_of_real_coordinates {g M D : ℕ}
+    (hF : RealPolynomialCoordinates.theta_degree_condition g M D) :
+    scaled_theta_derivative_monic_relation g M D := by
+  classical
+  choose q hmonic hden hq using hF
+  intro I b
+  set n := (q I).natDegree with hn
+  set w := sum_rank_index g M with hw
+  have hlift : ∀ j : Fin n, ∃ r : MvPolynomial (Der_100 g M ⊕ Der_100 g M) ℤ,
+      map (algebraMap ℤ ℚ) r = C ((D : ℚ) ^ ((j : ℕ) + 1)) *
+        weightedHomogeneousComponent w (((j : ℕ) + 1) * (g + 1)) ((q I).coeff (n - 1 - j)) := by
+    intro j
+    refine exists_bounded_integer_lift D _ (fun d => ?_) _
+    rw [coeff_weightedHomogeneousComponent]
+    split_ifs
+    · exact hden _ _ _
+    · simp
+  choose d hd using hlift
+  refine ⟨n, d, fun j => weighted_homogeneous_of_map ?_, fun τ hτ hb z => ?_⟩
+  · have height_bound_prod := (isWeightedHomogeneous_C w ((D : ℚ) ^ ((j : ℕ) + 1))).mul
+      (weightedHomogeneousComponent_isWeightedHomogeneous (w := w) (((j : ℕ) + 1) * (g + 1))
+        ((q I).coeff (n - 1 - j)))
+    rw [zero_add] at height_bound_prod
+    rw [hd j]
+    exact height_bound_prod
+  set G : Der_100 g M ⊕ Der_100 g M → ℂ :=
+    Sum.elim (fun c => theta_value_at_level M τ c / theta_value_at_level M τ b)
+      (fun c => the_102 M τ z c) with hG
+  set V := theta_derivative_coordinate M τ z I b with hV
+  have hB := weighted_eval_coeff_sum w G (g + 1) V (q I) (fun t ht => by
+    have h0 := hq I τ z (Units.mk0 (theta_value_at_level M τ b)⁻¹ (inv_ne_zero hb)) (Units.mk0 t ht) hτ
+    have h_loc_24996 : (fun i => t ^ w i * G i) = Sum.elim
+        (fun c => ((Units.mk0 (theta_value_at_level M τ b)⁻¹ (inv_ne_zero hb) : ℂˣ) : ℂ) *
+          theta_value_at_level M τ c)
+        (fun c => ((Units.mk0 t ht : ℂˣ) : ℂ) * the_102 M τ z c) := by
+      funext i
+      cases i <;> simp [hw, sum_rank_index, hG, div_eq_mul_inv, mul_comm]
+    have com_102 : t ^ (g + 1) * V =
+        ((Units.mk0 (theta_value_at_level M τ b)⁻¹ (inv_ne_zero hb) : ℂˣ) : ℂ) ^ 2 *
+          ((Units.mk0 t ht : ℂˣ) : ℂ) ^ (g + 1) *
+            (period_frame_value M τ z I / (2 * Real.pi * Complex.I) ^ g) := by
+      simp only [Units.val_mk0, hV, theta_derivative_coordinate]
+      ring
+    rw [h_loc_24996, com_102]
+    exact h0)
+  rw [← hn] at hB
+  have hlead : (q I).coeff n = 1 := hmonic I
+  have htop : aeval G (weightedHomogeneousComponent w ((g + 1) * (n - n)) ((q I).coeff n)) = 1 := by
+    rw [hlead, Nat.sub_self, mul_zero,
+      (isWeightedHomogeneous_one ℚ w).weightedHomogeneousComponent_same, map_one]
+  have h_loc_5629 : ∀ j : Fin n, aeval G (d j) = (D : ℂ) ^ ((j : ℕ) + 1) *
+      aeval G (weightedHomogeneousComponent w ((g + 1) * (n - (n - 1 - j))) ((q I).coeff
+        (n - 1 - j))) := by
+    intro j
+    rw [← MvPolynomial.aeval_map_algebraMap ℚ, hd j, map_mul, aeval_C,
+      show (g + 1) * (n - (n - 1 - (j : ℕ))) = ((j : ℕ) + 1) * (g + 1) by
+        rw [show n - (n - 1 - (j : ℕ)) = (j : ℕ) + 1 by omega, mul_comm]]
+    simp
+  simp only [h_loc_5629]
+  rw [Finset.sum_range_succ, htop, one_mul] at hB
+  rw [Fin.sum_univ_eq_sum_range (fun j => (D : ℂ) ^ (j + 1) *
+      aeval G (weightedHomogeneousComponent w ((g + 1) * (n - (n - 1 - j))) ((q I).coeff
+        (n - 1 - j))) * ((D : ℂ) * V) ^ (n - 1 - j)) n]
+  have hsum : ∑ j ∈ Finset.range n, (D : ℂ) ^ (j + 1) *
+      aeval G (weightedHomogeneousComponent w ((g + 1) * (n - (n - 1 - j))) ((q I).coeff
+        (n - 1 - j))) * ((D : ℂ) * V) ^ (n - 1 - j) =
+      (D : ℂ) ^ n * ∑ k ∈ Finset.range n,
+        aeval G (weightedHomogeneousComponent w ((g + 1) * (n - k)) ((q I).coeff k)) * V ^ k := by
+    rw [Finset.mul_sum, ← Finset.sum_range_reflect]
+    refine Finset.sum_congr rfl fun j hj => ?_
+    have hjn : j < n := Finset.mem_range.mp hj
+    rw [show n - 1 - (n - 1 - j) = j by omega, mul_pow, show (D : ℂ) ^ n =
+      (D : ℂ) ^ (n - 1 - j + 1) * (D : ℂ) ^ j by rw [← pow_add]; congr 1; omega]
+    ring
+  rw [hsum, mul_pow, ← mul_add, add_comm (V ^ n), hB, mul_zero]
+
+public theorem real_coordinate_polynomial_condition :
+    RealPolynomialCoordinates.polynomial_bound_of_theta_degree :=
+  fun _ _ _ _ hF => polynomial_condition_of_real_coordinates hF
+
+end w_arith.AbelianHeights_1

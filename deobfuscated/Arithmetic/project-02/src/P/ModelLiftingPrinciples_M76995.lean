@@ -1,0 +1,33 @@
+import P.FinitePlaceNatCastLeOne_M62437
+import P.SquaredVandermondeFormula_M52489
+import P.SumRootsEqNegPow_M57240
+import P.FinitePlaceApplyIntegerLeOne_M34101
+import P.CoeffOneLinearPow_M03558
+import P.FinrankMulLeDivOfTower_M33097
+import P.NumberFieldIntegralityCondition_M20278
+import P.NumberFieldIntegrality_M06239
+import P.FactorizationOfCompScale_M08115
+import P.ExistsHomogeneousPowerCertificate_M80037
+import P.InfinitePlacePowerEstimate_M80125
+import P.ExistsHomogeneousPowerCertificate_M17093
+import P.BoundedDegreeRamificationEstimate_M40664
+import P.RootNeZeroOfCoeffZeroNeZero_M77421
+
+namespace w_arith.PolynomialLinearAlgebra_1.weighted_order_bound
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  weighted_extension_data := exists_integral_model_2
+  weighted_polynomial_data := number_field_integrality_15
+  order_polynomial_model := number_field_integrality_principle
+  weighted_order_certificate := exists_integral_solution
+  integrality_condition_2 := number_field_integrality_property_1
+  integral_condition := number_field_integrality_estimate
+  integrality_condition_1 := number_field_integrality_condition_15
+  integral_extension_condition_45 := number_field_integral_condition
+  integral_valuation_condition_1 := integral_valuation_estimate
+  integral_extension_condition_25 := number_field_integrality_30
+  integral_element_bound_1 := number_field_integrality
+  integer_ring_condition_1 := number_field_integrality_condition_19
+  integral_compatibility := number_field_integral_polynomial_principle
+
+end w_arith.PolynomialLinearAlgebra_1.weighted_order_bound

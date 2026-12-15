@@ -1,0 +1,34 @@
+import P.IdealConditionOfProperReduction_M57053
+import P.FiniteConditionOfProperReduction_M29214
+import P.AdjointSpectralConditionOfLocal_M66479
+import P.PolynomialConditionOfProperReduction_M36545
+import P.IdealConditionOfPolynomialBounds_M98596
+import P.FixedDegreeOfIdealConditions_M15503
+import P.PrimeIdealConditionOfReduction_M37353
+import P.PresentationParametersOfFixedDegree_M56372
+import P.HeightTransferOfProperReduction_M85056
+import P.FiniteConditionOfProperReduction_M20744
+import P.RingRelationOfHeightTransfer_M88294
+import P.TorsionCardLeDegreePow_M13505
+import P.ValuationIdealOfReduction_M07142
+
+namespace ProjectiveVarieties_1.F
+
+theorem valuation_ideal_consequences : ValuationIdealConsequences where
+  basic_result_eq := ideal_condition_of_proper_reduction
+  prime_ideal_eq := finite_condition_of_proper_reduction
+  split := adjoint_spectral_condition_of_local
+  aux_identity_eq := polynomial_condition_of_proper_reduction
+  multivariate_polynomial_eq := ideal_condition_of_polynomial_bounds
+  exists_uniform_bound_of_induction := fixed_degree_of_ideal_conditions
+  aux_multivariate_polynomial_eq := prime_ideal_condition_of_reduction
+  connected := presentation_parameters_of_fixed_degree
+  transfer := height_transfer_of_proper_reduction
+  maximal := finite_condition_of_proper_reduction_1
+  natural := ring_relation_of_height_transfer
+
+theorem ring_relation : ring_relation_condition :=
+  ring_relation_of_valuation_ideals ⟨padic_complex_valuation_partial_deriv, D.bihomogeneous_atlas_hypotheses.exists_bihomogeneous_coordinates, W.valuation_ideal_of_reduction padic_complex_valuation_partial_deriv E.effective_height_transfer.primitive_recursive, D.polynomial_reduction_laws.proper D.bihomogeneous_atlas_hypotheses, D.polynomial_reduction_laws.summand D.bihomogeneous_atlas_hypotheses⟩
+    valuation_ideal_consequences
+
+end ProjectiveVarieties_1.F

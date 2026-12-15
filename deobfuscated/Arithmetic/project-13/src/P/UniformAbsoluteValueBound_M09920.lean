@@ -1,0 +1,12 @@
+import P.EvalWeightedHomogeneousScale_M33132
+import P.FormallyEtaleDerivationExtension_M10645
+import P.ValuationMulVecLeOne_M50509
+
+namespace w_arith.FixedDegree_1
+
+theorem uniform_absolute_value_bound_4 : uniform_absolute_value_bound_3 :=
+  absolute_value_bound_of_integral_basis uniform_denominator_exists finite_place_reduction integral_element_property
+      archimedean_matrix_estimate
+    matrix_column_height_mono_of_compatibility arithmetic_integrality has_integral_basis_holds
+
+end w_arith.FixedDegree_1

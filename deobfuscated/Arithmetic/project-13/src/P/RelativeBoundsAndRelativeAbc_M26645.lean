@@ -1,0 +1,37 @@
+import P.MatrixChoicePrinciples_M63413
+import P.PowLeGeneratorStep_M32267
+import P.MulPowLePowHundred_M15184
+import P.AddTwoLeMajorant_M41117
+import P.HeightBoundOfDegreewiseEstimate_M33492
+import P.ExistsSiegelCombinationMatrix_M16263
+import P.NumField_MvPoly_M52485
+import P.MajorantIterateMono_M41692
+import P.PolynomialHeightConditionHolds_M91672
+import P.AbsoluteValueExtensionEstimate_M17868
+import P.ExistsIndependentMinor_M92969
+import P.ValuationEqExpNegOfOrderEq_M07078
+import P.EffectiveFormBoundMono_M46469
+import P.EffectiveFormBoundMono_M26164
+import P.EffectiveFormBoundMono_M17998
+import P.ArithmeticPolynomialBoundHolds_M92762
+import P.NumberFieldPolynomialConditionHolds_M21622
+import P.EffectiveFormBoundMono_M65039
+
+namespace w_arith.RelativeForm_1
+
+theorem relative_bounds_and_relative_abc : (∀ r n, RelativeAt_1 r n (polynomial_degree_bound_two_params r n) (polynomial_size_bound_of_degree_and_dimension r n)) ∧ relative_abc_condition :=
+  relative_at_bounds_and_relative_abc
+    ⟨arithmetic_polynomial_condition_1, growth_bound_lift, number_field_polynomial_condition_proof, number_field_polynomial_condition_11, siegel_prime_bound, ParameterFamilyControl.polynomial_height_condition_holds_12,
+        arithmetic_polynomial_condition_holds_12,
+      relative_form_arithmetic_polynomial_condition⟩
+    ⟨polynomial_height_condition_holds_13, number_field_evaluation_condition_holds, uniform_height_condition_holds, trace_bound_reduction_holds⟩
+    ⟨absolute_value_bound_condition_holds_2, arithmetic_absolute_value_bound_holds, absolute_value_compatibility_of_extension, absolute_height_condition_holds_5, number_field_absolute_value_condition_holds_1, absolute_value_comparison_holds,
+        modular_matrix_weight,
+      ParameterFamilyControl.absolute_value_field_condition_holds, ParameterFamilyControl.absolute_value_of_galois_model, place_absolute_value_condition_holds⟩
+    ⟨derivation_basis_indexed_by_triple_card, has_integral_solution_holds, effective_coset_condition_holds, factorial_growth_transfer_holds, arithmetic_polynomial_bound_holds_4, number_field_polynomial_condition_holds_18,
+        number_field_elimination_condition_holds, arithmetic_polynomial_condition_holds_5,
+      relative_abc_fixed_degree_reduction_holds, polynomial_relation_of_witt_and_dedekind, number_field_polynomial_condition_holds_13⟩
+
+theorem relative_abc_condition_holds : relative_abc_condition := relative_bounds_and_relative_abc.2
+
+end w_arith.RelativeForm_1

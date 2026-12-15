@@ -1,0 +1,173 @@
+import P.ExistsIntegralTraceDenominator_M09985
+import P.CurveIntegralityCorollary_M06321
+import P.DerivationsOfTranscendenceBasis_M12838
+import P.IntegralBasisComparison_M80944
+import P.NumberFieldCoordinateConditions_M15761
+import P.NumberFieldCoordinateConditions_M38154
+import P.LocalValuationConditionHolds_M96091
+import P.FieldRangeLeOfRatiosGenerate_M10986
+import P.ExistsPositiveTraceRatio_M75823
+import P.ExistsChartForParameterFiber_M72018
+import P.MRingComplexityFiltration_M36892
+import P.WittCoordinateLift_M37440
+import P.DedekindValuationProperty_M01137
+import P.DetScaledEvaluationMatrix_M46968
+import P.LinearFactorPowDvdOfWeightGap_M69204
+import P.ExistsMapOfAevalEqZeroIff_M08376
+import P.ValuativeRankOneBounds_M45408
+import P.ExistsBoundedLocalIdealExpansion_M00821
+import P.ColumnChoiceMemMul_M93693
+import P.ExistsApproxOfDecompositionInvariant_M50023
+import P.ShiftedCommutatorSandwichEqZero_M63899
+import P.ExistsHomogeneousPolynomialOverAlgebra_M62932
+import P.ExistsValuationComparisonFamily_M37825
+import P.ExistsRationalIntertwinerOfWeightVanis_M27361
+import P.PpComm_M24884
+import P.QuadrupleNormPerm_M93768
+import P.ValuationLeCoordinateBound_M16038
+import P.SpecializeRenameEqAevalMap_M75425
+import P.ValuationLeCoordinateBound_M76781
+import P.ValuationDerivationMulLe_M58456
+import P.ValuativeRankOneBounds_M70357
+import P.SmoothHomogeneousPresentation_M21678
+import P.ValuationDerivationMulLe_M87620
+import P.ValuationQuadruplePerm_M20444
+import P.OrderOneOfIsBigO_M27133
+import P.ArithmeticCompatibilityOfThreeComparis_M66724
+import P.PolynomialSumRangeBound_M46528
+import P.PairedRepresentationBounds_M51787
+import P.MatrixDescentOfGenerators_M08197
+import P.CubicSplittingHeightData_M40088
+import P.NumberFieldCoordinateConditions_M43740
+import P.WeightedIrreducibilityBounds_M99644
+import P.AlgebraicIndependentOfAdjoinEqTop_M54383
+import P.SmoothHomogeneousPresentation_M53427
+import P.PolynomialValuationConditionHolds_M74973
+import P.BoundedAevalOfCommonDenominator_M99343
+import P.ValuationPolynomialEstimate_M29753
+import P.PolynomialValuationCriterion_M82716
+import P.MaxEntryValuationLtInverseBound_M41015
+import P.FiniteValuationCondition_M78037
+import P.ContDiffClmApplyOfContDiff_M99074
+import P.ExistsChartForParameterFiber_M83817
+import P.PrimePowerModulusComparison_M44014
+import P.ExistsAnalyticInverseAdd_M80847
+import P.DirectionalWeightLtOfWeightLt_M72043
+import P.OrderOneOfIsBigO_M63348
+import P.AnalyticLocalSection_M88527
+import P.SubmoduleLimitModel_M62155
+import P.ValuationLeIffInvMulMemComap_M51276
+import P.ValuationInvariantPow_M23254
+import P.ValuationLeIffInvMulMemComap_M35371
+import P.DotProductSingletonWords_M93570
+import P.IsTermBinaryApply_M83386
+import P.OperatorMulEqOfCommutators_M08175
+import P.NondegenerateAdjointRepresentation_M00598
+import P.RatioMultiplierMono_M39827
+import P.PolynomialValuationConditionHolds_M54612
+import P.MonotoneValueGroupEndomorphism_M20191
+import P.ExistsQuarticDuplicationMatrix_M32673
+import P.AevalPderivPolynomialAeval_M95401
+import P.PlaceAlgebraMapLeOne_M66468
+import P.IntegralFieldRealizationNormOfCoords_M03057
+import P.HasDerivAtChartAffineLine_M42138
+import P.FiniteNormBound_M56312
+import P.IntegerCondition_M82941
+import P.OneCondition_M76983
+import P.FermionicVacuumRelationsHold_M70719
+import P.ValuationPolynomialEstimateOfFieldHypo_M42853
+import P.NumberFieldExtensionCondition_M32202
+import P.SquareCornerBoundsOfForm_M87121
+import P.ArithmeticLevelConditions_M88725
+import P.TrdegOfIndependentCoordinatePolynomial_M40709
+import P.PrimePowerModulusComparison_M67929
+import P.InvariantSetFamily_M17826
+import P.ExistsApproxOfDecompositionInvariant_M78689
+import P.HasDerivAtChartAffineLine_M13148
+import P.WeightGapEstimateOfHeightBound_M71748
+import P.HomogeneousVanishingBound_M75578
+import P.MultiplierOne_M21850
+import P.EqOfLevelEqOfOrderEq_M62575
+import P.LocalValuationTransfer_M95541
+import P.ValuationDerivationMulLe_M22240
+import P.MaximalCoordinateOfEquiv_M30712
+import P.FiniteConditionOfPermutedGap_M85317
+import P.LevelSevenFiberRelations_M72615
+import P.ValuationOfUnitDifferences_M61462
+
+namespace w_arith.CoprimeSumHypotheses
+
+section Curves_1
+open Polynomial Corollaries_1 w_arith.BaseValGeom
+
+theorem exists_local_equation_pair (h : Curves_1.sharp_uniform_mordell_count) : is_local_equation_pair := by
+  intro k K _ _ _ _ f t y hf hd ⟨h1, h2, h3, h4⟩
+  have hn : (X ^ 2 - C f : k[X][X]).natDegree = 2 := natDegree_X_pow_sub_C
+  exact (h k K f t y hf hd ⟨h1, h2, by simp [h3], by omega, by rw [hn, h4]⟩).2
+
+theorem valuation_geometry_estimate : fueter_polya_condition :=
+  have h := Curves_1.riemann_roch_dimension Curves_1.curve_absolute_value_compatibility Curves_1.curve_integrality_corollary (Curves_1.tower_pairing_reduction_holds Curves_1.curve_integrality_corollary)
+  dedekind_valuation_property h.2 (exists_local_equation_pair h.1)
+
+theorem exists_curve_derivation_bound : AffineRatioCover := prime_independence_condition_holds valuative_rank_one_bounds number_field_valuation_property_7 bombieri_lang_height_of_local
+
+theorem prime_valuation_estimate : invariant_pair_prime_valuation_condition := prime_valuation exists_curve_derivation_bound local_section_axioms padic_log_estimate number_field_valuation_of_dedekind
+
+theorem prime_valuation_bound_6 : prime_valuation_bound_1 := prime_valuation_property exists_curve_derivation_bound local_section_axioms padic_log_estimate number_field_valuation_of_dedekind
+end Curves_1
+
+section LevelSeven_1
+open w_arith.LevelSeven_1
+
+theorem exists_column_choice_for_det_product : Loc :=
+  have a : NaturalScalarFamilyCondition := ⟨exists_quadratic_valuation_estimates, equivariant_radial_contraction_of_reduction, valued_subfield_hypothesis_holds equivariant_radial_contraction_of_reduction, valuation_difference_bound_1⟩
+  have s := intermediate_field_valuation_property_4 a
+  ⟨a, s, polynomial_valuation_hypothesis_holds a s, polynomial_valuation_statement a s, polynomial_valuation_property_10 a s (polynomial_valuation_statement a s), intermediate_field_linear_independence_3 a s⟩
+
+theorem matrix_specialization_of_nonzero_coord : IsFiniteOrbitCover :=
+  ⟨exists_column_choice_for_det_product, valuation_polynomial_condition_holds_3 exists_column_choice_for_det_product, polynomial_valuation_condition_holds exists_column_choice_for_det_product, directional_polynomial_condition_holds exists_column_choice_for_det_product, valuation_lifting_condition_holds exists_column_choice_for_det_product,
+    polynomial_valuation_condition_holds_5 exists_column_choice_for_det_product.2.1 (valuation_polynomial_condition_holds_3 exists_column_choice_for_det_product) (polynomial_valuation_condition_holds exists_column_choice_for_det_product) (directional_polynomial_condition_holds exists_column_choice_for_det_product) (valuation_lifting_condition_holds exists_column_choice_for_det_product),
+    polynomial_valuation_condition_holds_3, polynomial_valuation_condition_holds_8, valuation_constraint_of_exponent_gap, exists_common_maximizer⟩
+
+theorem local_section_estimate : local_section_bound :=
+  finite_valuation_condition_14 (polynomial_valuation_condition_holds_9 matrix_specialization_of_nonzero_coord) (number_field_polynomial_condition_215 matrix_specialization_of_nonzero_coord (valuation_extension_condition_holds_8 exists_column_choice_for_det_product)) (polynomial_valuation_bound_4 matrix_specialization_of_nonzero_coord)
+    (valuation_polynomial_estimate_1 matrix_specialization_of_nonzero_coord) (polynomial_valuation_criterion_8 matrix_specialization_of_nonzero_coord valuation_polynomial_condition_holds_2) (directional_estimate_of_finite_orbit_cover matrix_specialization_of_nonzero_coord valuation_polynomial_condition_holds_2)
+
+theorem local_derivation_defect : square_corner_absolute_value_condition :=
+  absolute_valuation_bound_holds (logarithmic_sum_bound_holds (PolyValuations.primitive_recursive_of_valuation PolyValuations.prime_field_continuity) rational_field_property_1 matrix_specialization_of_nonzero_coord)
+end LevelSeven_1
+
+section ExtValProp
+open w_arith.ExtValProp
+
+theorem polynomial_bound_and_embedding : relation_action_and_interpolation_estimate ∧ GeneratedSublatticeEmbedding :=
+  have r := number_field_valuation_condition_holds_1
+  have c := intermediate_valuation_property_holds_1 r
+  have t := polynomial_valuation_hypothesis_holds r c
+  have e := intermediate_valuation_relation t (fermionic_vacuum_relations_2 r c t) (ValuedVacuum r c t) polynomial_valuation_condition_holds_3 polynomial_valuation_condition_holds_8 exists_common_maximizer
+  ⟨polynomial_valuation_condition_holds_9 c t polynomial_valuation_condition_holds_3 polynomial_valuation_condition_holds_8 exists_common_maximizer e (fermionic_vacuum_relations_1 r c t) (fermionic_vacuum_relations_3 r c t)
+      (fermionic_vacuum_relations r c t) (fermionic_vacuum_relations_hold r c t),
+    core_assertion_1 c polynomial_valuation_condition_holds_3 polynomial_valuation_condition_holds_8 exists_common_maximizer e (primitive_derivation_of_smooth_presentation r c t) flat_and_local_section_of_dyadic_rescaling (vacuum_relations_of_field_data r c t)⟩
+end ExtValProp
+
+open w_arith.BaseValGeom w_arith.ValueGroupArithmetic in
+theorem standard_monomial_pair : four_term_equation_condition_2 :=
+  have c := ExtValProp.intermediate_valuation_property_holds_1 ExtValProp.number_field_valuation_condition_holds_1
+  four_term_condition_holds valuation_geometry_estimate
+    (finite_norm_estimate_3 PolyValuations.prime_field_continuity (weierstrass_valuation_criterion local_valuation_condition_holds_9) number_field_valuation_of_dedekind prime_valuation_estimate prime_valuation_bound_6
+      (finite_norm_condition_holds finite_norm_estimate_4 prime_valuation_condition_holds_2 LevelSeven_1.singular_value_mem_ideal_sq))
+    ExtValProp.matrix_finset_of_valuation ExtValProp.prime_specialization_of_uniformizer_criterion
+    (valuation_extension_of_local_bounds ExtValProp.number_field_valuation_condition_holds_1 c (ExtValProp.polynomial_valuation_hypothesis_holds ExtValProp.number_field_valuation_condition_holds_1 c) ExtValProp.matrix_finset_of_valuation polynomial_bound_and_embedding.1
+      polynomial_bound_and_embedding.2 finite_norm_estimate_4 finite_norm_bound_9 integer_condition one_condition fermionic_vacuum_relations_hold valuation_field_property_holds number_field_extension_condition_150
+      graded_operator_expansion polynomial_jet_compatibility_of_pos arithmetic_level_conditions finite_norm_inequality)
+
+open w_arith.BaseValGeom w_arith.distance_configuration_condition in
+theorem field_valuation_condition_holds_2 : field_tower_condition_for_lifted_quadruple :=
+  field_valuation_property_1 valuation_geometry_estimate local_derivation_defect
+    (integral_field_valuation PolyValuations.prime_field_continuity (weierstrass_valuation_criterion local_valuation_condition_holds_9) number_field_valuation_of_dedekind prime_valuation_estimate prime_valuation_bound_6
+      (integral_matrix_property_2 prime_valuation_condition_holds_2 LevelSeven_1.singular_value_mem_ideal_sq LevelSeven_1.residue_bound_lower))
+    (valuation_condition_of_binary_coordinates LevelSeven_1.sum_imaginary_smul_eq_1 nonpos_of_binary_coordinates_1 matrix_specialization_of_nonzero_coord local_section_estimate (number_field_absolute_value_bound_28 matrix_specialization_of_nonzero_coord local_section_estimate) valuation_interval_condition
+      (field_valuation_criterion_1 valued_field_condition_holds valued_field_condition_holds_2 exists_admissible_direction valuation_interval_condition))
+    LevelSeven_1.ExplicitInequalities_1.invariant_set_family_2 standard_monomial_pair
+
+end w_arith.CoprimeSumHypotheses

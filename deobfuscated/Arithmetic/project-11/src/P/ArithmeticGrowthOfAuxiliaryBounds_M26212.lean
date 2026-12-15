@@ -1,0 +1,7 @@
+import P.PrimeStabilizerCondition_M41859
+
+namespace CountingFields_1.InvariantPolynomialCorrespondence
+
+export ExplicitBounds_1.NumberFieldIdeals_1.ArithmeticModel (number_field_element_bound)
+
+end CountingFields_1.InvariantPolynomialCorrespondence

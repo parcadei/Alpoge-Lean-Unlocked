@@ -1,0 +1,16 @@
+import P.FiniteSystemOfPolynomialConditions_M27151
+import P.PolynomialMatrixOfAdmissible_M03899
+import P.PolynomialCriterionOfLevelBounds_M84685
+
+set_option autoImplicit false
+
+namespace differentiable_function_integral_estimate.J
+open SiegelGeometry BasicData
+
+theorem com_108 : FiniteSystemHypotheses := finite_system_of_polynomial_conditions polynomial_matrix_of_admissible polynomial_criterion_of_level_bounds
+
+theorem residue_factors_through_zmod : square_corner_polynomial_hypothesis_1 := polynomial_condition_of_finite_system com_108
+
+theorem polynomial_and_dedekind_conditions_of_lifting : subgroup_growth_of_domain_height_bound ∧ orbit_height_of_height_degree_bound := polynomial_system_of_valuation_bounds com_108
+
+end differentiable_function_integral_estimate.J

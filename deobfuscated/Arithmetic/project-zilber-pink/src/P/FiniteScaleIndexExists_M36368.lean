@@ -1,0 +1,16 @@
+import Mathlib
+import P.FermionicVacuumRelations_M82269
+import P.FiniteFieldConditionOfPolynomialData_M48456
+import P.StableUnderFiberExtension_M15053
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace residue_matrix_condition_6.X
+
+theorem finite_scale_index_exists : finite_scale_index := finite_scale_of_polynomial_condition residue_matrix_condition_6.E.polynomial_conversion_property_2
+
+theorem finite_field_condition_of_modular_data (h_le_3014 : residue_matrix_condition_6.E.exists_unique_coordinate_derivation) : dedekind_extension_hypothesis_4 :=
+  finite_field_condition_of_polynomial_data_1 residue_matrix_condition_6.E.complex_basic_locus_finite_and_descends residue_matrix_condition_6.E.polynomial_conversion_property_2 h_le_3014
+
+end residue_matrix_condition_6.X

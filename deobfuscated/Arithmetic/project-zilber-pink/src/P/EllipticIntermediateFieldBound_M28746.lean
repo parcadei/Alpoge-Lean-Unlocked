@@ -1,0 +1,13 @@
+import Mathlib
+import P.MarkedLabelAlgebraMap_M61209
+import P.MulMemLatticeIffSmulEqZero_M52327
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace EllipticFunctionArithmetic.G
+
+theorem elliptic_intermediate_field_bound_1 : EllipticFunctionArithmetic.G.weierstrass_condition_of_non_cm :=
+  EllipticFunctionArithmetic.G.integer_bound_of_intermediate_field EllipticFunctionArithmetic.G.intermediate_field_linear_bound
+
+end EllipticFunctionArithmetic.G

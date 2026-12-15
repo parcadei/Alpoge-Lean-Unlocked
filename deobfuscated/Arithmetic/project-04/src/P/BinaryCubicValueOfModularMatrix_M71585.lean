@@ -1,0 +1,16 @@
+import Mathlib
+import P.FrameSubNeZero_M36858
+import P.WeierstrassFieldConditionHolds_M29465
+import P.AdditiveValuationEqNegLog_M39547
+import P.OneLeAbsNormHeightOnePrime_M47083
+import P.ScaledCorrectionsMemValuationSubring_M39209
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace residue_matrix_condition_6.F
+
+theorem binary_cubic_value_of_modular_matrix : residue_matrix_condition_6.F.binary_cubic_value_1 :=
+  residue_matrix_condition_6.F.binary_cubic_value_of_forms residue_matrix_condition_6.F.weierstrass_field_property_holds residue_matrix_condition_6.G.number_field_place_property residue_matrix_condition_6.G.height_one_field_condition residue_matrix_condition_6.G.automorphic_forms_property
+
+end residue_matrix_condition_6.F

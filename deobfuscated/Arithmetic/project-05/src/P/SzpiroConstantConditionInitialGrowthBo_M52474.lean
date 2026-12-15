@@ -1,0 +1,94 @@
+import P.EtaleSolutionOfDegreeStep_M15099
+import P.NumberFieldDegreeHypothesisHolds_M18111
+import P.PrimePolynomialDegreeBoundOfFieldEstim_M19069
+
+namespace w_arith.NatBounds.NaturalBounds_1
+
+open Corollaries_1
+
+theorem szp_100 : szpiro_constant_condition (initial_growth_bound ExplicitConstantsForm_1.integerConstant_1) :=
+  number_field_height_hypothesis_holds _ ExplicitConstantsForm_1.natural_inequality_at_reciprocal
+
+theorem szpiro_bound_for_sequence_threshold : unary_szpiro_bound (sequence_threshold ExplicitConstantsForm_1.integerConstant_1) :=
+  number_field_degree_hypothesis_holds _ ExplicitConstantsForm_1.natural_inequality_at_reciprocal
+
+theorem unary_growth_condition_for_szpiro_bound : unary_growth_condition (szpiro_bound_of_unary_function ExplicitConstantsForm_1.integerConstant_1) :=
+  arithmetic_projector_condition_holds _ ExplicitConstantsForm_1.natural_inequality_at_reciprocal
+
+theorem OverField_1 : szpiro_constant_bound (szpiro_bound_of_unary_function ExplicitConstantsForm_1.integerConstant_1) :=
+  dedekind_condition_holds_1 _ ExplicitConstantsForm_1.natural_inequality_at_reciprocal
+
+theorem szpiro_bound_from_integer_constant : szpiro_bound_condition_1 (szpiro_index_threshold ExplicitConstantsForm_1.integerConstant_1) :=
+  arithmetic_ideal_condition_holds _ ExplicitConstantsForm_1.natural_inequality_at_reciprocal
+
+theorem uniform_szpiro_bound_from_recursive_growth : szpiro_uniform_bound (szpiro_recursive_growth_bound ExplicitConstantsForm_1.integerConstant_1) :=
+  number_field_integrality_hypothesis_holds _ ExplicitConstantsForm_1.natural_inequality_at_reciprocal
+
+theorem exists_pos_period_on : szpiro_index_bound_condition (iterated_parameter_bound ExplicitConstantsForm_1.integerConstant_1) :=
+  number_field_bound_condition_holds _ ExplicitConstantsForm_1.natural_inequality_at_reciprocal
+
+theorem uniform_szpiro_condition_for_final_growth_bound : uniform_szpiro_condition (final_growth_bound ExplicitConstantsForm_1.integerConstant_1) :=
+  dedekind_ideal_condition_holds_3 _ ExplicitConstantsForm_1.natural_inequality_at_reciprocal
+
+theorem szpiro_parameter_and_uniform_parameter_bounds :
+    szpiro_parameter_bound (szpiro_bound_of_binary_function ExplicitConstantsForm_1.degree_step_bound) ∧ szpiro_uniform_parameter_bound (szpiro_bound_of_binary_function ExplicitConstantsForm_1.degree_step_bound) :=
+  arithmetic_extension_condition_holds _ ExplicitConstantsForm_1.etale_solution_of_degree_step
+
+theorem szpiro_exponent_and_two_parameter_bounds :
+    szpiro_exponent_bound (szpiro_bound_of_binary_function ExplicitConstantsForm_1.degree_step_bound) ∧ szpiro_two_parameter_bound (szpiro_auxiliary_bound ExplicitConstantsForm_1.degree_step_bound) :=
+  uniform_number_field_bound_holds _ ExplicitConstantsForm_1.etale_solution_of_degree_step
+
+theorem szpiro_growth_condition_for_degree_bound : szpiro_growth_condition (szpiro_degree_bound ExplicitConstantsForm_1.degree_step_bound) :=
+  local_height_condition_holds_2 _ ExplicitConstantsForm_1.etale_solution_of_degree_step
+
+theorem sharp_szpiro_and_j_invariant_height_field_bounds :
+    SzpiroFieldSharpWith_1 (szpiroFieldSharpConst_1 ExplicitConstantsForm_1.sharpConstant_1) ∧
+      JInvariantHeightFieldSharpWith_1 (szpiroFieldSharpConst_1 ExplicitConstantsForm_1.sharpConstant_1) :=
+  number_field_integrality_holds_1 _ ExplicitConstantsForm_1.sharp_abc_reciprocal_bound
+
+theorem sharp_szpiro_field_bounds :
+    GeneralisedSzpiroFieldSharpWith_1 (szpiroFieldSharpConst_1 ExplicitConstantsForm_1.sharpConstant_1) ∧
+      binary_szpiro_constant_bound (szpiro_degree_bound_at_index ExplicitConstantsForm_1.sharpConstant_1) :=
+  dedekind_extension_condition_holds_8 _ ExplicitConstantsForm_1.sharp_abc_reciprocal_bound
+
+theorem integral_model_prime_polynomial_growth :
+    IntegralModel.prime_polynomial_growth_condition_2 (IntegralModel.prime_estimate_degree_bound ExplicitConstantsForm_1.degree_step_bound) :=
+  IntegralModel.prime_polynomial_growth_of_number_field_estimate ExplicitConstantsForm_1.etale_solution_of_degree_step
+
+theorem integral_model_prime_polynomial_bound_spec :
+    IntegralModel.prime_polynomial_bound_spec_1 (IntegralModel.polynomial_degree_bound_of_function ExplicitConstantsForm_1.degree_step_bound) :=
+  IntegralModel.prime_polynomial_bound_of_field_estimate ExplicitConstantsForm_1.etale_solution_of_degree_step
+
+theorem integral_model_polynomial_prime_threshold_spec :
+    IntegralModel.polynomial_prime_threshold_spec (IntegralModel.polynomial_degree_threshold_2 ExplicitConstantsForm_1.degree_step_bound) :=
+  IntegralModel.polynomial_prime_threshold_spec_of_estimate ExplicitConstantsForm_1.etale_solution_of_degree_step
+
+theorem integral_model_degree_step_bound :
+    IntegralModel.prime_polynomial_degree_bound_spec (IntegralModel.polynomial_stage_bound ExplicitConstantsForm_1.degree_step_bound) :=
+  IntegralModel.prime_polynomial_degree_bound_of_field_estimate ExplicitConstantsForm_1.etale_solution_of_degree_step
+
+theorem integral_model_prime_polynomial_height_bound :
+    IntegralModel.prime_polynomial_height_bound_spec (IntegralModel.degree_parameter_bound_of_binary_function ExplicitConstantsForm_1.degree_step_bound) :=
+  IntegralModel.prime_polynomial_height_of_number_field_estimate ExplicitConstantsForm_1.etale_solution_of_degree_step
+
+theorem integral_model_polynomial_bound_at_constant :
+    IntegralModel.polynomial_bound_at_constant (IntegralModel.polynomial_global_bound ExplicitConstantsForm_1.degree_step_bound) :=
+  IntegralModel.polynomial_bound_at_constant_of_field_estimate ExplicitConstantsForm_1.etale_solution_of_degree_step
+
+theorem integral_model_prime_polynomial_parameter_bound :
+    IntegralModel.prime_polynomial_parameter_bound_spec (IntegralModel.integral_extension_bound_2 ExplicitConstantsForm_1.degree_step_bound) :=
+  IntegralModel.prime_parameter_bound_of_number_field_estimate ExplicitConstantsForm_1.etale_solution_of_degree_step
+
+theorem growth_condition_polynomial_size_bound :
+    IntegralModel.growth_function_condition_2 (IntegralModel.polynomial_size_bound_3 ExplicitConstantsForm_1.degree_step_bound) :=
+  IntegralModel.polynomial_size_growth_of_number_field_estimate ExplicitConstantsForm_1.etale_solution_of_degree_step
+
+theorem integral_model_polynomial_prime_count_spec :
+    IntegralModel.polynomial_prime_count_spec (IntegralModel.polynomial_coefficient_bound_2 ExplicitConstantsForm_1.degree_step_bound) :=
+  IntegralModel.polynomial_prime_count_spec_of_field_estimate ExplicitConstantsForm_1.etale_solution_of_degree_step
+
+theorem integral_model_prime_polynomial_degree_condition :
+    IntegralModel.prime_polynomial_degree_condition (IntegralModel.polynomial_height_bound_4 ExplicitConstantsForm_1.degree_step_bound) :=
+  IntegralModel.prime_polynomial_degree_of_number_field_estimate ExplicitConstantsForm_1.etale_solution_of_degree_step
+
+end w_arith.NatBounds.NaturalBounds_1

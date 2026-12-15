@@ -1,0 +1,16 @@
+import P.WittMatrixResidueComparison_M56778
+import P.IndependentSumMatrixEstimate_M60458
+import P.PairedResidueBoundEqMul_M14689
+import P.FiltrationSumTranslate_M09841
+import P.WittMatrixResidueComparison_M43746
+import P.SpecializationCoeffZero_M71241
+
+namespace w_arith.AllDegreesForm_1
+
+theorem prime_modular_estimate : local_measure_of_independent_sum_conditions :=
+  ExactFibreBounds.FixedPairDecomposition.modular_prime_criterion_2 ExactFibreBounds.FixedPairDecomposition.exists_root_mod_prime ExactFibreBounds.FixedPairDecomposition.transfer_residue_approximation
+    ExactFibreBounds.FixedPairDecomposition.prime_congruence_3 ExactFibreBounds.FixedPairDecomposition.modular_prime_criterion ExactFibreBounds.FixedPairDecomposition.modular_prime_condition_holds_2
+        ExactFibreBounds.FixedPairDecomposition.identity_matrix_witness_holds
+    ExactFibreBounds.FixedPairDecomposition.exists_modular_matrix ExactFibreBounds.auxiliary_ideal_hypothesis_holds
+
+end w_arith.AllDegreesForm_1

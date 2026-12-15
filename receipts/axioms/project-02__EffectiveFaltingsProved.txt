@@ -1,0 +1,4 @@
+'EffectiveFaltingsProof.faltings_coset_bound_eq' does not depend on any axioms
+'EffectiveFaltingsProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveFaltingsProof.effective_faltings_of_iterated_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveFaltingsProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]

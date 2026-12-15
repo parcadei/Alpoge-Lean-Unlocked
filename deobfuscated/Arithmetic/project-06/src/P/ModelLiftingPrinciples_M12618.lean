@@ -1,0 +1,51 @@
+import P.HomCongruenceOfTraceNondegenerate_M05927
+import P.ValuationGrowthOfAuxiliaryBounds_M54961
+import P.EtaleAtPlace_M73874
+import P.ProductFormula_M76803
+import P.WeightedIdealSheafReductionHolds_M91554
+import P.LocalGeneratorMemStalkIdeal_M17274
+import P.ExistsAffineSpecPreimage_M89532
+import P.ExistsGramFormOfSmoothCoordinates_M85030
+
+namespace w_arith.NumberFieldNorms
+open AbcStatement_1 w_arith.V w_arith.V.SchemeSetting_1 w_arith.V.number_field_polynomial_2 w_arith.MonotoneChainCompleteness w_arith.MonotoneChainCompleteness.ArithmeticValuations w_arith.LogarithmicHeights_1
+
+structure ModelLiftingPrinciples : Prop where
+  frames : LogarithmicHeights_1.ModelLiftingPrinciples
+  number_field_polynomials_1 : valuation_condition_of_modulus_approximation
+  number_field_norm : number_field_valuation_reduction
+  arithmetic_parameters : valuation_uniformity_of_local_global_estimates
+  natural_bounds : size_inequalities_of_iteration_hypothesis
+  logarithmic_data : scheme_condition_of_effective_vojta
+  finite_field_family : valued_extension_transfer
+
+theorem valuation_condition_of_model_lifting (p : ModelLiftingPrinciples) : valuation_uniformity_condition :=
+  have k := absolute_value_duality_laws
+  p.arithmetic_parameters k.exists_finsupp_finite_place_exponents k.dual growth_duality_hypotheses_of_size_bounds.reg geometric_field_criterion (k.valuation_implication arithmetic_valuation_1) valuation_growth_of_auxiliary_bounds.regular p.frames.global_valuation_condition_holds_1
+    (valuation_equality_condition_holds k.exists_finsupp_finite_place_exponents growth_duality_hypotheses_of_size_bounds.reg valuation_growth_of_auxiliary_bounds.transfer) (polynomial_absolute_value_2 k.exists_finsupp_finite_place_exponents growth_duality_hypotheses_of_size_bounds.reg growth_duality_hypotheses_of_size_bounds.linear valuation_growth_of_auxiliary_bounds.transfer)
+    (valuation_height_bound_holds k.exists_finsupp_finite_place_exponents height_induction_hypotheses.core_criterion_2 height_induction_hypotheses.bounded height_induction_hypotheses.root growth_duality_hypotheses_of_size_bounds.reg growth_duality_hypotheses_of_size_bounds.dependent valuation_growth_of_auxiliary_bounds.transfer)
+    (p.number_field_polynomials_1 (local_number_field_of_finite_place_conditions etale_at_place_1 scheme_valuation_approximation number_field_extension_condition_holds valuation_growth_of_auxiliary_bounds.base)
+      valuation_growth_of_auxiliary_bounds.sizes (polynomial_condition_of_model_lifting valuation_growth_of_auxiliary_bounds p.frames) fun g => valuation_bound_of_model_lifting valuation_growth_of_auxiliary_bounds p.frames (g + 1))
+    (p.number_field_norm k.exists_finsupp_finite_place_exponents growth_duality_hypotheses_of_size_bounds.reg valuation_growth_of_auxiliary_bounds.transfer)
+
+theorem sharp_abc_reduction (p : ModelLiftingPrinciples) : NumberFieldNorms.effective_vojta_with_index_bound ∧ algebraic_place_condition genus_tower_bound := by
+  have h := valuation_condition_of_model_lifting p _ _ degree_growth_estimate
+  beta_reduce at h
+  exact (p.logarithmic_data (p.natural_bounds valuation_growth_of_auxiliary_bounds.power_growth_bound)).1 h
+
+theorem combined_number_field_bounds (p : ModelLiftingPrinciples) : height_place_sum_discriminant_inequality ∧ weighted_divisor_discriminant_inequality ∧ (effective_vojta_with_iteration_bound → effective_vojta_height_bound) :=
+  have atlas := arithmetic_valuation_condition_holds_4 number_field_extension_property_6 exists_affine_generators scheme_condition_holds
+    (finite_place_bound_holds_1 scheme_condition_holds)
+  have poly := place_compatibility_holds absolute_value_extension_laws_1
+  have exi_138 := finite_set_bound_reduction_holds (valuative_independence valuation_comparison_holds_1 exists_trace_polynomial) atlas absolute_value_duality_laws.dual
+    valuation_center_exists
+  have divisor := MonotoneChainCompleteness.valuation_extension_condition_holds_5 absolute_value_extension_laws_1 poly clear_local_denominators
+  have ideal := ArithmeticValuations.valuation_extension_condition_holds_5 absolute_value_extension_laws_1 poly clear_local_denominators
+  have bounded := (weighted_ideal_sheaf_reduction_holds absolute_value_extension_laws_1 atlas exi_138 absolute_value_duality_laws.dual scheme_valuation_approximation
+    number_field_extension_condition_holds poly divisor local_arithmetic_condition_holds product_formula_1 ideal _ vojta_conjecture_holds.2 _).1
+    (sharp_abc_reduction p).2
+  ⟨bounded, modular_independence_reduction_holds absolute_value_extension_laws_1 exists_affine_generators bounded,
+    p.finite_field_family absolute_value_extension_laws_1 atlas exi_138 absolute_value_duality_laws.dual scheme_valuation_approximation number_field_extension_condition_holds poly divisor
+      local_arithmetic_condition_holds product_formula_1 ideal _ vojta_conjecture_holds.2⟩
+
+end w_arith.NumberFieldNorms

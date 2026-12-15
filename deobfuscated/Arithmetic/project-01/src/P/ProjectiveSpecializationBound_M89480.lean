@@ -1,0 +1,31 @@
+import P.ArithmeticFunctionFamily_M32806
+import P.PrimitiveElementPresentation_M89957
+
+set_option autoImplicit false
+noncomputable section
+namespace UniformBounds_1
+open IntermediateField GT ValuedFieldExtensions_6 ValuedFieldExtensions_3.DifferentialGeneratingSystem.J Submodule Set
+open DynamicalSetting_1 (base_field)
+def intermediate_field_polynomial_condition_5 : Prop := valuative_chart_principle fun k F L K _ _ _ _ _ _ _ _ j => GeometricReductionHypotheses k K → IndependentTriple F j → ∀ (σ ι : Type) [Fintype σ] [DecidableEq σ] [Fintype ι] (z : σ → K) D (x : ι → K) m c g, extension_valuation_condition k K →
+  OrthogonalTripotentDecomposition (k := F) (j ∘ z) D → PairedRepresentationBounds D m (fun O => ht (j ∘ x) O ^ c) g → g ∈ span F (range j)
+def projective_box_power_comparison : Prop := valuative_chart_principle fun k F L K _ _ _ _ _ _ _ _ j => extension_valuation_condition k K → extension_valuation_condition k F → GeometricReductionHypotheses k K → IndependentTriple F j → ∀ (τ σ : Type) [Fintype τ] [DecidableEq τ] [Fintype σ] [DecidableEq σ]
+  (h_loc_21430 : ValuationSubring F) (u : τ → F) i (z : σ → K), is_valuation_minimal k h_loc_21430 u i → siegel_uniformization_1 h_loc_21430 (u i) → IsTranscendenceBasis k z → ∃ O : ValuationSubring L, O.comap (algebraMap F L) = h_loc_21430 ∧
+    is_valuation_minimal k O (Sum.elim (algebraMap F L ∘ u) (j ∘ z)) (.inl i) ∧ siegel_uniformization_1 O (algebraMap F L (u i)) ∧
+    ∀ (ι : Type) [Fintype ι] (a : ι → F) (f : ι → K), LinearIndependent k f → O.valuation (∑ l, a l • j (f l)) = sup_coordinate_valuation O (algebraMap F L ∘ a)
+def general_type_intermediate_field_descent : Prop := valuative_chart_principle fun k F L K _ _ _ _ _ _ _ _ j => ∀ [Algebra base_field k], extension_valuation_condition base_field k → extension_valuation_condition k F → GeometricReductionHypotheses k F → extension_valuation_condition k K → GeometricReductionHypotheses k K → IndependentTriple F j →
+  ∀ W : IntermediateField F L, GeneralType_1 F W → ∃ C : IntermediateField k K, W = adjoin F (j '' C)
+def general_type_descent_of_valuation_comparison : Prop := dehomogenization_coeff_spec_1 → valuation_comparison_principle_1 → etale_solution_closure_laws → siegel_family_number_field_valuation_condition → prime_arithmetic_condition → differential_span_height_comparison → complex_family_condition → intermediate_field_polynomial_condition_5 → projective_box_power_comparison → minor_function_space → general_type_intermediate_field_descent
+def polynomial_descent_of_iterate : Prop := valuative_chart_principle fun k F L K _ _ _ _ _ _ _ _ j => IsAlgClosed k → extension_valuation_condition k K → IndependentTriple F j → ∀ W : IntermediateField F L, GeneralType_1 F W → ∃ C : IntermediateField k K, W = adjoin F (j '' C)
+def independent_triple_descent_of_elimination : Prop := prime_arithmetic_condition → mv_polynomial_elimination_condition → general_type_intermediate_field_descent → polynomial_descent_of_iterate
+def valued_extension_condition_7 : Prop := lie_valuation_induction fun k K _ _ _ => IsAlgClosed k → extension_valuation_condition k K → ∃ V : Submodule k K, V.FG ∧ ∀ W : IntermediateField k K, GeneralType_1 k W →
+  ∃ E ≤ V, W = adjoin k {a | ∃ g ∈ E, ∃ g' ∈ E, a = g / g'}
+def valuation_extension_statement : Prop := dehomogenization_coeff_spec_1 → complex_family_condition → GeneralPosition_1.Bounded_1 → valued_extension_condition_7
+def finite_general_type_subfields_of_descent : Prop := parabolic_automorphism_condition → prime_arithmetic_condition → local_compatibility_valuation_condition → valued_extension_condition_7 → polynomial_descent_of_iterate → intermediate_field_count_bound
+def finite_aut_of_general_type : Prop := lie_valuation_induction fun k W _ _ _ => IsAlgClosed k → GeneralType_1 k W → Finite (W ≃ₐ[k] W)
+def finite_aut_of_dehomogenization_criteria : Prop := dehomogenization_coeff_spec_1 → parabolic_automorphism_condition → prime_arithmetic_condition → scalar_matrix_of_derivation_relations → ideal_extension_condition → finite_aut_of_general_type
+def embedding_control_of_finite_aut : Prop := parabolic_automorphism_condition → intermediate_field_count_bound → finite_aut_of_general_type → PrimitiveElementPresentation
+theorem projective_specialization_bound (exists_homogeneous_of_bounded_polynomial : dehomogenization_coeff_spec_1) (dvd_of_locally_bounded_ratio : valuation_comparison_principle_1) (finite_bound_of_analytic_condition : etale_solution_closure_laws) (rel : siegel_family_number_field_valuation_condition) (sub : parabolic_automorphism_condition) (exists_ring_model_of_product_independence : prime_arithmetic_condition) (pow : differential_span_height_comparison) (fin : complex_family_condition) (exi_145 : mv_polynomial_elimination_condition) (vec : scalar_matrix_of_derivation_relations) (exists_integral_commutator_expansion : minor_function_space) (pro_100 : local_compatibility_valuation_condition) (uniform_algebra_bounds_of_dehomogenization : ideal_extension_condition) (b : GeneralPosition_1.Bounded_1)
+    (den : intermediate_field_polynomial_condition_5) (exists_bounded_specializations : projective_box_power_comparison) (tendsto_inv_pow_at_top_zero : general_type_descent_of_valuation_comparison) (r : independent_triple_descent_of_elimination) (embedding_comparison_of_general_type : valuation_extension_statement) (uniform_valued_extension_condition_holds : finite_general_type_subfields_of_descent) (uniform_valuation_bounds : finite_aut_of_dehomogenization_criteria) (map : embedding_control_of_finite_aut) : intermediate_field_count_bound ∧ PrimitiveElementPresentation :=
+  have s := uniform_valued_extension_condition_holds sub exists_ring_model_of_product_independence pro_100 (embedding_comparison_of_general_type exists_homogeneous_of_bounded_polynomial fin b) (r exists_ring_model_of_product_independence exi_145 (tendsto_inv_pow_at_top_zero exists_homogeneous_of_bounded_polynomial dvd_of_locally_bounded_ratio finite_bound_of_analytic_condition rel exists_ring_model_of_product_independence pow fin den exists_bounded_specializations exists_integral_commutator_expansion))
+  ⟨s, map sub s (uniform_valuation_bounds exists_homogeneous_of_bounded_polynomial sub exists_ring_model_of_product_independence vec uniform_algebra_bounds_of_dehomogenization)⟩
+end UniformBounds_1

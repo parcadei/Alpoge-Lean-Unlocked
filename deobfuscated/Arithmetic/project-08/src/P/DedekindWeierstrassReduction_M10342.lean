@@ -1,0 +1,15 @@
+module
+public import P.WeierstrassResidueReduction_M07674
+public import P.DedekindWeierstrassComparison_M28946
+public import P.WeierstrassPlaceProperty_M49331
+public import P.EllipticArithmeticCriterion_M42291
+
+@[expose] public section
+
+namespace Corollaries_1
+
+theorem dedekind_weierstrass_reduction_2 : weierstrass_local_estimate :=
+  dedekind_weierstrass_auxiliary weierstrass_residue_reduction weierstrass_place_property
+    elliptic_arithmetic_criterion dedekind_weierstrass_comparison
+
+end Corollaries_1

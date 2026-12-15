@@ -1,0 +1,6 @@
+'SzpiroConjectureSharpProofF.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureSharpProofF.szpiro_field_sharp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureSharpProofF.j_invariant_height_field_sharp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureSharpProofF.generalised_szpiro_field_sharp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureSharpProofF.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SzpiroConjectureSharpProofF.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]

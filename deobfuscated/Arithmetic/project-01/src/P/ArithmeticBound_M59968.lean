@@ -1,0 +1,15 @@
+module
+public import P.PrimeLocalProjectorEqZeroIff_M61682
+public import P.LocalProjectorMul_M39620
+public import P.PolynomialRelationOfIndependentSubfami_M48963
+public import P.DerivationMvPolynomialAeval_M58375
+
+@[expose] public section
+
+noncomputable section
+namespace w_arith.AbelianHeights_1.Dual
+
+public theorem arithmetic_bound_5 : extension_compatibility_condition_2 :=
+  power_nonresonance.logarithmic_scale_bounds_1 power_nonresonance.valuation_invariance power_nonresonance.valuation_compatibility power_nonresonance.finite_independence_bound
+
+end w_arith.AbelianHeights_1.Dual

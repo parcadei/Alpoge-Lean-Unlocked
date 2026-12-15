@@ -1,0 +1,48 @@
+import P.ExistsNsmulMemLatticeSpan_M70183
+import P.DifferentialGeneratingSystem_M32678
+import P.ExistsMapOfCommutingAction_M71852
+import P.PeriodEmbeddingOfProjectiveCriterion_M47978
+import P.EmbeddingComparisonOfGeneralType_M34900
+import P.ExistsMapOfAevalEqZeroIff_M05870
+import P.LocalOrbitComparison_M27983
+import P.LieHeightOfEmbeddingWeights_M57749
+import P.CanonicalHeightReduction_M17251
+import P.FieldRangeLeOfRatiosGenerate_M43341
+import P.ContDiffAtSmulFderivApply_M19738
+import P.IsIntegralOfPrimeLocalTests_M29973
+import P.HomogeneousVanishingBound_M87639
+import P.IntegralCoordinateSpecialization_M15855
+import P.SmoothMollifierCommutatorDerivBound_M66407
+import P.MatrixTermInduction_M96227
+
+set_option autoImplicit false
+namespace ArithmeticAlgebra.J
+open finite_scale_index ArithmeticMatrix ArithmeticMatrix.point_direction_relation
+open PolynomialMethods (GradedFractionGenerators mem_succ_of_bounded_iteration)
+open PolynomialMethods.K.box_parametrization_principle differentiable_function_integral_estimate.J
+theorem embedding_comparison_of_general_type : DifferentialGeneratingSystem 6 1 period_representation_valuative_approximation := fun _ g _ => IntegerMatrix.embedding_comparison_of_general_type g core_data_1.pd (BasicData.coefficient_norm_of_paired_core ⟨⟩) (BasicData.exponential_coordinates_of_paired_core ⟨⟩) BasicRelations_2.homogeneous_system_of_integral_extension BasicRelations_2.exists_theta_mem_mul_with_smul_identity
+theorem exists_map_of_aeval_eq_zero_iff : DifferentialGeneratingSystem 6 2 prime_matrix_hypothesis := optional_place_transition (i := 1) (fun _ g (p : _ ∧ _) => E.finite_bound_of_iteration embedding_weight_hypotheses g p.1 p.2) (ana_103 (fun _ g _ => PolynomialMethods.multivariate_polynomial_condition_29.IntegerMatrix.frame_residual g) embedding_comparison_of_general_type)
+theorem finite_condition_of_embedding_weight : transformation_condition_1 := polynomial_continuity_condition_17.finite_condition_of_embedding_weight embedding_weight_hypotheses (AlgebraicPolynomials.point_direction_relation.projection_sum_smul_eq_self (by decide))
+theorem exists_homogeneous_of_bounded_polynomial : Sym_100.dehomogenization_coeff_spec_1 := Sym_100.AnalyticCoordinates_1.exists_homogeneous_of_bounded_polynomial BasicRelations_2.homogeneous_system_of_integral_extension BasicRelations_2.exists_theta_mem_mul_with_smul_identity
+theorem isi_100 : DirectSumDecomposition.matrix_descent_1 := DirectSumDecomposition.isi_100 embedding_weight_hypotheses lie_height_hypotheses_hold (height_bound_of_subgroup_domain ⟨⟩)
+theorem exists_level_three_translate : DirectSumDecomposition.analytic_locus_condition := DirectSumDecomposition.exists_level_three_translate embedding_weight_hypotheses number_field_polynomial_spec_2 finite_scale_index.polynomial_differentiation_condition_1.T.polynomial_finiteness
+theorem dynamical_setting_of_local_bounds : DirectSumDecomposition.DynamicalSetting_1 := DirectSumDecomposition.dynamical_setting_of_local_bounds embedding_weight_hypotheses lie_height_hypotheses_hold (height_bound_of_subgroup_domain ⟨⟩) (field_valuation_of_subgroup_domain ⟨⟩) (real_bound_of_subgroup_domain ⟨⟩) isi_100
+theorem finite_condition_of_differential_separation (sep : DirectSumDecomposition.integer_polynomial_root_and_separation_bounds) : zilber_pink_condition := by
+  have li := PolynomialMethods.B.FieldMatrixSubspaces.polynomial_expression_bound_map_of_monomials
+  have commuting_span_involution_bound := PolynomialMethods.B.maps_ball_of_dense_sphere li
+  have sp := PolynomialMethods.B.FieldMatrixSubspaces.uniform_bounds_of_certificates li
+  have map_mul_epsilon_eq := finite_scale_index.polynomial_differentiation_condition_1.R.eval_extension_eq_map PolynomialMethods.B.J.finite_differentiation_of_paired_core finite_scale_index.polynomial_differentiation_condition_1.bounded_denominator_of_skew_matrix_span
+  have matrix_transform_bound_mono_1 := PolynomialMethods.B.CoordinateMatrix.matrix_term_induction (PairedCoreConstructions.coefficient_norm_of_paired_core ⟨⟩) (PairedCoreConstructions.nondegenerate_matrix_conditions_of_core ⟨⟩) (PairedCoreConstructions.period_coordinates_of_paired ⟨⟩) (PairedCoreConstructions.exponential_coordinates_of_paired_core ⟨⟩) (PairedCoreConstructions.lie_trace_nondegeneracy_of_paired_core ⟨⟩) (PairedCoreConstructions.mv_polynomial_matrix_of_core ⟨⟩) (PairedCoreConstructions.group_condition_of_paired ⟨⟩) BasicRelations_2.homogeneous_system_of_integral_extension BasicRelations_2.exists_theta_mem_mul_with_smul_identity li
+    (PolynomialMethods.B.CoordinateMatrix.den (PairedCoreConstructions.coefficient_norm_of_paired_core ⟨⟩) (PairedCoreConstructions.exponential_coordinates_of_paired_core ⟨⟩) (PairedCoreConstructions.mv_polynomial_matrix_of_core ⟨⟩) (SiegelGeometry.finite_place_chordal_distance_properties.matrix_condition_of_trace (PairedCoreConstructions.lie_trace_nondegeneracy_of_paired_core ⟨⟩) SiegelGeometry.polynomial_matrix_analytic_property)) SiegelGeometry.polynomial_matrix_analytic_property
+  have local_orbit_comparison : DifferentialGeneratingSystem 6 1 matrix_growth_condition_1 := fun _ g _ => E.local_orbit_comparison embedding_weight_hypotheses g
+  have matrix_polynomial_of_height_hypotheses : DifferentialGeneratingSystem 6 1 continuity_bound_condition := fun F g _ => analytic_polynomial_bound_3.lie_height_of_embedding_weights embedding_weight_hypotheses lie_height_hypotheses_hold BasicRelations_2.homogeneous_system_of_integral_extension eval_sum_elim_eq_algebra_map_mul number_field_polynomial_spec_2 measure_condition_nine.good arithmetic_valuation_condition_holds commuting_span_involution_bound (PolynomialMethods.B.PolynomialMatrixSpaces.eval_eq_zero_of_mapped_theta_vanishing SiegelGeometry.polynomial_matrix_criterion_2 SiegelGeometry.polynomial_specialization_condition_holds_6)
+    finite_scale_index.polynomial_differentiation_condition_1.T.polynomial_finiteness matrix_transform_bound_mono_1 F g
+  have g := PolynomialMethods.J.graded_fraction_generators_of_six_le (m := 6) le_rfl
+  have g2 := PolynomialMethods.J.graded_fraction_generators_iterate g 2
+  obtain ⟨a, b, c⟩ := ana_103 exists_map_of_aeval_eq_zero_iff (ana_103 (up local_orbit_comparison 6 2) (up matrix_polynomial_of_height_hypotheses 6 2)) _ g le_rfl
+  exact finite_condition_of_matrix_hypotheses exists_nsmul_mem_lattice_span _ g2 (fun R r => (PolynomialMethods.J.fin (by decide) (by decide) R r).trans (ack_mono_left R (by decide))) a b c
+    (DirectSumDecomposition.canonical_height_reduction embedding_weight_hypotheses lie_height_hypotheses_hold (height_bound_of_subgroup_domain ⟨⟩) isi_100 number_field_polynomial_spec_2 li commuting_span_involution_bound sp map_mul_epsilon_eq finite_scale_index.polynomial_differentiation_condition_1.T.polynomial_finiteness _ g2)
+    (DirectSumDecomposition.AnalyticContinuity_8.block_projection_estimate embedding_weight_hypotheses lie_height_hypotheses_hold PolynomialMatrix_4.projection_sum_smul_eq_self (submodule_of_subgroup_domain ⟨⟩) (modular_of_matrix_condition ⟨⟩) finite_condition_of_embedding_weight (is_admissible_matrix.period_block_projection.wit_100.period_embedding_of_projective_criterion embedding_weight_hypotheses.G embedding_weight_hypotheses.l embedding_weight_hypotheses.k embedding_weight_hypotheses.b number_field_polynomial_spec_2 bracket_map_of_fixed_vector.alg trace_matrix_mul_vec_eq_zero.pair) (polynomial_arithmetic_of_auxiliary_conditions lie_102) exists_homogeneous_of_bounded_polynomial
+      exists_level_three_translate (DirectSumDecomposition.valuation_bound_of_derivation_stability lie_height_hypotheses_hold.lv number_field_polynomial_spec_2 commuting_span_involution_bound sp map_mul_epsilon_eq finite_scale_index.polynomial_differentiation_condition_1.T.polynomial_finiteness) (DirectSumDecomposition.base_point_free_of_frame_comparison li) dynamical_setting_of_local_bounds sep
+      (DirectSumDecomposition.bounded_field_representation.period_comparison_of_arithmetic_valuation (BasicData.coefficient_norm_of_paired_core ⟨⟩) (BasicData.exponential_coordinates_of_paired_core ⟨⟩) embedding_weight_hypotheses.l.analytic_matrix_condition_20 BasicRelations_2.homogeneous_system_of_integral_extension arithmetic_valuation_condition_holds) _ g2)
+end ArithmeticAlgebra.J

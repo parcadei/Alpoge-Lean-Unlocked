@@ -1,0 +1,4 @@
+import Statements.EffectiveShafarevichDefinitions
+import P.PlaneGenusIffIntermediateFieldEquation_M01366
+
+theorem EffectiveShafarevichProof.statement_proved_2 : EffectiveShafarevich.Statement := EffectiveShafarevich_1.iff.2 _root_.w_arith.SmoothCurve_1.effective_growth_ack_add_five

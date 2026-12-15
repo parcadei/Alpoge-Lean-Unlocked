@@ -1,0 +1,18 @@
+import P.FieldComputationBoundLeIterateAck_M80656
+import P.ArithmeticBoundsOfCommonScale_M63300
+
+namespace w_arith.MonotoneChainCompleteness
+
+theorem uniform_bound_of_galois_measure : ExplicitInequalities_1 := explicit_inequalities_of_arithmetic arithmetic_bounds_of_common_scale
+
+theorem finite_set_estimate_5 : finite_arithmetic_condition_2 := (combined_number_field_bounds bound_index arithmetic_bounds_of_common_scale uniform_bound_of_galois_measure).1
+
+theorem finite_set_comparison_1 : finite_number_field_condition_8 := (combined_number_field_bounds bound_index arithmetic_bounds_of_common_scale uniform_bound_of_galois_measure).2.1
+
+theorem finite_set_reduction_1 : finite_arithmetic_family_condition := (combined_number_field_bounds bound_index arithmetic_bounds_of_common_scale uniform_bound_of_galois_measure).2.2.1
+
+theorem finite_set_bound_7 : finite_arithmetic_bound := (combined_number_field_bounds bound_index arithmetic_bounds_of_common_scale uniform_bound_of_galois_measure).2.2.2.1
+
+theorem finite_set_criterion_6 : number_field_finite_set_condition_2 := (combined_number_field_bounds bound_index arithmetic_bounds_of_common_scale uniform_bound_of_galois_measure).2.2.2.2
+
+end w_arith.MonotoneChainCompleteness

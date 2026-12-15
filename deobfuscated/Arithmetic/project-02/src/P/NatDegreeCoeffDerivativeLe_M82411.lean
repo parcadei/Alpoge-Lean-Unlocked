@@ -1,0 +1,186 @@
+module
+public import P.ScalarExtensionTernaryMap_M53012
+
+@[expose] public section
+
+noncomputable section
+
+open Polynomial
+open scoped Polynomial.Bivariate
+
+namespace w_arith.scalar_extension_condition_1
+
+variable {k : Type} [Field k]
+
+private theorem swap_coeff_coeff {R : Type} [CommRing R] (u : R[X][Y]) (i j : ℕ) :
+    ((Bivariate.swap u).coeff i).coeff j = (u.coeff j).coeff i := by
+  induction u using Polynomial.induction_on' with
+  | add p q hp hq => simp only [map_add, coeff_add, hp, hq]
+  | monomial n a =>
+    induction a using Polynomial.induction_on' with
+    | add a b ha hb => simp only [map_add, coeff_add, ha, hb]
+    | monomial m r =>
+      rw [Bivariate.swap_monomial_monomial]
+      simp only [coeff_monomial]
+      split_ifs <;> simp_all [coeff_monomial]
+
+private theorem nat_degree_swap_le_iff (u : k[X][Y]) (m : ℕ) :
+    (Bivariate.swap u).natDegree ≤ m ↔ ∀ j, (u.coeff j).natDegree ≤ m := by
+  simp only [natDegree_le_iff_coeff_eq_zero]
+  constructor
+  · intro h j i hi
+    rw [← swap_coeff_coeff, h i hi, coeff_zero]
+  · intro h i hi
+    ext j
+    rw [swap_coeff_coeff, h j i hi, coeff_zero]
+
+private theorem swap_ne_zero {u : k[X][Y]} (hu : u ≠ 0) : Bivariate.swap u ≠ 0 := by
+  rwa [Ne, AddEquivClass.map_eq_zero_iff]
+
+private theorem nat_degree_coeff_factor_le {n : ℕ} {G A B : k[X][Y]} (h : G = A * B) (hG : G ≠ 0)
+    (hX : ∀ j, (G.coeff j).natDegree ≤ n) (j : ℕ) : (A.coeff j).natDegree ≤ n := by
+  have hA : A ≠ 0 := by rintro rfl; exact hG (by rw [h, zero_mul])
+  have hB : B ≠ 0 := by rintro rfl; exact hG (by rw [h, mul_zero])
+  rw [← nat_degree_swap_le_iff] at hX
+  revert j
+  rw [← nat_degree_swap_le_iff]
+  rw [h, map_mul, natDegree_mul (swap_ne_zero hA) (swap_ne_zero hB)] at hX
+  omega
+
+private theorem nat_degree_coeff_derivative_le {m : ℕ} {A : k[X][Y]} (h : ∀ j, (A.coeff j).natDegree ≤ m)
+    (j : ℕ) : ((derivative A).coeff j).natDegree ≤ m := by
+  rw [coeff_derivative]
+  refine natDegree_mul_le.trans ?_
+  have : ((j : k[X]) + 1).natDegree = 0 := by exact_mod_cast natDegree_natCast (R := k) (j + 1)
+  rw [this, add_zero]
+  exact h _
+
+private theorem one_le_nat_degree_of_nonunit_dvd_monic {G A : k[X][Y]} (hm : G.Monic) (hA : A ∣ G) (hu : ¬IsUnit A) :
+    1 ≤ A.natDegree := by
+  rw [Nat.one_le_iff_ne_zero]
+  intro h0
+  apply hu
+  have hl := hm.isUnit_leadingCoeff_of_dvd hA
+  rw [leadingCoeff, h0] at hl
+  rw [eq_C_of_natDegree_eq_zero h0]
+  exact hl.map C
+
+theorem bivariate_interpolation_criterion {n : ℕ} {G : k[X][Y]} (hm : G.Monic) (hn : G.natDegree = n) (form_nonneg_of_mem : 0 < n)
+    (hX : ∀ j, (G.coeff j).natDegree ≤ n) (hchar : ∀ i : ℕ, 0 < i → i ≤ n → (i : k) ≠ 0)
+    (exists_det_difference_representation : ∀ u : k[X][Y], u.natDegree + 2 ≤ n → (∀ j, (u.coeff j).natDegree ≤ n) →
+      G ∣ scalar_extension_ternary G (derivative G) u → u = 0) : Irreducible G := by
+  have hne_106 : G ≠ 0 := hm.ne_zero
+  have h_loc_17460 : ¬IsUnit G := fun h => by
+    have := natDegree_eq_zero_of_isUnit h
+    omega
+  by_contra hirr
+  obtain ⟨A, h_irred_20, B, hAB⟩ := WfDvdMonoid.exists_irreducible_factor h_loc_17460 hne_106
+  have h_ne_zero_861 : A ≠ 0 := h_irred_20.ne_zero
+  have hB0 : B ≠ 0 := by rintro rfl; exact hne_106 (by rw [hAB, mul_zero])
+  have hn1 : 1 ≤ A.natDegree := one_le_nat_degree_of_nonunit_dvd_monic hm ⟨B, hAB⟩ h_irred_20.not_isUnit
+  have exists_weighted_homogeneous_monic_relation : n = A.natDegree + B.natDegree := by rw [← hn, hAB, natDegree_mul h_ne_zero_861 hB0]
+  by_cases height_ratio_le : A ∣ B
+  ·
+    obtain ⟨Q, rfl⟩ := height_ratio_le
+    have h_ne_zero_368 : Q ≠ 0 := by rintro rfl; exact hB0 (mul_zero A)
+    have h_loc_7783 : Q.natDegree + 2 ≤ n := by rw [natDegree_mul h_ne_zero_861 h_ne_zero_368] at exists_weighted_homogeneous_monic_relation; omega
+    have h_le_1874 := nat_degree_coeff_factor_le (show G = Q * (A * A) by rw [hAB]; ring) hne_106 hX
+    refine h_ne_zero_368 (exists_det_difference_representation Q h_loc_7783 h_le_1874 ⟨A ^ 2 * (polynomial_family_transform Q * derivative (derivative Q) -
+        derivative Q * polynomial_family_transform (derivative Q)) + A * Q * (2 * polynomial_family_transform A * derivative (derivative Q) -
+        2 * derivative A * polynomial_family_transform (derivative Q) - 2 * polynomial_family_transform (derivative A) * derivative Q +
+        2 * derivative (derivative A) * polynomial_family_transform Q) + A * (-4 * polynomial_family_transform A * derivative Q ^ 2 +
+        4 * derivative A * polynomial_family_transform Q * derivative Q) + Q ^ 2 * (4 * polynomial_family_transform A * derivative (derivative A) -
+        4 * derivative A * polynomial_family_transform (derivative A)) + Q * (-2 * polynomial_family_transform A * derivative A * derivative Q +
+        2 * derivative A ^ 2 * polynomial_family_transform Q), ?_⟩)
+    rw [hAB]
+    simp only [scalar_extension_ternary, scalar_extension_combine, derivative_mul, derivative_add, coefficient_derivation_mul_1, coefficient_derivation_add_1]
+    ring
+  ·
+    have h_ne_zero_1238 : ¬IsUnit B := fun h => hirr (hAB ▸ (irreducible_mul_isUnit h).mpr h_irred_20)
+    have hn2 : 1 ≤ B.natDegree := one_le_nat_degree_of_nonunit_dvd_monic hm ⟨A, by rw [hAB, mul_comm]⟩ h_ne_zero_1238
+    set n1 := A.natDegree with h_arg_13714
+    set power_growth_estimate_of_le_pow := B.natDegree with h_arg_517
+    obtain ⟨m, hmn⟩ : ∃ m, n = m + 2 := ⟨n - 2, by omega⟩
+    set u0 : k[X][Y] := C (power_growth_estimate_of_le_pow : k[X]) * (derivative A * B) - C (n1 : k[X]) * (A * derivative B) with hu0
+    have h_loc_24499 : (derivative A).coeff (n1 - 1) = A.leadingCoeff * (n1 : k[X]) := by
+      rw [coeff_derivative, Nat.sub_add_cancel hn1, ← Nat.cast_add_one, Nat.sub_add_cancel hn1]
+      rfl
+    have h_loc_13642 : (derivative B).coeff (power_growth_estimate_of_le_pow - 1) = B.leadingCoeff * (power_growth_estimate_of_le_pow : k[X]) := by
+      rw [coeff_derivative, Nat.sub_add_cancel hn2, ← Nat.cast_add_one, Nat.sub_add_cancel hn2]
+      rfl
+    have h_le_1245 := natDegree_derivative_le A
+    have h_loc_15222 := natDegree_derivative_le B
+    have hdu : (derivative A * B).natDegree ≤ m + 1 := natDegree_mul_le.trans (by omega)
+    have h_loc_17015 : (A * derivative B).natDegree ≤ m + 1 := natDegree_mul_le.trans (by omega)
+    have h_le_156 : u0.natDegree + 2 ≤ n := by
+      suffices u0.natDegree ≤ m by omega
+      rw [natDegree_le_iff_coeff_eq_zero]
+      intro N hN
+      rw [hu0, coeff_sub, coeff_C_mul, coeff_C_mul]
+      rcases (Nat.succ_le_of_lt hN).eq_or_lt with h | h
+      · have hcu : (derivative A * B).coeff N = (derivative A).coeff (n1 - 1) * B.coeff power_growth_estimate_of_le_pow := by
+          rw [show N = n1 - 1 + power_growth_estimate_of_le_pow by omega]
+          exact coeff_mul_add_eq_of_natDegree_le h_le_1245 le_rfl
+        have h_le_1258 : (A * derivative B).coeff N = A.coeff n1 * (derivative B).coeff (power_growth_estimate_of_le_pow - 1) := by
+          rw [show N = n1 + (power_growth_estimate_of_le_pow - 1) by omega]
+          exact coeff_mul_add_eq_of_natDegree_le le_rfl h_loc_15222
+        rw [hcu, h_le_1258, h_loc_24499, h_loc_13642]
+        simp only [leadingCoeff]
+        ring
+      · rw [coeff_eq_zero_of_natDegree_lt (hdu.trans_lt h), coeff_eq_zero_of_natDegree_lt (h_loc_17015.trans_lt h)]
+        ring
+    have h_loc_20584 : ∀ j, (u0.coeff j).natDegree ≤ n := by
+      rw [← nat_degree_swap_le_iff]
+      have h_le_3485 := (nat_degree_swap_le_iff G n).mpr hX
+      rw [hAB, map_mul, natDegree_mul (swap_ne_zero h_ne_zero_861) (swap_ne_zero hB0)] at h_le_3485
+      have hsA := (nat_degree_swap_le_iff _ _).mpr
+        (nat_degree_coeff_derivative_le ((nat_degree_swap_le_iff A _).mp le_rfl))
+      have hsB := (nat_degree_swap_le_iff _ _).mpr
+        (nat_degree_coeff_derivative_le ((nat_degree_swap_le_iff B _).mp le_rfl))
+      have key : ∀ (c : ℕ) (p q : k[X][Y]), (Bivariate.swap (C (c : k[X]) * (p * q))).natDegree ≤
+          (Bivariate.swap p).natDegree + (Bivariate.swap q).natDegree := by
+        intro c p q
+        rw [map_mul, map_mul, Bivariate.swap_C, Polynomial.map_natCast]
+        refine natDegree_mul_le.trans ?_
+        rw [natDegree_natCast, zero_add]
+        exact natDegree_mul_le
+      rw [hu0, map_sub]
+      exact (natDegree_sub_le _ _).trans (max_le ((key _ _ _).trans (by omega)) ((key _ _ _).trans (by omega)))
+    have hW : G ∣ scalar_extension_ternary G (derivative G) u0 := by
+      refine ⟨(C (n1 : k[X]) + C (power_growth_estimate_of_le_pow : k[X])) * (A * derivative A * polynomial_family_transform B * derivative (derivative B) -
+        A * derivative A * derivative B * polynomial_family_transform (derivative B) +
+        A * polynomial_family_transform (derivative A) * derivative B ^ 2 -
+        A * derivative (derivative A) * polynomial_family_transform B * derivative B +
+        polynomial_family_transform A * derivative A * B * derivative (derivative B) -
+        2 * polynomial_family_transform A * derivative A * derivative B ^ 2 -
+        polynomial_family_transform A * derivative (derivative A) * B * derivative B -
+        derivative A ^ 2 * B * polynomial_family_transform (derivative B) + 2 * derivative A ^ 2 * polynomial_family_transform B * derivative B +
+        derivative A * polynomial_family_transform (derivative A) * B * derivative B), ?_⟩
+      rw [hu0, hAB]
+      simp only [scalar_extension_ternary, scalar_extension_combine, derivative_mul, derivative_add, derivative_sub, derivative_C,
+        coefficient_derivation_mul_1, coefficient_derivation_add_1, polynomial_family_transform_sub, coefficient_derivation_const, derivative_natCast, C_0]
+      ring
+    have h0 := exists_det_difference_representation u0 h_le_156 h_loc_20584 hW
+    rw [hu0, sub_eq_zero] at h0
+    have hdvd : A ∣ C (power_growth_estimate_of_le_pow : k[X]) * (derivative A * B) := by
+      rw [h0]
+      exact ⟨C (n1 : k[X]) * derivative B, by ring⟩
+    have hcast : ∀ i : ℕ, 0 < i → i ≤ n → (i : k[X]) ≠ 0 := fun i hi combine_arithmetic_bounds => by
+      rw [← map_natCast C i]
+      exact C_ne_zero.mpr (hchar i hi combine_arithmetic_bounds)
+    have hunit : IsUnit (C (power_growth_estimate_of_le_pow : k[X]) : k[X][Y]) := by
+      rw [← map_natCast C power_growth_estimate_of_le_pow]
+      exact isUnit_C.mpr (isUnit_C.mpr (hchar power_growth_estimate_of_le_pow (by omega) (by omega)).isUnit)
+    rcases h_irred_20.prime.dvd_or_dvd hdvd with h | h
+    · exact h_irred_20.not_isUnit (isUnit_of_dvd_unit h hunit)
+    rcases h_irred_20.prime.dvd_or_dvd h with h | h
+    · have h_ne_zero_1159 : derivative A ≠ 0 := by
+        intro h'
+        rw [h', coeff_zero] at h_loc_24499
+        exact mul_ne_zero (leadingCoeff_ne_zero.mpr h_ne_zero_861) (hcast n1 (by omega) (by omega)) h_loc_24499.symm
+      have h1 := natDegree_le_of_dvd h h_ne_zero_1159
+      have h2 := natDegree_derivative_lt (p := A) (by omega)
+      omega
+    · exact height_ratio_le h
+
+end w_arith.scalar_extension_condition_1

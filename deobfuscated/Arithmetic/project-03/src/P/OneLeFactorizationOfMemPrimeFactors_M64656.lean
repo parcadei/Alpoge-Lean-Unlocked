@@ -1,0 +1,110 @@
+module
+public import P.PolynomialEstimateOfPrimeIdeal_M04309
+
+@[expose] public section
+
+namespace w_arith.Roth_1
+
+theorem one_le_factorization_of_mem_prime_factors {M l : ℕ} (hl : l ∈ M.primeFactors) :
+    1 ≤ M.factorization l :=
+  Nat.one_le_iff_ne_zero.mpr (Finsupp.mem_support_iff.mp (by rwa [Nat.support_factorization]))
+
+theorem mem_prime_factors_prod_pow {S : Finset ℕ} {g : ℕ → ℕ} (hS : ∀ q ∈ S, q.Prime)
+    (hg : ∀ q ∈ S, g q ≠ 0) (l : ℕ) : l ∈ (∏ q ∈ S, q ^ g q).primeFactors ↔ l ∈ S := by
+  have eva_108 : ∏ q ∈ S, q ^ g q ≠ 0 :=
+    Finset.prod_ne_zero_iff.mpr fun q hq => pow_ne_zero _ (hS q hq).ne_zero
+  rw [Nat.mem_primeFactors_of_ne_zero eva_108]
+  constructor
+  · rintro ⟨hl, hdvd⟩
+    obtain ⟨q, hq, hlq⟩ := (Prime.dvd_finsetProd_iff hl.prime (fun q => q ^ g q)).mp hdvd
+    have h_loc_5769 : l = q := (Nat.prime_dvd_prime_iff_eq hl (hS q hq)).mp (hl.dvd_of_dvd_pow hlq)
+    exact h_loc_5769 ▸ hq
+  · intro hl
+    exact ⟨hS l hl, dvd_trans (dvd_pow_self l (hg l hl)) (Finset.dvd_prod_of_mem (fun q => q ^ g q) hl)⟩
+
+theorem log_prod_nat_pow {s : Finset ℕ} (hs : ∀ l ∈ s, l ≠ 0) (g : ℕ → ℕ) :
+    Real.log ((∏ l ∈ s, l ^ g l : ℕ) : ℝ) = ∑ l ∈ s, (g l : ℝ) * Real.log l := by
+  rw [Nat.cast_prod, Real.log_prod]
+  · refine Finset.sum_congr rfl fun l _ => ?_
+    rw [Nat.cast_pow, Real.log_pow]
+  · intro l hl
+    exact Nat.cast_ne_zero.mpr (pow_ne_zero _ (hs l hl))
+
+theorem log_abs_eq_sum_factorization (m : ℤ) :
+    Real.log |(m : ℝ)| = ∑ l ∈ m.natAbs.primeFactors, (m.natAbs.factorization l : ℝ) * Real.log l := by
+  have habs : |(m : ℝ)| = ((m.natAbs : ℕ) : ℝ) := by
+    rw [Nat.cast_natAbs, Int.cast_abs]
+  rw [habs, Real.log_nat_eq_sum_factorization, Finsupp.sum, Nat.support_factorization]
+
+theorem prime_log_sum_bound : log_congruence_bound_estimate := by
+  intro h_loc_22189 n r a₀ y m hr hnr hn _hm
+  have h_mem_1940 : m.natAbs.primeFactors.filter (fun l => ¬ l ∣ distinguished_relation_term a₀ y m) ⊆ m.natAbs.primeFactors :=
+    Finset.filter_subset _ _
+  have exh_100 : ∀ l ∈ m.natAbs.primeFactors, 0 ≤ Real.log l := fun l hl =>
+    Real.log_nonneg (by exact_mod_cast (Nat.prime_of_mem_primeFactors hl).one_lt.le)
+  have hT : (congruence_bound a₀ y m).primeFactors = m.natAbs.primeFactors.filter (fun l => ¬ l ∣ distinguished_relation_term a₀ y m) := by
+    ext l
+    unfold congruence_bound
+    exact mem_prime_factors_prod_pow (fun q hq => Nat.prime_of_mem_primeFactors (h_mem_1940 hq))
+      (fun q hq => Nat.one_le_iff_ne_zero.mp (one_le_factorization_of_mem_prime_factors (h_mem_1940 hq))) l
+  have projective_coordinate : Real.log (congruence_bound a₀ y m) = ∑ l ∈ m.natAbs.primeFactors.filter (fun l => ¬ l ∣ distinguished_relation_term a₀ y m),
+      (m.natAbs.factorization l : ℝ) * Real.log l := by
+    unfold congruence_bound
+    exact log_prod_nat_pow (fun q hq => (Nat.prime_of_mem_primeFactors (h_mem_1940 hq)).ne_zero) _
+  have hU : ∑ e ∈ Finset.range (r ^ 2 + 1), ((e - (n - 1) : ℕ) : ℝ) * Real.log (integer_specialization_bound r e a₀ y m) =
+      ∑ l ∈ m.natAbs.primeFactors.filter (fun l => ¬ l ∣ distinguished_relation_term a₀ y m),
+        ((valuation_exponent_quotient r (m.natAbs.factorization l) - (n - 1) : ℕ) : ℝ) *
+          ((iterate_weight_profile_1 r (m.natAbs.factorization l) : ℝ) * Real.log l) := by
+    have h1 : ∀ e ∈ Finset.range (r ^ 2 + 1), ((e - (n - 1) : ℕ) : ℝ) * Real.log (integer_specialization_bound r e a₀ y m) =
+        ∑ l ∈ (m.natAbs.primeFactors.filter (fun l => ¬ l ∣ distinguished_relation_term a₀ y m)).filter
+            (fun l => valuation_exponent_quotient r (m.natAbs.factorization l) = e),
+          ((valuation_exponent_quotient r (m.natAbs.factorization l) - (n - 1) : ℕ) : ℝ) *
+            ((iterate_weight_profile_1 r (m.natAbs.factorization l) : ℝ) * Real.log l) := by
+      intro e _
+      unfold integer_specialization_bound
+      rw [hT, log_prod_nat_pow (fun q hq => (Nat.prime_of_mem_primeFactors
+        (h_mem_1940 (Finset.filter_subset _ _ hq))).ne_zero) (fun l => iterate_weight_profile_1 r (m.natAbs.factorization l)),
+        Finset.mul_sum]
+      refine Finset.sum_congr rfl fun l hl => ?_
+      rw [(Finset.mem_filter.mp hl).2]
+    rw [Finset.sum_congr rfl h1]
+    exact Finset.sum_fiberwise_of_maps_to (fun l hl => Finset.mem_range.mpr (Nat.lt_succ_of_le
+      (h_loc_22189 n r _ hn hr hnr (one_le_factorization_of_mem_prime_factors (h_mem_1940 hl))).1)) _
+  have key : ∀ l ∈ m.natAbs.primeFactors.filter (fun l => ¬ l ∣ distinguished_relation_term a₀ y m),
+      (m.natAbs.factorization l : ℝ) * Real.log l -
+          ((valuation_exponent_quotient r (m.natAbs.factorization l) - (n - 1) : ℕ) : ℝ) *
+            ((iterate_weight_profile_1 r (m.natAbs.factorization l) : ℝ) * Real.log l) ≤
+        ((min (n - 1) (m.natAbs.factorization l) : ℕ) : ℝ) * Real.log l +
+          n / r * ((m.natAbs.factorization l : ℝ) * Real.log l) := by
+    intro l hl
+    have h3 := (h_loc_22189 n r _ hn hr hnr (one_le_factorization_of_mem_prime_factors (h_mem_1940 hl))).2.2
+    rw [Nat.cast_mul, min_comm] at h3
+    have h4 := mul_le_mul_of_nonneg_right h3 (exh_100 l (h_mem_1940 hl))
+    calc _ = ((m.natAbs.factorization l : ℝ) - (iterate_weight_profile_1 r (m.natAbs.factorization l) : ℝ) *
+          ((valuation_exponent_quotient r (m.natAbs.factorization l) - (n - 1) : ℕ) : ℝ)) * Real.log l := by ring
+      _ ≤ _ := h4
+      _ = _ := by ring
+  have h1 := Finset.sum_le_sum key
+  have e1 : ∑ l ∈ m.natAbs.primeFactors.filter (fun l => ¬ l ∣ distinguished_relation_term a₀ y m),
+      ((m.natAbs.factorization l : ℝ) * Real.log l -
+          ((valuation_exponent_quotient r (m.natAbs.factorization l) - (n - 1) : ℕ) : ℝ) *
+            ((iterate_weight_profile_1 r (m.natAbs.factorization l) : ℝ) * Real.log l)) =
+      ∑ l ∈ m.natAbs.primeFactors.filter (fun l => ¬ l ∣ distinguished_relation_term a₀ y m),
+          (m.natAbs.factorization l : ℝ) * Real.log l -
+        ∑ l ∈ m.natAbs.primeFactors.filter (fun l => ¬ l ∣ distinguished_relation_term a₀ y m),
+          ((valuation_exponent_quotient r (m.natAbs.factorization l) - (n - 1) : ℕ) : ℝ) *
+            ((iterate_weight_profile_1 r (m.natAbs.factorization l) : ℝ) * Real.log l) := by
+    rw [Finset.sum_sub_distrib]
+  have h2 := Finset.sum_le_sum_of_subset_of_nonneg h_mem_1940 (f := fun l =>
+      ((min (n - 1) (m.natAbs.factorization l) : ℕ) : ℝ) * Real.log l +
+        n / r * ((m.natAbs.factorization l : ℝ) * Real.log l))
+    (fun l hl _ => add_nonneg (mul_nonneg (Nat.cast_nonneg _) (exh_100 l hl))
+      (mul_nonneg (by positivity) (mul_nonneg (Nat.cast_nonneg _) (exh_100 l hl))))
+  have spe_100 : ∑ l ∈ m.natAbs.primeFactors, (((min (n - 1) (m.natAbs.factorization l) : ℕ) : ℝ) * Real.log l +
+        n / r * ((m.natAbs.factorization l : ℝ) * Real.log l)) =
+      projective_height_1 (n - 1) m + n / r * Real.log |(m : ℝ)| := by
+    unfold projective_height_1
+    rw [Finset.sum_add_distrib, log_abs_eq_sum_factorization, Finset.mul_sum]
+  linarith [h1, e1, h2, spe_100, projective_coordinate, hU]
+
+end w_arith.Roth_1

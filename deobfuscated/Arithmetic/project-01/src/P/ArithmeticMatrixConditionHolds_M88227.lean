@@ -1,0 +1,80 @@
+import P.FiniteCodingHypotheses_M38017
+import P.IntegralPolynomialExtensionLemma_M71110
+import P.InfinitePlaceApplyLeHouse_M28774
+import P.LeNcardIntegersOfHouseLe_M34405
+import P.ReprEqTraceMul_M65762
+import P.NumberFieldIdealResult_M10523
+import P.IntegralFamilySub_M16530
+import P.IntegralFamilySub_M00156
+import P.AbsNormLeHousePowFinrank_M70444
+import P.HouseLeOfForallLe_M41818
+import P.AuxiliaryPolynomialBoundsPow_M66776
+import P.DegreeBoundLowerEstimates_M57980
+import P.ExistsNearbyIntegralKernelVector_M33159
+import P.TwoPowLeExp_M35343
+import P.TwoPowLeExp_M43090
+import P.TwoPowLeExp_M70203
+import P.MapBivariateValue_M06861
+import P.HeightLeOfSumBounds_M28033
+import P.PolynomialGrowthFinsetSum_M99763
+import P.TraceEqSumInfinitePlaces_M00667
+import P.CoeffMulOfDegreeOne_M93230
+import P.PolynomialGrowthBoundAdd_M27820
+import P.MemIffCoeffEqZeroOfDegreeLt_M01889
+import P.ArithmeticSpecializationConditionHolds_M62017
+import P.SubsetSumEqAeval_M84342
+import P.SquareCornerBounds_M14365
+import P.TwoLeDegreeExponentialBound_M89998
+import P.TwoPowLeExp_M85751
+import P.OneLeProdMaxAbs_M32018
+import P.PrimeFactorsAtChart_M41467
+import P.IntegralPolynomialExtensionLemma_M97406
+import P.FinitePolynomialSystemEstimate_M93302
+import P.PolynomialBoundNonneg_M50555
+import P.PolynomialHeightBoundOfUniformity_M98106
+import P.PowMulMemOfSpanMulLe_M21032
+import P.ProdVarsPowEqMonomial_M76119
+import P.FiniteSupportCriterion_M43667
+import P.TwoLeDegreeExponentialBound_M18923
+import P.NumberFieldPolynomialConditionHolds_M29076
+import P.OneLeChartFinrank_M06470
+import P.HouseLeOfForallLe_M21249
+
+namespace w_arith.AllDegreesForm_1
+
+theorem finite_coding_hypotheses : FiniteCodingHypotheses where
+  code := ideal_finset_bound
+  auxiliary_bivariate_family := number_field_ideal_condition_holds_4 le_ncard_integers_of_house_le integral_finset_bound number_field_ideal_result integer_ring_finiteness_condition (number_field_ideal_condition_holds_2 number_field_exponential_condition)
+  denominator := auxiliary_arithmetic_polynomial_condition
+  finite := exists_bounded_residue_representations
+  infinite := degree_estimate_number_field_polynomial_condition
+  kernel := exists_nearby_integral_kernel_vector
+  presentation_relation := number_field_matrix_condition_of_polynomial_data
+  exists_uniform_affine_relation_bound := polynomial_height_condition_holds_7
+  extend := integral_exponential_bound
+  value := polynomial_specialization_condition_holds_3
+  generators := number_field_degree_estimate_2
+  abelian_height_galois_bound := integer_ring_polynomial_property number_field_ideal_criterion_3 number_field_coefficient_property polynomial_specialization_estimate_1
+  conductor := number_field_bound_condition_holds_1
+  maximal := arithmetic_specialization_condition_holds_1
+  number_field_polynomial_condition_9 := dedekind_polynomial_property
+  power := arithmetic_polynomial_hypothesis_holds_1
+  symbol := absolute_value_polynomial_property
+  arithmetic_polynomial_condition_23 := polynomial_compatibility_of_height_condition
+  exists_glued_residue_data := arithmetic_polynomial_condition_holds_7
+  number_field_polynomial_condition_62 := number_field_polynomial_condition_alt
+  normal := bounded_integral_polynomial_data_exists
+  inverse := exists_polynomial_inverse_for_pivot
+  parameter := exists_polynomial_coordinates_mod_low
+  small := polynomial_height_bound_of_uniformity_1
+  monomial := coeff_aeval_prod_pow_eq_kronecker_delta
+  shift := number_field_polynomial_criterion_alt
+  order := witt_index_rank_and_card_bounds
+  flag := bounded_polynomial_construction_of_local_data
+  number_field_polynomial_condition_holds_17 := field_condition_of_valuation_germ
+  presentation := arithmetic_polynomial_condition_holds_6
+  data := number_field_polynomial_hypothesis_valid
+
+theorem arithmetic_matrix_condition_holds_1 : arithmetic_matrix_condition_4 := number_field_property_of_finite_coding finite_coding_hypotheses
+
+end w_arith.AllDegreesForm_1

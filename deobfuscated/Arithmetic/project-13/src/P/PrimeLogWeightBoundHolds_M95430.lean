@@ -1,0 +1,25 @@
+import P.PrimeDecomposition_M79913
+import P.IntegralFiltrationAtInfty_M29951
+import P.LocalSubspaceMap_M08332
+import P.MaskedCoefficientBot_M60593
+import P.SumLogBoundsLe_M46014
+import P.LocalImageBot_M72714
+import P.IntegralFiltrationAtInfty_M59118
+import P.ExistsUniformWeightPowerBound_M37680
+import P.NumberFieldPrimeConditionHolds_M46914
+
+namespace w_arith.AllDegreesForm_1.EquivariantRadialContraction.PrimeDistributions
+
+theorem prime_log_weight_bound_holds : prime_log_weight_bound :=
+  finite_number_field_estimate_1 (successor_degree_estimate_of_standard (finite_index_condition_of_analytic_bound NumberFieldPrimeMeasures.analytic_bound) standard_map_degree_estimate) NumberFieldPrimeMeasures.number_field_prime_bound
+      prime_decomposition_1
+
+theorem finite_prime_family_condition_holds : finite_prime_family_condition :=
+  log_bound_of_prime_estimates (number_field_prime_of_decomposition (prime_splitting_of_pairing_bound (finite_analytic_estimate NumberFieldPrimeMeasures.analytic_bound) padic_weighted_pairing_bound_holds)
+    (prime_condition_of_analytic_bound NumberFieldPrimeMeasures.analytic_bound) prime_decomposition_1) NumberFieldPrimeMeasures.number_field_prime_bound
+
+theorem prime_nat_bound : prime_distribution_hypothesis_1 := prime_distribution_of_log_bound prime_log_weight_bound_holds (prime_distribution_of_splitting ball_scale_weight)
+
+theorem prime_nat_estimate : prime_counting_condition := prime_bound_of_log_weight prime_log_weight_bound_holds (density_bound_of_finite_condition finite_matrix_measure_bound)
+
+end w_arith.AllDegreesForm_1.EquivariantRadialContraction.PrimeDistributions

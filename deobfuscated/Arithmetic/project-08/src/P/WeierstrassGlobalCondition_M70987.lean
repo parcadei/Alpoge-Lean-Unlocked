@@ -1,0 +1,23 @@
+module
+public import P.WeierstrassConditionOfArithmetic_M07464
+public import P.DerivationEqZeroOfVanishOnGenerators_M30347
+public import P.TsumScaledLattice_M00600
+public import P.SpanPairUnimodular_M42102
+public import P.NegYMap_M43145
+public import P.ExistsAlgebraicLiftOfIntegral_M45278
+public import P.ExistsCommonNumberField_M63730
+public import P.MapSymmMapPoint_M76952
+public import P.ExistsFiniteExtensionContainingRoot_M69169
+public import P.WeierstrassTorsionCriterion_M30976
+
+@[expose] public section
+
+namespace Corollaries_1.zilber_pink_conjecture_1
+
+open LinearRelations in
+theorem weierstrass_global_condition_5 : elliptic_field_condition_of_szpiro_and_serre :=
+  weierstrass_condition_of_arithmetic weierstrass_uniformization_1 weierstrass_reduction_6 number_field_curve_criterion
+    weierstrass_discriminant_condition_6 torsion_coordinates_algebraic galois_action_on_torsion
+    weierstrass_number_field_bound_6 weierstrass_integrality_5 weierstrass_torsion_criterion
+
+end Corollaries_1.zilber_pink_conjecture_1

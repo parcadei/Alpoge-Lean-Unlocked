@@ -1,0 +1,21 @@
+module
+public import P.LogResidueNormNonneg_M42069
+public import P.FinitePlaceOrderPow_M30050
+public import P.PrimeMemDifferent_M28218
+public import P.FinitePlaceOrderAlgebraMap_M07843
+public import P.FiniteSpecializedZeroSet_M36705
+public import P.ProjectiveFiberAtZero_M21519
+public import P.FinitePlaceValuationNatCastLeOne_M98388
+public import P.FinitePlaceValuationNatCastLeOne_M81554
+
+@[expose] public section
+
+namespace Corollaries_1
+
+open w_arith.Variants_1.is_surjective_mod_prime
+
+theorem dedekind_curve_reduction : global_weierstrass_of_local_discriminant :=
+  weierstrass_model_condition_holds weierstrass_discriminant_formula prime_finset_estimate_1 weierstrass_reduction_2 weierstrass_model_over_number_field unramified_height_one_property
+    (weierstrass_model_bound_holds number_field_height_estimate)
+
+end Corollaries_1

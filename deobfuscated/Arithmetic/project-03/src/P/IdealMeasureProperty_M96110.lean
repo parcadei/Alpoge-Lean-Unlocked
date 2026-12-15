@@ -1,0 +1,110 @@
+module
+public import P.Kappa3_M07010
+
+@[expose] public section
+
+noncomputable section
+namespace w_arith.Roth_1.Subspace_1
+open NumberField NumberField.InfinitePlace NumberField.mixedEmbedding MeasureTheory w_arith
+open scoped NNReal nonZeroDivisors
+
+theorem exists_small_nonzero_element {F : Type} [Field F] [NumberField F] (U : Ideal (𝓞 F)) (hU : U ≠ ⊥)
+    (t : ℝ≥0) (ht : (Ideal.absNorm U : ℝ) * √|(discr F : ℝ)| * 2 ^ Module.finrank ℚ F <
+      (t : ℝ) ^ Module.finrank ℚ F) :
+    ∃ u ∈ U, u ≠ 0 ∧ ∀ w : InfinitePlace F, w (u : F) < t := by
+  classical
+  have h_loc_10578 : U ≠ 0 := by rwa [Ideal.zero_eq_bot]
+  let I : (FractionalIdeal (𝓞 F)⁰ F)ˣ :=
+    FractionalIdeal.mk0 F ⟨U, mem_nonZeroDivisors_of_ne_zero h_loc_10578⟩
+  have hM : minkowskiBound F I = ENNReal.ofReal ((Ideal.absNorm U : ℝ) *
+      ((2 : ℝ)⁻¹ ^ nrComplexPlaces F * √|(discr F : ℝ)|) * 2 ^ Module.finrank ℚ F) := by
+    rw [← ENNReal.ofReal_toReal (minkowskiBound_lt_top F I).ne]
+    congr 1
+    simp_rw [minkowskiBound, volume_fundamentalDomain_fractionalIdealLatticeBasis,
+      volume_fundamentalDomain_latticeBasis, ENNReal.toReal_mul, ENNReal.toReal_pow,
+      ENNReal.toReal_inv, ENNReal.coe_toReal, ENNReal.toReal_ofNat, mixedEmbedding.finrank]
+    rw [ENNReal.toReal_ofReal (Rat.cast_nonneg.mpr (FractionalIdeal.absNorm_nonneg _))]
+    simp only [I, FractionalIdeal.coe_mk0, FractionalIdeal.coeIdeal_absNorm, Rat.cast_natCast,
+      Real.coe_sqrt, coe_nnnorm, Int.norm_eq_abs]
+  have hV : volume (convexBodyLT F (fun _ ↦ t)) =
+      ENNReal.ofReal ((convexBodyLTFactor F : ℝ) * (t : ℝ) ^ Module.finrank ℚ F) := by
+    rw [convexBodyLT_volume]
+    simp only [Finset.prod_pow_eq_pow_sum, sum_mult_eq]
+    rw [← NNReal.coe_pow, ← NNReal.coe_mul, ENNReal.ofReal_coe_nnreal]
+    simp only [ENNReal.coe_mul, ENNReal.coe_pow]
+  have hcf : (1 : ℝ) ≤ convexBodyLTFactor F := by exact_mod_cast one_le_convexBodyLTFactor F
+  have h2 : (2 : ℝ)⁻¹ ^ nrComplexPlaces F ≤ 1 := pow_le_one₀ (by norm_num) (by norm_num)
+  have hA : (Ideal.absNorm U : ℝ) * ((2 : ℝ)⁻¹ ^ nrComplexPlaces F * √|(discr F : ℝ)|) *
+      2 ^ Module.finrank ℚ F ≤ (Ideal.absNorm U : ℝ) * √|(discr F : ℝ)| * 2 ^ Module.finrank ℚ F := by
+    have h0 : 0 ≤ √|(discr F : ℝ)| := Real.sqrt_nonneg _
+    calc (Ideal.absNorm U : ℝ) * ((2 : ℝ)⁻¹ ^ nrComplexPlaces F * √|(discr F : ℝ)|) *
+          2 ^ Module.finrank ℚ F ≤ (Ideal.absNorm U : ℝ) * (1 * √|(discr F : ℝ)|) *
+          2 ^ Module.finrank ℚ F := by gcongr
+      _ = (Ideal.absNorm U : ℝ) * √|(discr F : ℝ)| * 2 ^ Module.finrank ℚ F := by ring
+  have h_ne_zero_861 : 0 ≤ (Ideal.absNorm U : ℝ) * ((2 : ℝ)⁻¹ ^ nrComplexPlaces F * √|(discr F : ℝ)|) *
+      2 ^ Module.finrank ℚ F := by positivity
+  have exc_101 : 0 ≤ (t : ℝ) ^ Module.finrank ℚ F := by positivity
+  have hlt : (Ideal.absNorm U : ℝ) * ((2 : ℝ)⁻¹ ^ nrComplexPlaces F * √|(discr F : ℝ)|) *
+      2 ^ Module.finrank ℚ F < (convexBodyLTFactor F : ℝ) * (t : ℝ) ^ Module.finrank ℚ F :=
+    (hA.trans_lt ht).trans_le (le_mul_of_one_le_left exc_101 hcf)
+  have h : minkowskiBound F I < volume (convexBodyLT F (fun _ ↦ t)) := by
+    rw [hM, hV]
+    exact (ENNReal.ofReal_lt_ofReal_iff (h_ne_zero_861.trans_lt hlt)).mpr hlt
+  obtain ⟨a, ha, hnz, hw⟩ := exists_ne_zero_mem_ideal_lt F I h
+  have ha' : a ∈ (U : FractionalIdeal (𝓞 F)⁰ F) := ha
+  obtain ⟨u, hu, rfl⟩ := (FractionalIdeal.mem_coeIdeal (𝓞 F)⁰).mp ha'
+  refine ⟨u, hu, ?_, fun w ↦ ?_⟩
+  · rintro rfl
+    exact hnz (by simp)
+  · simpa using hw w
+
+theorem ideal_measure_property : fueter_polya_degree_condition := by
+  intro d F _ _ hd U hU
+  have exists_normalized_moment_derivative : 1 ≤ d := hd ▸ Module.finrank_pos
+  have hdR : (1 : ℝ) ≤ d := by exact_mod_cast exists_normalized_moment_derivative
+  have hD1 : (1 : ℝ) ≤ |(discr F : ℝ)| := by exact_mod_cast Int.one_le_abs (discr_ne_zero F)
+  have hN : (0 : ℝ) < Ideal.absNorm U := by
+    exact_mod_cast Nat.pos_of_ne_zero (mt Ideal.absNorm_eq_zero_iff.mp hU)
+  have hL : 0 ≤ Real.log |(discr F : ℝ)| := Real.log_nonneg hD1
+  have hs : (d : ℝ) + 1 + Real.log |(discr F : ℝ)| ≤ number_field_degree_constant F d := by
+    unfold number_field_degree_constant kappa3_1
+    push_cast
+    have hk : (0 : ℝ) ≤ 16 * ((d : ℝ) + 1) ^ 2 - 1 := by nlinarith
+    nlinarith [mul_nonneg hL hk]
+  have parabolic_lie_automorphism_exp_of_nilpotent_ad : (2 : ℝ) ^ d * √|(discr F : ℝ)| < Real.exp (number_field_degree_constant F d) := by
+    have h1 : √|(discr F : ℝ)| ≤ |(discr F : ℝ)| := Real.sqrt_le_iff.mpr ⟨by linarith, by nlinarith⟩
+    have he : (2 : ℝ) < Real.exp 1 := by
+      have := Real.add_one_lt_exp (one_ne_zero : (1 : ℝ) ≠ 0)
+      linarith
+    have h2 : (2 : ℝ) ^ d ≤ Real.exp d := by
+      have := Real.exp_nat_mul 1 d
+      rw [mul_one] at this
+      rw [this]
+      exact pow_le_pow_left₀ (by norm_num) he.le d
+    calc (2 : ℝ) ^ d * √|(discr F : ℝ)| ≤ Real.exp d * |(discr F : ℝ)| :=
+          mul_le_mul h2 h1 (Real.sqrt_nonneg _) (Real.exp_pos _).le
+      _ < Real.exp d * |(discr F : ℝ)| * Real.exp 1 :=
+          lt_mul_of_one_lt_right (mul_pos (Real.exp_pos _) (by linarith)) (by linarith)
+      _ = Real.exp ((d : ℝ) + 1 + Real.log |(discr F : ℝ)|) := by
+          rw [Real.exp_add, Real.exp_add, Real.exp_log (by linarith)]
+          ring
+      _ ≤ Real.exp (number_field_degree_constant F d) := Real.exp_le_exp.mpr hs
+  have hB0 : 0 ≤ Real.exp (number_field_degree_constant F d) * (Ideal.absNorm U : ℝ) ^ ((1 : ℝ) / d) := by positivity
+  have h_le_2249 : (Real.exp (number_field_degree_constant F d) * (Ideal.absNorm U : ℝ) ^ ((1 : ℝ) / d)) ^ d =
+      Real.exp (number_field_degree_constant F d) ^ d * Ideal.absNorm U := by
+    rw [mul_pow, one_div, Real.rpow_inv_natCast_pow hN.le (by omega)]
+  have module_condition_of_valuation_and_aut : Real.exp (number_field_degree_constant F d) ≤ Real.exp (number_field_degree_constant F d) ^ d :=
+    le_self_pow₀ (Real.one_le_exp (by linarith)) (by omega)
+  obtain ⟨u, hu, hu0, hlt⟩ := exists_small_nonzero_element U hU
+    (Real.toNNReal (Real.exp (number_field_degree_constant F d) * (Ideal.absNorm U : ℝ) ^ ((1 : ℝ) / d))) (by
+      rw [Real.coe_toNNReal _ hB0, hd, h_le_2249]
+      calc (Ideal.absNorm U : ℝ) * √|(discr F : ℝ)| * 2 ^ d
+            = ((2 : ℝ) ^ d * √|(discr F : ℝ)|) * Ideal.absNorm U := by ring
+        _ < Real.exp (number_field_degree_constant F d) * Ideal.absNorm U := mul_lt_mul_of_pos_right parabolic_lie_automorphism_exp_of_nilpotent_ad hN
+        _ ≤ Real.exp (number_field_degree_constant F d) ^ d * Ideal.absNorm U := mul_le_mul_of_nonneg_right module_condition_of_valuation_and_aut hN.le)
+  refine ⟨u, hu, hu0, fun w ↦ ?_⟩
+  have h := hlt w
+  rw [Real.coe_toNNReal _ hB0] at h
+  exact h.le
+
+end w_arith.Roth_1.Subspace_1

@@ -1,0 +1,13 @@
+import P.BoundedIntegralFrame_M67895
+import P.MatrixIndependenceConditionHolds_M03622
+import P.MatrixIndependenceConditionHolds_M70120
+import P.FiniteMatrixFamilyProperty_M49929
+import P.MemRowSpanOfVanishesOnKernel_M64205
+
+namespace w_arith.AllDegreesForm_1
+
+theorem exists_nearby_integral_kernel_vector : number_field_specialization_condition :=
+  matrix_independence_condition_holds_3 matrix_independence_condition_holds_4 finite_matrix_family_property
+    mem_row_span_of_vanishes_on_kernel
+
+end w_arith.AllDegreesForm_1

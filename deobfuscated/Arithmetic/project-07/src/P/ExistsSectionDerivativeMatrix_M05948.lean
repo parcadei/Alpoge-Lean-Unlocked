@@ -1,0 +1,12 @@
+import P.EffectiveBoundConditionHolds_M35572
+import P.ModelLiftingPrinciples_M68452
+import P.ExistsEmbeddingTensorRetraction_M34555
+import P.BinaryQuotientDimensionLeOne_M43596
+
+namespace w_arith.Deduction_1.BinaryValues_1
+
+theorem exists_section_derivative_matrix : elimination_value := modular_independence_reduction _ _ w_arith.VojtaEffective_1.Closed_1.arithmetic_bounds_of_faltings_coset_bound
+
+theorem stable_lift_of_fibre_and_high : exists_uniform_sharp_mordell_bound := auxiliary_condition_18 _ w_arith.IntegerIntegral.stable_lift_of_fibre_and_high
+
+end w_arith.Deduction_1.BinaryValues_1

@@ -1,0 +1,158 @@
+import P.IdealConditionOfHeightTransfer_M89431
+import P.IntegralityOfHeightTransfer_M15015
+import P.SharpSzpiroOfTransfer_M92921
+import P.SmoothMollifierCommutatorDerivBound_M22120
+import P.ValuationExtensionOfHeightTransfer_M72353
+import P.SubmoduleConditionOfHeightTransfer_M34359
+import P.IntermediateValuationOfHeightTransfer_M73016
+import P.GenMonoOfSpanLe_M60551
+import P.FiniteFieldDataOfIdealCondition_M43291
+import P.ValuationTransferOfEffectiveHeight_M75542
+import P.FiniteBoundOfHeightTransfer_M10966
+import P.ContainsSpecialLinear_M18436
+import P.PolynomialRelationOfEffectiveLevel_M52452
+import P.PolynomialConditionOfEffectiveLevel_M85699
+import P.ExistsIntegralRegularRepresentation_M60723
+import P.EventuallyReduceMulSpanPow_M64515
+import P.ExistsSpanningFieldGenerators_M40065
+import P.LevelPresentationCriterion_M99319
+import P.TendstoOfFlatValuationTransfer_M31850
+import P.ScaledLaurentMonomialData_M89694
+import P.PrimeSpecializationOfUniformizer_M27708
+import P.ExistsUniversalSupportPolynomial_M62707
+import P.DegreeConditionOfEffectiveLevel_M14779
+import P.DedekindPolynomialOfMatrixCondition_M31652
+import P.DedekindPolynomialOfDegreeConditions_M31645
+import P.AdditionFormulaDerivatives_M81029
+import P.ComputableOfHeightTransfer_M86765
+import P.ExistsCommonSupport_M24175
+import P.SpecializeRenameEqAevalMap_M54911
+import P.AbsoluteValueOfHeightTransfer_M32499
+import P.NumberFieldOfHeightTransfer_M18182
+import P.MapCoefficientsOfAlgebraCompatibility_M87718
+import P.ExistsIterateStablePrimeSubset_M97810
+import P.ExistsPrimeLeOfDerivativeDetNotMem_M58439
+import P.FiniteChainCompleteness_M50186
+import P.ExistsExponentialCountingParameters_M95801
+import P.ExistsBoundedCounterexampleCondition_M31027
+import P.FiniteBallDataOfHeightTransfer_M32011
+import P.ExistsComputableBound_M99442
+import P.MatrixActionOnPolynomialMap_M41788
+import P.DiscreteConditionOfPrimitiveCode_M55097
+import P.ComputableDiscriminantOfPrimitiveCode_M21675
+import P.FieldConditionOfHeightTransfer_M17300
+import P.DedekindConditionOfValuationSubmodule_M45064
+import P.FiniteDataOfDedekindCode_M89683
+import P.AnalyticDirectionalEstimate_M97764
+import P.NumberFieldValuationOfIntegralBound_M72629
+import P.ExistsQuarticDuplicationMatrix_M66353
+import P.MatrixBoundOfHeightTransfer_M80815
+import P.DiscriminantConditionOfValuationAndMat_M29963
+import P.FiniteConditionOfValuation_M28652
+import P.FieldConditionOfNumberFieldIdeal_M58069
+import P.FiniteComputabilityOfArithmeticConditi_M30295
+import P.DiscreteConditionAtZero_M49631
+import P.SqLeSumNormPowSq_M47840
+import P.HeightOneTransferOfReduction_M08256
+import P.HeightOneOfMonotoneDiscriminant_M29933
+import P.IdealBoundOfHeightTransfer_M74248
+import P.ExistsExponentialCountingParameters_M15713
+import P.ExistsUniformValuationBoundOfIsAlgebra_M23594
+import P.ContinuousOfMatrixCondition_M91094
+import P.AnalyticBoundOfMatrixIndependence_M68795
+import P.DefinableVectorCombination_M22110
+import P.DifferentiableOfAnalyticSubmodule_M30179
+import P.RankCorrectionBound_M83883
+import P.EtaleSolutionProductRatio_M37304
+import P.PolynomialBoundOfAnalyticHypotheses_M63288
+import P.ContDiffAtSmulFderivApply_M01892
+import P.ContDiffClmApplyOfContDiff_M57433
+import P.ExistsExponentialCountingParameters_M32924
+import P.HeightOneOfDedekindConditions_M84907
+import P.FiniteBoundOfDedekindPrime_M53166
+import P.ExistsAnalyticInverseAdd_M03796
+import P.PolynomialConditionOfNormalLevel_M10769
+import P.PolynomialConditionOfNormalLevel_M57375
+import P.ExistsBoundedIrreducibleCover_M30588
+import P.ExistsUniformAdjointResidualBound_M76371
+import P.PolynomialRelationOfEvenTheta_M11799
+import P.PadicComplexValuationPartialDeriv_M86033
+import P.PolynomialExpressionBoundMapOfMonomial_M12770
+
+open SmoothHypersurfaces_1.EffectiveForm_1
+
+namespace ProjectiveVarieties_1.E
+
+theorem conductor_level_reduction : ConductorLevelReduction where
+  ideal_field_condition_2 := ideal_condition_of_height_transfer
+  core_result := integrality_of_height_transfer
+  conductor := sharp_szpiro_of_transfer
+  level := iterate_upper_bound_of_sharp_szpiro
+  is_smooth_iff := valuation_extension_of_height_transfer
+  ring_algebra_condition := submodule_condition_of_height_transfer
+  intermediate_valuation_condition_42 := intermediate_valuation_of_height_transfer
+  polynomial_relation_11 := finite_bound_of_valuation_extension_1
+  finite_field_condition_11 := finite_field_data_of_ideal_condition
+  finset_condition_3 := valuation_transfer_of_effective_height
+  algebra_extension_condition_2 := finite_bound_of_height_transfer_1
+  ideal_index_condition_3 := finite_field_condition_of_height_transfer
+  auxiliary_polynomial_condition_5 := polynomial_relation_of_effective_level
+  polynomial_family_condition_6 := polynomial_condition_of_effective_level
+  polynomial_evaluation_2 := matrix_condition_of_effective_level
+  polynomial_expansion := polynomial_bound_of_level_relations
+  multivariate_polynomial_condition_23 := polynomial_criterion_of_effective_level
+  polynomial_degree_bound_28 := polynomial_condition_of_matrix_bounds_1
+  polynomial_coefficient_bound_7 := polynomial_bound_of_finite_matrix
+  polynomial_substitution_1 := polynomial_data_of_effective_relations
+  polynomial_factorization_1 := finite_condition_of_effective_level_1
+  finite_type_index_eq := finite_condition_of_effective_level
+  search := degree_condition_of_effective_level
+  polynomial_divisibility := dedekind_polynomial_of_matrix_condition
+  polynomial_vanishing_2 := dedekind_polynomial_of_degree_conditions
+  nat_identity := polynomial_conditions_of_finite_data
+  computability_condition_14 := computable_of_height_transfer
+  intermediate_field_valuation_eq := valuation_condition_of_bombieri_lang
+  field_index_eq := finite_coordinates_of_height_transfer
+  computation_eq := absolute_value_of_height_transfer
+  number_field_condition_3 := number_field_of_height_transfer
+  determinant_identity := dedekind_chain_completeness
+  polynomial_integrality_1 := integral_chain_completeness
+  intermediate_field_valuation_aux_eq := chain_completeness_of_polynomial_bounds
+  polynomial_result_eq := finite_chain_completeness
+  number_field_ideal_condition_5 := number_field_ideal_of_height_transfer
+  number_field_matrix_condition_14 := matrix_height_of_ideal_bound
+  eq_zero_of_grid_vanishing := finite_ball_data_of_height_transfer
+  number_field_valuation_1 := discrete_bound_of_finite_ball
+  computability := finite_data_of_height_transfer
+  initial_identity_eq := discrete_condition_of_primitive_code
+  derived_identity_eq := computable_discriminant_of_primitive_code
+  nat_computability := field_condition_of_height_transfer
+  finset_bound := dedekind_condition_of_valuation_submodule
+  computable_construction_1 := finite_data_of_dedekind_code
+  computable_reduction := integral_bound_of_primitive_code
+  number_field_polynomial_condition_29 := number_field_valuation_of_integral_bound
+  natural_computability := valuation_condition_of_integral_bound
+  computable_bound := matrix_bound_of_height_transfer
+  number_field_polynomial_bound_81 := discriminant_condition_of_valuation_and_matrix
+  computed_value_eq := finite_condition_of_valuation_2
+  nat_result_eq := field_condition_of_number_field_ideal
+  aux_computed_value_eq := finite_computability_of_arithmetic_conditions
+  computed_gt_eq := discrete_condition_at_zero
+  computed_le_eq := discrete_condition_of_pos_le
+  dedekind_condition_1 := height_one_transfer_of_reduction
+  computable_mono := height_one_of_monotone_discriminant
+  ideal_finset_condition := ideal_bound_of_height_transfer
+  independence_bounds_of_model_lifting_jump := valuation_extension_of_positive_bound
+
+theorem effective_height_transfer : EffectiveHeightTransferHypotheses :=
+  have l := SmoothHypersurfaces_1.radical_properties
+  ⟨matrix_submodule_of_algebra_and_matrix, continuous_of_matrix_condition, analytic_bound_of_matrix_independence continuous_of_matrix_condition, analytic_submodule_of_matrix, differentiable_of_analytic_submodule continuous_of_matrix_condition, effective_valuation_condition continuous_of_matrix_condition, dedekind_field_condition_valid, polynomial_bound_of_analytic_hypotheses, effective_forms_of_dedekind_hypothesis matrix_submodule_of_algebra_and_matrix dedekind_field_condition_valid continuous_of_matrix_condition, norm_group_estimate,
+    valuation_condition_of_field_extension matrix_submodule_of_algebra_and_matrix dedekind_field_condition_valid l.height_one_condition_4 norm_group_estimate (l.traceDual l.height_one_condition_4) l.number_field_condition_36, height_one_of_dedekind_conditions matrix_submodule_of_algebra_and_matrix dedekind_field_condition_valid, finite_bound_of_dedekind_prime l.logarithmic_height_condition_8⟩
+
+theorem effective_level_hypotheses : EffectiveLevelHypotheses :=
+  have k := normal_level_subgroup
+  have m := arithmetic_geometry_of_subgroup k
+  have v := polynomial_condition_of_normal_level k m
+  ⟨k, polynomial_relation_of_even_theta, chart_primitive_recursive_1, m, v, polynomial_condition_of_normal_level_1 k m, finite_level_of_normal_subgroup k m v, finite_index_bound_of_polynomial_conditions k m v (polynomial_condition_of_normal_level_1 k m) (finite_level_of_normal_subgroup k m v)⟩
+
+end ProjectiveVarieties_1.E

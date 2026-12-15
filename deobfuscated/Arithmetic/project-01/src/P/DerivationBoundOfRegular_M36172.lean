@@ -1,0 +1,9 @@
+import P.RadicalModuleHypotheses_M20782
+import P.Analytic_Diff_M64839
+
+set_option autoImplicit false
+namespace ProjectiveVarieties_1
+
+theorem derivation_bound_of_regular : SmoothHypersurfaces_1.RegularDerivation → evaluation_derivative_linear_combination → bilinear_growth_of_intertwiner_bounds → log_derivative_valuation_condition := PadicLieComparison.bound
+
+end ProjectiveVarieties_1

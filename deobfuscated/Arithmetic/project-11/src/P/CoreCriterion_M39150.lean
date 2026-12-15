@@ -1,0 +1,61 @@
+import P.MatrixMeasureMulLe_M58961
+import P.PowTwoMulMonomialWeightBound_M70862
+import P.MonomialWeightSumDecomposition_M56904
+import P.AlgebraMapPre_M59564
+import P.PolynomialEvaluationConditionHolds_M62395
+import P.ExistsFieldExtensionOfIntegral_M34893
+import P.EvalWeightedHomogeneousScale_M94318
+import P.SupportPolynomialTopCoeff_M09922
+import P.AuxiliaryPolyProperty_M02635
+import P.ExistsIndependentTestColumns_M25799
+import P.MapWittPolynomialEval_M75288
+import P.ExponentLeSumExponentOfInjective_M01345
+import P.WittCoefficientConditionOfVariables_M53906
+import P.PolynomialStepProperty_M04355
+import P.PrimeWeightSummability_M66167
+import P.PowCoeffZero_M12829
+import P.ShiftedDifferentialExactness_M71724
+import P.DifferentialExactnessCriterion_M86720
+import P.CoeffEqIffTruncateEq_M01276
+
+section
+
+namespace ExplicitBounds_1.NumberFieldPolynomials_7.FiltrationBreakpoints
+
+theorem core_criterion_2 : siegel_generator_iteration_bounds := core_hypothesis_holds_1
+
+theorem prime_finsupp_property : polynomial_atlas_condition_2 := prime_finsupp_property_alt
+
+theorem coordinate_height_1 : number_field_differential_condition_4 :=
+  prime_arithmetic_property prime_weight_summability prime_finsupp_property
+
+theorem period_index_condition_holds : period_index_condition := multivariate_poly_property
+
+theorem multivariate_condition_of_prime_field_data : fraction_generator_mv_polynomial_condition :=
+  polynomial_evaluation_condition_holds_3
+    (fun p _ K _ _ => ⟨prime_submodule_condition p K,
+      IntegralPolynomialModel.differential_exactness_criterion p K IntegralPolynomialModel.truncated_polynomial_update,
+      IntegralPolynomialModel.shifted_differential_exactness p K (IntegralPolynomialModel.prime_ring_condition_holds p) IntegralPolynomialModel.truncated_polynomial_update,
+      IntegralPolynomialModel.differential_exactness_condition p K (IntegralPolynomialModel.prime_ring_condition_holds p) IntegralPolynomialModel.truncated_polynomial_update⟩)
+    coordinate_height_1 period_index_condition_holds
+
+theorem polynomial_relation_condition_holds_8 : polynomial_relation_condition_13 := polynomial_relation_condition_holds_10
+
+theorem polynomial_family_valid : polynomial_family_hypothesis_2 := polynomial_family_hypothesis_holds_1
+
+theorem polynomial_frame_condition_holds : polynomial_frame_condition := polynomial_frame_condition_of_family_hypothesis polynomial_family_valid
+
+theorem polynomial_substitution_of_auxiliary_bound : polynomial_substitution_condition_2 := auxiliary_poly_property polynomial_frame_condition_holds
+
+theorem intermediate_field_valuation_spec : fraction_generator_specialization_condition := ring_property polynomial_family_valid polynomial_relation_condition_holds_8
+
+theorem polynomial_base_property : witt_support_weight_lower_bound := witt_polynomial_condition_holds polynomial_family_valid polynomial_relation_condition_holds_8 polynomial_frame_condition_holds
+
+theorem matrix_entry_poly : derivation_finset_family_compatibility := derivation_family_condition_holds
+
+theorem polynomial_lifting : mv_polynomial_relation_lifting_condition := polynomial_substitution_condition_holds_5 polynomial_family_valid polynomial_relation_condition_holds_8
+
+theorem multivariate_criterion_of_polynomial_lifting : mv_polynomial_criterion_2 :=
+  polynomial_step_property intermediate_field_valuation_spec polynomial_base_property matrix_entry_poly polynomial_lifting
+
+end ExplicitBounds_1.NumberFieldPolynomials_7.FiltrationBreakpoints

@@ -1,0 +1,213 @@
+module
+
+public import P.EventuallyAvoidSmallDivisors_M74735
+public import P.CoprimeSumHypotheses_M25581
+
+@[expose] public section
+
+open Filter Topology MeasureTheory
+open scoped NNReal ENNReal BigOperators
+noncomputable section
+namespace Ari_102.PrimeLocalAnalysis.polynomial_point_condition
+open MetricCone
+
+variable {A : DenseRationalPlaceSystem} {d : SubspaceDegree A} {C : ℝ} {n C₀ : ℕ}
+
+theorem add_powers_le_large_power {l : ℝ} (hl : 2 ≤ l) (a b : ℕ) : l ^ a + l ^ b ≤ l ^ (a + b + 1) := by
+  have h₁ : l ^ a ≤ l ^ (a + b) := pow_le_pow_right₀ (by linarith) (by omega)
+  have h₂ : l ^ b ≤ l ^ (a + b) := pow_le_pow_right₀ (by linarith) (by omega)
+  have h₃ : 0 ≤ l ^ (a + b) := by positivity
+  rw [pow_succ]
+  nlinarith
+
+theorem sum_le_card_mul_const {k : ℕ} {f : Fin k → ℝ} {c : ℝ} (h : ∀ v, f v ≤ c) : ∑ v, f v ≤ k * c := by
+  simpa using Finset.sum_le_card_nsmul Finset.univ f c fun v _ => h v
+
+theorem residue_distance_bound (P : Nat.Primes) (y : A.M.F) (a : (A.res P).M.F) :
+    dist (A.map_105 P y.exists_maximal_ideal_of_valuation) a ≤ |y.mul_volume_ball_le_lintegral_of_circle_average| + dist (A.map_105 P y) a :=
+  (dist_triangle _ _ _).trans (add_le_add_left ((dist_map_to_residue_field_le P _ _).trans_eq (dist_normalized_eq_abs_shift (L := A.M.Sub Unit) A.mass y)) _)
+
+theorem equivariant_residue_estimate {P : Nat.Primes} {lam η : ℝ} (S : EquivariantResidueModel (p := P) (A.res P) n lam η) (y : A.M.F)
+    (x : S.W.M.F) : |isi_100 y - isi_100 x| ≤ dist (A.map_105 P y) (S.exi_102 x) := by
+  rw [← (residue_map_preserves_invariants P y).2, ← (S.projection_preserves_invariants x).2]
+  exact abs_integral_test_sub_le_dist _ _
+
+theorem uniform_box_coordinate_bound (hA : UniformBoxBounds d C) {k R Q : ℕ} {z : Fin k → A.M.F} (hf hz) (hQ : 1 ≤ Q) (hm : ∀ v, |(z v).mul_volume_ball_le_lintegral_of_circle_average| ≤ 2) :
+    let h := (integral_tuple_of_filtration z R hf hz).exi_113 (eventually_bounded_family_relation_of_mem_adjoin (Q, 1))
+    |h.mul_volume_ball_le_lintegral_of_circle_average| ≤ 2 * k ∧ IsRat d h.exists_maximal_ideal_of_valuation (k * R + 2 * k) (d.D h) := by
+  intro h
+  have off := uniform_criterion_of_avoiding_integers (integral_tuple_of_filtration z R hf hz) (fun _ => rfl) hQ
+  have e : (integral_tuple_of_filtration z R hf hz).exi_107.exi_113 (eventually_bounded_family_relation_of_mem_adjoin (Q, 1)) = h := weighted_atlas_transform.Data_1.fiber_value_eq_of_criterion _ off
+  have mean : |h.mul_volume_ball_le_lintegral_of_circle_average| ≤ 2 * k := by
+    rw [← e, weighted_atlas_transform.Data_1.projection_weight_eq_sum_1 _ off.1]
+    exact (Finset.abs_sum_le_sum_abs _ _).trans ((sum_le_card_mul_const hm).trans_eq (mul_comm _ _))
+  have arithmetic_compatibility_of_three_comparisons : (integral_tuple_of_filtration z R hf hz).arithmetic_compatibility_of_three_comparisons = k * R := by simp [weighted_atlas_transform.Data_1.arithmetic_compatibility_of_three_comparisons, integral_tuple_of_filtration, tra_117]
+  have range : filtration_level_condition h (k * R) := by
+    have := (scale_radius_one_iff.2 ((integral_tuple_of_filtration z R hf hz).integral_filtration_at_infty off.1)).2
+    rwa [e, arithmetic_compatibility_of_three_comparisons, Nat.cast_mul] at this
+  exact ⟨mean, (IsRat.exists_maximal_ideal_of_valuation hA (DenseRationalPlaceSystem.weight_parity_transform _ hf _) range).mono (by linarith) le_rfl⟩
+
+theorem scale_separation_estimates (hn : 0 < n) (κ : ℕ) : ∀ᶠ s : Sc in valuation_bound_of_canonical_data, √(det_scaled_evaluations_eq_smul s.weight_pairing_of_twisted_conjugacy) / (16 * √n * √s.t) ≤ 1 / 16 ∧
+    12 * s.t ^ κ ≤ lo s.weight_pairing_of_twisted_conjugacy s.lam * (√(det_scaled_evaluations_eq_smul s.weight_pairing_of_twisted_conjugacy) / (16 * √n * √s.t)) ∧ s.weight_pairing_of_twisted_conjugacy ≤ 1 / √s.t := by
+  filter_upwards [eventually_number_field_approximation, eventually_half_inv_le_sqrt_and_sqrt_le_inv, aeval_bind_of_aeval_eq (768 * √n) (κ + 2), eventually_scale_bounds] with s hw ⟨w₁, w₂⟩ hl ⟨ht, core_of_structural_hypotheses, _⟩
+  have hn' : 1 ≤ √n := Real.one_le_sqrt.2 (by exact_mod_cast hn)
+  have ht' : 1 ≤ √s.t := Real.one_le_sqrt.2 (by linarith)
+  have ht₀ : 0 < s.t := by linarith
+  have hst : √s.t ≤ s.t := Real.sqrt_le_iff.2 ⟨ht₀.le, by nlinarith⟩
+  have hinv : s.t⁻¹ ≤ 1 := inv_le_one_of_one_le₀ (by linarith)
+  refine ⟨?_, ?_, ?_⟩
+  · rw [div_le_iff₀ (by positivity)]
+    nlinarith
+  · calc 12 * s.t ^ κ = 768 * √n * s.t ^ (κ + 2) / 2 * (s.t⁻¹ / 2 / (16 * √n * s.t)) := by field_simp; ring
+      _ ≤ s.lam / 2 * (√(det_scaled_evaluations_eq_smul s.weight_pairing_of_twisted_conjugacy) / (16 * √n * √s.t)) := by
+          have : 0 ≤ s.lam := by linarith
+          gcongr
+      _ ≤ _ := by gcongr; exact hw.lower_scale_ge
+  · calc s.weight_pairing_of_twisted_conjugacy = s.t⁻¹ * s.t⁻¹ := sq _
+      _ ≤ 1 * s.t⁻¹ := by gcongr
+      _ ≤ 1 / √s.t := by rw [one_mul, one_div]; gcongr
+
+structure ResidueDerivationData (d : SubspaceDegree A) {s : Sc} (𝒮 : Inv_100 A n C₀ s) (j k : ℕ) (α ε₁ ε₂ D₁ D₂ : ℝ) where
+  X : characteristic_locus → ℤ
+  Y : characteristic_locus → ℤ
+  location : Loc X
+  local_data : Loc Y
+  y₁ : A.M.F
+  y₂ : A.M.F
+  left_is_rat : IsRat d y₁ (s.t + 1) D₁
+  right_is_rat : IsRat d y₂ (s.t + 1) D₂
+  iterate_upper_bound_add : CompatibleReductionLift 𝒮 ε₁ ε₁ y₁ (fun p => (𝒮 p).T.EquivariantPeriodMap j α) X
+  lift₂ : CompatibleReductionLift 𝒮 ε₂ ε₂ y₂ (fun p => (𝒮 p).T.G j) Y
+  g : Fin k → residue_coordinate_space
+  E₁ : ∀ p : TupleClosureAxioms C₀ s.J, characteristic_locus → ZMod ((p.1 : ℕ) ^ n)
+  E₂ : ∀ p : TupleClosureAxioms C₀ s.J, characteristic_locus → ZMod ((p.1 : ℕ) ^ n)
+  eventually_norm_sub_fderiv_le_second_variable : ∀ p, siegel_uniformization_1 (exi_114 (E₁ p) (E₂ p))
+  hat : ∀ p v, prime_power_residue_family_condition s (homogeneous_gluing_base_change (E₁ p) (E₂ p) (prime_ideal_extension_step k v)) (prime_power_lift_condition_reindex (g v) X) ∧ prime_power_residue_family_condition s (E₂ p) (prime_power_lift_condition_reindex (g v) Y)
+
+abbrev ResidueDerivationData.x {s : Sc} {𝒮 : Inv_100 A n C₀ s} {j k α ε₁ ε₂ D₁ D₂} (U : ResidueDerivationData d 𝒮 j k α ε₁ ε₂ D₁ D₂) (p : TupleClosureAxioms C₀ s.J)
+    (v : Fin k) : (𝒮 p).W.M.F := scaled_pair_sum (𝒮 p).T j α (homogeneous_gluing_base_change (U.E₁ p) (U.E₂ p) (prime_ideal_extension_step k v)) (U.E₂ p)
+
+variable (hA : UniformBoxBounds d C) (h₀ : 10 ≤ C₀)
+include hA h₀
+
+theorem eventually_residue_bound_five : ∃ C' : ℕ, ∀ᶠ s : Sc in valuation_bound_of_canonical_data, ∀ (𝒮 : Inv_100 A n C₀ s) (j k : ℕ) (α ε₁ ε₂ D₁ D₂ : ℝ)
+    (U : ResidueDerivationData d 𝒮 j k α ε₁ ε₂ D₁ D₂), j < n → α ∈ Set.Icc (0 : ℝ) 1 → D₁ ≤ s.J ^ 3 → D₂ ≤ s.J ^ 3 →
+    ∃ (z : Fin k → A.M.F) (R : ℕ), (∀ v, A.type_a_weight_parity_condition (z v)) ∧ (∀ v, weighted_atlas_transform.is_bounded_integral_filtration (z v) R) ∧ (R : ℝ) ≤ s.lam ^ 2 ∧
+      (∀ v, |(z v).mul_volume_ball_le_lintegral_of_circle_average| ≤ 2) ∧ ∑ v, d.D (z v) ≤ k * (lo s.weight_pairing_of_twisted_conjugacy s.lam * (D₁ + D₂ + s.lam ^ C')) ∧
+      hol_101 (ε₁ + ε₂ + s.inu_100 1) fun p => ∀ v,
+        dist (A.map_105 p.1 (z v)) ((𝒮 p).exi_102 (U.x p v)) ≤ lo s.weight_pairing_of_twisted_conjugacy s.lam * (ε₁ + ε₂) + 3 := by
+  obtain ⟨C', outside_exceptional_primes⟩ := eventually_exists_uniform_filtration_bound hA h₀
+  refine ⟨C', ?_⟩
+  filter_upwards [outside_exceptional_primes, eventually_number_field_approximation, eventually_le_scale_parameter 0] with s outside_exceptional_primes hw hl 𝒮 j k α ε₁ ε₂ D₁ D₂ U hj hα h_le_6526 h_loc_679
+  obtain ⟨z, R, fin, int, hR, mean, hD, mab_100⟩ := outside_exceptional_primes _ _ _ _ U.left_is_rat U.right_is_rat h_le_6526 h_loc_679
+  refine ⟨fun v => U.g v • z, R, fun v => fin.aeval_preserves_congruence _, fun v => scale_radius_one_iff.1
+    ((filtration_conditions_smul (U.g v)).2 (scale_radius_one_iff.2 int)), hR, fun v => by rwa [(smul_preserves_invariants _ _).2], ?_, ?_⟩
+  · exact sum_le_card_mul_const fun v => (d.degree_invariant_of_weight_parity (U.g v) fin).trans_le hD
+  · refine ((U.iterate_upper_bound_add.eve_100 U.lift₂).eve_100 mab_100).mono le_rfl fun p ⟨⟨h₁, h₂⟩, h₃⟩ v => ?_
+    rw [map_to_residue_field_smul]
+    refine scaled_pair_sum_estimate (𝒮 p) hj hα U.location U.local_data (fun E E' hE hle_121 => ?_) _ (U.hat p v).1 (U.hat p v).2
+    rw [scaled_pair_sum, EquivariantResidueModel.map_nnreal_smul, EquivariantResidueModel.map_pair_add]
+    refine (h₃ _ _).trans ?_
+    have : 0 ≤ lo s.weight_pairing_of_twisted_conjugacy s.lam := by linarith [hw.lower_scale_ge]
+    gcongr
+    exacts [h₁ E hE, h₂ E' hle_121]
+
+theorem exists_eventual_residue_bound (C₁ : ℝ) : ∃ C' : ℕ, ∀ᶠ s : Sc in valuation_bound_of_canonical_data, ∀ (𝒮 : Inv_100 A n C₀ s) (j k Q : ℕ)
+    (α ε₁ ε₂ D₁ D₂ : ℝ) (U : ResidueDerivationData d 𝒮 j k α ε₁ ε₂ D₁ D₂), j < n → 1 ≤ k → k ≤ s.lam → 1 ≤ Q →
+    Real.log Q ≤ C₁ * s.J → α ∈ Set.Icc (0 : ℝ) 1 → D₁ ≤ s.J ^ 2 / 2 → D₂ ≤ s.J ^ 2 / 2 →
+    ∃ (h : A.M.F) (a : Fin k → ℝ), IsRat d h (s.lam ^ 4)
+        (k * lo s.weight_pairing_of_twisted_conjugacy s.lam * (D₁ + D₂ + s.lam ^ C') + Real.log Q * (isi_100 h * (∑ v, a v - isi_100 h))) ∧
+      hol_101 (ε₁ + ε₂ + 3 * s.inu_100 1) fun p => (∀ v, k * |a v - isi_100 (U.x p v)| ≤ k * (lo s.weight_pairing_of_twisted_conjugacy s.lam * (ε₁ + ε₂) + 6)) ∧
+        dist (A.map_105 p.1 h) ((𝒮 p).exi_102 (int_109 p.1 (prime_ideal_extension_step k) (U.x p) Q)) ≤ k * (lo s.weight_pairing_of_twisted_conjugacy s.lam * (ε₁ + ε₂) + 6) := by
+  obtain ⟨c₁, outside_exceptional_primes⟩ := eventually_residue_bound_five (n := n) hA h₀
+  obtain ⟨c₂, h_loc_19600⟩ := uniform_measure_of_box_bounds hA 2
+  refine ⟨c₁ + c₂ + 1, ?_⟩
+  filter_upwards [outside_exceptional_primes, h_loc_19600, differential_family_estimate_3 (n := n) hA h₀ C₁, eventually_number_field_approximation, eventually_mul_pow_le_scale 1 c₁, eventually_mul_pow_le_scale 2 2, eventually_scale_bounds, eventually_le_scale_parameter 4]
+    with s outside_exceptional_primes h_loc_19600 h_loc_10644 hw hc₁ h_le_2898 ⟨_, _, h_le_2706⟩ hl 𝒮 j k Q α ε₁ ε₂ D₁ D₂ U hj hk exists_compatible_local_transform hQ exh_100 hα h_le_6526 h_loc_679
+  have hk' : (1 : ℝ) ≤ k := by exact_mod_cast hk
+  have blo_104 : 1 ≤ s.J := by linarith
+  have hl₁ : 1 ≤ s.lam := by linarith
+  have hlo : 1 ≤ lo s.weight_pairing_of_twisted_conjugacy s.lam := by linarith [hw.lower_scale_ge]
+  have hJ₁ : s.J ≤ s.J ^ 2 := le_self_pow₀ blo_104 two_ne_zero
+  have h_le_547 : s.J ^ 2 / 2 ≤ s.J ^ 3 := (half_le_self (sq_nonneg _)).trans (pow_le_pow_right₀ blo_104 (by norm_num))
+  obtain ⟨z, R, hf, hz, hR, mean, hD, mab_100⟩ := outside_exceptional_primes 𝒮 j k α ε₁ ε₂ D₁ D₂ U hj hα (h_le_6526.trans h_le_547) (h_loc_679.trans h_le_547)
+  obtain ⟨h_loc_21451, log_height_rat_cast_le_1⟩ := uniform_box_coordinate_bound hA hf hz hQ mean
+  have h_loc_19600 := h_loc_19600 (integral_tuple_of_filtration z R hf hz) R Q hQ (fun _ => rfl) (fun _ => rfl) rfl
+    (exists_compatible_local_transform.trans (le_self_pow₀ hl₁ two_ne_zero)) hR
+  have h_loc_10644 := h_loc_10644 𝒮 z R Q hf hz hQ exists_compatible_local_transform hR exh_100 (hD.trans <|
+    calc k * (lo s.weight_pairing_of_twisted_conjugacy s.lam * (D₁ + D₂ + s.lam ^ c₁)) ≤ k * (lo s.weight_pairing_of_twisted_conjugacy s.lam * (2 * s.J ^ 2)) := by
+          gcongr; linarith
+      _ ≤ s.lam * (s.lam * (2 * s.J ^ 2)) := by gcongr; exact hw.lo_le
+      _ = 2 * s.lam ^ 2 * s.J ^ 2 := by ring
+      _ ≤ s.J ^ 2 * s.J ^ 2 := by gcongr; linarith
+      _ = s.J ^ 4 := by ring)
+  refine ⟨_, fun v => isi_100 (z v).exists_maximal_ideal_of_valuation, log_height_rat_cast_le_1.mono ?_ (h_loc_19600.trans ?_),
+    (mab_100.eve_100 h_loc_10644).mono (by linarith) fun p ⟨h₁, h₂⟩ => ⟨fun v => ?_, ?_⟩⟩
+  · calc (k : ℝ) * R + 2 * k ≤ s.lam * s.lam ^ 2 + 2 * s.lam ^ 3 := by
+          gcongr; exact exists_compatible_local_transform.trans (le_self_pow₀ hl₁ three_ne_zero)
+      _ = 3 * s.lam ^ 3 := by ring
+      _ ≤ s.lam * s.lam ^ 3 := by gcongr; linarith
+      _ = s.lam ^ 4 := by ring
+  · have one : 1 ≤ k * lo s.weight_pairing_of_twisted_conjugacy s.lam := one_le_mul_of_one_le_of_one_le hk' hlo
+    have h₂ : s.lam ^ c₂ ≤ k * lo s.weight_pairing_of_twisted_conjugacy s.lam * s.lam ^ c₂ := le_mul_of_one_le_left (by positivity) one
+    have h₃ := mul_le_mul_of_nonneg_left (add_powers_le_large_power (show 2 ≤ s.lam by linarith) c₁ c₂) (zero_le_one.trans one)
+    change ∑ v, d.D (z v) + Real.log Q * (_ * (∑ v, isi_100 (z v).exists_maximal_ideal_of_valuation - _)) + _ ≤ _
+    linarith
+  · have := (equivariant_residue_estimate (𝒮 p) _ _).trans ((residue_distance_bound p.1 _ _).trans (add_le_add (mean v) (h₁ v)))
+    gcongr
+    linarith
+  · linarith [(residue_distance_bound p.1 _ _).trans (add_le_add h_loc_21451 (h₂ (U.x p))), sum_le_card_mul_const h₁]
+
+theorem exists_eventual_measure_bound (C₁ : ℝ) (κ : ℕ) : ∃ C' : ℕ, ∀ᶠ s : Sc in valuation_bound_of_canonical_data, ∀ (𝒮 : Inv_100 A n C₀ s) (j k Q : ℕ)
+    (α ε₁ ε₂ D₁ D₂ : ℝ) (U : ResidueDerivationData d 𝒮 j k α ε₁ ε₂ D₁ D₂), j < n → 5 ≤ k → k ≤ 2 * s.t ^ κ → 1 ≤ Q →
+    Real.log Q ≤ C₁ * s.J → 1 / 2 ≤ α → α ≤ 1 → k * (ε₁ + ε₂) ≤ √(det_scaled_evaluations_eq_smul s.weight_pairing_of_twisted_conjugacy) / (16 * √n * √s.t) →
+    D₁ ≤ s.J ^ 2 / 2 → D₂ ≤ s.J ^ 2 / 2 →
+    ∃ w, IsRat d w (s.lam ^ 4) (D₁ + D₂ + s.finsum_over_fiber_eq_base_add_ite * Real.log Q + s.lam ^ C') ∧
+      hol_101 (ε₁ + ε₂ + 3 * s.inu_100 1) fun p => dist (A.map_105 p.1 w) ((𝒮 p).exi_102
+        ((𝒮 p).T.EquivariantPeriodMap j (α - 1 / k) (homogeneous_gluing_base_change (U.E₁ p) (U.E₂ p) Q) ⊞₂ (𝒮 p).T.EquivariantPeriodMap j (1 / k) (U.E₂ p))) ≤
+        ε₁ + ε₂ + 12 * s.inu_100 1 + 2 * s.weight_pairing_of_twisted_conjugacy * √(det_scaled_evaluations_eq_smul s.weight_pairing_of_twisted_conjugacy) / k := by
+  rcases Nat.eq_zero_or_pos n with rfl | hn
+  · exact ⟨0, .of_forall fun _ _ _ _ _ _ _ _ _ _ _ hj => absurd hj (Nat.not_lt_zero _)⟩
+  obtain ⟨C', hme_108⟩ := exists_eventual_residue_bound (n := n) hA h₀ C₁
+  refine ⟨C', ?_⟩
+  filter_upwards [hme_108, scale_separation_estimates hn κ, eventually_number_field_approximation, aeval_bind_of_aeval_eq 2 κ, eventually_scale_bounds, eventually_le_scale_parameter 4, eventually_prime_weight_pos h₀]
+    with s hme_108 ⟨b₁, b₂, b₃⟩ hw hκ ⟨ht, _, h_le_2706⟩ hl h_le_6114 𝒮 j k Q α ε₁ ε₂ D₁ D₂ U hj hk prime_condition_of_integral_matrix hQ exh_100 hα hα' hε h_le_6526 h_loc_679
+  have hk' : (1 : ℝ) ≤ k := by exact_mod_cast (show 1 ≤ k by omega)
+  have hlo : 1 ≤ lo s.weight_pairing_of_twisted_conjugacy s.lam := by linarith [hw.lower_scale_ge]
+  have one : 1 ≤ k * lo s.weight_pairing_of_twisted_conjugacy s.lam := one_le_mul_of_one_le_of_one_le hk' hlo
+  have hkp : ∀ p : TupleClosureAxioms C₀ s.J, k ≤ p.1 := fun p => by
+    have : s.J ≤ s.J ^ C₀ := le_self_pow₀ (by linarith) (by omega)
+    exact_mod_cast (prime_condition_of_integral_matrix.trans hκ).trans (h_le_2706.trans (this.trans p.2.1))
+  obtain ⟨h, a, log_height_rat_cast_le_1, good⟩ := hme_108 𝒮 j k Q α ε₁ ε₂ D₁ D₂ U hj (by omega) (prime_condition_of_integral_matrix.trans hκ) hQ exh_100
+    ⟨by linarith, hα'⟩ h_le_6526 h_loc_679
+  have hti : s.inu_100 1 = s.lam⁻¹ := pow_one _
+  have coe : ((((k : ℝ≥0) * scale_tolerance s.weight_pairing_of_twisted_conjugacy s.lam)⁻¹ : ℝ≥0) : ℝ) = (k * lo s.weight_pairing_of_twisted_conjugacy s.lam)⁻¹ := by
+    rw [NNReal.coe_inv, NNReal.coe_mul, NNReal.coe_natCast, scale_tolerance, Real.coe_toNNReal _ (by linarith)]
+  refine ⟨_, (log_height_rat_cast_le_1.smul hA ((k : ℝ≥0) * scale_tolerance s.weight_pairing_of_twisted_conjugacy s.lam)⁻¹).mono ?_ ?_, good.mono le_rfl fun p hp => ?_⟩
+  · rw [coe, inv_mul_le_iff₀ (by linarith)]
+    exact le_mul_of_one_le_left (by positivity) one
+  ·
+    have small : ε₁ + ε₂ + 3 * s.inu_100 1 < 1 := by
+      have h₁ : s.lam⁻¹ ≤ 4⁻¹ := by gcongr
+      have h₂ := le_mul_of_one_le_left (add_nonneg (exception_bound_nonneg U.iterate_upper_bound_add h_le_6114) (exception_bound_nonneg U.lift₂ h_le_6114)) hk'
+      linarith
+    obtain ⟨p, ha, hb⟩ := good.weighted_finset_estimate small h_le_6114
+    have hβ : k * (lo s.weight_pairing_of_twisted_conjugacy s.lam * (ε₁ + ε₂) + 6) ≤ lo s.weight_pairing_of_twisted_conjugacy s.lam * √(det_scaled_evaluations_eq_smul s.weight_pairing_of_twisted_conjugacy) / (8 * √n * √s.t) :=
+      calc _ = lo s.weight_pairing_of_twisted_conjugacy s.lam * (k * (ε₁ + ε₂)) + 6 * k := by ring
+        _ ≤ lo s.weight_pairing_of_twisted_conjugacy s.lam * (√(det_scaled_evaluations_eq_smul s.weight_pairing_of_twisted_conjugacy) / (16 * √n * √s.t)) +
+            lo s.weight_pairing_of_twisted_conjugacy s.lam * (√(det_scaled_evaluations_eq_smul s.weight_pairing_of_twisted_conjugacy) / (16 * √n * √s.t)) :=
+            add_le_add (mul_le_mul_of_nonneg_left hε (by linarith)) (by linarith)
+        _ = _ := by ring
+    have count := scaled_pair_local_tests hw (by linarith) hj hk (hkp p) hα hα' (U.eventually_norm_sub_fderiv_le_second_variable p) Q (𝒮 p).T (by linarith) b₃ hβ ha
+      ((equivariant_residue_estimate (𝒮 p) _ _).trans hb)
+    rw [coe, inv_mul_le_iff₀ (by linarith), Sc.finsum_over_fiber_eq_base_add_ite]
+    linarith [mul_le_mul_of_nonneg_left count (Real.log_natCast_nonneg Q)]
+  · rw [DenseRationalPlaceSystem.map_to_residue_field_smul_2]
+    refine dist_inv_smul_le_1 (𝒮 p) hw (by linarith) hj hk (hkp p) hα hα' (U.eventually_norm_sub_fderiv_le_second_variable p) Q (hp.2.trans ?_)
+    have : 6 ≤ lo s.weight_pairing_of_twisted_conjugacy s.lam * (12 * s.inu_100 1) := by
+      calc (6 : ℝ) = s.lam / 2 * (12 * s.lam⁻¹) := by field_simp; norm_num
+        _ ≤ _ := by rw [hti]; gcongr; exact hw.lower_scale_ge
+    rw [mul_assoc, mul_add _ (ε₁ + ε₂)]
+    gcongr
+
+end Ari_102.PrimeLocalAnalysis.polynomial_point_condition

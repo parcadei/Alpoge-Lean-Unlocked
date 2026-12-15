@@ -1,0 +1,2 @@
+module
+public import P.SpecializeToUnivariate_M73362

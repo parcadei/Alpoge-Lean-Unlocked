@@ -1,0 +1,175 @@
+module
+
+public import P.InvariantPairApproximation_M45230
+
+@[expose] public section
+
+open Filter Finset
+noncomputable section
+namespace Ari_102.ConfigurationIndex
+
+def natural_index_finset (F : Finset ℕ) (q : ℕ) : Finset ℕ := F.filter fun d => d * q ∉ F
+
+theorem card_prime_index_mul_le (F : Finset ℕ) {q : ℕ} (hq : q ≠ 0) (q' : ℕ) :
+    #(natural_index_finset F (q * q')) ≤ #(natural_index_finset F q) + #(natural_index_finset F q') := by
+  have inj : #(natural_index_finset F (q * q') \ natural_index_finset F q) ≤ #(natural_index_finset F q') := by
+    refine card_le_card_of_injOn (· * q) (fun d hd => ?_) fun _ _ _ _ e => Nat.eq_of_mul_eq_mul_right hq.bot_lt e
+    simp only [natural_index_finset, coe_sdiff, coe_filter, Set.mem_sdiff, Set.mem_ofPred_eq, not_and, not_not] at hd ⊢
+    exact ⟨hd.2 hd.1.1, by rw [mul_assoc]; exact hd.1.2⟩
+  have := le_card_sdiff (natural_index_finset F q) (natural_index_finset F (q * q'))
+  omega
+
+theorem card_prime_index_divisors_le {N p n : ℕ} (hp : p.Prime) (h : p ^ n ∣ N) :
+    #(natural_index_finset N.divisors p) * (n + 1) ≤ #N.divisors := by
+  have mem : ∀ {d}, d ∈ natural_index_finset N.divisors p → d ∣ N ∧ N ≠ 0 ∧ ¬d * p ∣ N := fun hd => by
+    simp only [natural_index_finset, mem_filter, Nat.mem_divisors, not_and, not_not] at hd
+    exact ⟨hd.1.1, hd.1.2, fun e => hd.1.2 (hd.2 e)⟩
+  have dvd : ∀ {d k}, d ∈ natural_index_finset N.divisors p → k < n + 1 → p ^ k ∣ d := fun {d k} hd hk => by
+    obtain ⟨⟨e, rfl⟩, -, out⟩ := mem hd
+    have eventually_distance_bound_of_rationality : Nat.Coprime p e := hp.coprime_iff_not_dvd.2 fun h => out (mul_dvd_mul_left d h)
+    exact (pow_dvd_pow p (Nat.lt_succ_iff.1 hk)).trans ((eventually_distance_bound_of_rationality.pow_left n).dvd_of_dvd_mul_right h)
+  have le : ∀ {c k k'}, p ^ k * c ∈ natural_index_finset N.divisors p → p ^ k' * c ∈ natural_index_finset N.divisors p → k' ≤ k :=
+    fun {c k k'} hk hk' => not_lt.1 fun lt => (mem hk).2.2 (Dvd.dvd.trans (by
+      rw [mul_right_comm, ← pow_succ]
+      exact mul_dvd_mul_right (pow_dvd_pow p lt) c) (mem hk').1)
+  rw [← card_range (n + 1), ← card_product]
+  refine card_le_card_of_injOn (fun z => z.1 / p ^ z.2) ?_ ?_
+  · rintro ⟨d, k⟩ hz
+    obtain ⟨hd, hk⟩ := mem_product.1 hz
+    exact Nat.mem_divisors.2 ⟨(Nat.div_dvd_of_dvd (dvd hd (mem_range.1 hk))).trans (mem hd).1, (mem hd).2.1⟩
+  · rintro ⟨d, k⟩ hz ⟨d', k'⟩ hz' e
+    obtain ⟨hd, hk⟩ := mem_product.1 hz
+    obtain ⟨hd', hk'⟩ := mem_product.1 hz'
+    obtain ⟨c, rfl⟩ : p ^ k ∣ d := dvd hd (mem_range.1 hk)
+    obtain ⟨c', rfl⟩ : p ^ k' ∣ d' := dvd hd' (mem_range.1 hk')
+    simp only [Nat.mul_div_cancel_left _ (pow_pos hp.pos _)] at e
+    subst e
+    rw [le_antisymm (le hd hd') (le hd' hd)]
+
+def prime_index_set (i : ℕ) : Finset ℕ := (i.factorial ^ i).divisors
+
+theorem one_mem_prime_index_set (i : ℕ) : 1 ∈ prime_index_set i := Nat.one_mem_divisors.2 (by positivity)
+
+theorem pos_of_mem_prime_index_set {i d : ℕ} (h : d ∈ prime_index_set i) : 0 < d := Nat.pos_of_mem_divisors h
+
+private theorem card_prime_index_window_le {p i : ℕ} (hp : p.Prime) (hi : p ≤ i) :
+    #(natural_index_finset (prime_index_set i) p) * (i + 1) ≤ #(prime_index_set i) :=
+  card_prime_index_divisors_le hp (pow_dvd_pow_of_dvd (Nat.dvd_factorial hp.pos hi) i)
+
+theorem prime_subset_density_zero {q : ℕ} (hq : q ≠ 0) :
+    ∀ δ : ℝ, 0 < δ → ∀ᶠ i in atTop, (#(natural_index_finset (prime_index_set i) q) : ℝ) ≤ δ * #(prime_index_set i) := by
+  induction q using Nat.recOnMul with
+  | zero => exact absurd rfl hq
+  | one =>
+    refine fun δ hδ => .of_forall fun i => ?_
+    rw [natural_index_finset, filter_false_of_mem (by simp), card_empty, Nat.cast_zero]
+    positivity
+  | prime p hp =>
+    intro δ hδ
+    filter_upwards [eventually_ge_atTop p, tendsto_natCast_atTop_atTop.eventually_ge_atTop δ⁻¹] with i hi hi'
+    have bound : (#(natural_index_finset (prime_index_set i) p) : ℝ) * (i + 1) ≤ #(prime_index_set i) := by exact_mod_cast card_prime_index_window_le hp hi
+    have exi_138 : 1 ≤ δ * (i + 1) := by
+      rw [← inv_le_iff_one_le_mul₀' hδ]
+      linarith
+    calc (#(natural_index_finset (prime_index_set i) p) : ℝ) ≤ δ * (i + 1) * #(natural_index_finset (prime_index_set i) p) :=
+          le_mul_of_one_le_left (Nat.cast_nonneg _) exi_138
+      _ ≤ δ * #(prime_index_set i) := by
+          rw [mul_assoc, mul_comm (i + 1 : ℝ)]
+          exact mul_le_mul_of_nonneg_left bound hδ.le
+  | mul q q' ih ih' =>
+    intro δ hδ
+    filter_upwards [ih (left_ne_zero_of_mul hq) _ (half_pos hδ), ih' (right_ne_zero_of_mul hq) _ (half_pos hδ)]
+      with i h h'
+    have sub : (#(natural_index_finset (prime_index_set i) (q * q')) : ℝ) ≤ #(natural_index_finset (prime_index_set i) q) + #(natural_index_finset (prime_index_set i) q') := by
+      exact_mod_cast card_prime_index_mul_le _ (left_ne_zero_of_mul hq) q'
+    linarith
+
+theorem eventually_one_le_scaled_card {δ : ℝ} (hδ : 0 < δ) : ∀ᶠ i in atTop, 1 ≤ δ * #(prime_index_set i) := by
+  filter_upwards [prime_subset_density_zero two_ne_zero δ hδ] with i hi
+  refine le_trans ?_ hi
+  have ne : (prime_index_set i).Nonempty := ⟨1, one_mem_prime_index_set i⟩
+  have top : (prime_index_set i).max' ne ∈ natural_index_finset (prime_index_set i) 2 := mem_filter.2 ⟨max'_mem _ _, fun h => by
+    have := le_max' _ _ h
+    have := pos_of_mem_prime_index_set (max'_mem _ ne)
+    omega⟩
+  exact_mod_cast card_pos.2 ⟨_, top⟩
+
+def filtration_pair_component (F : Finset ℕ) : Finset ℕ := (F.sigma range).image fun z => Nat.pair z.1 z.2
+
+theorem mem_filtration_pair_component_iff {F : Finset ℕ} {c : ℕ} : c ∈ filtration_pair_component F ↔ c.unpair.1 ∈ F ∧ c.unpair.2 < c.unpair.1 := by
+  simp only [filtration_pair_component, mem_image, mem_sigma, mem_range]
+  refine ⟨?_, fun h => ⟨⟨_, _⟩, h, Nat.pair_unpair c⟩⟩
+  rintro ⟨z, h, rfl⟩
+  simpa only [Nat.unpair_pair] using h
+
+def weighted_norm_mul_le (i c : ℕ) : ℝ := 1 / √(#(prime_index_set i) * c.unpair.1)
+
+theorem sum_squared_weights_eq_card_ratio (i : ℕ) {F : Finset ℕ} (hF : F ⊆ prime_index_set i) :
+    ∑ c ∈ filtration_pair_component F, weighted_norm_mul_le i c ^ 2 = #F / #(prime_index_set i) := by
+  rw [filtration_pair_component, sum_image fun z _ z' _ e => by
+    obtain ⟨e₁, e₂⟩ := Nat.pair_eq_pair.1 e
+    exact Sigma.ext e₁ (heq_of_eq e₂), sum_sigma, card_eq_sum_ones F, Nat.cast_sum, sum_div]
+  refine sum_congr rfl fun d hd => ?_
+  have pos : (0 : ℝ) < d := Nat.cast_pos.2 (pos_of_mem_prime_index_set (hF hd))
+  simp only [weighted_norm_mul_le, Nat.unpair_pair, sum_const, card_range, nsmul_eq_mul]
+  rw [div_pow, Real.sq_sqrt (by positivity)]
+  field_simp
+  simp
+
+private theorem prime_index_card_pos (i : ℕ) : (0 : ℝ) < #(prime_index_set i) := Nat.cast_pos.2 (card_pos.2 ⟨1, one_mem_prime_index_set i⟩)
+
+theorem weighted_norm_pos {i c : ℕ} (hc : c ∈ filtration_pair_component (prime_index_set i)) : 0 < weighted_norm_mul_le i c := by
+  have := prime_index_card_pos i
+  have : (0 : ℝ) < c.unpair.1 := Nat.cast_pos.2 (pos_of_mem_prime_index_set (mem_filtration_pair_component_iff.1 hc).1)
+  rw [weighted_norm_mul_le]
+  positivity
+
+def exists_eventual_affine_exponent (i : ℕ) : PositiveUnitWeights where
+  s := filtration_pair_component (prime_index_set i)
+  w := weighted_norm_mul_le i
+  pos _ := weighted_norm_pos
+  sq := by rw [sum_squared_weights_eq_card_ratio i Subset.rfl, div_self (prime_index_card_pos i).ne']
+
+theorem invariant_pair_approximation : PositiveUnitWeights.InvariantPairApproximation exists_eventual_affine_exponent := by
+  intro ε hε
+  filter_upwards [eventually_one_le_scaled_card (pow_pos hε 2)] with i hi c hc
+  have one : (1 : ℝ) ≤ c.unpair.1 := Nat.one_le_cast.2 (pos_of_mem_prime_index_set (mem_filtration_pair_component_iff.1 hc).1)
+  have pos := prime_index_card_pos i
+  refine le_of_sq_le_sq ?_ hε.le
+  change weighted_norm_mul_le i c ^ 2 ≤ _
+  rw [weighted_norm_mul_le, div_pow, Real.sq_sqrt (by positivity), one_pow, div_le_iff₀ (by positivity), ← mul_assoc]
+  exact hi.trans (le_mul_of_one_le_right (by positivity) one)
+
+structure ScaledWeightEmbedding (W : PositiveUnitWeights) (q : ℕ) (δ : ℝ) (T : Finset ℕ) (e : Fin q × ℕ → ℕ) : Prop where
+  sub : T ⊆ W.s
+  mem : ∀ k, ∀ c ∈ T, e (k, c) ∈ W.s
+  inj : Function.Injective e
+  weight : ∀ k, ∀ c ∈ T, W.w (e (k, c)) = W.w c * (1 / √q)
+  com_108 : ∑ c ∈ W.s \ T, W.w c ^ 2 ≤ δ
+
+theorem eventually_exists_scaled_embedding {q : ℕ} (hq : 0 < q) {δ : ℝ} (hδ : 0 < δ) :
+    ∀ᶠ i in atTop, ∃ T e, ScaledWeightEmbedding (exists_eventual_affine_exponent i) q δ T e := by
+  filter_upwards [prime_subset_density_zero hq.ne' δ hδ] with i hi
+  refine ⟨(exists_eventual_affine_exponent i).s \ filtration_pair_component (natural_index_finset (prime_index_set i) q),
+    fun z => Nat.pair (z.2.unpair.1 * q) (z.2.unpair.2 * q + z.1), sdiff_subset, fun k c hc => ?_, ?_,
+    fun k c _ => ?_, ?_⟩
+  · simp only [exists_eventual_affine_exponent, Finset.mem_sdiff, mem_filtration_pair_component_iff, natural_index_finset, mem_filter, Nat.unpair_pair] at hc ⊢
+    refine ⟨by tauto, ?_⟩
+    calc c.unpair.2 * q + k < (c.unpair.2 + 1) * q := by rw [add_one_mul]; exact Nat.add_lt_add_left k.2 _
+      _ ≤ c.unpair.1 * q := Nat.mul_le_mul_right q hc.1.2
+  · rintro ⟨k, c⟩ ⟨k', c'⟩ e
+    obtain ⟨e₁, e₂⟩ := Nat.pair_eq_pair.1 e
+    have hk : k = k' := Fin.ext (by
+      simpa only [Nat.mul_add_mod_of_lt k.2, Nat.mul_add_mod_of_lt k'.2] using congrArg (· % q) e₂)
+    subst hk
+    have hc : c.unpair = c'.unpair := Prod.ext (Nat.eq_of_mul_eq_mul_right hq e₁)
+      (Nat.eq_of_mul_eq_mul_right hq (Nat.add_right_cancel e₂))
+    rw [← Nat.pair_unpair c, hc, Nat.pair_unpair]
+  · simp only [exists_eventual_affine_exponent, weighted_norm_mul_le, Nat.unpair_pair, Nat.cast_mul]
+    rw [← mul_assoc, Real.sqrt_mul' _ (Nat.cast_nonneg q), one_div_mul_one_div]
+  · have sub : filtration_pair_component (natural_index_finset (prime_index_set i) q) ⊆ (exists_eventual_affine_exponent i).s := fun c hc =>
+      mem_filtration_pair_component_iff.2 ⟨filter_subset _ _ (mem_filtration_pair_component_iff.1 hc).1, (mem_filtration_pair_component_iff.1 hc).2⟩
+    rw [Finset.sdiff_sdiff_eq_self sub]
+    exact (sum_squared_weights_eq_card_ratio i (filter_subset _ _)).trans_le ((div_le_iff₀ (prime_index_card_pos i)).2 hi)
+
+end Ari_102.ConfigurationIndex

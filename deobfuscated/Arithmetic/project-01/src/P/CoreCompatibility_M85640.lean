@@ -1,0 +1,13 @@
+module
+public import P.CoordinateTransitionCompatible_M18798
+public import P.IsAlgClosedResidueFieldOfValuation_M73926
+public import P.ExistsIntegerPolynomialOfCoeffLeOne_M11566
+
+@[expose] public section
+
+namespace w_arith.AbelianHeights_1.Dual
+
+public theorem core_compatibility_3 : admissibility_core_condition :=
+  subfield_valuation_restriction_condition.valuation_criterion_of_continuity subfield_valuation_restriction_condition.polynomial_valuation_condition_holds_4 subfield_valuation_restriction_condition.valuation_continuity_criterion
+
+end w_arith.AbelianHeights_1.Dual

@@ -1,0 +1,13 @@
+import Mathlib
+import P.IntermediateFieldPolynomialResult_M09605
+import P.MulMemLatticeIffSmulEqZero_M52327
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace EllipticFunctionArithmetic.C
+
+theorem elliptic_function_field_property : EllipticFunctionArithmetic.C.cubic_derivative_difference_identity :=
+  EllipticFunctionArithmetic.C.field_property_of_intermediate_field_bound EllipticFunctionArithmetic.G.intermediate_field_linear_bound
+
+end EllipticFunctionArithmetic.C

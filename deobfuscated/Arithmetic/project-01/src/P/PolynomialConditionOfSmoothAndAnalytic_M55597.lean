@@ -1,0 +1,9 @@
+import P.RadicalModuleHypotheses_M20782
+import P.LocalizedIndicatorWeightSubEq_M18153
+
+set_option autoImplicit false
+namespace ProjectiveVarieties_1
+
+theorem polynomial_condition_of_smooth_and_analytic : SmoothHypersurfaces_1.vector_family_size_laws_and_bound → evaluation_derivative_linear_combination → point_family_bound := exponential_coordinate_list.localized_indicator_weight_sub_eq
+
+end ProjectiveVarieties_1

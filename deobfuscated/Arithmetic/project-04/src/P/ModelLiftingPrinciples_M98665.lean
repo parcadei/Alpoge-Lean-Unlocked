@@ -1,0 +1,33 @@
+import P.GrowthDualityHypotheses_M12494
+import P.ValuationComparisonOfLinearForms_M89125
+import P.AevalIntMemValuationSubring_M23352
+import P.PrimeSpecializationOfUniformizer_M35292
+import P.ValuationAevalLePowTotalDegree_M45032
+import P.AlgOfSizeMono_M70948
+import P.ExistsAdjoinLift_M17337
+import P.AlgOfSizeMono_M08152
+import P.AlgOfSizeMono_M30845
+import P.ValuationHeightTransfer_M69745
+import P.ValuationOfNonzeroConstantCoeff_M49898
+import P.AlgOfSizeMono_M17537
+import P.AlgOfSizeMono_M15156
+import P.AlgOfSizeMono_M11692
+import P.EffectiveFormBoundMono_M09578
+import P.AlgOfSizeMono_M23266
+import P.AlgOfSizeMono_M56105
+import P.AlgOfSizeMono_M84220
+import P.ExistsQuarticDuplicationMatrix_M07086
+import P.EffectiveFormBoundMono_M32545
+import P.AnalyticConditionOfAbsVal_M52550
+import P.EvalWeightedHomogeneousScale_M06056
+import P.ExceptionalMono_M67607
+
+namespace w_arith.PolynomialLinearAlgebra_1.residue_model_polynomial_vector_condition
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples :=
+  ⟨integral_valuation_condition_holds_2, valuation_integrality_criterion_1, integral_valuation_condition_of_extension, integral_valuation_comparison_holds, valuation_integrality_property_2, valuation_bound_of_integrality_1,
+    integral_bound_of_lift, valuation_integrality_of_polynomial, valuation_log_estimate, integral_of_local_valuation, cut_out_in_weight_of_reduction, integral_valuation_specialization_holds, valuation_integrality_holds,
+    integral_valuation_condition_of_polynomial, valuation_property_of_finite_bounds, size_hypothesis_holds, integral_valuation_finiteness_holds, logarithmic_valuation_estimate, polynomial_relation_of_dedekind_hypotheses,
+    analytic_condition_of_abs_val, number_field_log_property, number_field_log_bound_holds⟩
+
+end w_arith.PolynomialLinearAlgebra_1.residue_model_polynomial_vector_condition

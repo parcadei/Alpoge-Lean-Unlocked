@@ -1,0 +1,7 @@
+import P.GeneralPositionWeightSumBound_M04605
+
+namespace w_arith.AllDegreesForm_1.CMFieldProperties_1
+
+theorem all_degrees_polynomial_bound : w_arith.AllDegreesForm_1.witt_product_bound_of_measure_comparison := w_arith.AllDegreesForm_1.polynomial_measure_estimate_4
+
+end w_arith.AllDegreesForm_1.CMFieldProperties_1

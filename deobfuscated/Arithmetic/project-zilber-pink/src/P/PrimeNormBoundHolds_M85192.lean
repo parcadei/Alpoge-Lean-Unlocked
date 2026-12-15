@@ -1,0 +1,21 @@
+import P.LogQuadraticBound_M42322
+import P.SublatticeFamilyTransform_M05628
+import P.LocalImageBot_M80107
+import P.IndexedMeasurePrimePowerWindow_M75743
+import P.AbsPrimeLogRatioBound_M11131
+import P.PrimeLogBoundOfNormBound_M34786
+import P.PrimeIndexEstimate_M41461
+import P.PrimeBoundOfNormBound_M95461
+import P.PrimeMapInf_M21742
+
+namespace w_arith.AllDegreesForm_1.EquivariantRadialContraction.PrimePlace
+open w_arith.AllDegreesForm_1.EquivariantRadialContraction
+
+theorem prime_norm_bound_holds : prime_norm_bound :=
+  prime_norm_bound_of_sup (arithmetic_prime_of_bounds prime_distribution_holds (finite_prime_bound_of_distribution prime_distribution_holds) number_field_prime_bound_holds) ArithmeticPrimeBounds.prime_bound_holds
+
+theorem prime_log_of_measure (box : measure_bound_condition) : arithmetic_prime_condition_2 := prime_log_bound_of_norm_bound box prime_norm_bound_holds
+
+theorem prime_size_bound : arithmetic_prime_selection := prime_bound_of_norm_bound prime_norm_bound_holds
+
+end w_arith.AllDegreesForm_1.EquivariantRadialContraction.PrimePlace

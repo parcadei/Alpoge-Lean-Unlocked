@@ -1,0 +1,29 @@
+import P.Algebraic_M91589
+import P.SmoothChartAlgebraicity_M34168
+import P.ExistsBoundAfterMatrixMap_M64292
+import P.ExistsProjectiveDataAtBlowupStage_M43477
+import P.AssociatedRingIdealProperty_M10805
+import P.ExistsChartRatioWitness_M88406
+import P.AevalSmulOfIsHomogeneous_M46005
+import P.PrimeIdealOfPrincipalKernel_M49577
+import P.HyperbolicBoundNonneg_M88506
+import P.PolynomialAbsoluteSizeNonneg_M55136
+import P.HyperbolicBoundNonneg_M38911
+import P.AnalyticOnNhdOfDifferentiableOn_M24780
+import P.IntegralPolynomialExtensionLemma_M21594
+import P.ApproximationHypothesisHolds_M11303
+
+namespace w_arith.PolynomialLinearAlgebra_1.DenseRationalPlaceSystem
+open Hyperbolic_1
+
+theorem is_algebraic_of_is_integral_adjoin : Algebraic_1 where
+  scheme_criterion_1 := Log_1.resolution_condition_holds Log_1.iterate_syzygy_pair_preserves_predicate Log_1.ideal_character_condition_holds scheme_field_result
+    (Log_1.finiteness_condition_holds ideal_field_criterion)
+  homogeneous_ideal_dependence := exists_dominating_transcendence_basis
+  cover := growth_bound_holds
+  local_trivialization_of_constant_fibers := box_probability_space
+  bounded := polynomial_property_holds_1 box_probability_space
+  finrank_span_aeval_le := polynomial_bound_from_box_measure analytic_measure_bound_1 box_probability_space
+  dominating_valuation_eq_local_ring := approximation_hypothesis_holds field_normalization_criterion
+
+end w_arith.PolynomialLinearAlgebra_1.DenseRationalPlaceSystem

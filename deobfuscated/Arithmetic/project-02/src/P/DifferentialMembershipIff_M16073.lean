@@ -1,0 +1,29 @@
+import P.NumberFieldValuationStatement_M80989
+import P.GeometricInequalityOfNormalLevel_M93272
+import P.FderivTangentFieldIdentity_M68606
+
+namespace w_arith.ValuedFieldExtensions_5.SchemeSetting_1
+
+theorem rational_functional_value : NormalLevelSubgroup :=
+  have a := SmoothCurve_1.integral_matrix_field_laws.valuation_growth_of_auxiliary_bounds (SmoothCurve_1.model_lifting_principles_1.before SmoothCurve_1.unipotent_cell_hypotheses)
+  have b := SmoothCurve_1.witt_homogeneous_certificate.core_data_of_valuation_growth SmoothCurve_1.prime_block_hypotheses a PolynomialLinearAlgebra_1.DenseRationalPlaceSystem.absolute_value_bound_holds_3
+  have s := SmoothCurve_1.witt_homogeneous_certificate.model_lifting_principles_1
+  have u := s.compatibility_condition_1 b
+  have v := s.auxiliary_bound_2 b u
+  ⟨SmoothCenterResolutionWithNormalizedGap.scheme_absolute_value_data, SmoothCenterResolutionWithNormalizedGap.exists_map_of_projective_relations.has_100, SmoothCenterResolutionWithNormalizedGap.change, a.marked_subalgebras, a.geometric_reduction, SmoothCurve_1.prime_block_hypotheses.modular_linear_independence_2 a, b.local_trivialization_of_constant_fibers,
+    SmoothCurve_1.prime_block_hypotheses.structural_bound a, s.consistency b, s.admissibility_2 b, s.base_compatibility b,
+    SmoothCurve_1.witt_homogeneous_certificate.independence_bounds_of_model_lifting_jump.ring_algebra_condition_3, u, v, s.analytic_differential_data_4 b, s.place_bound_5 b u v, s.initial_condition_4 b u v,
+    s.auxiliary_condition_7 b⟩
+
+theorem differential_membership_iff : bogomolov_miyaoka_yau_condition_1 ∧ tripotent_bogomolov_miyaoka_yau_condition ∧ geometric_inequality_condition ∧ chern_number_inequality :=
+  ⟨normal_level_submodule_property rational_functional_value, normal_level_submodule rational_functional_value, geometric_inequality_of_normal_level rational_functional_value, dedekind_bound_of_normal_level rational_functional_value⟩
+
+theorem exists_filtered_section_of_degree_zero : number_field_ideal_condition_33 ∧ ideal_factorization_condition_18 ∧ norm_comparison_condition_1 ∧ valuation_patch_fiber_lower_bound ∧ arithmetic_degree_condition_7 ∧ bmy_bound_of_dedekind_height :=
+  ⟨log_bound_of_normal_level rational_functional_value, scheme_valuation_of_normal_level rational_functional_value, height_one_bound_of_normal_level rational_functional_value, dedekind_arithmetic_of_normal_level rational_functional_value, ideal_bound_of_normal_level rational_functional_value, dedekind_condition_of_normal_level rational_functional_value⟩
+
+theorem row : MultiplicativeMajorantFamily ∧ bogomolov_miyaoka_yau_condition_3 ∧ branch_index_type :=
+  normal_level_dedekind rational_functional_value arithmetic_ideal_condition_of_centered_valuation ValuedFieldExtensions_5.exact exists_residue_degree_bound dedekind_extension_bound ideal_norm_bound_7 number_field_extension_3 height_one_criterion
+
+theorem scheme_condition_10 : bogomolov_miyaoka_yau_condition := scheme_condition_of_witt rational_functional_value SmoothCenterResolutionWithNormalizedGap.exists_marked_curve_family.1 SmoothCenterResolutionWithNormalizedGap.exists_marked_curve_family.2.1
+
+end w_arith.ValuedFieldExtensions_5.SchemeSetting_1

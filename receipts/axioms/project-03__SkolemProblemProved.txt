@@ -1,0 +1,3 @@
+'SkolemProblemProof.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkolemProblemProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkolemProblemProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]

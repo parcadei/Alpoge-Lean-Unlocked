@@ -1,0 +1,18 @@
+import P.PrimeFieldCriterion_M85446
+import P.FinitePrefixPermutation_M85566
+import P.DehomogenizeTernaryLift_M50201
+import P.SupportDegreeLeProduct_M12939
+import P.EigenvalueShiftOfPow_M08504
+import P.WeightedHomogeneousLiftDegree_M14647
+import P.WeightedDegreePartialDerivative_M46848
+import P.PolynomialInterpolationHolds_M33029
+import P.AdjoinProperty_M61175
+import P.ExpLePowMulExp_M65578
+
+namespace w_arith.IntegralPoints_1
+
+theorem polynomial_computability : witt_polynomial_nonvanishing_condition :=
+  mv_polynomial_relation_holds prime_field_criterion_3 prime_field_condition_16 finite_prefix_permutation irreducible_derivative_estimate ternary_polynomial_relation eval_ne_zero_prime_characteristic scalar_congruence
+    polynomial_specialization_holds_1 polynomial_interpolation_holds adjoin_property
+
+end w_arith.IntegralPoints_1

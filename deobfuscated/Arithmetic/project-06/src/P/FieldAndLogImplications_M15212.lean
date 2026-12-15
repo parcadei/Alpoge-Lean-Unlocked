@@ -1,0 +1,50 @@
+import P.ModelLiftingPrinciples_M14803
+import P.NormRootLeOfEvalCoeffBounds_M13721
+import P.FinitePlaceValuationNatCastLeOne_M96943
+import P.AevalMapOptionVariables_M77339
+import P.EvalTwoOptionEquivLeftEqAeval_M70380
+import P.AlgOfSizeMono_M94205
+import P.EffectiveFormBoundMono_M78690
+import P.EffectiveFormBoundMono_M99913
+import P.PrimeIdealConditionHolds_M57748
+import P.PrimeIdealSubfieldCriterion_M36263
+import P.IntermediateFieldGeometricCriterion_M25007
+import P.NumberFieldExtensionConditionHolds_M08800
+import P.DerivationVanishesOnBaseField_M84208
+import P.DerivationVanishesOnBaseField_M60355
+import P.FormalSeriesRelationAeval_M86323
+import P.FieldModuleCondition_M69953
+import P.MapGermIdealEq_M05858
+import P.ParameterRatioFormula_M32822
+import P.AevalScaledAlgebraMapOfHomogeneous_M94541
+import P.NumberFieldExtensionProperty_M99271
+import P.KerResidueMapEqMaximalIdeal_M40258
+import P.ParameterRatioFormula_M04237
+import P.MultivariateNumberFieldEstimate_M66727
+import P.ParameterCoordinateEqCast_M70008
+import P.EvalHomogeneousMul_M28402
+import P.FractionFieldLocalizationAtPrime_M46560
+import P.AevalScaledAlgebraMapOfHomogeneous_M76393
+import P.ExteriorPowerMatrixAction_M63490
+
+namespace w_arith.HeightOneArithmetic
+open w_arith.V.SchemeSetting_1 w_arith.LogarithmicHeights_1
+
+theorem field_and_log_implications : (genus_degree_height_condition → polynomial_system_condition_4) ∧ (logarithmic_bound_condition_3 → multivariate_polynomial_hypothesis_12) :=
+  polynomial_coefficient_estimate_5 number_field_extension_condition_holds (arithmetic_extension_property geometric_polynomial_estimate)
+    (intermediate_field_degree_condition_holds_1 (prime_ideal_subfield_criterion number_field_subextension_bound_2 prime_ideal_condition_holds_1) number_field_extension_condition_holds_16
+      (number_field_embedding_condition_holds (intermediate_field_geometric_criterion differential_linear_independence_3
+        scheme_field_condition_holds field_matrix_estimate)))
+    (fun _ _ _ => height_pair_of_regular) algebraic_parameter_estimate
+    (specialization_bound_of_approximation valuation_growth_of_auxiliary_bounds.sizes (polynomial_height_bound_15 valuation_growth_of_auxiliary_bounds.sized)) integral_polynomial_property_9
+    (number_field_polynomial_criterion_35 _ integral_polynomial_property_9)
+
+theorem multivariate_polynomial_criterion_39 : polynomial_system_condition_4 := field_and_log_implications.1 number_field_intermediate_field_tests
+
+theorem number_field_ideal_property_9 : arithmetic_scheme_condition :=
+  arithmetic_geometry_bound (geometric_intermediate_field_estimate (number_field_specialization_condition_holds_2 number_field_extension_property_6
+    intermediate_extension_height_bound field_module_condition_2 intermediate_field_condition_holds_1 geometric_polynomial_estimate ring_of_integers_extension_bound
+    multivariate_number_field_estimate) field_module_condition_2 prime_ideal_condition_holds_1 number_field_extension_condition_holds_16
+    scheme_field_condition_holds) _ multivariate_polynomial_criterion_39
+
+end w_arith.HeightOneArithmetic

@@ -1,0 +1,18 @@
+module
+public import P.IntegralityOfIntermediateFieldConditio_M95796
+public import P.MapEvalNestedMvPolynomial_M11734
+public import P.DvdPowNatDegreeOfRoots_M97246
+public import P.MapEvalNestedMvPolynomial_M16609
+public import P.FgAdjoinAndIsTranscendenceBasis_M77764
+public import P.EvalTwoOptionEquivLeftEqAeval_M28443
+
+@[expose] public section
+
+namespace w_arith.V.CoprimeSumHypotheses
+
+theorem number_field_integral_estimate_2 : integral_extension_condition_4 :=
+  w_arith.Variants_1.PrimeFamilyCompatibility.RelatedMatrixImages.integrality_of_intermediate_field_conditions w_arith.Variants_1.PrimeFamilyCompatibility.RelatedMatrixImages.polynomial_descent_1
+    w_arith.Variants_1.PrimeFamilyCompatibility.RelatedMatrixImages.polynomial_system_bound_1 w_arith.Variants_1.PrimeFamilyCompatibility.RelatedMatrixImages.intermediate_field_polynomial_condition_76
+    w_arith.Variants_1.PrimeFamilyCompatibility.RelatedMatrixImages.intermediate_field_integrality_10 w_arith.Variants_1.PrimeFamilyCompatibility.RelatedMatrixImages.intermediate_field_polynomial_condition_26
+
+end w_arith.V.CoprimeSumHypotheses

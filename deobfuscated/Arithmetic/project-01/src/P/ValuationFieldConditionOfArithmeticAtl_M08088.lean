@@ -1,0 +1,9 @@
+import P.IntegralValuationPresentation_M93984
+import P.RowDependenceOrExistsInvertibleMinor_M40080
+set_option autoImplicit false
+
+namespace ProjectiveVarieties_1.B
+
+theorem valuation_field_condition_of_arithmetic_atlas : ArithmeticAtlasHypotheses → valuation_log_derivative_decomposition → log_derivative_expansion_with_integrality := fun o => exists_small_irreducible_factor_set_1.valuation_comparison_of_linear_forms o.smooth_hypersurface_condition_1
+
+end ProjectiveVarieties_1.B

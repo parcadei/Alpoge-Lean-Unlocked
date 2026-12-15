@@ -1,0 +1,8 @@
+import P.EffectiveProjectiveTorsion_M64676
+import P.TorsionCardLeDegreePow_M13505
+import P.TorsionCardLeDegreePow_M35953
+
+namespace ProjectiveTorsion.T
+theorem intermediate_valuation_torsion : ProjectiveVarieties_1.IntermediateFieldValuations_4.Torsion_1 := ProjectiveVarieties_1.IntermediateFieldValuations_4.torsion_card_le_degree_pow
+theorem field_case_torsion : ProjectiveVarieties_1.FieldCase_1.Torsion_1 := ProjectiveVarieties_1.FieldCase_1.torsion_card_le_degree_pow
+end ProjectiveTorsion.T

@@ -1,0 +1,17 @@
+import P.PrimeWeightEstimate_M52570
+import P.SumLogBlockBoundsLe_M39876
+import P.LogTwoLeLogProduct_M36062
+import P.LatticeInfBound_M75175
+import P.GaussianScaleDifferenceLe_M19531
+import P.GaussianStepScale_M94761
+
+noncomputable section
+
+namespace w_arith.E.ArithmeticHypotheses
+
+theorem core_criterion_3 : prime_weight_structural_hypothesis :=
+  residue_transform_of_bezout assignment_decoding double_block_equivalence finite_prime_condition_holds_2 multivariate_elimination_hypothesis_holds lie_algebra_extension
+    prime_set_condition_holds_1 prime_norm_estimate_1 valuation_difference_maximal polynomial_relation_condition_holds_16 proof_of_number_field_prime_condition
+    residue_transform_weighted prime_norm_bezout
+
+end w_arith.E.ArithmeticHypotheses

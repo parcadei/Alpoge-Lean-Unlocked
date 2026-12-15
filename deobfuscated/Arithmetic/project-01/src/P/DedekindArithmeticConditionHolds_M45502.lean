@@ -1,0 +1,14 @@
+module
+public import P.DedekindBoundOfExtension_M99967
+public import P.DirectionalValuationBoundOfTop_M51013
+public import P.MemOfIntegralFraction_M98715
+
+@[expose] public section
+
+noncomputable section
+namespace w_arith.AbelianHeights_1.Neron_1
+
+public theorem dedekind_arithmetic_condition_holds_5 : dedekind_ideal_bound_of_arithmetic_hypotheses :=
+  dedekind_domain_ideal_bound.dedekind_bound_of_extension dedekind_domain_ideal_bound.dedekind_extension_theorem dedekind_domain_ideal_bound.uniform_place_bound_5
+
+end w_arith.AbelianHeights_1.Neron_1

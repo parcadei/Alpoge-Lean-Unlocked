@@ -1,0 +1,7 @@
+import P.FinsumEqFinsumFibers_M02549
+
+namespace w_arith.AllDegreesForm_1.CMFieldProperties_1.TranslatedFrame
+
+theorem eventual_elimination_estimate : eventual_elimination_bounds := w_arith.AllDegreesForm_1.eventual_elimination_estimate
+
+end w_arith.AllDegreesForm_1.CMFieldProperties_1.TranslatedFrame

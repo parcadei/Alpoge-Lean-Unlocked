@@ -1,0 +1,4 @@
+import P.HeightEstimateOfAnalyticFibers_M81599
+import P.IntegralBaseOfPositiveLevel_M76380
+
+theorem ArithmeticMatrix.point_direction_relation.valuation_of_lie_reduction_1 : ArithmeticDifferential.FiniteScaleHypotheses → ArithmeticMatrix.matrix_differential_hypothesis_1 ∧ ArithmeticMatrix.pullback_matrix_submodule_condition ∧ ArithmeticMatrix.intermediate_polynomial_condition_3 ∧ ArithmeticMatrix.matrix_submodule_condition_10 := fun h => ArithmeticMatrix.point_direction_relation.height_estimate_of_analytic_fibers (CoreConstructions.pairing_bound_of_geometric_decay h)

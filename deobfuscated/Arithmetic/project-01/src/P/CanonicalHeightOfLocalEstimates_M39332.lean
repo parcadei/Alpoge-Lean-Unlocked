@@ -1,0 +1,5 @@
+import P.RationalBoxApproximation_M48317
+import P.ExistsQuarticDuplicationMatrix_M93350
+set_option autoImplicit false
+
+theorem CanonicalHeights_1.P.canonical_height_of_local_estimates (he : CanonicalHeights_1.weighted_polynomial_atlas_transform) (hk : CanonicalHeights_1.siegel_uniformization_of_galois_compatibility) (mod : CanonicalHeights_1.uniform_valuative_condition) (height_estimate_of_valuation_family : CanonicalHeights_1.height_bound_by_coordinate_with_error) : CanonicalHeights_1.geometric_descent_condition := CanonicalHeights_1.P.h_arg_14203.exists_quartic_duplication_matrix he hk mod height_estimate_of_valuation_family

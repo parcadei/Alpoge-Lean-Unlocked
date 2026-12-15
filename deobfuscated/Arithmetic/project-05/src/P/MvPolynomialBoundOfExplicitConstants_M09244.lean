@@ -1,0 +1,11 @@
+import P.ExistsBranchedFibersAndPullback_M04679
+
+namespace w_arith.NatBounds.GeneralConstructions
+
+open Corollaries_1 Corollaries_1.power_nonresonance
+
+theorem mv_polynomial_bound_of_explicit_constants :
+    uniform_threshold_condition_1 (uniform_basis_bound_parameter (combined_arithmetic_bound_1 ramification_height_degree_bound dedekind_height_bound_3 ExplicitConstantsForm_1.sharpConstant_1)) :=
+  number_field_ideal_bound_10 _ ArithmeticLogBounds.sharp_height_bound
+
+end w_arith.NatBounds.GeneralConstructions

@@ -1,0 +1,9 @@
+import P.RadicalModuleHypotheses_M20782
+import P.ExistsNormalizedGenericPoint_M97477
+
+set_option autoImplicit false
+namespace ProjectiveVarieties_1
+
+theorem filtered_valuation_unit_of_ideal : RadicalIdealCriteria → nonzero_val_witness_condition → local_ideal_condition_of_flat_projective_family → characteristic_radius_condition → valuation_bound_and_det_unit_condition → FilteredValuationUnit := fun k => NumberFieldPolynomials_5.prime_specialization_of_uniformizer k.subst k.sat k.move k.ideal_field_of_smooth_hypersurface
+
+end ProjectiveVarieties_1

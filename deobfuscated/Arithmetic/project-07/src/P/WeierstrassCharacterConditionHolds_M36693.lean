@@ -1,0 +1,26 @@
+module
+public import P.PentagonalCoeffComplexOfInt_M76280
+public import P.TorsionCongruenceDivisible_M32326
+public import P.PrimeResidueImplication_M88340
+public import P.EtaAddOne_M28600
+public import P.ProdResidueCharacterSq_M15732
+public import P.ThetaInversion_M40551
+public import P.ExistsAnalyticInverseAdd_M36304
+public import P.ThetaSeriesTermNormBound_M34422
+public import P.NormalizedGapBasisBound_M31824
+public import P.TsumProdIntegerVectors_M93204
+public import P.ResidueTripleFiberSum_M15806
+public import P.PrimeResidueMatrixProperty_M42778
+
+@[expose] public section
+
+namespace w_arith.Variants_1.is_surjective_mod_prime
+
+theorem weierstrass_character_condition_holds : Corollaries_1.weierstrass_character_condition_1 :=
+  prime_residue_character_condition prime_residue_identity_1
+    (prime_residue_implication_2 (prime_theta_transformation prime_residue_property_10 theta_inversion))
+    (prime_residue_condition_transfer prime_residue_property_3 prime_residue_compatibility_5)
+    (matrix_condition_of_prime_residues prime_residue_property_3)
+    (slash_equivariance_of_residue_condition prime_residue_matrix_property_1)
+
+end w_arith.Variants_1.is_surjective_mod_prime

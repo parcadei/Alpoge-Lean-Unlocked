@@ -1,0 +1,14 @@
+import P.ModularPrimeBoundOfConeError_M74065
+import P.LieWeightQuotient_M09936
+import P.AnalyticRelationFractionStep_M06977
+import P.FinitePolynomialSystemEstimate_M16313
+import P.RelationWeightStep_M36519
+import P.AnalyticRelationFractionStep_M04718
+import P.PrimeResidueCriterion_M63359
+
+namespace w_arith.AllDegreesForm_1.CMFieldProperties_1.PrimeResidueField
+
+theorem all_degrees_modular_bound : w_arith.AllDegreesForm_1.polynomial_family_estimate_6 :=
+  modular_prime_bound_of_cone_error prime_residue_criterion_9 prime_modular_condition_3 prime_modular_condition modular_basis_matrix prime_residue_matrix_condition_1 cone_error_estimate
+
+end w_arith.AllDegreesForm_1.CMFieldProperties_1.PrimeResidueField

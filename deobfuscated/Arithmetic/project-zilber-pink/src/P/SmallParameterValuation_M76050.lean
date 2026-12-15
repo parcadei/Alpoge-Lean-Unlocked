@@ -1,0 +1,14 @@
+import Mathlib
+import P.BoundedHypersurfaceOfMinpoly_M89409
+import P.SiegelPolynomialIdentity_M65317
+import P.EllipticMinpolyCondition_M81185
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace EllipticFunctionArithmetic.Top
+
+theorem small_parameter_valuation : EllipticFunctionArithmetic.SmallParameterValuation :=
+  EllipticFunctionArithmetic.C.small_parameter_valuation_1 EllipticFunctionArithmetic.E.siegel_polynomial_identity EllipticFunctionArithmetic.C.elliptic_minpoly_condition
+
+end EllipticFunctionArithmetic.Top

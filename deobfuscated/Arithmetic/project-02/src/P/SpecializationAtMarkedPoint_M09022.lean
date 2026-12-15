@@ -1,0 +1,90 @@
+import P.DifferentialMembershipIff_M38697
+import P.UnipotentCellHypotheses_M86877
+import P.LaurentEmbeddingSmul_M37526
+import P.EventuallyConstantAdjoinOfUltralimit_M78497
+import P.FieldOfValuationIdeal_M73733
+import P.ReducedAlgebraIntegrality_M40811
+import P.DistLeOfRareResidueError_M06351
+import P.OrderAndConstantCoeffOfIntegral_M31818
+import P.MemResidueSetOfPlaneLe_M83474
+import P.ExistsThetaMemMulWithSmulIdentity_M54527
+import P.ExistsChartForParameterFiber_M32786
+import P.MemResidueSetOfPlaneLe_M25512
+import P.IntegralAdjoinMap_M20636
+import P.ExistsNearbyValueWithBoundedFinset_M02793
+import P.PlaceAeval_M62773
+import P.ExistsBoundedDegreeMap_M50316
+import P.HypersurfaceOfFiniteTrdeg_M12193
+import P.ExistsNormalClosureValuations_M38609
+import P.ExistsBallDifferentiableScaledChart_M46780
+import P.SchemeFieldProperty_M72483
+import P.DiscriminantIdealCriterion_M65611
+import P.DedekindDomainFieldCondition_M80426
+import P.ValuedFieldBound_M41082
+import P.FieldOfIdeal_M65213
+import P.FieldSpecializationConditionHolds_M79166
+import P.ExistsAlgClosedValuationExtension_M15544
+import P.ExistsUniformTraceBound_M89675
+import P.ExistsTangentSubmodule_M86928
+import P.FrameGeneratorLiftProperty_M22395
+import P.PrimeSpecializationOfUniformizer_M29729
+import P.MemValuationRingOfCompatible_M00991
+import P.ValuationOfNonzeroConstantCoeff_M48364
+import P.NumberFieldCoordinateConditions_M26022
+import P.ConstantMemAndEval_M57685
+import P.ClosedIffSeparatedByFunctions_M46341
+import P.ValuationOfIndependentCoordinates_M68331
+
+namespace w_arith.SmoothCurve_1
+
+theorem integral_matrix_field_laws : IntegralMatrixFieldLaws where
+  extension_valuation_eq := subfield_valuation_criterion_1
+  intermediate_valuation_eq_1 := field_condition_of_local_bounds
+  field_result_eq := integral_matrix_criterion_2
+  number_field_valuation_eq_1 := field_property_of_valuation
+  integral_ideal_eq_1 := field_condition_of_integral_ideals
+  field_identity_eq_1 := valuation_field_integrality
+  polynomial_valuation_eq := polynomial_valuation_field_condition
+  ideal_valuation_eq := ideal_valuation_field_condition
+  valuation_ideal_compatibility := field_generation_condition_holds
+  dedekind_domain_eq_1 := field_property_of_dedekind_1
+  integral_valuation_eq_1 := integral_valued_field_property
+  valuation_integrality_eq := field_condition_of_valuation_integrality
+  field_compatibility_2 := valued_field_bound_1
+  valuation_ideal_eq := field_of_valuation_ideal
+  absolute_value_eq := absolute_value_field_property_1
+  ideal_ring_eq := field_of_ideal_1
+  polynomial_ideal_eq := discriminant_ideal_criterion
+  number_field_absolute_value_eq_1 := field_condition_of_abs_val
+  absolute_value_compatibility_23 := smooth_curve_field_property
+  number_field_valuation_compatibility := field_of_valuation
+  geometric_valuation_eq := finite_span_of_reduction
+  scheme_geometry_eq := scheme_field_property_1
+  geometric_valuation_eq_1 := field_structure_condition_holds
+  valuation_geometry_eq := field_condition_of_valued_scheme
+  geometric_valuation_compatibility := geometric_valuation_criterion_1
+  scheme_geometry_compatibility := field_property_of_scheme
+  height_one_prime_eq := field_of_height_one
+  dedekind_structure_eq := field_condition_of_dedekind_domain
+  ideal_valuation_compatibility := field_condition_of_ideal_valuation
+  dedekind_domain_compatibility := dedekind_domain_field_condition_1
+  valuation_ideal_identity := field_property_of_ideal_valuation
+  intermediate_field_polynomial_eq := polynomial_congruence_of_evaluation
+  polynomial_field_eq := field_specialization_condition_holds
+  ideal_valuation_identity := valuation_ideal_field
+
+theorem weighted_level_hypotheses : WeightedLevelHypotheses := integral_matrix_field_laws.top (model_lifting_principles_1.before unipotent_cell_hypotheses)
+
+theorem field_property : laurent_genus_and_radical_ideal_existence := weighted_level_hypotheses.field_property
+
+theorem ideal_field_property : sharp_mordell_bound_8 := weighted_level_hypotheses.ideal_field_property
+
+theorem specialization_at_marked_point : WeightedLevelRepresentation := weighted_level_hypotheses.values
+
+theorem field_compatibility : genus_zero_and_separable_polynomial_realization := weighted_level_hypotheses.field_compatibility
+
+theorem sharp_mordell_hypothesis_holds : sharp_mordell_hypothesis := weighted_level_hypotheses.sharp_mordell_hypothesis_holds
+
+theorem residue_field_specialization : auxiliary_lie_span_condition := weighted_level_hypotheses.residue_field_specialization
+
+end w_arith.SmoothCurve_1

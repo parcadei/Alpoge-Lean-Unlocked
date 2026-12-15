@@ -1,0 +1,7 @@
+import P.LinearMapMemOfSpan_M74927
+import P.MemSubfieldOfFixedByAut_M48658
+
+set_option autoImplicit false
+namespace finite_scale_index.finitary_prime_condition.Adj_101
+theorem row_matrix_submodule : indexed_polynomial_row.matrix_submodule_generation_criterion := matrix_descent_of_fixed_points fun _ _ _ => AnalyticFieldExtensions_3.mem_subfield_of_fixed_by_aut
+end finite_scale_index.finitary_prime_condition.Adj_101

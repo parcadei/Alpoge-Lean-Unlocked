@@ -1,0 +1,12 @@
+import P.ExistsAnalyticInverseAdd_M88610
+import P.GaloisGrowthOfFiberHypotheses_M27311
+
+set_option autoImplicit false
+
+namespace differentiable_function_integral_estimate.J
+open SiegelGeometry BasicData
+
+theorem exists_uniform_integral_span_bound : number_field_height_of_polynomial_height :=
+  is_admissible_matrix.galois_equivariant_correspondence_growth.galois_growth_of_fiber_hypotheses (valuation_growth_of_paired_core ⟨⟩) (complex_matrix_identities ⟨⟩) (complex_matrix_hypotheses_of_core ⟨⟩) (finite_variable_family_of_paired_core ⟨⟩) (tensor_lattice_of_paired_core ⟨⟩) number_field_polynomial_spec_2 measure_bound_at_eight.alg measure_bound_at_eight.complex_factor_of_irreducible_vanishing
+
+end differentiable_function_integral_estimate.J

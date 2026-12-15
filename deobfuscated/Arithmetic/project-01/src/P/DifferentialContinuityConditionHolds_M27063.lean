@@ -1,0 +1,153 @@
+module
+public import P.ExistsComplexExtensionKillingIdeal_M18689
+public import P.ExistsComplexZeroOfNonunit_M65343
+public import P.ExistsLipschitzRemainder_M37486
+public import P.ContinuousIntegralConditionHolds_M39558
+public import P.RelativePolynomialEvaluation_M75505
+public import P.ExistsOrthogonalDiagonalization_M85492
+public import P.IsHermitianImAddTranspose_M61016
+public import P.ComplexMatrixCondition_M16368
+public import P.IntegralPolynomialProperty_M23667
+public import P.ExistsComplexPointOfProperIdeal_M00871
+public import P.ExistsPowerSeriesRootLift_M86834
+public import P.ProdPowMemSpanPowSum_M64997
+public import P.IntegerPolynomialIntegralCondition_M28438
+public import P.ComplexLatticeVectorEqCast_M51869
+public import P.HasDerivAtAffineLine_M20196
+public import P.HasDerivAtAffineLine_M25681
+public import P.HasDerivAtAffineLine_M55290
+public import P.FiniteRealCondition_M45527
+public import P.RealMatrixContinuityCondition_M79668
+public import P.ThetaValueEqOfFractionsEq_M48335
+public import P.AevalRenameInl_M16051
+public import P.MemBoxOfWeightGap_M45531
+public import P.ExistsSeqEvalNeZero_M69439
+public import P.FiniteMatrixCondition_M71552
+public import P.CoeffBasisComponent_M35140
+public import P.PowCardLeNormProdSub_M08103
+public import P.EventuallyPosDefOfHermitian_M56066
+public import P.FourierTermNorm_M23891
+public import P.WeightMapDomain_M51697
+public import P.MultivariatePolynomialIdentity_M37602
+public import P.CompleteSquareMatrix_M71270
+public import P.ContinuousDerivativeConditionHolds_M16226
+public import P.FiniteMatrixDifferentialProperty_M38389
+public import P.FiniteMatrixBound_M15403
+public import P.SiegelTransformOne_M89644
+public import P.PeriodCoordinatesRefl_M61391
+public import P.WeightedNormMulLe_M36631
+public import P.WeightMapDomain_M02760
+public import P.SiegelDetNeZero_M38788
+public import P.RealMatrixResult_M11803
+public import P.RealMatrixEstimate_M68285
+public import P.IntegralMatrixIdentity_M41041
+public import P.EvalSmulOfHomogeneousTernary_M73485
+public import P.DeterminantIsUnit_M11886
+public import P.RemainderUniqueOfDvdSub_M89579
+public import P.FiniteMatrixPolynomialContinuity_M85096
+public import P.PolynomialDifferentialContinuity_M86359
+public import P.ThetaDifferentiability_M25662
+public import P.ThetaPolynomialCriterion_M11789
+public import P.PolynomialRankConditionHolds_M06244
+public import P.ContinuousMultivariatePolynomialCondit_M43058
+public import P.ContinuousPolynomialCondition_M12528
+public import P.MultivariatePolynomialEstimate_M93016
+
+@[expose] public section
+
+namespace w_arith.AbelianHeights_1
+
+open ContinuousIntegrals
+
+theorem gaussian_weighted_polynomial_eval_bound : exponential_gaussian_polynomial_estimate :=
+  multivariate_polynomial_identity_14 finite_matrix_condition_42 finite_real_condition_1
+
+theorem multivariate_polynomial_property_7 : derivation_lattice_polynomial_relation_condition :=
+  multivariate_polynomial_bound_11 gaussian_weighted_polynomial_eval_bound
+
+theorem ring_algebra_criterion_1 : approx_by_complex_points_avoiding_zero_locus :=
+  integral_polynomial_property_8 complex_algebra_zero_locus_criterion
+    (analytic_integral_polynomial_condition (integral_multivariate_polynomial_condition polynomial_estimate_1))
+
+theorem integral_integer_condition_3 : integral_polynomial_extension :=
+  integral_polynomial_ideal_condition ring_algebra_criterion_1 integer_polynomial_integral_condition
+
+theorem polynomial_ideal_property : integral_polynomial_compatibility_1 :=
+  ideal_integrality_criterion ring_algebra_criterion_1 polynomial_ideal_condition_11
+
+theorem differentiability_condition_holds_1 : continuous_differential_condition_2 :=
+  theta_differentiability theta_polynomial_criterion_1
+
+theorem differential_continuity_condition_holds_3 : lattice_differential_continuity_condition :=
+  polynomial_differential_continuity differentiability_condition_holds_1
+
+theorem theta_and_divergence_regularity_and_continuity : derivation_divergence_regularity :=
+  continuous_polynomial_differentiability differentiability_condition_holds_1 differential_continuity_condition_holds_3
+    continuous_derivative_condition_holds
+
+theorem multivariate_continuity_condition : differential_continuity_hypothesis_1 :=
+  polynomial_derivative_continuity continuous_derivative_condition_holds finite_matrix_differential_property
+    analytic_finite_matrix_condition
+
+theorem real_matrix_condition_holds : theta_characteristic_inversion_formula :=
+  matrix_measure_polynomial_condition real_matrix_measure_condition real_matrix_continuity_condition
+
+theorem matrix_group_of_polynomial_condition_1 (hA : siegel_transform_action_laws) : theta_transformation_even_level :=
+  finite_matrix_polynomial_condition real_matrix_condition_holds real_matrix_estimate
+    integral_matrix_identity real_matrix_result matrix_group_criterion hA
+
+theorem polynomial_continuity_of_multivariate_condition (hA : siegel_transform_action_laws) :
+    symplectic_theta_transformation_law :=
+  finite_matrix_polynomial_continuity real_matrix_condition_holds real_matrix_estimate
+    integral_matrix_identity real_matrix_result matrix_group_criterion hA
+
+theorem matrix_group_of_polynomial_condition (hA : siegel_transform_action_laws) : period_frame_polynomial_conversion_condition :=
+  differential_polynomial_criterion_2 (matrix_group_of_polynomial_condition_1 hA) differentiability_condition_holds_1
+    differential_continuity_condition_holds_3 hA polynomial_rank_condition_holds
+
+theorem matrix_finset_of_polynomial_condition_1 (hA : siegel_transform_action_laws) : elimination_polynomial_continuity_condition :=
+  differentiable_polynomial_continuity (polynomial_continuity_of_multivariate_condition hA) differentiability_condition_holds_1
+    differential_continuity_condition_holds_3 hA polynomial_rank_condition_holds
+
+theorem polynomial_filtration_condition_holds_1 : polynomial_filtration_condition_1 :=
+  multivariate_polynomial_estimate_4 (differential_polynomial_identity
+    (finite_matrix_polynomial_criterion real_matrix_condition_holds real_matrix_estimate
+      real_matrix_result)
+    differentiability_condition_holds_1 differential_continuity_condition_holds_3 polynomial_rank_condition_holds)
+
+theorem polynomial_condition_of_multivariate_conditions (hA : siegel_transform_action_laws) (hR : multivariate_polynomial_condition_70) :
+    period_frame_polynomial_condition :=
+  multivariate_polynomial_relation_9 (matrix_group_of_polynomial_condition hA) hA hR gaussian_weighted_polynomial_eval_bound
+    differential_continuity_condition_holds_3
+
+theorem continuous_polynomial_of_relation (hA : siegel_transform_action_laws) (hR : multivariate_polynomial_condition_70) :
+    period_frame_aeval_eq_zero :=
+  polynomial_continuity_condition_3 (continuous_polynomial_condition_28 (matrix_finset_of_polynomial_condition_1 hA))
+    (continuous_multivariate_polynomial_condition theta_and_divergence_regularity_and_continuity continuous_derivative_condition_holds) hA
+    complex_matrix_condition_5 hR matrix_continuity_condition_5 finite_matrix_bound_2
+    (continuous_polynomial_property_4 theta_polynomial_criterion_1 differential_continuity_condition_holds_3
+      gaussian_weighted_polynomial_eval_bound)
+
+theorem continuous_integral_of_polynomial_conditions_1 (hA : siegel_transform_action_laws) (hR : multivariate_polynomial_condition_70) :
+    period_relation_integral_continuity_condition :=
+  polynomial_continuity_estimate continuous_integral_condition_holds_1 continuous_polynomial_condition_holds
+    (continuous_polynomial_of_relation hA hR)
+
+theorem polynomial_elimination_of_relations (hA : siegel_transform_action_laws) (hR : multivariate_polynomial_condition_70) :
+    polynomial_relation_elimination_condition :=
+  multivariate_continuity_bound (polynomial_continuity_relation continuous_integral_condition_holds_1
+    continuous_polynomial_condition_holds (continuous_polynomial_condition_14 (continuous_polynomial_of_relation hA hR)))
+
+theorem polynomial_condition_of_continuous_integrals (hA : siegel_transform_action_laws) (hR : multivariate_polynomial_condition_70)
+    (hI : generic_period_frame_parametrization) : ContinuousIntegrals.monic_theta_relation_for_divergence :=
+  continuous_integral_condition_5 (polynomial_condition_of_multivariate_conditions hA hR) hI integral_integer_condition_3
+    polynomial_filtration_condition_holds_1 (polynomial_integral_continuity continuous_integral_condition_holds_1) finite_matrix_differential_property
+    theta_and_divergence_regularity_and_continuity continuous_derivative_condition_holds
+
+theorem continuous_integral_of_polynomial (hA : siegel_transform_action_laws) (hR : multivariate_polynomial_condition_70)
+    (hI : generic_period_frame_parametrization) : matrix_bound_on_level_multiples :=
+  continuous_integral_relation (polynomial_condition_of_continuous_integrals hA hR hI) polynomial_filtration_condition_holds_1
+    finite_matrix_differential_property theta_and_divergence_regularity_and_continuity continuous_derivative_condition_holds
+    multivariate_continuity_condition
+
+end w_arith.AbelianHeights_1

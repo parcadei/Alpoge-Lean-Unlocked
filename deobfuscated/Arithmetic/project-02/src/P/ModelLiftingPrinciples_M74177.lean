@@ -1,0 +1,55 @@
+import P.QuotientChartHomSmul_M93134
+import P.IntermediateFieldDifferentiation_M50965
+import P.FgAdjoinAndIsTranscendenceBasis_M69025
+import P.MapMemSpanRange_M34073
+import P.DifferentialSubfieldCriterion_M02403
+import P.ExistsMultisetOfKernels_M02438
+import P.IntermediateFieldDerivationCriterion_M48314
+import P.PolynomialSubmodulePrinciple_M98082
+import P.DifferentialFieldConditionHolds_M39965
+import P.FramesExist_M40613
+import P.PolynomialFilterPrinciple_M96827
+import P.PolynomialLimitDifferentialIdentity_M85045
+import P.DifferentialFieldConditionHolds_M58234
+import P.SubfieldDifferentialCondition_M16200
+import P.TraceCoeffEqZeroOfDegree_M00974
+import P.DifferentialExtensionBound_M37919
+import P.IntermediateFieldDifferentialCondition_M09052
+import P.PolynomialSubmoduleCriterion_M36326
+import P.PlaneInterpolationBound_M86234
+import P.PolynomialMatrixDifferentialIdentity_M79707
+import P.MonicEqOfScalarMulEq_M54259
+import P.DerivationAevalEqSum_M19629
+import P.PointExtOfAffineGerms_M67537
+import P.IntermediateFieldDifferentialCondition_M41237
+import P.ContinuousDifferentialOfDerivationCond_M23697
+
+namespace w_arith.PolynomialLinearAlgebra_1.ArithmeticProducts
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  bounded_height_interpolation := bounded_height_interpolation_2
+  finite_coordinate_condition_8 := differential_field_condition_holds_1
+  unit_action := graded_scaling_lift
+  avoid := number_field_place_principle
+  degenerate := point_satisfies_polynomial_system
+  submodule_condition_1 := polynomial_submodule_criterion_3
+  field_differential_condition := polynomial_limit_differential_identity
+  differential_condition_2 := intermediate_field_derivation_criterion
+  lattice := subfield_differential_condition
+  leading := differential_trace_criterion
+  differential_field_condition_7 := polynomial_differential_identity
+  intermediate_field_differential_condition_6 := polynomial_matrix_differential_identity
+  family := polynomial_submodule_principle
+  differential_extension_1 := integer_polynomial_differential_identity
+  period_generator_1 := polynomial_filter_principle
+  intermediate_field_differential_condition := intermediate_field_differentiation
+  intermediate_field_differential_condition_2 := intermediate_field_differential_condition_3
+  differential_condition_1 := intermediate_field_differential_condition_4
+  valuation_growth_of_transcendental := exists_separating_transcendental
+  frames := frames_exist
+  filtered_independent_frame := differential_subfield_criterion_1
+  intermediate_field_differentiability := differential_extension_bound
+  differential_compatibility_2 := differential_field_condition_holds
+  continuous_ring_of_finite_data := continuous_differential_of_derivation_conditions
+
+end w_arith.PolynomialLinearAlgebra_1.ArithmeticProducts

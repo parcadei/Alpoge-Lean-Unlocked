@@ -1,0 +1,197 @@
+import P.FiniteConditionOfRadialContraction_M13894
+import P.InvMemOfResidueNeZero_M71091
+import P.ExistsChartForParameterFiber_M24356
+import P.ArithmeticValuation_M41183
+import P.ExistsColumnChoiceForDetProduct_M76417
+import P.AevalAevalEqZeroOrPowMulUnit_M24567
+import P.ExistsEndomorphismEventuallyCongruent_M19318
+import P.SchemeFieldProperty_M53984
+import P.ValuationTupleCompatible_M48551
+import P.MemRatioAlgebraIffHomogeneous_M99835
+import P.FieldConditionOfPolynomialValuation_M59386
+import P.PolynomialFiberCharts_M05660
+import P.FinCastInjective_M61596
+import P.FieldConditionOnNaturals_M63278
+import P.ExistsSIntegerToValuationSubring_M05928
+import P.MapIntMulEqOne_M99515
+import P.AdjoinBaseChangeEqTopHolds_M12421
+import P.MemOfValuationTests_M15189
+import P.FinrankEqOneOfTensorDomain_M49445
+import P.AlgebraFieldProperty_M65584
+import P.EvalWeightedHomogeneousScale_M69995
+import P.ExistsQuarticDuplicationMatrix_M96970
+import P.ExistsValuationExtensionAdjoin_M97428
+import P.GeometricValuationCondition_M76363
+import P.DiscreteOfIntegerCoordinates_M29118
+import P.ResidueMapEqZeroIffValuationLtOne_M31478
+import P.ExistsChartForParameterFiber_M53799
+import P.PrimeSpecializationOfUniformizer_M46471
+import P.ExistsValuationPowEqInv_M51742
+import P.ValuationSubringNeTop_M53458
+import P.ExistsNormalizedGenericPoint_M18708
+import P.Constants_M80216
+import P.PowMulMemOfSpanMulLe_M38935
+import P.ExistsCompatibleValuation_M15845
+import P.AdjoinRootEvalCompatibility_M06137
+import P.ValuationAevalLtOneIffMemSpan_M71313
+import P.ValuationConditionInv_M69253
+import P.LiftDifferentialMemOfStable_M82591
+import P.GenerationProperty_M62739
+import P.PrimeSpecializationOfUniformizer_M00588
+import P.DistLeOfRareResidueError_M78310
+import P.ValuationSubmoduleCondition_M19539
+import P.ExistsUniformSpecializationBounds_M49340
+import P.ExistsColumnChoiceForDetProduct_M17094
+import P.TranscendentalReciprocalCoprime_M53328
+import P.JacobianCommonZero_M09302
+import P.ExistsChartForParameterFiber_M49099
+import P.SpecFieldSubsingleton_M24730
+import P.SpecMapCompAssoc_M29163
+import P.SchemeFieldRingProperty_M55512
+import P.MapAevalEqZeroOfKerLe_M36948
+import P.SubmoduleLimitModel_M71190
+import P.LocalBoundMatrixImage_M61833
+import P.RegularLevelLogBounds_M61189
+import P.SubfieldDifferentialCondition_M81388
+import P.ExistsChartForParameterFiber_M97955
+import P.InvMemOfResidueNeZero_M70296
+import P.ExistsAlgClosedValuationExtension_M92479
+import P.MapInjective_M18925
+import P.FieldExtensionHypothesisHolds_M04791
+import P.LocalizationRelationOfWeightedSumEqZer_M02762
+import P.ExistsAnalyticInverseAdd_M48554
+import P.IsLocalHomOfValuationComap_M90536
+import P.FieldCondition_M34256
+import P.DedekindFieldProperty_M90554
+import P.ExistsAdjoinCoeffsOfValuationCover_M12356
+import P.AdditionFormulaDerivatives_M12861
+import P.CoprimeCurveDegreeCriterion_M99207
+import P.DedekindNumberFieldProperty_M44172
+import P.ContDiffClmApplyOfContDiff_M90892
+import P.ValuationApproximationOfDedekind_M29675
+import P.SumLogNormMaximalIdeals_M39617
+import P.FinrankLeSumLocalContributions_M67795
+import P.FieldConditionOfValuationExtension_M30679
+import P.PrimeSpecializationOfUniformizer_M74605
+import P.ValuationAevalLtOneIffMemSpan_M19490
+import P.ExistsNearbyValueWithBoundedFinset_M40769
+import P.ExistsUniformTraceBound_M93053
+import P.Count_M27178
+import P.FlatBoundOfSurjectiveTests_M42787
+import P.ValuationOfNonzeroConstantCoeff_M32874
+import P.ExistsSeparatingTranscendental_M61576
+import P.JacobianCommonZero_M34897
+import P.MemResidueSetOfPlaneLe_M93919
+import P.PrimeSpecializationOfUniformizer_M58721
+import P.TranscendentalAlgEquivIff_M44525
+import P.PlaneInterpolationBound_M86553
+import P.FieldPowerConditionHolds_M83566
+
+namespace w_arith.SmoothCurve_1
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  adjoin_data_eq := exists_separating_transcendental
+  dedekind_domain_eq := dedekind_valuation_subring_properties
+  measure_differential_eq := modular_basis_condition_holds
+  intermediate_valuation_eq := field_relation_condition_holds
+  integral_valuation_eq := marked_subalgebra_family_of_reduction
+  submodule_valuation_eq := valued_submodule_property_2
+  valuation_extension_eq := field_condition_holds
+  matrix_valuation_eq := arithmetic_polynomial_integral_matrix_witness_1
+  dedekind_place_bound_1 := projective_form_of_reduction
+  valuation_inverse_mem := field_extension_condition_holds_2
+  dedekind_field_criterion_2 := integral_of_height_one
+  eventual_submodule_rank := intermediate_field_submodule_property
+  dedekind_smoothness := field_factorization_condition_holds
+  integral_differential_matrix := geometric_reduction_of_szpiro
+  finite_adjoin_extension := field_condition_of_integrality
+  scalar_extension_dimension := valuation_extension_property_18
+  adjoin_ideal_mem := adjoin_base_change_eq_top_holds
+  dedekind_sub_mem := dedekind_field_property_5
+  polynomial_measure_bound_6 := smooth_curve_analytic_condition
+  valuation_degree_bound := field_condition_of_restricted_valuation
+  intermediate_span_bound := field_condition_of_submodule_1
+  valuation_polynomial_criterion_2 := valued_field_polynomial_property
+  valuation_trace_bound := degree_le_one
+  absolute_value_transport := matrix_continuity_of_valuation
+  valuation_ideal_witness := ideal_valuation_property
+  field_element_factorization_1 := field_specialization
+  integral_polynomial_lift_1 := integral_polynomial_int_property
+  dedekind_intermediate_bound := ideal_field_condition_of_dedekind
+  polynomial_differential_map := polynomial_fiber_charts
+  valuation_faithfully_flat := valuation_ideal_property_1
+  valuation_span_mem := bounded_of_reduction_and_atlas
+  integral_tensor_difference := modular_independence_condition_1
+  valuation_ideal_proper := generation_property
+  polynomial_ring_presentation := field_span_condition_holds
+  valuation_polynomial_kernel := field_condition_of_valued_polynomial
+  valuation_extension_bound_11 := valued_subfield_property_3
+  uniformizer_mul := field_condition_of_polynomial_valuation
+  valuation_prime_mem := valuation_ideal_statement
+  valuation_ideal_eq_1 := valuation_comparison_eq
+  algebra_power_obstruction := field_extension_criterion_1
+  dedekind_finite_approximation := field_property_of_dedekind_domain
+  integral_valuation_compatibility := integral_extension_valuation_1
+  integral_log_derivative := valued_field_integrality
+  sum_local_degrees_1 := finite_span_condition_holds
+  valuation_independence_criterion_2 := subfield_differential_condition
+  independent_span_rank := dedekind_of_valuation_independence
+  finite_valuation_support_3 := field_condition_of_valuation_extension
+  intermediate_submodule_bound := field_condition_of_submodule
+  adjoin_finrank_bound := field_condition_3
+  integral_quotient_equiv := exists_place_above
+  valuation_localization_mul := ring_property_of_valuation_1
+  polynomial_field_embedding := field_polynomial_condition_16
+  ideal_map_valuation := integral_valuation_property_4
+  valuation_integrality_criterion := valuation_ring_field_condition
+  value_group_witness := intermediate_field_integer_property_3
+  valuation_submodule_image := valued_field_submodule
+  submodule_finrank_le := valuation_submodule_condition_1
+  exists_parameter_of_valuation := intermediate_valuation_property_1
+  finite_place_le_one := dedekind_number_field_property_16
+  dedekind_curve_atlas := field_property_of_dedekind
+  finite_field_extension := height_one_field_property
+  valuative_lift_unique := valuation_tuple_compatible
+  valuation_germ_lift := exists_germ_representative
+  exists_etale_chart := etale_coordinate_chart
+  valuation_comap_mem := arithmetic_valuation
+  valuative_geometry_criterion := integral_model_exists
+  valuation_open_bound := field_extension_hypothesis_holds
+  dedekind_valuation_subring_eq := dedekind_domain_field_condition
+  scheme_field_algebra := scheme_field_algebra_property
+  valuation_point_equiv := is_adapted_family_of_polynomial_condition
+  dedekind_regular_function := dedekind_domain_statement
+  generic_point_ext := bombieri_lang_height_of_local
+  spec_iso := is_birational
+  integral_section_mem := polynomial_presentation_1
+  scheme_rational_function := pole_bound_data_1
+  pullback_diagonal_identity := scheme_field_ring_property
+  smooth_spec := valued_field_geometry_criterion
+  valuative_morphism_bound := scheme_valuation_property
+  integral_point_lift := scheme_field_criterion_2
+  affine_open_range := scheme_field_condition_2
+  field_classification := field_condition_on_naturals
+  number_field_curve_invariant := field_power_condition_holds
+  valuation_adjoin_image := valued_field_property_3
+  exists_invariant_subspace := algebra_field_property
+  scheme_invariant_eq := scheme_field_property
+  valuative_square_paste := geometric_valuation_condition_9
+  finite_place_maximal_ideal := number_field_dedekind_condition_4
+
+theorem independence_bounds_of_model_lifting_jump : GeometricAuxiliaryHypotheses := model_lifting_principles_1.top finite_condition_of_radial_contraction
+
+theorem differential_membership_iff : CMFieldProperties_1 := independence_bounds_of_model_lifting_jump.differential_membership_iff
+
+theorem punctured_curve_sections_hold : punctured_curve_sections := independence_bounds_of_model_lifting_jump.punctured_curve_sections_hold
+
+theorem tate_normal_form_coordinates : TateNormalFormCoordinates := independence_bounds_of_model_lifting_jump.tate_normal_form_coordinates
+
+theorem number_field_matrix_result : bounded_integer_labels_data_nonempty := independence_bounds_of_model_lifting_jump.number_field_matrix_result
+
+theorem smooth_curve_field_condition : uniform_mordell_count_bound_1 := independence_bounds_of_model_lifting_jump.smooth_curve_field_condition
+
+theorem szpiro_and_geometric_reduction_and_finiteness : Birational_1 := independence_bounds_of_model_lifting_jump.birational
+
+theorem dedekind_field_condition_verified : dedekind_field_condition_7 := independence_bounds_of_model_lifting_jump.dedekind_field_condition_verified
+
+end w_arith.SmoothCurve_1

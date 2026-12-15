@@ -1,0 +1,8 @@
+import P.ResidueBasisLiftsOfInjectiveMatrix_M23379
+import P.ExistsJointModularModel_M91539
+
+namespace w_arith.dyadic_derivation_condition
+
+theorem frames_exist : Fra_100 := V.has_negligible_height.polynomial_relation_of_witt_and_dedekind V.FieldExtensionData.finite_type_field_condition V.FieldExtensionData.injective_commuting_contraction Set.univ V.residue_basis_lifts_of_injective_matrix
+
+end w_arith.dyadic_derivation_condition

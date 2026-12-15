@@ -1,0 +1,1 @@
+'DedekindConjectureProofC.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]

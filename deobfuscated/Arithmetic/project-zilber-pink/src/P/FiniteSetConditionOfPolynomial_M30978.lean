@@ -1,0 +1,12 @@
+import P.ExistsAnalyticInverseAdd_M88610
+import P.LevelLeOfParameterSubset_M04030
+
+set_option autoImplicit false
+
+namespace differentiable_function_integral_estimate.J
+open SiegelGeometry BasicData
+
+theorem finite_set_condition_of_polynomial (c : period_matrix_condition) : number_field_degree_condition :=
+  is_admissible_matrix.MultivariatePolynomialRelations.submodule_bound_of_dedekind_norm (valuation_growth_of_paired_core ⟨⟩) (complex_matrix_identities ⟨⟩) (complex_matrix_hypotheses_of_core ⟨⟩) N.number_field_polynomial_condition_holds_15 number_field_polynomial_spec_2 c trace_matrix_mul_vec_eq_zero.alg trace_matrix_mul_vec_eq_zero.jump_1 trace_matrix_mul_vec_eq_zero.tendsto_diagonal_of_uniform matrix_submodule_of_analytic_compatibility
+
+end differentiable_function_integral_estimate.J

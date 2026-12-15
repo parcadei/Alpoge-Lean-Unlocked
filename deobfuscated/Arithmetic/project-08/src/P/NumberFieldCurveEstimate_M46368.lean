@@ -1,0 +1,31 @@
+module
+public import P.DedekindCurveValuationCriterion_M15458
+public import P.AbsoluteValueOfNaturalBounded_M66338
+public import P.RightEqOneOfMulEqOne_M53705
+public import P.FinitePlaceValuationNatCastLeOne_M25051
+public import P.IntegralMulSumSubPowEqZero_M49333
+public import P.WeierstrassIndependenceProperty_M01131
+public import P.DedekindCurveNumberFieldBound_M09607
+public import P.FinitePlaceSubLeMax_M33158
+public import P.WeierstrassConditionHolds_M56077
+public import P.SharpSzpiro_M41573
+public import P.SharpSzpiroConjectureHolds_M47446
+public import P.ExistsPeriodEndomorphism_M47382
+
+@[expose] public section
+
+namespace Corollaries_1
+
+theorem number_field_curve_estimate_1 : elliptic_valuation_condition_3 :=
+  dedekind_curve_valuation_criterion elliptic_coordinate_valuation_le_discriminant weierstrass_criterion
+    finite_place_inertia_property
+
+theorem weierstrass_number_field_criterion_3 : rational_function_height_lower_bound :=
+  number_field_dedekind_criterion
+    (weierstrass_independence_property weierstrass_condition_of_lseries (weierstrass_condition_holds_1 sharp_szpiro_conjecture_holds_1)
+      (serre_uniformity_bound_holds sharp_szpiro_conjecture_holds_1))
+    (dedekind_curve_number_field_bound weierstrass_condition_of_lseries
+      (weierstrass_condition_holds_1 sharp_szpiro_conjecture_holds_1) WeierstrassArithmetic_3.sharp_szpiro_1)
+    number_field_doubling_property
+
+end Corollaries_1

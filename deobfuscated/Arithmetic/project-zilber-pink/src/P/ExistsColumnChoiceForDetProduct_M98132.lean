@@ -1,0 +1,20 @@
+import P.FieldTowerDerivationPropertyOfUniformi_M28557
+import P.ExistsConjugateOfFixedCoordinates_M43003
+import P.SpanMulMono_M86805
+import P.NumberFieldComparisonOfContinuity_M79048
+import P.ExistsUniformAnalyticMatrixConstant_M74893
+import P.ExistsColumnChoiceForDetProduct_M48115
+import P.ScalarExtensionSizeBound_M02795
+import P.LocalHeightConditionHolds_M78474
+
+set_option autoImplicit false
+namespace PolynomialMethods.analytic_descent_1
+open finite_scale_index finite_scale_index.H
+
+theorem exists_embedding_transcendental_image (q : finite_equations_for_tangent_minor_image) (h : valuation_approximation_condition_2) : continuous_measure_condition := PolynomialValuations.number_field_comparison_of_continuity complex_linear_part_basis isi_100 field_tower_derivation_property_of_uniformity Pol_101.intermediate_field_continuity_4 q h
+theorem exists_column_choice_for_det_product (s : valuation_extension_condition_9) (h : valuation_approximation_condition_2) (t : valuative_polynomial_condition) (p : arithmetic_valuation_condition_7) : signed_level_compact_cover_criterion := PolynomialValuation_9.GradedPolynomialFractions.exists_column_choice_for_det_product isi_100 s h t p polynomial_ideal_degree_condition.valuation_small_coordinate_estimate
+theorem uniform_bounds_of_certificates (q : finite_equations_for_tangent_minor_image) (h : valuation_approximation_condition_2) (s : valuation_extension_condition_9) (c : SiegelGeometry.weighted_degree_sequence_condition.polynomial_arithmetic_valuation_condition) (g : SiegelGeometry.weighted_degree_sequence_condition.theta_field_condition) : coordinate_neighborhood true := U.finite_condition_of_arithmetic_valuation_1 complex_linear_part_basis Pol_101.local_height_condition_holds_4 (exists_embedding_transcendental_image q h) s c g
+theorem coordinate_neighborhood_false (q : finite_equations_for_tangent_minor_image) (h : valuation_approximation_condition_2) (s : valuation_extension_condition_9) (t : valuative_polynomial_condition) (p : arithmetic_valuation_condition_7) (b : SiegelGeometry.weighted_degree_sequence_condition.eventual_linear_change_height_criterion) (g : SiegelGeometry.weighted_degree_sequence_condition.theta_field_condition) : coordinate_neighborhood false :=
+  span_mul_mono complex_linear_part_basis scale_dominates_trace_sum_mul isi_100 field_tower_derivation_property_of_uniformity mono Pol_101.local_height_condition_holds_4 (exists_embedding_transcendental_image q h) (exists_column_choice_for_det_product s h t p) b g
+
+end PolynomialMethods.analytic_descent_1

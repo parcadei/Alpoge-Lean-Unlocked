@@ -1,0 +1,4 @@
+import Statements.ArtinHolomorphy
+import P.ArtinHolomorphyOfPlaceAndMeasure_M13623
+
+theorem artin_holomorphy_2 : ArtinHolomorphy.Statement := ExtendedRiemannHypothesis_1.Closed_1.proved_ArtinHolomorphy_Statement

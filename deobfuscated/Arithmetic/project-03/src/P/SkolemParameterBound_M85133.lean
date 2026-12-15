@@ -1,0 +1,64 @@
+module
+public import P.ComputabilityOfFieldHypotheses_M37253
+public import P.FiniteBoundedIntVectorPairs_M24016
+public import P.PositivityBoundMul_M29836
+public import P.PositivityBoundMul_M10217
+public import P.IntegerFieldPrinciple_M08907
+public import P.ExpPolynomialCoeffsZeroOfInitialZeros_M43828
+public import P.FinitePlaceLeOneOfIsIntegral_M55551
+public import P.SkolemProblemReductionHolds_M97121
+public import P.PolynomialIntermediateFieldBound_M24575
+public import P.FiniteRingPrinciple_M13538
+public import P.SkolemSequenceConditionHolds_M65092
+public import P.SkolemProblemConclusionHolds_M49425
+public import P.SkolemProblemHypothesisHolds_M65044
+public import P.SkolemZeroConditionHolds_M14204
+public import P.PolynomialExtensionEstimate_M28172
+public import P.ComputableNatMul_M99389
+public import P.PrimrecIntNatAbs_M29899
+public import P.SkolemZeroProblemHolds_M50225
+public import P.PolynomialIntermediateFieldEstimate_M55575
+public import P.NatAbsLeListBound_M96593
+
+@[expose] public section
+
+namespace w_arith.Roth_1.Subspace_1
+
+theorem skolem_parameter_bound (A : ℕ → ℕ → ℕ → ℕ) (C : ℕ → ℕ → ℕ) : skolem_bound_condition_1 A C :=
+  computability_of_field_hypotheses exp_polynomial_coeffs_zero_of_initial_zeros integer_field_principle finite_ring_principle skolem_problem_hypothesis_holds
+    skolem_decidability_condition_holds polynomial_intermediate_field_bound skolem_problem_reduction_holds log_height_property
+    skolem_recurrence_condition_holds polynomial_extension_estimate skolem_zero_problem_holds skolem_problem_conclusion_holds
+    polynomial_intermediate_field_estimate A C
+
+theorem skolem_period_condition_holds (A : ℕ → ℕ → ℕ → ℕ) (C : ℕ → ℕ → ℕ) : skolem_period_condition A C :=
+  computable_bounds_of_field_estimates exp_polynomial_coeffs_zero_of_initial_zeros integer_field_principle finite_ring_principle skolem_problem_hypothesis_holds
+    skolem_decidability_condition_holds polynomial_intermediate_field_bound skolem_problem_reduction_holds log_height_property
+    skolem_recurrence_condition_holds polynomial_extension_estimate skolem_zero_problem_holds skolem_problem_conclusion_holds
+    polynomial_intermediate_field_estimate
+    skolem_zero_condition_holds A C
+
+theorem intermediate_field_estimate_7 : skolem_zero_condition_4 :=
+  effective_bounds_of_field_estimates exp_polynomial_coeffs_zero_of_initial_zeros integer_field_principle finite_ring_principle skolem_problem_hypothesis_holds
+    skolem_decidability_condition_holds polynomial_intermediate_field_bound skolem_problem_reduction_holds log_height_property
+    skolem_recurrence_condition_holds polynomial_extension_estimate skolem_zero_problem_holds skolem_problem_conclusion_holds
+    polynomial_intermediate_field_estimate
+    skolem_zero_condition_holds skolem_recurrence_condition_holds_1
+
+theorem intermediate_field_bound_27 : skolem_periodicity :=
+  effective_intermediate_field_reduction exp_polynomial_coeffs_zero_of_initial_zeros integer_field_principle finite_ring_principle skolem_problem_hypothesis_holds
+    skolem_decidability_condition_holds polynomial_intermediate_field_bound skolem_problem_reduction_holds log_height_property
+    skolem_recurrence_condition_holds polynomial_extension_estimate skolem_zero_problem_holds skolem_problem_conclusion_holds
+    polynomial_intermediate_field_estimate
+    skolem_zero_condition_holds skolem_recurrence_condition_holds_1 skolem_sequence_condition_holds
+    skolem_decidability_condition_holds_1
+
+theorem intermediate_field_reduction_2 : skolem_uniform_bound :=
+  effective_field_consequence exp_polynomial_coeffs_zero_of_initial_zeros integer_field_principle finite_ring_principle skolem_problem_hypothesis_holds
+    skolem_decidability_condition_holds polynomial_intermediate_field_bound skolem_problem_reduction_holds log_height_property
+    skolem_recurrence_condition_holds polynomial_extension_estimate skolem_zero_problem_holds skolem_problem_conclusion_holds
+    polynomial_intermediate_field_estimate
+    skolem_recurrence_condition_holds_1 skolem_sequence_condition_holds skolem_effectivity_holds
+
+theorem intermediate_field_criterion : skolem_zero_condition_3 := recurrence_field_bound
+
+end w_arith.Roth_1.Subspace_1

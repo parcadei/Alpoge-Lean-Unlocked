@@ -1,0 +1,23 @@
+import P.SignedPairingIdentities_M66533
+import P.ModelLiftingPrinciples_M81532
+import P.ModelLiftingPrinciples_M61551
+import P.AbsoluteValueCondition_M11845
+
+namespace w_arith.PolynomialLinearAlgebra_1.valuation_operator_compatibility
+open Genus_1 Genus_1.real_matrix_finite_family_condition Genus_1.DerivationEmbeddingInvariance
+
+theorem finite_condition_of_radial_contraction (exists_bihomogeneous_coordinates : EquivariantRadialContraction) (differential_family_estimate_2 : meromorphic_continuity_condition_1) : ArithmeticProductHypotheses :=
+  have c := OppositeUnipotentFactorization.eli_100
+  have s := c.specializes_to_endomorphism_polynomial
+  have compatibility_condition_11 := base_hypothesis_holds normalized_inverse_data_closure
+  have pre := polynomial_auxiliary_result s normalized_inverse_data_closure compatibility_condition_11 (polynomial_reduction_result normalized_inverse_data_closure)
+  have has_100 := pair_decomposition_property s pre
+  have root := finite_bound_holds s normalized_inverse_data_closure
+  ⟨exists_bihomogeneous_coordinates, differential_family_estimate_2, DenseRationalPlaceSystem.absolute_value_condition_6, c, OppositeUnipotentFactorization.differential_subfield_criterion_1 s, integral_polynomial_condition_holds_1, normalized_inverse_data_closure, has_100, root,
+    polynomial_bound_principle s integral_polynomial_condition_holds_1 normalized_inverse_data_closure pre (finite_log_bound_of_estimate_holds height_set_admissible) integral_polynomial_spec,
+    polynomial_growth_property s integral_polynomial_condition_holds_1 normalized_inverse_data_closure compatibility_condition_11 has_100 (core_generation_theorem c compatibility_condition_11),
+    polynomial_auxiliary_condition_1 c integral_polynomial_condition_holds_1 normalized_inverse_data_closure has_100 root (matrix_finset_condition s normalized_inverse_data_closure),
+    finite_condition_of_proper_reduction_1 c valuation_extension_holds (core_valuation_condition_3 c), valued_ring_property c, exists_place_above,
+    meromorphic_continuation_law exists_bihomogeneous_coordinates differential_family_estimate_2⟩
+
+end w_arith.PolynomialLinearAlgebra_1.valuation_operator_compatibility

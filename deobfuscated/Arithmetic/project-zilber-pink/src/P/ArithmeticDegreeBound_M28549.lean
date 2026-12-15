@@ -1,0 +1,20 @@
+import P.HeightMap_M17656
+import P.RootNormBound_M66930
+import P.IntegralCoordinateCondition_M86533
+import P.SumMixedPowersLe_M91616
+import P.CurveIntegralityCorollary_M20851
+import P.PowLePowOfOneLe_M09136
+import P.MapExtendedSubstitution_M28696
+import P.ValuationRatioMonomialLeOne_M62283
+import P.SiegelGeneratorFromLift_M12176
+import P.NumberFieldIntegralityProperty_M18347
+import P.HeightMulLe_M77474
+
+namespace w_arith.FieldPointFunctor
+open w_arith.Variants_1.FieldPointFunctor.arithmetic_degree_condition_6
+
+theorem arithmetic_degree_bound_3 : arithmetic_degree_condition_6 := fun H =>
+  number_field_poly_system_condition_holds (number_field_integrality_10 H integral_element_condition_holds) integral_element_condition_holds witt_weight_submodule_3 (number_field_integrality_property curve_integrality_corollary)
+    (siegel_generator_from_lift global_integrality integral_extension_condition_59 integral_coordinate_condition_3 integrality_criterion_1)
+
+end w_arith.FieldPointFunctor

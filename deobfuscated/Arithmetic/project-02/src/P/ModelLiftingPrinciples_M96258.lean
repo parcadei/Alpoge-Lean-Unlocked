@@ -1,0 +1,74 @@
+import P.BoundaryWeightNonneg_M53692
+import P.DifferentiableContinuityBound_M11107
+import P.RadicalBoundPosOfUnit_M02169
+import P.MeromorphicUnitAtCuspOfRegular_M69271
+import P.MeromorphicUnitAtCuspOfRegular_M28116
+import P.DifferentiablePointGermMul_M80314
+import P.FiniteSetBound_M92471
+import P.DifferentiablePointGermMul_M88105
+import P.SubfieldValuationOfLinearIndependence_M99786
+import P.PolynomialBoundHypothesisHolds_M42744
+import P.RadialContractionEstimate_M37474
+import P.HyperbolicBoundNonneg_M21776
+import P.MeromorphicUnitAtCuspOfRegular_M60492
+import P.SubmoduleConditionOfUniformHypersurfac_M75030
+import P.DirectionalMonotonicity_M16778
+import P.ExistsPreconnectedNhds_M00878
+import P.SmoothPresentationDescent_M31085
+import P.HyperbolicBoundNonneg_M89286
+import P.EqZeroOfEvalZeroOnBall_M47713
+import P.WeightedSectionDifferentiability_M86435
+import P.BoundaryWeightNonneg_M75550
+import P.DerivativeMapConditionHolds_M94698
+import P.LinearCombinationEqSumMonomials_M97170
+import P.ExistsAbsoluteValueExtension_M77161
+import P.CoeffEvalScaledVariables_M25983
+import P.ContinuousDifferentialCriterion_M90635
+import P.FlagRankPos_M71053
+import P.LinearMapSingleEqMul_M99036
+import P.MeromorphicUnitAtCuspOfRegular_M83033
+import P.BoundaryWeightNonneg_M31299
+import P.BoundaryWeightNonneg_M84946
+import P.BoundaryWeightNonneg_M52504
+import P.BoundaryWeightNonneg_M80706
+import P.ContinuousDerivativeCriterion_M63404
+
+namespace w_arith.PolynomialLinearAlgebra_1.valued_extension_condition_1
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  finite_family_condition_24 := finite_set_bound_8
+  approximation_values := rational_shadow
+  finite_differential_condition_5 := directional_monotonicity
+  height_parameter_estimate_1 := continuous_polynomial_measure_estimate
+  differential_continuity_9 := weighted_section_differentiability
+  differential_continuity_16 := differentiability_continuity_condition_2
+  differential_continuity_4 := polynomial_measure_condition_17
+  differential_continuity_12 := continuous_differential_criterion_1
+  common := differentiable_continuity_bound
+  continuous_differential_condition_24 := differentiable_section_measure_bound
+  submodule_condition_of_data := submodule_condition_of_uniform_hypersurface
+  weierstrass_ratio_bound := differential_measure_estimate_2
+  differential_estimate_2 := continuous_differential_criterion
+  evaluation := polynomial_bound_hypothesis_holds
+  eventually_not_smul := differentiability_continuity_principle
+  aeval_aeval_eq_zero_or_pow_mul_unit := radical_criteria_imply_binary_condition
+  differential_continuity_18 := differentiable_continuity_estimate
+  continuous_derivative_bound := continuous_derivative_criterion
+  dual := subfield_valuation_of_linear_independence
+  diamond := differential_measure_bound
+  lowerBound := prime_sum_measure
+  differential_compatibility_4 := local_continuity_condition_holds
+  derivative_continuity := derivative_map_condition_holds
+  differentiability_condition_5 := differential_measure_formula
+  differential_continuity_3 := differentiable_continuity_condition_1
+  star := submodule_differential_bound
+  exists_alg_equiv_of_power_mem := differentiable_continuity_criterion
+  differential_continuity_6 := differentiable_continuity_criterion_1
+  deep := differentiability_estimate
+  dedekind_domain_result := measure_differential_bound
+  core := core_of_valuation_conditions
+  continuous_differentiability := radial_contraction_estimate_1
+  limit := weighted_continuity
+  positivity := skolem_bound
+
+end w_arith.PolynomialLinearAlgebra_1.valued_extension_condition_1

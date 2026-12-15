@@ -1,0 +1,4 @@
+import P.RingRelation_M52016
+import P.TorsionCardLeDegreePow_M57740
+
+theorem ProjectiveVarieties_1.FieldCase_1.torsion_card_le_degree_pow : ProjectiveVarieties_1.FieldCase_1.Torsion_1 := (ProjectiveVarieties_1.F.arithmetic_growth_of_auxiliary_bounds ProjectiveVarieties_1.D.bihomogeneous_atlas_hypotheses.exists_bihomogeneous_coordinates ProjectiveVarieties_1.F.ring_relation).1 ProjectiveVarieties_1.ShafarevichVarieties_2.torsion_card_le_degree_pow

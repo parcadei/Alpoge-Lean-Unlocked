@@ -1,0 +1,37 @@
+module
+public import P.NonnegOfInvariantApproximation_M77317
+public import P.IntermediateFieldReduction_M81967
+public import P.NumberFieldIntermediateFieldBound_M52293
+public import P.NumberFieldIntegralityCriterion_M76260
+public import P.AbsoluteValueSubmoduleTests_M77899
+public import P.NumberFieldIdealTests_M56718
+public import P.NumberFieldIntegralityTests_M86757
+public import P.NumberFieldIntegralBound_M62427
+public import P.IntermediateFieldAbsoluteValueTests_M70699
+public import P.NonnegOfInvariantApproximation_M85022
+public import P.NumberFieldSubmoduleBound_M66302
+public import P.NumberFieldIdealMeasure_M41867
+public import P.SpanPowersEqTop_M86974
+public import P.AuxiliaryFinsetEstimate_M55596
+public import P.IntermediateFieldBound_M47383
+public import P.LinearIndependenceNormBound_M65384
+public import P.MinkowskiBoundLe_M39511
+public import P.AuxiliaryNumberFieldBound_M41471
+
+@[expose] public section
+
+namespace w_arith.scalar_extension_condition_1.symplectic_positivity_condition
+
+theorem product_comparison_of_ne_zero : number_field_integrality_condition := number_field_ideal_measure
+
+theorem number_field_extension_bound_15 : number_field_integrality_condition_7 :=
+  extension_bound_of_finset_estimate number_field_extension_theorem_2 number_field_intermediate_bound
+    intermediate_field_bound_7 intermediate_field_reduction
+    auxiliary_number_field_bound auxiliary_finset_estimate
+
+theorem exists_basis_with_norm_and_coeff_bounds : integral_local_model_condition :=
+  number_field_submodule_reduction number_field_ideal_measure number_field_extension_bound_15 number_field_integrality_criterion_1 linear_independence_norm_bound_1
+    number_field_integrality_tests number_field_ideal_tests number_field_submodule_bound number_field_submodule_tests
+    intermediate_field_absolute_value_tests absolute_value_submodule_tests number_field_integral_bound_5 number_field_intermediate_field_bound
+
+end w_arith.scalar_extension_condition_1.symplectic_positivity_condition

@@ -1,0 +1,15 @@
+module
+public import P.PolynomialParameterBoundOfPowLe_M43298
+public import P.DerivationMvPolynomialAeval_M32666
+public import P.MvPolynomialMulBoundedAdd_M49069
+public import P.PrimePowerWindowAuxBounds_M12226
+public import P.ShiftedPowerBounds_M25095
+
+@[expose] public section
+
+namespace w_arith.AbelianHeights_1.GradedOperatorExpansion
+
+public theorem iterate_weight_profile_1 : cone_tangent_specialization_condition :=
+  cone_tangent_specialization_condition.directional_valuation_bound_of_top cone_tangent_specialization_condition.finite_field_condition_6 cone_tangent_specialization_condition.number_field_specialization_3 cone_tangent_specialization_condition.number_field_polynomial_estimate_56 cone_tangent_specialization_condition.number_field_polynomial_condition_7
+
+end w_arith.AbelianHeights_1.GradedOperatorExpansion

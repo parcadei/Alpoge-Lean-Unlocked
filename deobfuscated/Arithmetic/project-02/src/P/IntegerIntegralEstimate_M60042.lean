@@ -1,0 +1,8 @@
+import P.Bounded_M82706
+import P.TangentFinrankEqTrdegOfAdjoinEqTop_M55177
+namespace w_arith.ValuedFieldExtensions_5.SchemeSetting_1
+
+theorem integer_integral_estimate : dedekind_field_condition_104 := fun exists_map_of_projective_relations hint =>
+  integer_integral_estimate.reduce exists_map_of_projective_relations hint (integer_integral_estimate.tangent_finrank_eq_trdeg_of_adjoin_eq_top hint)
+
+end w_arith.ValuedFieldExtensions_5.SchemeSetting_1

@@ -1,0 +1,6 @@
+import P.ResidueMatrixCondition_M90018
+import P.TendstoOfFlatValuationTransfer_M89705
+
+set_option autoImplicit false
+
+theorem TorsionPoints_1.P.rel : TorsionPoints_1.siegel_family_number_field_valuation_condition := TorsionPoints_1.P.Bou_100.prime_specialization_of_uniformizer

@@ -1,0 +1,6 @@
+import P.ZeroFreePolydiscIffRingBifiltration_M29731
+import P.ExistsUniformValuationBoundOfIsAlgebra_M94728
+set_option autoImplicit false
+namespace finite_scale_index.period_coordinate_list.residue_comparison_index_condition
+theorem exists_laurent_series_factorization : polynomial_integrality_condition := fun _ K _ _ _ _ _ _ => exists_laurent_series_equiv K
+end finite_scale_index.period_coordinate_list.residue_comparison_index_condition

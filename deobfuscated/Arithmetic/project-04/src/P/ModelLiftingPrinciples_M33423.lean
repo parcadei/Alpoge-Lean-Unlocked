@@ -1,0 +1,152 @@
+import P.HyperbolicFiniteness_M20254
+import P.ModelLiftingPrinciples_M91906
+import P.ExistsBoundAfterMatrixMap_M64292
+import P.LogFormValuationBound_M97134
+import P.Tangent_M14688
+import P.PowDvdOfMemSupSpan_M18438
+import P.AuxiliaryConditionValid_M08755
+import P.HyperbolicBoundNonneg_M85163
+import P.LinearIndependentOfDualDerivations_M45418
+import P.DifferentiableDetLinearColumns_M30201
+import P.HeightBoundOfLocalBounds_M91271
+import P.HyperbolicBoundNonneg_M79509
+import P.EvalSmulOfHomogeneousTernary_M65058
+import P.ExistsNormalizedPolynomialFamily_M94506
+import P.LatticeWeightSumNonneg_M37598
+import P.HomogeneousSystemConditionHolds_M00970
+import P.NormDotProductLe_M16004
+import P.NormDotProductLe_M21000
+import P.LiftingPrincipleHolds_M51329
+import P.AuxiliaryConditionHolds_M13374
+import P.AuxiliaryHypothesisHolds_M32112
+import P.ContinuousComplexCoordinateFunction_M33088
+import P.RadicalBoundPosOfUnit_M77042
+import P.RadicalBoundPosOfUnit_M44516
+import P.HyperbolicBoundNonneg_M01442
+import P.HyperbolicBoundNonneg_M94102
+import P.GrowthConditionHolds_M45224
+import P.ExistsProjectiveDataAtBlowupStage_M43477
+import P.SmoothChartAlgebraicity_M34168
+import P.ExistsAuxiliaryOfOrbitApproximation_M30891
+import P.EvalMapAlgebraMapEqAeval_M70804
+import P.LinearIndependentOfDualDerivations_M27739
+import P.CertificateConsOne_M20903
+import P.TangentMinorEvaluationIdentity_M51101
+import P.PolynomialRelationOfDedekindHypotheses_M90667
+import P.OneLeApproximationValue_M08917
+import P.EvalMapAlgebraMapEqAeval_M37817
+import P.PointCharacterSmul_M80096
+
+namespace w_arith.Hyperbolic_1.Log_1
+
+theorem bombieri_lang_height_condition_holds_1 : polynomial_relation_bombieri_lang_condition := bombieri_lang_height_of_number_field_valuation dyadic_derivation_condition.number_field_valuation_condition_holds_4
+
+theorem stable_lift_resolution_of_section_frames : SmoothCenterResolutionWithNormalizedGap := by
+  have analytic_matrix_condition_11 : Hyperbolic_1.matrix_analyticity_hypothesis := Hyperbolic_1.model_lifting_principles_1.analytic_matrix_condition_11
+  have real_log_condition : Hyperbolic_1.analytic_differential_hypothesis_1 := Hyperbolic_1.model_lifting_principles_1.real_log_condition
+  have analytic_measure_law : Hyperbolic_1.analytic_map_measure_condition := Hyperbolic_1.model_lifting_principles_1.analytic_measure_law
+  have structural_condition_22 : Hyperbolic_1.analytic_derivative_condition_16 := Hyperbolic_1.model_lifting_principles_1.structural_condition_22 analytic_matrix_condition_11
+  have scaled_weight_operator : Hyperbolic_1.analytic_function_regularity := Hyperbolic_1.model_lifting_principles_1.scaled_weight_operator structural_condition_22
+  have polynomial_measure_data : Hyperbolic_1.analytic_map_regularity := Hyperbolic_1.model_lifting_principles_1.polynomial_measure_data
+  have differential_data_1 : Hyperbolic_1.analytic_differential_condition_9 := Hyperbolic_1.model_lifting_principles_1.differential_data_1 analytic_matrix_condition_11 polynomial_measure_data
+  have base_condition_9 : Hyperbolic_1.analytic_differential_condition_18 := Hyperbolic_1.model_lifting_principles_1.base_condition_9 analytic_matrix_condition_11
+  have number_field_polynomial_data_8 : Hyperbolic_1.valuation_error_control := Hyperbolic_1.model_lifting_principles_1.number_field_polynomial_data_8 analytic_matrix_condition_11 real_log_condition scaled_weight_operator
+  have measure_continuity_data : Hyperbolic_1.analytic_derivative_bound_5 := Hyperbolic_1.model_lifting_principles_1.measure_continuity_data analytic_matrix_condition_11 real_log_condition scaled_weight_operator
+  have real_exp_condition : Hyperbolic_1.analytic_derivative_condition_19 := Hyperbolic_1.model_lifting_principles_1.real_exp_condition
+  have base_condition_8 : Hyperbolic_1.analytic_map_differential_condition := Hyperbolic_1.model_lifting_principles_1.base_condition_8 analytic_matrix_condition_11 real_exp_condition
+  have compatibility_condition : Hyperbolic_1.differential_data_analytic_condition := Hyperbolic_1.model_lifting_principles_1.compatibility_condition analytic_measure_law scaled_weight_operator
+  have auxiliary_condition_12 : Hyperbolic_1.analytic_extension_property_2 := Hyperbolic_1.model_lifting_principles_1.auxiliary_condition_12 analytic_matrix_condition_11 base_condition_8 compatibility_condition
+  have differential_data_2 : Hyperbolic_1.analytic_regularity_condition_5 := Hyperbolic_1.model_lifting_principles_1.differential_data_2 analytic_matrix_condition_11 auxiliary_condition_12
+  have auxiliary_condition_11 : Hyperbolic_1.analytic_rank_condition_2 := Hyperbolic_1.model_lifting_principles_1.auxiliary_condition_11 analytic_matrix_condition_11 analytic_measure_law scaled_weight_operator
+    differential_data_2
+  have initial_condition_7 : Hyperbolic_1.analytic_rank_property := Hyperbolic_1.model_lifting_principles_1.initial_condition_7 analytic_matrix_condition_11 real_log_condition
+  have regularity_condition_1 : Hyperbolic_1.PrimeFamilyEstimates := Hyperbolic_1.model_lifting_principles_1.regularity_condition_1 analytic_matrix_condition_11
+  have continuous_measure_data_1 : Hyperbolic_1.analytic_derivation_condition := Hyperbolic_1.model_lifting_principles_1.continuous_measure_data_1 analytic_matrix_condition_11 analytic_measure_law structural_condition_22 regularity_condition_1
+    auxiliary_condition_11 initial_condition_7
+  have index_condition_4 : Hyperbolic_1.analytic_space_differential_condition := Hyperbolic_1.model_lifting_principles_1.index_condition_4
+  have auxiliary_property : Hyperbolic_1.analytic_local_property := Hyperbolic_1.model_lifting_principles_1.auxiliary_property analytic_matrix_condition_11 analytic_measure_law structural_condition_22
+    scaled_weight_operator differential_data_1 base_condition_9 number_field_polynomial_data_8 measure_continuity_data continuous_measure_data_1 index_condition_4
+  have analytic_differential_condition_63 : Hyperbolic_1.analytic_regularity_condition_6 := Hyperbolic_1.model_lifting_principles_1.analytic_differential_condition_63
+  have local_trivialization_of_constant_fibers : Hyperbolic_1.BoxMeasureSpace := Hyperbolic_1.model_lifting_principles_1.local_trivialization_of_constant_fibers
+  have exists_real_pair_transform_of_imaginary_part : Hyperbolic_1.differential_measure_condition_7 := Hyperbolic_1.model_lifting_principles_1.exists_real_pair_transform_of_imaginary_part analytic_matrix_condition_11
+  have local_condition_3 : Hyperbolic_1.differential_measure_condition_2 := Hyperbolic_1.model_lifting_principles_1.local_condition_3 analytic_matrix_condition_11 analytic_measure_law
+    structural_condition_22 auxiliary_condition_11 local_trivialization_of_constant_fibers exists_real_pair_transform_of_imaginary_part
+  have polynomial_differential_data : Hyperbolic_1.differential_measure_predicate := Hyperbolic_1.model_lifting_principles_1.polynomial_differential_data analytic_measure_law
+    local_trivialization_of_constant_fibers
+  have global_condition_2 : Hyperbolic_1.differential_measure_bound_1 := Hyperbolic_1.model_lifting_principles_1.global_condition_2 base_condition_9 auxiliary_property
+    analytic_differential_condition_63 local_trivialization_of_constant_fibers local_condition_3
+  have pointwise : Hyperbolic_1.analytic_measure_condition := Hyperbolic_1.model_lifting_principles_1.pointwise analytic_measure_law local_trivialization_of_constant_fibers
+  have base_condition_25 : Hyperbolic_1.differential_measure_condition_8 := Hyperbolic_1.model_lifting_principles_1.base_condition_25 global_condition_2 pointwise
+    polynomial_differential_data
+  have analytic_polynomial_condition_23 : Hyperbolic_1.analytic_section_differentiability_condition := Hyperbolic_1.model_lifting_principles_1.analytic_polynomial_condition_23
+  have differential_integrability : Hyperbolic_1.analytic_differential_condition_4 := Hyperbolic_1.model_lifting_principles_1.differential_integrability
+  have finite_type_condition_9 : Hyperbolic_1.analytic_derivative_condition_93 := Hyperbolic_1.model_lifting_principles_1.finite_type_condition_9
+  have idempotent : Hyperbolic_1.analytic_extension_condition := Hyperbolic_1.model_lifting_principles_1.idempotent
+  have structural_condition_2 : Hyperbolic_1.local_section_analytic_differential_condition := Hyperbolic_1.model_lifting_principles_1.structural_condition_2 analytic_polynomial_condition_23 finite_type_condition_9 idempotent
+  have analytic_condition_4 : Hyperbolic_1.analytic_derivative_condition_14 := Hyperbolic_1.model_lifting_principles_1.analytic_condition_4
+  have continuous_differential_data : Hyperbolic_1.analytic_differential_condition_16 := Hyperbolic_1.model_lifting_principles_1.continuous_differential_data
+  have compatibility_condition_25 : Hyperbolic_1.local_section_analytic_derivative_condition_1 := Hyperbolic_1.model_lifting_principles_1.compatibility_condition_25 real_log_condition analytic_polynomial_condition_23 analytic_condition_4
+  have regularity_condition_4 : Hyperbolic_1.analytic_derivative_condition_65 := Hyperbolic_1.model_lifting_principles_1.regularity_condition_4 analytic_matrix_condition_11 regularity_condition_1
+  have analytic_integrability : Hyperbolic_1.analytic_derivative_condition_38 := Hyperbolic_1.model_lifting_principles_1.analytic_integrability
+  have analytic_differential_data_5 : Hyperbolic_1.complex_differentiability_condition := Hyperbolic_1.model_lifting_principles_1.analytic_differential_data_5 analytic_matrix_condition_11 real_log_condition regularity_condition_1
+    analytic_condition_4
+  have auxiliary_hypothesis_16 : Hyperbolic_1.generic_point_bombieri_lang_height_bound := Hyperbolic_1.model_lifting_principles_1.auxiliary_hypothesis_16 analytic_matrix_condition_11 regularity_condition_1 analytic_polynomial_condition_23
+  have extend : Hyperbolic_1.bombieri_lang_height_hypothesis := Hyperbolic_1.model_lifting_principles_1.extend
+  have scheme_field_condition : Hyperbolic_1.bombieri_lang_condition_5 := Hyperbolic_1.model_lifting_principles_1.scheme_field_condition
+  have ideal_field_condition : Hyperbolic_1.bombieri_lang_conjecture_9 := Hyperbolic_1.model_lifting_principles_1.ideal_field_condition
+  have algebra_condition_5 : Hyperbolic_1.bombieri_lang_conjecture_1 := Hyperbolic_1.model_lifting_principles_1.algebra_condition_5
+  have dominating_transcendence_basis_holds : Hyperbolic_1.dominating_transcendence_basis := Hyperbolic_1.model_lifting_principles_1.dominating_transcendence_basis_holds
+  have polynomial_condition_13 : Hyperbolic_1.weighted_frame_bombieri_lang_condition := Hyperbolic_1.model_lifting_principles_1.polynomial_condition_13
+  have initial_condition_6 : Hyperbolic_1.bombieri_lang_conjecture_5 := Hyperbolic_1.model_lifting_principles_1.initial_condition_6 polynomial_condition_13
+  have continuous_polynomial_condition_33 : Hyperbolic_1.binary_growth_bound_condition := Hyperbolic_1.model_lifting_principles_1.continuous_polynomial_condition_33
+  have polynomial_condition_8 : Hyperbolic_1.bombieri_lang_condition_6 := Hyperbolic_1.model_lifting_principles_1.polynomial_condition_8
+  have auxiliary_condition_2 : Hyperbolic_1.bombieri_lang_condition_7 := Hyperbolic_1.model_lifting_principles_1.auxiliary_condition_2 local_trivialization_of_constant_fibers
+  have field_ring_condition_5 : Hyperbolic_1.bombieri_lang_uniformity := Hyperbolic_1.model_lifting_principles_1.field_ring_condition_5
+  have auxiliary_condition_26 : Hyperbolic_1.weighted_frame_bombieri_lang_conjecture := Hyperbolic_1.model_lifting_principles_1.auxiliary_condition_26 field_ring_condition_5
+  exact ⟨regularity_condition_1, analytic_polynomial_condition_23, analytic_matrix_condition_11, real_log_condition, finite_type_condition_9, idempotent, analytic_measure_law, differential_integrability, continuous_differential_data,
+    regularity_condition_4, compatibility_condition_25, analytic_integrability, analytic_differential_data_5, structural_condition_2, auxiliary_hypothesis_16, extend, local_trivialization_of_constant_fibers, ideal_field_condition,
+    iterate_syzygy_pair_preserves_predicate, ideal_character_condition_holds, scheme_field_condition, algebra_condition_5, dominating_transcendence_basis_holds, continuous_polynomial_condition_33, polynomial_condition_8,
+    auxiliary_condition_2, auxiliary_condition_26, initial_condition_6, base_condition_25, bombieri_lang_height_condition_holds_1, bombieri_lang_condition_holds⟩
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  analytic_continuity_law_1 := structural_condition_holds
+  dual_analytic_derivative_bound := boundedness_property
+  structural_condition_14 := auxiliary_condition_valid
+  core_condition_17 := uniform_bound_condition_holds
+  polynomial_compatibility_1 := core_bound_condition_holds
+  sum_place_terms_sub_one_le := global_estimate_condition_holds
+  structural_compatibility_1 := finite_reduction_condition_holds
+  regular := polynomial_relation_principle_holds
+  rescale := analytic_derivative_condition_is_true
+  theta_table_of_lists := polynomial_elimination_condition_holds_8
+  integral_estimate_4 := base_condition_holds_4
+  flow := homogeneous_system_condition_holds
+  families := norm_dot_product_structural_hypothesis_holds
+  continuous_measure_data := base_hypothesis_holds_1
+  compatibility_condition_3 := lifting_principle_holds
+  integer_polynomial_height_1 := auxiliary_condition_holds_3
+  continuous_polynomial_data := auxiliary_hypothesis_holds
+  structural_condition_11 := approximation_condition_holds
+  extension_condition_4 := comparison_principle_holds
+  initial_condition_9 := structural_hypothesis_holds
+  prime_level_bound_of_quaternary_bound := projective_chain_condition_holds
+  meromorphic_analytic_data := basic_condition_holds_1
+  comparison_condition_2 := growth_condition_holds
+  scheme_spec := finiteness_condition_holds
+  scheme_criterion_1 := resolution_condition_holds
+  finite_submodule_condition_18 := height_comparison_condition_holds_1
+  polynomial_identity_1 := bombieri_lang_height_bound
+  polynomial_bound_4 := basic_compatibility_condition_holds
+  intermediate_field_polynomial_condition_27 := structural_condition_holds_1
+  coherence_condition := descent_condition_holds
+  closure_condition := independence_condition_holds
+  exists_supported_symplectic_reduction := polynomial_relation_of_dedekind_hypotheses
+  polynomial_result_eq_1 := abstract_relation_condition_holds
+  bombieri_lang_height_bound_holds := nonvanishing_condition_holds
+  height_filtration_condition_holds := auxiliary_comparison_condition_holds
+
+theorem bombieri_lang_height_bound_holds : bombieri_lang_height_bound_1 := (dyadic_derivation_of_model_lifting stable_lift_resolution_of_section_frames model_lifting_principles_1).1
+
+theorem height_filtration_condition_holds : height_filtration_condition := (dyadic_derivation_of_model_lifting stable_lift_resolution_of_section_frames model_lifting_principles_1).2
+
+end w_arith.Hyperbolic_1.Log_1

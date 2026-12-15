@@ -1,0 +1,24 @@
+import P.EquivariantRadialContraction_M23568
+import P.AnalyticMatrixProperty_M58459
+import P.AnalyticDifferentialConditionHolds_M44634
+import P.AnalyticOnNhdOfDifferentiableOn_M24780
+import P.ContinuousMeasurePrinciple_M23887
+import P.ContDiffRadicalCertificate_M09143
+import P.ContDiffIntertwiner_M74910
+import P.ExistsIndependentLinearProjections_M18366
+import P.WeakDerivativeConvolution_M09844
+
+namespace w_arith.PolynomialLinearAlgebra_1
+open Hyperbolic_1
+
+theorem bound_index : WittHomogeneityHypotheses where
+  mem_weight_subgroup_of_block_diagonal := analytic_matrix_property
+  green := analytic_differential_condition_holds_1
+  analytic_ball_subalgebra := analytic_measure_bound_1
+  structural_condition_22 := continuous_measure_principle_2 analytic_matrix_property
+  scaled_weight_operator := comparison_hypothesis_holds (continuous_measure_principle_2 analytic_matrix_property)
+  basic := real_exponential_condition
+  weak := weighted_derivative_estimate_of_auxiliary_bounds analytic_matrix_property real_exponential_condition
+  exists_uniform_distance_coefficient := analytic_differential_of_measure_and_regularity analytic_measure_bound_1 (comparison_hypothesis_holds (continuous_measure_principle_2 analytic_matrix_property))
+
+end w_arith.PolynomialLinearAlgebra_1

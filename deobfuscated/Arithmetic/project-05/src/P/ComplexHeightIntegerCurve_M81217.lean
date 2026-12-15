@@ -1,0 +1,139 @@
+module
+public import P.WeierstrassGrowthBound_M76998
+
+@[expose] public section
+
+namespace Corollaries_1
+
+open AbcStatement_1 Real
+
+private theorem abs_discriminant_le_max (W : WeierstrassCurve ℤ) :
+    |W.Δ| ≤ max (|W.c₄| ^ 3) (W.c₆ ^ 2) := by
+  have hc : 1728 * W.Δ = W.c₄ ^ 3 - W.c₆ ^ 2 := W.c_relation
+  have ha : |W.c₄ ^ 3| = |W.c₄| ^ 3 := abs_pow _ _
+  have h3 := le_abs_self (W.c₄ ^ 3)
+  have h4 := neg_abs_le (W.c₄ ^ 3)
+  have abv_100 := sq_nonneg W.c₆
+  have m1 := le_max_left (|W.c₄| ^ 3) (W.c₆ ^ 2)
+  have dot_product_singleton_words := le_max_right (|W.c₄| ^ 3) (W.c₆ ^ 2)
+  rw [ha] at h3 h4
+  rw [abs_le]
+  constructor <;> linarith
+
+private theorem complex_height_integer_curve (W : WeierstrassCurve ℤ) :
+    complex_curve_height (W.map (Int.castRingHom ℂ)) = ((max (|W.c₄| ^ 3) (W.c₆ ^ 2) : ℤ) : ℝ) := by
+  simp only [complex_curve_height, WeierstrassCurve.map_c₄, WeierstrassCurve.map_c₆, eq_intCast,
+    Complex.norm_intCast]
+  push_cast
+  rw [sq_abs]
+
+private theorem norm_complex_discriminant (W : WeierstrassCurve ℤ) :
+    ‖(W.map (Int.castRingHom ℂ)).Δ‖ = ((|W.Δ| : ℤ) : ℝ) := by
+  rw [WeierstrassCurve.map_Δ, eq_intCast, Complex.norm_intCast]
+  push_cast
+  rfl
+
+private theorem log_one_add_le_tangent {ε t : ℝ} (hε : 0 < ε) (ht : 0 ≤ t) :
+    log (1 + t) ≤ ε * (1 + t) - 1 - log ε := by
+  have h := log_le_sub_one_of_pos (mul_pos hε (by linarith : (0 : ℝ) < 1 + t))
+  rw [log_mul hε.ne' (by linarith)] at h
+  linarith
+
+private theorem log_curve_height_nonneg (h_le_2504 : sharp_szpiro_inequality) (C₀ : ℝ)
+    (hC₀ : ∀ W : WeierstrassCurve ℂ, W.Δ ≠ 0 →
+      curveArea_1 W ≤ C₀ * complex_curve_height W ^ (-(1 / 6 : ℝ)) * (1 + log (complex_curve_height W / ‖W.Δ‖)))
+    (W : WeierstrassCurve ℤ) (hΔ : W.Δ ≠ 0) :
+    0 ≤ log (complex_curve_height (W.map (Int.castRingHom ℂ))) ∧
+      log (complex_curve_height (W.map (Int.castRingHom ℂ))) / 12 - 1 / 2 * log C₀ -
+          1 / 2 * log (1 + log (complex_curve_height (W.map (Int.castRingHom ℂ)))) ≤
+        faltingsHeightInt_1 W := by
+  have hM := abs_discriminant_le_max W
+  have h_loc_7337 : (1 : ℤ) ≤ |W.Δ| := Int.one_le_abs hΔ
+  have h_loc_8328 := complex_height_integer_curve W
+  have h_loc_1814 := norm_complex_discriminant W
+  unfold faltingsHeightInt_1
+  set satisfies_lie_constraints := W.map (Int.castRingHom ℂ) with h_le_4505
+  set S := complex_curve_height satisfies_lie_constraints with hS
+  have hS1 : 1 ≤ S := by rw [h_loc_8328]; exact_mod_cast h_loc_7337.trans hM
+  have hS0 : 0 < S := by linarith
+  have h_le_3590 : 1 ≤ ‖satisfies_lie_constraints.Δ‖ := by rw [h_loc_1814]; exact_mod_cast h_loc_7337
+  have h_le_8630 : ‖satisfies_lie_constraints.Δ‖ ≤ S := by rw [h_loc_1814, h_loc_8328]; exact_mod_cast hM
+  have h_ne_zero_23 : satisfies_lie_constraints.Δ ≠ 0 := by
+    intro h
+    rw [h, norm_zero] at h_le_3590
+    linarith
+  have hp : 0 < S ^ (-(1 / 6 : ℝ)) := rpow_pos_of_pos hS0 _
+  have h_ne_zero_861 : 0 < curveArea_1 satisfies_lie_constraints := lt_of_lt_of_le hp (h_le_2504 satisfies_lie_constraints h_ne_zero_23)
+  have hs0 : 0 ≤ log S := log_nonneg hS1
+  have tangent_size_one_of_height_axioms : 1 ≤ S / ‖satisfies_lie_constraints.Δ‖ := by rw [le_div_iff₀ (by linarith)]; linarith
+  have tan_101 : 0 ≤ log (S / ‖satisfies_lie_constraints.Δ‖) := log_nonneg tangent_size_one_of_height_axioms
+  have hqs : log (S / ‖satisfies_lie_constraints.Δ‖) ≤ log S := log_le_log (by linarith) (div_le_self hS0.le h_le_3590)
+  have h_loc_504 := hC₀ satisfies_lie_constraints h_ne_zero_23
+  have analytic_geometry : 0 < C₀ := by
+    by_contra hlt
+    have hneg : C₀ ≤ 0 := not_lt.mp hlt
+    have : C₀ * S ^ (-(1 / 6 : ℝ)) * (1 + log (S / ‖satisfies_lie_constraints.Δ‖)) ≤ 0 :=
+      mul_nonpos_of_nonpos_of_nonneg (mul_nonpos_of_nonpos_of_nonneg hneg hp.le) (by linarith)
+    linarith
+  have h_le_7367 : log (curveArea_1 satisfies_lie_constraints) ≤ log C₀ + -(1 / 6) * log S + log (1 + log S) := by
+    calc log (curveArea_1 satisfies_lie_constraints) ≤ log (C₀ * S ^ (-(1 / 6 : ℝ)) * (1 + log (S / ‖satisfies_lie_constraints.Δ‖))) :=
+          log_le_log h_ne_zero_861 h_loc_504
+      _ = log C₀ + -(1 / 6) * log S + log (1 + log (S / ‖satisfies_lie_constraints.Δ‖)) := by
+          rw [log_mul (mul_pos analytic_geometry hp).ne' (by linarith), log_mul analytic_geometry.ne' hp.ne',
+            log_rpow hS0]
+      _ ≤ log C₀ + -(1 / 6) * log S + log (1 + log S) := by
+          have := log_le_log (by linarith) (by linarith : 1 + log (S / ‖satisfies_lie_constraints.Δ‖) ≤ 1 + log S)
+          linarith
+  exact ⟨hs0, by linarith⟩
+
+private theorem log_curve_height_lower_bound (W : WeierstrassCurve ℤ) (c : ℕ) (hc : 0 < c)
+    (hlo_110 : (c : ℤ) ^ 2 ≤ 2 * |W.c₄|) :
+    6 * log c - log 8 ≤ log (complex_curve_height (W.map (Int.castRingHom ℂ))) := by
+  have h_loc_8328 := complex_height_integer_curve W
+  have hcR : ((c : ℝ)) ^ 2 ≤ 2 * |(W.c₄ : ℝ)| := by exact_mod_cast hlo_110
+  have hc0 : (0 : ℝ) < c := by exact_mod_cast hc
+  have abv_100 : ((c : ℝ) ^ 2) ^ 3 ≤ (2 * |(W.c₄ : ℝ)|) ^ 3 :=
+    pow_le_pow_left₀ (by positivity) hcR 3
+  have hm : |(W.c₄ : ℝ)| ^ 3 ≤ complex_curve_height (W.map (Int.castRingHom ℂ)) := by
+    rw [h_loc_8328]
+    have := le_max_left (|W.c₄| ^ 3) (W.c₆ ^ 2)
+    exact_mod_cast this
+  have hle : (c : ℝ) ^ 6 ≤ 8 * complex_curve_height (W.map (Int.castRingHom ℂ)) := by
+    have : ((c : ℝ) ^ 2) ^ 3 = (c : ℝ) ^ 6 := by ring
+    have h2 : (2 * |(W.c₄ : ℝ)|) ^ 3 = 8 * |(W.c₄ : ℝ)| ^ 3 := by ring
+    linarith
+  have hS0 : 0 < complex_curve_height (W.map (Int.castRingHom ℂ)) := by
+    have : 0 < (c : ℝ) ^ 6 := by positivity
+    linarith
+  have := log_le_log (by positivity) hle
+  rw [log_pow, log_mul (by norm_num) hS0.ne'] at this
+  push_cast at this
+  linarith
+
+theorem real_weierstrass_condition_5 : real_weierstrass_condition_2 := by
+  intro h_arg_12191 h_le_2504 hUp η hη a b c ha hb hab habc
+  set ε : ℝ := η / (6 * (2 + η)) with hε
+  have hε0 : 0 < ε := by positivity
+  set K : ℝ := 1 / 2 * log (1152 * π) + ε / 2 - 1 / 2 - 1 / 2 * log ε with hK
+  obtain ⟨W, hΔ, stable_subspace_of_commuting_span, -, hlo_110, h_exists_120⟩ := h_arg_12191 a b c ha hb hab habc
+  refine ⟨W, hΔ, stable_subspace_of_commuting_span, h_exists_120, ?_⟩
+  obtain ⟨hs0, hh⟩ := log_curve_height_nonneg h_le_2504 (1152 * π) hUp W hΔ
+  have hc : 0 < c := by omega
+  have h_mem_621 := log_curve_height_lower_bound W c hc hlo_110
+  set t := log (complex_curve_height (W.map (Int.castRingHom ℂ))) with ht
+  have hl := log_one_add_le_tangent hε0 hs0
+  have hk : (2 + η) * (1 / 12 - ε / 2) = 1 / 6 := by
+    rw [hε]
+    field_simp
+    ring
+  have coefficient_linear_map_3 : (1 / 12 - ε / 2) * t - K ≤ faltingsHeightInt_1 W := by
+    rw [hK]
+    nlinarith
+  have hmul := mul_le_mul_of_nonneg_left coefficient_linear_map_3 (by linarith : (0 : ℝ) ≤ 2 + η)
+  have heq : (2 + η) * ((1 / 12 - ε / 2) * t - K) = t / 6 - (2 + η) * K := by
+    rw [mul_sub, ← mul_assoc, hk]
+    ring
+  rw [heq] at hmul
+  linarith
+
+end Corollaries_1

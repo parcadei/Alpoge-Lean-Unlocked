@@ -1,0 +1,5 @@
+import P.AlgebraicAdjoinOfDimensionGap_M60801
+import P.ExistsAnalyticInverseAdd_M70514
+set_option autoImplicit false
+
+theorem AlgebraicCoordinates_1.admissible_local_sections.independence_of_conjugate_generators : AlgebraicCoordinates_1.admissible_local_sections.valuation_of_analytic_continuation_2 := AlgebraicCoordinates_1.auxiliary_coefficient_polynomial.pow fun _ _ _ _ _ _ h => h.exi_104

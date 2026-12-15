@@ -1,0 +1,6 @@
+import P.RadicalModuleHypotheses_M20782
+import P.ExistsQuarticDuplicationMatrix_M31107
+
+namespace ProjectiveVarieties_1
+theorem tangent_of_radical_and_chart_polynomial : RadicalModuleHypotheses → chart_polynomial_condition_1 → Tangent_1 := fun K => ValuedPolynomialMaps.exists_quartic_duplication_matrix K.subst K.sat K.matrix_action_on_polynomial K.exists_ratio_generators K.analytic_germ_comparison_1
+end ProjectiveVarieties_1

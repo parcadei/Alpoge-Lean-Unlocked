@@ -1,0 +1,7 @@
+import P.ValuationPowDegreeLeOfTotalDegreeLe_M91619
+
+namespace ProjectiveVarieties_1.F
+
+theorem presentation_parameters_of_fixed_degree : ProperReductionHypotheses → number_field_valuation_condition_219 → MatrixSplittingConditions → FixedDegree_1 → prime_map_of_prime_over_alg_closed → presentation_parameter_condition := HomogeneousPresentation.presentation_parameter_of_fixed_degree
+
+end ProjectiveVarieties_1.F

@@ -1,0 +1,14 @@
+import P.PrimeResidueOfMatrixBounds_M18920
+import P.LiftedBasisMulUnitDet_M79792
+import P.LiftedBasisMulUnitDet_M35038
+import P.MapIntTransvection_M06017
+import P.ExistsCoefficientLevelEstimate_M73608
+import P.LiftedBasisMulUnitDet_M78617
+
+namespace w_arith.AllDegreesForm_1
+
+theorem prime_modular_condition_holds : prime_congruence_condition_2 :=
+  ExactFibreBounds.Fra_100.prime_residue_of_matrix_bounds ExactFibreBounds.Fra_100.translated_frame_mul_holds ExactFibreBounds.Fra_100.finite_matrix_condition_valid
+    ExactFibreBounds.Fra_100.modular_matrix_estimate ExactFibreBounds.Fra_100.finite_matrix_condition_holds_2 ExactFibreBounds.Fra_100.finite_matrix_bound_holds
+
+end w_arith.AllDegreesForm_1

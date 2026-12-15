@@ -1,0 +1,10 @@
+import P.UniformBoundOfPolynomialHeight_M57928
+import P.ScaledPolynomialBoundAtOne_M78814
+
+noncomputable section
+namespace w_arith.NumberFieldProjectiveHeights
+
+theorem polynomial_height_criterion : number_field_polynomial_height_condition_3 := fun _ _ _ _ _ =>
+  ⟨number_field_polynomial_height_condition_3.scaled_polynomial_bound_at_one, number_field_polynomial_height_condition_3.scaled_polynomial_bound_at_zero⟩
+
+end w_arith.NumberFieldProjectiveHeights

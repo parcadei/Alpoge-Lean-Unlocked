@@ -1,0 +1,22 @@
+import P.ValuationPropertyOfMatrixModel_M48272
+import P.SpanScalarTower_M23105
+import P.ExistsEmbeddingTensorRetraction_M18349
+import P.FiniteValuationBoundOfIndependence_M47777
+import P.IdealEstimateOfValuationBounds_M06686
+import P.CommutingNilpotentDerivationReduction_M03163
+import P.LeThreeMulOfTwoLeGenus_M88861
+
+noncomputable section
+
+namespace w_arith.ValuedFieldExtensions_5.Scheme
+
+open Module IntermediateFieldIndependence_2 IntermediateField NumberField DynamicalSetting_1 SmoothCurve_1 KaehlerDifferential AlgebraicGeometry IsLocalRing
+open scoped Classical TensorProduct
+
+theorem cone_polynomial_interpolation (k : Ari_101) (c : Bou_101) : ConePolynomialSystem.arithmetic_place_condition_2 :=
+  ideal_estimate_of_valuation_bounds k abs_100 (absolute_value_bound_condition_holds_1 k)
+    (valuation_condition_of_centered_curve k abs_100 (valuation_property_of_matrix_model k abs_100 (arithmetic_norm_bound_of_curve_hypotheses k) (arithmetic_norm_comparison_of_curve_hypotheses k) valuation_restricts_to_subfield (number_field_abs_value_bound k)))
+    (finite_valuation_bound_of_independence (valuation_independence_of_invariant_span (intermediate_differential_of_valuation abs_100 (int_105 k abs_100)) absolute_value_condition_of_subfield) (archimedean_estimate_reduction_holds abs_100 abs_value_bound_of_valuation)
+      (commuting_nilpotent_derivation_reduction k c).submodule_independence_1 (embedding_bound_holds abs_100 abs_value_bound_of_valuation (archimedean_bound_holds_2 k) global_height_condition_holds_2))
+
+end w_arith.ValuedFieldExtensions_5.Scheme

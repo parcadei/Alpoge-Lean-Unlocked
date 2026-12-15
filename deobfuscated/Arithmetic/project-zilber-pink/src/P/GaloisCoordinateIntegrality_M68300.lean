@@ -1,0 +1,14 @@
+import Mathlib
+import P.ExistsIntegralLiftOfInteger_M19964
+import P.ComplexBlockAssembly_M54764
+import P.AnalyticLevelSubgroup_M75887
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace EllipticFunctionArithmetic.G
+
+theorem galois_coordinate_integrality : EllipticFunctionArithmetic.galois_integral_coordinate :=
+  EllipticFunctionArithmetic.G.elliptic_arithmetic_estimate EllipticFunctionArithmetic.G.complex_block_assembly_1 EllipticFunctionArithmetic.G.analytic_level_subgroup
+
+end EllipticFunctionArithmetic.G

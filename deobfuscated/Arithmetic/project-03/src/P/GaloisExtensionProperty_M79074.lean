@@ -1,0 +1,20 @@
+module
+public import P.GaloisConditionOfNumberField_M89720
+public import P.IntegerRingGaloisEstimate_M89106
+public import P.NumberFieldGaloisConditionHolds_M24392
+public import P.GaloisDescentConditionHolds_M72837
+public import P.GaloisExtensionConditionHolds_M59468
+public import P.DedekindGaloisEstimate_M28868
+public import P.DedekindGaloisProperty_M16943
+public import P.MappedIdealRankFormula_M33680
+
+@[expose] public section
+
+namespace w_arith.AbelianHeights_1
+
+theorem galois_extension_property : galois_extension_condition_1 :=
+  galois_condition_of_number_field integer_ring_galois_estimate number_field_galois_condition_holds
+    galois_descent_condition_holds galois_extension_condition_holds dedekind_galois_estimate dedekind_galois_property
+    galois_integer_ring_property
+
+end w_arith.AbelianHeights_1

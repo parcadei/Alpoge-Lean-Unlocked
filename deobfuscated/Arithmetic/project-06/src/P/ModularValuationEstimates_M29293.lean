@@ -1,0 +1,23 @@
+module
+public import P.ModularValuationConditionHolds_M09011
+public import P.AnalyticValuationBound_M80836
+public import P.ModularPolynomialConditionHolds_M39187
+public import P.ModularDiscriminantIntegralExpansion_M02613
+public import P.NaturalNumberCondition_M11507
+
+@[expose] public section
+
+namespace Corollaries_1
+
+open UpperHalfPlane Real Complex Filter Topology
+open scoped MatrixGroups
+
+theorem modular_valuation_and_polynomial_conditions : modular_discriminant_surj_and_orbit_fibers ∧ valuation_bound_condition_7 ∧ torsion_coordinate_polynomial_valuation_condition ∧ modular_value_eq_discriminant :=
+  ⟨modular_valuation_condition_holds, analytic_valuation_bound_1, complex_matrix_group_property, modular_polynomial_condition_holds⟩
+
+theorem modular_valuation_estimates :
+    modular_discriminant_surj_and_orbit_fibers ∧ valuation_bound_condition_7 ∧ torsion_coordinate_polynomial_valuation_condition ∧ modular_value_eq_discriminant ∧ polynomial_valuation_condition_10 ∧ torsion_coordinate_polynomial_valuation_condition_1 :=
+  ⟨modular_valuation_condition_holds, analytic_valuation_bound_1, complex_matrix_group_property, modular_polynomial_condition_holds, modular_discriminant_integral_expansion,
+    natural_number_condition_1⟩
+
+end Corollaries_1

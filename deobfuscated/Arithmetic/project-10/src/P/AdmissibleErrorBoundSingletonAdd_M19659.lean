@@ -1,0 +1,19 @@
+import P.BombieriLangHeightCriterion_M50738
+import P.RenameSumCoordinatesCompatible_M67459
+
+namespace w_arith
+
+open V V.weighted_order_bound V.weighted_order_bound.Moc_101 V.weighted_order_bound.directional_derivative_nonneg_criterion in
+theorem V.admissible_error_bound_singleton_add (d : ℕ) : admissible_error_bound {d} fun C L => L + C :=
+  field_point_height_estimate exists_bounded_tensor_extension.1 dual_integrality_2 has_negligible_height.number_field_absolute_value_condition_holds_4 has_negligible_height.power_basis_coordinate_log_height_bound has_negligible_height.height_approximation_condition_holds
+    (exceptional_family_empty exists_bounded_tensor_extension.1 dual_integrality_2 (relative_height_condition_holds dual_integrality_2) (exists_integral_field_embedding uniform_box_bounds_1 dual_integrality_2)
+      (polynomial_evaluation FieldExtensionData.finite_type_field_condition FieldExtensionData.integral_extension_principle exists_bounded_tensor_extension.2.1)
+      (number_field_polynomial_result FieldExtensionData.finite_type_field_condition FieldExtensionData.integral_extension_principle intermediate_field_integer_criterion_1 FieldExtensionData.injective_commuting_contraction
+        has_negligible_height.number_field_absolute_value_condition_holds_5) (triangle_inequality_1 bombieri_lang_height_hypothesis.intermediate_field_finset_criteria.2)
+      (polynomial_degree_condition_holds_12 dual_integrality_2 FieldExtensionData.integral_extension_principle (is_surjective_mod_prime.number_field_intermediate_result exists_bounded_tensor_extension.2.1)
+        (weighted_order_bound.admissible_degree_of_extension_conditions (V.residue_basis_lifts_of_injective_matrix.mono (Set.subset_univ _))))
+      (linear_independence_matrix_criterion_1 finite_places_above determinant_rank_one_estimate)) d
+
+theorem arithmetic_polynomial_relation_7 : NumberFieldPolynomials_2.number_field_polynomial_relation_1 := fun d => V.number_field_polynomial_relation_1.exists_bounds_of_admissible_error (V.admissible_error_bound_singleton_add d)
+
+end w_arith

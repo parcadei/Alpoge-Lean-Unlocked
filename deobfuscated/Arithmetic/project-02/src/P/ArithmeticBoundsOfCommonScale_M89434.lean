@@ -1,0 +1,23 @@
+import P.GrowthDualityHypotheses_M12494
+import P.FiltrationMono_M50443
+import P.PolynomialParameterBoundOfPowLe_M24332
+import P.MvPolynomialIdentity_M97242
+import P.PolynomialParameterBoundOfPowLe_M52523
+import P.ExpLePowMulExp_M45623
+import P.PowMulSuccLeExpCube_M84564
+import P.ExistsRightInverseMinorBound_M32509
+import P.PrimeWindowLeIterate_M01920
+import P.PolynomialParameterBoundOfPowLe_M04616
+import P.ArithmeticPolynomialProperty_M01531
+import P.PolynomialBoundsLeGrowth_M99811
+import P.HeightParameterEstimate_M29326
+import P.IterateMulIterateLeSucc_M89430
+
+namespace w_arith.PolynomialLinearAlgebra_1.residue_model_polynomial_vector_condition
+
+theorem arithmetic_bounds_of_common_scale : ArithmeticHypotheses :=
+  ⟨finite_log_bound_holds_1, polynomial_finset_property, mv_polynomial_identity_2, polynomial_bound_of_lift_2, number_field_polynomial_evaluation_holds,
+    number_field_polynomial_interpolation_holds, multivariate_property_of_polynomial, mv_polynomial_property, arithmetic_polynomial_condition_verified, arithmetic_polynomial_property,
+    number_field_polynomial_criterion_8, multivariate_condition_of_polynomial, number_field_form_condition_2⟩
+
+end w_arith.PolynomialLinearAlgebra_1.residue_model_polynomial_vector_condition

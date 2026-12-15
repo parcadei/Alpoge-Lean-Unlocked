@@ -1,0 +1,27 @@
+module
+public import P.ExplicitInequalities_M28577
+public import P.LogDerivativeValuationLeOne_M03038
+public import P.IsIntegralOfSubalgebraInclusion_M86520
+public import P.AlgebraicDependenceOfBasis_M04074
+public import P.IntegralPolynomialTheorem_M84859
+public import P.AlgOfSizeMono_M21082
+public import P.AlgOfSizeMono_M59685
+public import P.IsIntegralOfMemSubalgebra_M77689
+public import P.ExistsNonzeroJacobianMinor_M67916
+public import P.ExceptionalMono_M06630
+
+@[expose] public section
+
+noncomputable section
+namespace w_arith.log_derivative_unit_det_criterion
+open AbcStatement_1 NumberField Height MvPolynomial Module w_arith.V w_arith.V.EffectiveForm_1 w_arith.V.EffectiveHeightBounds w_arith.V.EffectiveHeightBounds.HeightTransfer_1
+open w_arith.NumberFieldProjectiveHeights
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples :=
+  ⟨log_derivative_valuation_le_one, number_field_valuation_condition_100, number_field_valuation_condition_holds_16, integral_polynomial_theorem, local_valuation_condition_of_lift, number_field_valuation_extension_2, number_field_valuation_condition_157,
+    number_field_polynomial_valuation_2, valuation_of_number_field_form⟩
+
+theorem uniform_bound_of_galois_measure (k : WittHomogeneityHypotheses) (weak : derivation_valuation_condition) (height_bound_of_log_estimate : NumberFieldProjectiveHeights.weighted_order_bound) (w : computable_field_condition) (e : computable_field_condition_1) : ExplicitInequalities_1 :=
+  explicit_inequalities_of_lifting k model_lifting_principles_1 weak height_bound_of_log_estimate w e
+
+end w_arith.log_derivative_unit_det_criterion

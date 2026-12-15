@@ -1,0 +1,15 @@
+import Mathlib
+import P.CyclotomicValuationAtIndex_M45730
+import P.ExistsDerivationOverAlgebraicExtension_M35506
+import P.ModularMatrixValuationMatrixConditionH_M73073
+import P.ModularPolynomialCondition_M50018
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace residue_matrix_condition_6.M
+
+theorem valued_extension_of_modular_matrix : residue_matrix_condition_6.M.valued_number_field_extension_property :=
+  residue_matrix_condition_6.M.CoefficientValuation_1.valued_extension_of_polynomial_condition residue_matrix_condition_6.E.polynomial_relation_principle_1 residue_matrix_condition_6.E.triangular_polynomial_condition residue_matrix_condition_6.E.modular_polynomial_valuation_bound residue_matrix_condition_6.M.modular_polynomial_condition_6
+
+end residue_matrix_condition_6.M

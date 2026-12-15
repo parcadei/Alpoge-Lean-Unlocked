@@ -1,0 +1,15 @@
+import Mathlib
+import P.CoordinateEqConstantOutsideSupport_M76825
+import P.EvalMapEqEvalRingHom_M09520
+import P.EllipticBlockIdentity_M32784
+import P.EllipticFiniteIndexBound_M95464
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace EllipticFunctionArithmetic.E
+
+theorem siegel_polynomial_identity : EllipticFunctionArithmetic.differential_field_condition_15 :=
+  EllipticFunctionArithmetic.E.multivariate_polynomial_estimate_8 EllipticFunctionArithmetic.E.assignment_decoding_1 EllipticFunctionArithmetic.E.elliptic_block_identity EllipticFunctionArithmetic.E.elliptic_finite_index_bound
+
+end EllipticFunctionArithmetic.E

@@ -1,0 +1,9 @@
+import P.ExistsLimitPolynomialSystem_M85051
+import P.ValuationTransferOfEffectiveHeight_M75542
+
+namespace ProjectiveVarieties_1.E
+
+theorem computable_discriminant_of_primitive_code : ReductionAndAtlasHypotheses → EffectiveHeightTransferHypotheses → number_field_ideal_hypothesis_1 → cone_transform_iff_weighted_fiber_estimates → dedekind_domain_condition → matrix_polynomial_height_from_uniform_data → dedekind_divisibility_condition → finite_ball_dedekind_arithmetic_condition → has_primitive_code modular_divisibility_bound_1 → matrix_height_bound_of_power_majorant :=
+  fun o e => binary_polynomial_absolute_value_condition.place_mul_norm_pow_le_one o e (valuation_transfer_of_effective_height o e)
+
+end ProjectiveVarieties_1.E

@@ -1,0 +1,16 @@
+import P.ComapTrivialOrDiscrete_M96318
+import P.EvalSumElimEqAlgebraMapMul_M77819
+import P.ThetaLevelPolynomialEstimate_M50557
+
+set_option autoImplicit false
+
+namespace differentiable_function_integral_estimate.J
+open SiegelGeometry BasicData
+
+theorem addition_formula_derivatives : is_admissible_matrix.period_block_projection.arithmetic_family_specialization_condition :=
+  is_admissible_matrix.period_block_projection.theta_level_polynomial_estimate (valuation_growth_of_paired_core ⟨⟩) (complex_matrix_identities ⟨⟩) (admissible_matrix_of_core ⟨⟩) (complex_matrix_hypotheses_of_core ⟨⟩) K.g_of_lefschetz_and_symmetric_operators (PairedCoreConstructions.scaled_corrections_mem_of_paired_core ⟨⟩) PolynomialMatrix_4.projection_sum_smul_eq_self eval_sum_elim_eq_algebra_map_mul
+    (is_admissible_matrix.period_block_projection.subobject_ultraproduct_of_matrix_identities (complex_matrix_identities ⟨⟩)) polynomial_criterion_of_local_basis low
+
+theorem exists_uniform_eventual_bound : witt_orbit_polynomial_growth_filtration ∧ orbit_weighted_height_condition := valuation_descent_of_reduction com_108 addition_formula_derivatives
+
+end differentiable_function_integral_estimate.J

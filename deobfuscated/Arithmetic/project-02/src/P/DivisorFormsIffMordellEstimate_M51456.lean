@@ -1,0 +1,9 @@
+import P.EventuallyUniformGaloisEstimate_M85456
+import P.ExistsBoundOfReciprocalBounds_M12372
+import P.ValuationGrowthOfAuxiliaryBounds_M16748
+
+namespace w_arith.SmoothCurve_1
+
+theorem divisor_forms_iff_mordell_estimate : mordell_estimate := polynomial_bound_of_zeta_condition absolute_value_comparison_of_valuation_growth sharp_mordell_bounds_of_rank_bounds eventually_uniform_galois_estimate
+
+end w_arith.SmoothCurve_1

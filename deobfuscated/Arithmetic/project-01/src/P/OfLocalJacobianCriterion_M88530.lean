@@ -1,0 +1,12 @@
+import P.RealPolynomialCoordinateCondition_M98173
+import P.ArithmeticBoundsOfCommonScale_M76202
+import P.ExistsProjectiveRelation_M77505
+
+set_option autoImplicit false
+
+namespace SiegelGeometry.N
+
+theorem ofl_100 : reduced_period_matrix_criterion ∧ arithmetic_polynomial_condition_12 ∧ galois_transport_of_level_values_up_to_scalar ∧ growth_comparison_condition (matrix_dimension_bound FiniteMatrixOperators.size) (matrix_parameter_bound FiniteMatrixOperators.size) (matrix_rank_bound FiniteMatrixOperators.size) ∧ degree_relation_condition polynomial_size_bound_2 rel :=
+  ⟨number_field_polynomial_condition_holds_15, arithmetic_polynomial_condition_holds_16, multivariate_arithmetic_bound, matrix_operator_log_bound, degree_relation_condition_polynomial_size_bound⟩
+
+end SiegelGeometry.N

@@ -1,0 +1,18 @@
+import P.IntegralNumberFieldConditionHolds_M34501
+import P.ScalarOfFramePreserved_M22574
+import P.MulVolumeBallLeLintegralOfCircleAverag_M89444
+import P.SumLogBlockBoundsLe_M51222
+import P.ExistsUniformWeightPowerBound_M36765
+import P.ExistsLipschitzRemainder_M56364
+import P.ExistsUpperTriangularFactor_M88198
+import P.MaskedCoefficientBot_M68810
+
+namespace w_arith.AllDegreesForm_1.NumberFieldPrimeSets.Bounded_1
+
+theorem number_field_prime_condition_holds_5 : exists_local_models_with_masked_pair_finiteness :=
+  prime_condition_of_masked_finiteness integer_ring_condition_holds (reduce_prime_sum number_field_ideal_condition_holds_3 ideal_divisibility
+    (prime_log_of_matrix_bound arithmetic_ideal_condition_holds_1 exists_scaled_inverse) (prime_family_of_matrix_estimate arithmetic_ideal_condition_holds_1) ideal_arithmetic_criterion
+    (prime_ideal_bound ideal_divisibility_condition_holds ideal_factorization_condition_holds_1 prime_nat_estimate_1 ideal_norm_estimate_3 le_sum_positive_step_differences ideal_arithmetic_criterion)
+        exists_square_majorant)
+
+end w_arith.AllDegreesForm_1.NumberFieldPrimeSets.Bounded_1

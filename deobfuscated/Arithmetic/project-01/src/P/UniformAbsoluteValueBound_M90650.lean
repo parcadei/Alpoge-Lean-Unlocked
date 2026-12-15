@@ -1,0 +1,16 @@
+import P.AbsoluteValueBoundOfIntegralBasis_M86595
+import P.ValuationLeOneOfIsIntegral_M16173
+import P.CubicSplittingEstimate_M73655
+import P.ValuationLeOneOfIsIntegral_M01226
+import P.PlaceMulVecLeHeight_M51999
+import P.MatrixColumnHeightMonoOfCompatibility_M94345
+import P.FinitePlaceEvalBound_M28211
+import P.ValuationMulVecLeOne_M00733
+
+namespace w_arith.FixedDegree_1
+
+theorem uniform_absolute_value_bound_4 : uniform_absolute_value_bound_3 :=
+  absolute_value_bound_of_integral_basis uniform_denominator_exists finite_place_reduction integral_element_property archimedean_matrix_estimate
+    matrix_column_height_mono_of_compatibility arithmetic_integrality has_integral_basis_holds
+
+end w_arith.FixedDegree_1

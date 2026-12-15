@@ -1,0 +1,4 @@
+import P.IndependentResidueFamily_M00897
+import P.ExistsRescaledParameterBounds_M51308
+set_option autoImplicit false
+theorem UniformPoints_1.ValuationBasis.V.finite_index_bound_of_polynomial_condition (algebraic_descent_of_valuation_tests : UniformBounds_1.valuation_extension_hypothesis_7) (exi_138 : UniformBounds_1.eventual_linear_change_height_criterion) : UniformPoints_1.V.theta_differential_span_certificate_condition := fun _ _ _ _ _ _ _ _ _ _ _ _ exists_valuation_comparison_family _ _ z _ analytic_at_of_local_condition _ symmetric_shear_conjugation gt h => UniformPoints_1.ValuationBasis.V.theta_addition_of_general_type algebraic_descent_of_valuation_tests exi_138 exists_valuation_comparison_family z analytic_at_of_local_condition symmetric_shear_conjugation gt h

@@ -1,0 +1,18 @@
+module
+
+public import P.PrimeResidueOfMatrixBounds_M07298
+public import P.LiftedBasisMulUnitDet_M49318
+public import P.LiftedBasisMulUnitDet_M91495
+public import P.MapIntTransvection_M23428
+public import P.ExistsCoefficientLevelEstimate_M04081
+public import P.LiftedBasisMulUnitDet_M61964
+
+@[expose] public section
+
+namespace ExtendedRiemannHypothesis_1.PrimeReduction_3
+
+theorem prime_modular_condition_holds : prime_congruence_condition_2 :=
+  ExactFibreBounds.Fra_100.prime_residue_of_matrix_bounds ExactFibreBounds.Fra_100.translated_frame_mul_holds ExactFibreBounds.Fra_100.finite_matrix_condition_valid
+    ExactFibreBounds.Fra_100.modular_matrix_estimate ExactFibreBounds.Fra_100.finite_matrix_condition_holds_2 ExactFibreBounds.Fra_100.finite_matrix_bound_holds
+
+end ExtendedRiemannHypothesis_1.PrimeReduction_3

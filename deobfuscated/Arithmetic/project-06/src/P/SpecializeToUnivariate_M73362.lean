@@ -1,0 +1,18 @@
+module
+public import P.SumEqSumComplOfZero_M90216
+public import P.PolynomialCoordinateCriterion_M45253
+public import P.CoeffMapZeroPreserving_M62565
+public import P.BoundedRenameOfLe_M62181
+public import P.VariableSplitConstant_M86795
+public import P.AevalSumElimConstants_M90528
+
+public section
+
+namespace w_arith.V.EffectiveForm_1.Pol_100
+
+theorem specialize_to_univariate_1 : polynomial_elimination_condition_51 :=
+  w_arith.Variants_1.residue_model_polynomial_vector_condition.Pol_100.multivariate_polynomial_condition_18 w_arith.Variants_1.residue_model_polynomial_vector_condition.Pol_100.multivariate_polynomial_criterion_34
+    w_arith.Variants_1.residue_model_polynomial_vector_condition.Pol_100.polynomial_coordinate_criterion_1 w_arith.Variants_1.residue_model_polynomial_vector_condition.Pol_100.polynomial_elimination_condition_holds_3
+    w_arith.Variants_1.residue_model_polynomial_vector_condition.Pol_100.multivariate_polynomial_estimate_23 w_arith.Variants_1.residue_model_polynomial_vector_condition.Pol_100.univariate_specialization_condition_1
+
+end w_arith.V.EffectiveForm_1.Pol_100

@@ -1,0 +1,8 @@
+import P.RadicalModuleHypotheses_M20782
+import P.MapPowAndAevalOfMapMulRight_M79828
+
+namespace ProjectiveVarieties_1
+
+theorem search_bounds_of_local_conditions : adjoint_quadratic_local_valuation_hypothesis → SmoothHypersurfaces_1.polynomial_size_local_condition → SearchEncodingBounds := fun m _ => LocalDegree.prime_specialization_of_uniformizer m
+
+end ProjectiveVarieties_1

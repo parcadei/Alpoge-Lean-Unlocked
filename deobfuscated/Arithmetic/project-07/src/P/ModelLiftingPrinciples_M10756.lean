@@ -1,0 +1,31 @@
+import P.FinitePolynomialSystemEstimate_M21165
+import P.PolynomialValueClassificationHolds_M46429
+import P.PolynomialValueEstimateHolds_M55804
+import P.NonnegativeBinaryPolynomialEstimate_M94834
+import P.EvalMapRatCastBinary_M07427
+import P.FinitePolynomialProperty_M47027
+import P.EquivariantPeriodAction_M66410
+import P.IntegerPolynomialProperty_M57672
+import P.DiscriminantProperty_M60291
+import P.EvalMapRatCastBinary_M20608
+import P.ModelLiftingPrinciples_M00790
+import P.ExistsSectionDerivativeMatrix_M05948
+
+namespace w_arith.Deduction_1.SectorPacking_1
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  signed_polynomial_value_condition_holds := signed_polynomial_value_condition_holds
+  polynomial_value_classification_holds := polynomial_value_classification_holds
+  polynomial_value_estimate_holds := polynomial_value_estimate_holds
+  polynomial_value_growth_of_auxiliary_bounds := polynomial_value_growth_of_auxiliary_bounds
+  polynomial_value_finiteness_of_values_condition := polynomial_value_finiteness_of_values_condition
+  finite_polynomial_property_1 := finite_polynomial_property_1
+  conjugate := equivariant_period_action
+  integer_polynomial_property := integer_polynomial_property
+  discriminant_property := discriminant_property
+  projective_polynomial_property_2 := projective_polynomial_property_2
+
+theorem sector_packing : SectorPacking_1 :=
+  model_lifting_principles_1.top w_arith.Deduction_1.BinaryValues_1.model_lifting_principles_1 w_arith.Deduction_1.BinaryValues_1.exists_section_derivative_matrix w_arith.Deduction_1.BinaryValues_1.stable_lift_of_fibre_and_high
+
+end w_arith.Deduction_1.SectorPacking_1

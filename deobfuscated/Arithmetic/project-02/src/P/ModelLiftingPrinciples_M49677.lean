@@ -1,0 +1,56 @@
+import P.MeromorphicUnitAtCuspOfRegular_M91744
+import P.ArithmeticBoundOfDedekindValuations_M04531
+import P.ExistsNonzeroMultihomogeneousEval_M05552
+import P.IntermediateFieldContinuity_M07626
+import P.MeromorphicFactorAtZero_M37436
+import P.MeromorphicUnitAtCuspOfRegular_M24394
+import P.RadialContractionEstimate_M88637
+import P.ContinuousAdjoinConditionHolds_M66746
+import P.EvenlyCoveredFiberProductFst_M02046
+import P.MeromorphicUnitAtCuspOfRegular_M90811
+import P.ExistsBoundedDegreeRepresentative_M92312
+import P.NumberFieldPolynomialBoundHolds_M45252
+import P.IntermediateFieldContinuityCondition_M01636
+import P.DifferentiablePointGermMul_M48637
+import P.ExistsLocalSectionsInComponents_M86165
+import P.BoundaryWeightNonneg_M23828
+import P.DerivativeMapConditionHolds_M45803
+import P.ValuationGrowthOfTranscendental_M02285
+import P.WeightedCenteredEstimate_M33582
+import P.ConnectedComponentMemRelativeNhds_M22921
+import P.MeromorphicUnitAtCuspOfRegular_M84008
+import P.EvalSmulOfHomogeneousTernary_M82474
+import P.MatrixDifferentiabilityCriterion_M59500
+import P.FiniteUnivariateZeroSet_M05121
+import P.HyperbolicBoundNonneg_M33212
+
+namespace w_arith.PolynomialLinearAlgebra_1.Core
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  intermediate_field_integer_property := continuous_subfield_criterion
+  continuity_condition_6 := topological_continuity_condition
+  polynomial_comparison_1 := multivariate_polynomial_criterion_54
+  measure_difference := intermediate_field_continuity_6
+  taylor := analytic_field_continuity
+  finite_index_condition_32 := continuous_adjoin_condition_holds
+  polynomial_identity_eq_2 := polynomial_continuity_criterion_3
+  polynomial_identity_5 := intermediate_field_continuity_3
+  evaluation_continuous := polynomial_field_continuity
+  uncovered := continuous_field_reduction
+  minimal_polynomial_condition := number_field_polynomial_bound_holds_1
+  primary := intermediate_field_zero_locus_condition
+  polynomial_continuous := intermediate_field_continuity_condition_1
+  polynomial_measure_eq := intermediate_field_continuity_8
+  differential_compatibility_4 := local_continuity_condition_holds
+  derivative_continuity := derivative_map_condition_holds
+  differentiability_condition_5 := differential_measure_formula
+  star := submodule_differential_bound
+  components := arithmetic_bound_of_dedekind_valuations
+  deep := differentiability_estimate
+  integer_identity := meromorphic_field_continuity
+  dedekind_domain_result := measure_differential_bound
+  between := ring_measure_principle
+  continuous_differentiability := radial_contraction_estimate_1
+  measure_bound_3 := matrix_differentiability_criterion_1
+
+end w_arith.PolynomialLinearAlgebra_1.Core

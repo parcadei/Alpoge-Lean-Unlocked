@@ -1,0 +1,13 @@
+module
+public import P.SubalgebraIsUnitIff_M50526
+public import P.KaehlerSpanTower_M77844
+public import P.ValuationIdealCriterion_M51354
+public import P.PolynomialIdealCondition_M13581
+
+namespace w_arith.AbelianHeights_1.Neron_1
+
+public theorem smooth_local_coordinates_exist : exists_smooth_local_coordinates :=
+  exists_smooth_local_coordinates.smooth_coordinates_of_ideal_conditions exists_smooth_local_coordinates.normalized_basis_valuation_subring
+    exists_smooth_local_coordinates.valuation_ideal_criterion_1 exists_smooth_local_coordinates.polynomial_ideal_condition_4
+
+end w_arith.AbelianHeights_1.Neron_1

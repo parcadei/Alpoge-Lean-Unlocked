@@ -1,0 +1,124 @@
+import P.BoundedAdjointLattice_M66795
+
+noncomputable section
+
+namespace ExplicitBounds_1.determinant_system_condition
+open Ari_102 w_arith
+open Ari_102.Pri_101 (BoundedLatticePairs RationalUltrascale)
+open Ari_102.Pri_101.prime_power_bound_condition (matrix_list_prod_bound)
+
+private theorem pair_condition_iff {α : Type} (q : α → Prop) (a b : BoundedLatticePairs α) :
+    (a ⊓ b).box_parametrization_principle q ↔ a.box_parametrization_principle q ∧ b.box_parametrization_principle q :=
+  Iff.rfl
+
+private theorem bind_size_le_mul {α β : Type} (g : α → BoundedLatticePairs β) (c : ℕ) (hg : ∀ a, matrix_list_prod_bound (g a) ≤ c)
+    (x : BoundedLatticePairs α) : matrix_list_prod_bound (x.is_homogeneous_bind_bihomogeneous g) ≤ c * matrix_list_prod_bound x := by
+  induction x with
+  | atom a => simpa [BoundedLatticePairs.is_homogeneous_bind_bihomogeneous, matrix_list_prod_bound] using hg a
+  | sup x y ih ih' =>
+    simp only [BoundedLatticePairs.is_homogeneous_bind_bihomogeneous, matrix_list_prod_bound, Nat.mul_add]
+    exact Nat.add_le_add ih ih'
+  | inf x y ih ih' =>
+    simp only [BoundedLatticePairs.is_homogeneous_bind_bihomogeneous, matrix_list_prod_bound, Nat.mul_add]
+    exact Nat.add_le_add ih ih'
+
+private theorem list_product_bound_eq_sum {α : Type} (x₀ : BoundedLatticePairs α) (l : List (BoundedLatticePairs α)) :
+    matrix_list_prod_bound (BoundedLatticePairs.fold_lattice_pairs x₀ l) = matrix_list_prod_bound x₀ + (l.map matrix_list_prod_bound).sum := by
+  induction l with
+  | nil => simp [BoundedLatticePairs.fold_lattice_pairs]
+  | cons a l ih =>
+    simp only [BoundedLatticePairs.fold_lattice_pairs] at ih ⊢
+    simp only [List.foldr_cons, List.map_cons, List.sum_cons, matrix_list_prod_bound, ih]
+    omega
+
+private theorem combine_lattice_pairs_eq_sum {α : Type} (x₀ : BoundedLatticePairs α) (l : List (BoundedLatticePairs α)) :
+    matrix_list_prod_bound (BoundedLatticePairs.combine_lattice_pairs x₀ l) = matrix_list_prod_bound x₀ + (l.map matrix_list_prod_bound).sum := by
+  induction l with
+  | nil => simp [BoundedLatticePairs.combine_lattice_pairs]
+  | cons a l ih =>
+    simp only [BoundedLatticePairs.combine_lattice_pairs] at ih ⊢
+    simp only [List.foldr_cons, List.map_cons, List.sum_cons, matrix_list_prod_bound, ih]
+    omega
+
+private theorem mapped_lattice_pairs_bound {α β : Type} (f : β → α) (l : List β) :
+    ((l.map fun b => BoundedLatticePairs.atom (f b)).map matrix_list_prod_bound).sum = l.length := by
+  induction l with
+  | nil => rfl
+  | cons a l ih =>
+    simp only [List.map_cons, List.sum_cons, List.length_cons, ih, matrix_list_prod_bound]
+    omega
+
+section RationalUltrascale
+variable {ι : Type} [Fintype ι] [DecidableEq ι] (dep : ι → ℕ) (s : RationalUltrascale) {V : Type} [Zero V]
+
+private theorem generator_list_size_le :
+    matrix_list_prod_bound (G.RationalUltrascale.M dep s : BoundedLatticePairs (G.WeightedResidueData dep V)) ≤ 2 * max (Fintype.card (G.FilteredNilpotentGenerators dep)) 1 := by
+  have hlen := Finset.length_toList (Finset.univ : Finset (G.FilteredNilpotentGenerators dep))
+  rw [Finset.card_univ] at hlen
+  unfold G.RationalUltrascale.M
+  split
+  · simp only [matrix_list_prod_bound]
+    omega
+  · next β l h =>
+    rw [h, List.length_cons] at hlen
+    rw [combine_lattice_pairs_eq_sum, List.map_map]
+    have h_loc_24996 : (matrix_list_prod_bound ∘ G.RationalUltrascale.generator_lattice_pairs dep s (V := V) : G.FilteredNilpotentGenerators dep → ℕ) = fun _ => 2 :=
+      funext fun _ => rfl
+    rw [h_loc_24996, List.map_const', List.sum_replicate, smul_eq_mul, ← hlen]
+    have h2 : matrix_list_prod_bound (G.RationalUltrascale.generator_lattice_pairs dep s β : BoundedLatticePairs (G.WeightedResidueData dep V)) = 2 := rfl
+    omega
+
+private theorem atlas_list_size_le : matrix_list_prod_bound (G.RationalUltrascale.Pol_101 dep s : BoundedLatticePairs (G.WeightedResidueData dep V)) =
+    matrix_list_prod_bound (G.RationalUltrascale.M dep s : BoundedLatticePairs (G.WeightedResidueData dep V)) + 1 + Fintype.card (G.FilteredNilpotentGenerators dep) := by
+  have h := list_product_bound_eq_sum (BoundedLatticePairs.atom (G.RationalUltrascale.mat_100 dep s 1 1 : G.WeightedResidueData dep V))
+    ((Finset.univ : Finset (G.FilteredNilpotentGenerators dep)).toList.map
+      fun β => BoundedLatticePairs.atom (G.RationalUltrascale.compact_chart_density_gluing dep β (s.A + s.ε * s.N)))
+  rw [mapped_lattice_pairs_bound, Finset.length_toList, Finset.card_univ] at h
+  change matrix_list_prod_bound (G.RationalUltrascale.M dep s : BoundedLatticePairs (G.WeightedResidueData dep V)) + matrix_list_prod_bound (BoundedLatticePairs.fold_lattice_pairs _ _) = _
+  rw [h]
+  simp only [matrix_list_prod_bound]
+  omega
+
+private theorem constraint_list_size_eq (a : w_arith.SevenIndexConstraint ι V) : matrix_list_prod_bound (G.RationalUltrascale.S dep s a) =
+    matrix_list_prod_bound (G.RationalUltrascale.M dep s : BoundedLatticePairs (G.WeightedResidueData dep V)) + 1 + matrix_list_prod_bound (G.RationalUltrascale.Pol_101 dep s : BoundedLatticePairs (G.WeightedResidueData dep V)) := by
+  cases a <;> rfl
+
+private theorem constraint_list_size_le (a : w_arith.SevenIndexConstraint ι V) :
+    matrix_list_prod_bound (G.RationalUltrascale.S dep s a) ≤ 5 * max (Fintype.card (G.FilteredNilpotentGenerators dep)) 1 + 2 := by
+  have := generator_list_size_le dep s (V := V)
+  have := le_max_left (Fintype.card (G.FilteredNilpotentGenerators dep)) 1
+  rw [constraint_list_size_eq, atlas_list_size_le]
+  omega
+
+end RationalUltrascale
+
+theorem card_filtered_generators_le_1 {ι : Type} [Fintype ι] [DecidableEq ι] (dep : ι → ℕ) (n : ℕ)
+    (h : ∀ l, dep l ≤ n) : Fintype.card (G.FilteredNilpotentGenerators dep) ≤ Fintype.card ι * n := by
+  have hc : Fintype.card (G.FilteredNilpotentGenerators dep) ≤ Fintype.card (ι × Fin n) :=
+    Fintype.card_le_of_injective (fun v => (v.1.1, ⟨v.1.2, v.2.trans_le (h _)⟩)) fun v w hvw => by
+      simp only [Prod.mk.injEq, Fin.mk.injEq] at hvw
+      exact Subtype.ext (Prod.ext hvw.1 hvw.2)
+  simpa using hc
+
+theorem prime_residue_frame_condition_holds : prime_residue_frame_condition := by
+  intro T s m h b x
+  have hk := h.height_parameters.card
+  have hm : 1 ≤ m ^ 2 := Nat.one_le_pow _ _ (hk.2.2.trans_le h.jet_submodule_le)
+  have h_loc_11788 : Fintype.card (G.FilteredNilpotentGenerators T.dep) ≤ m ^ 2 :=
+    (card_filtered_generators_le_1 T.dep T.n fun l => (h.height_parameters.dep l).2).trans <| sq m ▸
+      Nat.mul_le_mul (hk.1.trans h.jet_submodule_le) (hk.2.1.trans h.jet_submodule_le)
+  refine bind_size_le_mul _ _ (fun a => ?_) x
+  have := constraint_list_size_le (V := residue_index_type T) T.dep s (G.map_weierstrass_point (fun v => ((v, b) : residue_index_type T)) a)
+  have := max_le h_loc_11788 hm
+  omega
+
+theorem rule_product_bound_eq_sum_and_constraints : prime_residue_lattice_condition := by
+  intro T hT r hr
+  have hK := (hT.rule r hr).2.1
+  unfold w_arith.WeightedFiniteSupport.K at hK ⊢
+  rw [BoundedLatticePairs.box_principle_fold] at hK
+  refine ⟨by rw [list_product_bound_eq_sum, List.map_map]; rfl, fun f hf => ?_⟩
+  have hf' := (pair_condition_iff _ _ _).1 (hK.2 _ (List.mem_map.2 ⟨f, hf, rfl⟩))
+  exact ⟨hf'.1, ((BoundedLatticePairs.atom_satisfies_iff _ _).1 hf'.2).1⟩
+
+end ExplicitBounds_1.determinant_system_condition

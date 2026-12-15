@@ -1,0 +1,391 @@
+module
+public import P.EvalMemOfSupInfClosed_M09187
+public import P.HeightMulLe_M99787
+
+@[expose] public section
+
+noncomputable section
+namespace Corollaries_1.Curves_1
+open NumberField Module Polynomial w_arith.V w_arith.V.EffectiveForm_1 AbcStatement_1
+
+namespace isa_100
+
+section number_field_zeta_condition
+variable {F : Type} [Field F] [NumberField F]
+
+private theorem log_two_le_one : Real.log 2 ≤ 1 := by
+  have := Real.log_two_lt_d9
+  norm_num at this
+  linarith
+
+private theorem hei_108 {ι : Type} (s : Finset ι) (f : ι → F) :
+    ht (∑ i ∈ s, f i) ≤ ∑ i ∈ s, (ht (f i) + Real.log 2) := by
+  classical
+  induction s using Finset.induction_on with
+  | empty => simp
+  | insert a s ha ih =>
+    rw [Finset.sum_insert ha, Finset.sum_insert ha]
+    linarith [ht_add_le (f a) (∑ i ∈ s, f i)]
+
+private theorem hei_105 {ι : Type} (s : Finset ι) (f : ι → F) :
+    ht (∏ i ∈ s, f i) ≤ ∑ i ∈ s, ht (f i) := by
+  classical
+  induction s using Finset.induction_on with
+  | empty => simp
+  | insert a s ha ih =>
+    rw [Finset.prod_insert ha, Finset.sum_insert ha]
+    linarith [height_mul_le_2 (f a) (∏ i ∈ s, f i)]
+
+private theorem ht_nat_cast_le_log (n : ℕ) : ht (n : F) ≤ n := by
+  have h := height_int_cast_1 (F := F) (n : ℤ)
+  rw [Int.cast_natCast] at h
+  rw [h]
+  have h1 : (0 : ℝ) < max |((n : ℤ) : ℝ)| 1 := lt_max_of_lt_right one_pos
+  refine (Real.log_le_sub_one_of_pos h1).trans ?_
+  push_cast
+  rw [abs_of_nonneg (Nat.cast_nonneg n)]
+  rcases le_total (n : ℝ) 1 with h2 | h2
+  · rw [max_eq_right h2]; simp
+  · rw [max_eq_left h2]; linarith
+
+private theorem det_105 {ι : Type} [Fintype ι] [DecidableEq ι] (A : Matrix ι ι F) {h : ℝ}
+    (hA : ∀ i j, ht (A i j) ≤ h) :
+    ht A.det ≤ (Fintype.card ι).factorial * (Fintype.card ι * h + 1) := by
+  rw [Matrix.det_apply]
+  refine (hei_108 _ _).trans ?_
+  have h_loc_5629 : ∀ σ : Equiv.Perm ι,
+      ht (Equiv.Perm.sign σ • ∏ i, A (σ i) i) + Real.log 2 ≤ Fintype.card ι * h + 1 := by
+    intro σ
+    have hp : ht (∏ i, A (σ i) i) ≤ Fintype.card ι * h := by
+      refine (hei_105 _ _).trans ?_
+      calc ∑ i, ht (A (σ i) i) ≤ ∑ _i : ι, h := Finset.sum_le_sum fun i _ => hA _ _
+        _ = Fintype.card ι * h := by rw [Finset.sum_const, Finset.card_univ, nsmul_eq_mul]
+    have hs : ht (Equiv.Perm.sign σ • ∏ i, A (σ i) i) = ht (∏ i, A (σ i) i) := by
+      rcases Int.units_eq_one_or (Equiv.Perm.sign σ) with e | e
+      · rw [e, one_smul]
+      · rw [e, Units.neg_smul, one_smul, height_neg]
+    rw [hs]
+    linarith [log_two_le_one]
+  calc _ ≤ ∑ _σ : Equiv.Perm ι, ((Fintype.card ι : ℝ) * h + 1) :=
+        Finset.sum_le_sum fun σ _ => h_loc_5629 σ
+    _ = _ := by rw [Finset.sum_const, Finset.card_univ, Fintype.card_perm, nsmul_eq_mul]
+
+private theorem hei_107 {p : F[X]} {s : ℕ} {H : ℝ} (hH : 0 ≤ H) (hp : p.natDegree ≤ s)
+    (hc : ∀ j, ht (p.coeff j) ≤ H) {c : F} (h_mem_1800 : ht c ≤ H) :
+    ht (p.eval c) ≤ ((s + 1) * (s + 1) : ℕ) * (1 + H) := by
+  rw [eval_eq_sum_range' (n := s + 1) (by omega)]
+  refine (hei_108 _ _).trans ?_
+  have h_loc_5629 : ∀ i ∈ Finset.range (s + 1),
+      ht (p.coeff i * c ^ i) + Real.log 2 ≤ ((s + 1 : ℕ) : ℝ) * (1 + H) := by
+    intro i hi
+    have hi' : (i : ℝ) ≤ s := by exact_mod_cast Nat.lt_succ_iff.mp (Finset.mem_range.mp hi)
+    have h1 := height_mul_le_2 (p.coeff i) (c ^ i)
+    rw [ht_pow] at h1
+    have h2 := hc i
+    have h0 := ht_nonneg_of_number_field c
+    have h3 : (i : ℝ) * ht c ≤ s * H := by nlinarith
+    have := log_two_le_one
+    push_cast
+    nlinarith
+  calc _ ≤ ∑ i ∈ Finset.range (s + 1), (((s + 1 : ℕ) : ℝ) * (1 + H)) := Finset.sum_le_sum h_loc_5629
+    _ = _ := by rw [Finset.sum_const, Finset.card_range, nsmul_eq_mul]; push_cast; ring
+
+end number_field_zeta_condition
+
+section h_arg_12874
+
+private theorem ite_103 {G : ℕ → ℕ} (hG : Num_100 G) (i b : ℕ) : G^[i] b ≤ G^[i + 1] b := by
+  rw [Function.iterate_succ_apply']
+  refine le_trans ?_ (hG.2 _)
+  set Y := G^[i] b
+  calc Y ≤ Y + 2 := by omega
+    _ = (Y + 2) ^ 1 := (pow_one _).symm
+    _ ≤ (Y + 2) ^ (Y + 2) := Nat.pow_le_pow_right (by omega) (by omega)
+
+private theorem ite_100 {G : ℕ → ℕ} (hG : Num_100 G) {i j : ℕ} (h : i ≤ j) (b : ℕ) :
+    G^[i] b ≤ G^[j] b := by
+  induction j with
+  | zero => rw [Nat.le_zero.mp h]
+  | succ j ih =>
+    rcases Nat.lt_or_ge i (j + 1) with h' | h'
+    · exact (ih (by omega)).trans (ite_103 hG j b)
+    · rw [le_antisymm h h']
+
+private theorem lei_101 {G : ℕ → ℕ} (hG : Num_100 G) {x i j b : ℕ} (hx : x ≤ G^[i] b) (h : i ≤ j) :
+    x ≤ G^[j] b :=
+  hx.trans (ite_100 hG h b)
+
+private theorem pow_102 {G : ℕ → ℕ} (hG : Num_100 G) {x y i j b : ℕ} (hx : x ≤ G^[i] b)
+    (hy : y ≤ G^[j] b) : x ^ y ≤ G^[max i j + 1] b := by
+  rw [Function.iterate_succ_apply']
+  refine le_trans ?_ (hG.2 _)
+  have hx' := lei_101 hG hx (le_max_left i j)
+  have hy' := lei_101 hG hy (le_max_right i j)
+  set Y := G^[max i j] b
+  calc x ^ y ≤ (Y + 2) ^ y := Nat.pow_le_pow_left (by omega) _
+    _ ≤ (Y + 2) ^ (Y + 2) := Nat.pow_le_pow_right (by omega) (by omega)
+
+private theorem mul_107 {G : ℕ → ℕ} (hG : Num_100 G) {x y i j b : ℕ} (hx : x ≤ G^[i] b)
+    (hy : y ≤ G^[j] b) : x * y ≤ G^[max i j + 1] b := by
+  rw [Function.iterate_succ_apply']
+  refine le_trans ?_ (hG.2 _)
+  have hx' := lei_101 hG hx (le_max_left i j)
+  have hy' := lei_101 hG hy (le_max_right i j)
+  set Y := G^[max i j] b
+  calc x * y ≤ (Y + 2) * (Y + 2) := Nat.mul_le_mul (by omega) (by omega)
+    _ = (Y + 2) ^ 2 := by ring
+    _ ≤ (Y + 2) ^ (Y + 2) := Nat.pow_le_pow_right (by omega) (by omega)
+
+private theorem add_100 {G : ℕ → ℕ} (hG : Num_100 G) {x y i j b : ℕ} (hx : x ≤ G^[i] b)
+    (hy : y ≤ G^[j] b) : x + y ≤ G^[max i j + 1] b := by
+  rw [Function.iterate_succ_apply']
+  refine le_trans ?_ (hG.2 _)
+  have hx' := lei_101 hG hx (le_max_left i j)
+  have hy' := lei_101 hG hy (le_max_right i j)
+  set Y := G^[max i j] b
+  calc x + y ≤ (Y + 2) * (Y + 2) := by nlinarith
+    _ = (Y + 2) ^ 2 := by ring
+    _ ≤ (Y + 2) ^ (Y + 2) := Nat.pow_le_pow_right (by omega) (by omega)
+
+private theorem sma_112 {G : ℕ → ℕ} (hG : Num_100 G) {c : ℕ} (hc : c ≤ 46656) (b : ℕ) :
+    c ≤ G^[2] b := by
+  have h1 : 4 ≤ G^[1] b := by
+    rw [Function.iterate_one]
+    refine le_trans ?_ (hG.2 b)
+    calc 4 = 2 ^ 2 := by norm_num
+      _ ≤ (b + 2) ^ 2 := Nat.pow_le_pow_left (by omega) _
+      _ ≤ (b + 2) ^ (b + 2) := Nat.pow_le_pow_right (by omega) (by omega)
+  rw [Function.iterate_succ_apply']
+  refine le_trans ?_ (hG.2 _)
+  calc c ≤ 6 ^ 6 := hc.trans (by norm_num)
+    _ ≤ (G^[1] b + 2) ^ 6 := Nat.pow_le_pow_left (by omega) _
+    _ ≤ (G^[1] b + 2) ^ (G^[1] b + 2) := Nat.pow_le_pow_right (by omega) (by omega)
+
+private theorem gen_106 {G : ℕ → ℕ} (hG : Num_100 G) (g : ℕ) :
+    g ^ 3 * (2 * g + 1) + g * (2 * g + 3) + 2 ≤ G^[99] g ∧
+      g.factorial * (g * (2 * g + 1) ^ 2 + 1) + g + 1 ≤ G^[99] g := by
+  have hg0 : g ≤ G^[0] g := le_rfl
+  have c1 := sma_112 hG (c := 1) (by norm_num) g
+  have c2 := sma_112 hG (c := 2) (by norm_num) g
+  have curve_point_vanishing_of_fiber_hypotheses := sma_112 hG (c := 3) (by norm_num) g
+  have hA := add_100 hG (add_100 hG (mul_107 hG (pow_102 hG hg0 curve_point_vanishing_of_fiber_hypotheses)
+    (add_100 hG (mul_107 hG c2 hg0) c1)) (mul_107 hG hg0 (add_100 hG (mul_107 hG c2 hg0) curve_point_vanishing_of_fiber_hypotheses))) c2
+  have h_le_5527 := (Nat.factorial_le_pow g).trans (pow_102 hG hg0 hg0)
+  have hB := add_100 hG (add_100 hG (mul_107 hG h_le_5527 (add_100 hG (mul_107 hG hg0
+    (pow_102 hG (add_100 hG (mul_107 hG c2 hg0) c1) c2)) c1)) hg0) c1
+  exact ⟨lei_101 hG hA (by norm_num), lei_101 hG hB (by norm_num)⟩
+
+end h_arg_12874
+
+section Values
+variable {F K : Type} [Field F] [NumberField F] [Field K] [Algebra F K]
+
+private theorem val_123 (hV : ded_100) (O : poi_100 F K) {x d : K} (hx : x ∈ O.1)
+    (hd : d ∈ O.1) (i : ℕ) : value_1 O (x ^ i * d) = value_1 O x ^ i * value_1 O d := by
+  obtain ⟨φ, hφ, -, -⟩ := (hV F K).1 O
+  have hxi : x ^ i ∈ O.1 := pow_mem hx i
+  rw [← hφ ⟨x ^ i * d, mul_mem hxi hd⟩, ← hφ ⟨x, hx⟩, ← hφ ⟨d, hd⟩, ← map_pow, ← map_mul]
+  rfl
+
+end Values
+
+end isa_100
+
+open isa_100 Num_101 in
+theorem pol_111 : abs_101 := by
+  intro hV _ G G' hL _ F K _ _ _ _ 𝓑 P₀ y g H q hS hP hN
+  classical
+  have hG := hL.1
+  obtain ⟨h_loc_20465, hfac⟩ := gen_106 hG g
+  have hm : 𝓑.m + 1 ≤ g := by
+    have h1 := hS.degree.1
+    rw [hS.model.natDegree_eq, Module.finrank_eq_card_basis 𝓑.ω, Fintype.card_fin] at h1
+    exact h1
+  have hd : ∀ l l' a, (𝓑.table l l' a).natDegree ≤ 2 * g := by
+    intro l l' a
+    by_cases h : 𝓑.table l l' a = 0
+    · simp [h]
+    · have := 𝓑.transition_compatibility l l' a h
+      have := hS.degree_le_card_standard_monomials l
+      have := hS.degree_le_card_standard_monomials l'
+      omega
+  have hcard : Fintype.card 𝓑.sta_100 ≤ g := hS.card_le
+  have hH : 0 ≤ H := (ht_nonneg_of_number_field _).trans (hS.table 0 0 0 0)
+  have even_theta_relations_of_arithmetic_data : ∀ j, 𝓑.t ∈ (q j).1 ∧ ht (value_1 (q j) 𝓑.t) ≤ H := fun j => (hP j).2.2 𝓑.t (Or.inl rfl)
+  have hlo_171 : ∀ j a, 𝓑.ω a ∈ (q j).1 ∧ ht (value_1 (q j) (𝓑.ω a)) ≤ H := fun j a =>
+    (hP j).2.2 (𝓑.ω a) (Or.inr (Or.inr (Or.inl ⟨a, rfl⟩)))
+  have hdi_100 : ∀ j a, 𝓑.dual a ∈ (q j).1 ∧ ht (value_1 (q j) (𝓑.dual a)) ≤ H := fun j a =>
+    (hP j).2.2 (𝓑.dual a) (Or.inr (Or.inr (Or.inr ⟨a, rfl⟩)))
+  set Δ : F → F := fun c => (field_auxiliary_poly 𝓑.m 𝓑.table).eval c with hΔ
+  set V : Matrix 𝓑.sta_100 𝓑.sta_100 F := Matrix.of fun j b => value_1 (q j) (𝓑.s b) with hV'
+  set S₀ : Finset F := ((Finset.univ : Finset (Fin (𝓑.m + 1) × Fin (𝓑.m + 1) × Fin (𝓑.m + 1))) ×ˢ
+    Finset.range (2 * g + 1)).image fun p => (𝓑.table p.1.1 p.1.2.1 p.1.2.2).coeff p.2 with h_loc_5334
+  set S₁ : Finset F := {((𝓑.m + 1 : F))⁻¹, V.det⁻¹} with hS₁
+  set S₂ : Finset F := Finset.univ.biUnion fun j =>
+    ({value_1 (q j) 𝓑.t, (Δ (value_1 (q j) 𝓑.t))⁻¹} ∪ Finset.univ.image fun a => value_1 (q j) (𝓑.ω a)) ∪
+      (Finset.range (Fintype.card 𝓑.sta_100 + 1)).image fun e => (((e : ℕ) : F) - value_1 (q j) 𝓑.t)⁻¹
+    with hS₂
+  set hlo_109 : ℕ := g.factorial * (g * (2 * g + 1) ^ 2 + 1) + g + 1 with hlo_162
+  have h_loc_9065 : (0 : ℝ) ≤ (g.factorial : ℝ) * (g * (2 * g + 1) ^ 2 + 1) := by positivity
+  have hlo_160 : (g : ℝ) + 1 ≤ hlo_109 := by rw [hlo_162]; push_cast; linarith
+  have hlo_140 : (1 : ℝ) ≤ hlo_109 := by have : (0 : ℝ) ≤ g := by positivity
+                                         linarith
+  have hfin : ∀ x : F, ht x ≤ hlo_109 * (1 + H) → ht x ≤ G' g * (1 + H) := fun x hx =>
+    hx.trans (mul_le_mul_of_nonneg_right (by exact_mod_cast hfac.trans (hL.2 g)) (by linarith))
+  refine ⟨(S₀ ∪ S₁ ∪ S₂).filter (· ≠ 0), ?_, ?_, ?_⟩
+  ·
+    refine (Finset.card_filter_le _ _).trans (le_trans ?_ (h_loc_20465.trans (hL.2 g)))
+    have h0 : S₀.card ≤ (𝓑.m + 1) ^ 3 * (2 * g + 1) := by
+      refine Finset.card_image_le.trans ?_
+      rw [Finset.card_product, Finset.card_univ, Finset.card_range]
+      simp only [Fintype.card_prod, Fintype.card_fin]
+      ring_nf
+      rfl
+    have h1 : S₁.card ≤ 2 := Finset.card_le_two
+    have h2 : S₂.card ≤ Fintype.card 𝓑.sta_100 * (2 * g + 3) := by
+      have hj : ∀ j, (({value_1 (q j) 𝓑.t, (Δ (value_1 (q j) 𝓑.t))⁻¹} ∪
+          Finset.univ.image fun a => value_1 (q j) (𝓑.ω a)) ∪
+          (Finset.range (Fintype.card 𝓑.sta_100 + 1)).image
+            (fun e => (((e : ℕ) : F) - value_1 (q j) 𝓑.t)⁻¹)).card ≤ 2 * g + 3 := by
+        intro j
+        refine (Finset.card_union_le _ _).trans ?_
+        have ha := (Finset.card_union_le ({value_1 (q j) 𝓑.t, (Δ (value_1 (q j) 𝓑.t))⁻¹} : Finset F)
+          (Finset.univ.image fun a => value_1 (q j) (𝓑.ω a))).trans
+          (Nat.add_le_add Finset.card_le_two Finset.card_image_le)
+        have hb := (Finset.card_image_le (s := Finset.range (Fintype.card 𝓑.sta_100 + 1))
+          (f := fun e => (((e : ℕ) : F) - value_1 (q j) 𝓑.t)⁻¹))
+        rw [Finset.card_range] at hb
+        rw [Finset.card_univ, Fintype.card_fin] at ha
+        omega
+      refine Finset.card_biUnion_le.trans ((Finset.sum_le_sum fun j _ => hj j).trans ?_)
+      rw [Finset.sum_const, Finset.card_univ, smul_eq_mul]
+    have h3 : (S₀ ∪ S₁ ∪ S₂).card ≤ S₀.card + S₁.card + S₂.card :=
+      (Finset.card_union_le _ _).trans (Nat.add_le_add_right (Finset.card_union_le S₀ S₁) _)
+    have h4 : (𝓑.m + 1) ^ 3 * (2 * g + 1) ≤ g ^ 3 * (2 * g + 1) :=
+      Nat.mul_le_mul_right _ (Nat.pow_le_pow_left hm 3)
+    have h5 : Fintype.card 𝓑.sta_100 * (2 * g + 3) ≤ g * (2 * g + 3) := Nat.mul_le_mul_right _ hcard
+    omega
+  ·
+    intro s hs
+    obtain ⟨hs, hs0⟩ := Finset.mem_filter.1 hs
+    refine ⟨hs0, hfin s ?_⟩
+    rcases Finset.mem_union.1 hs with hs | hs
+    · rcases Finset.mem_union.1 hs with hs | hs
+      · obtain ⟨⟨⟨l, l', a⟩, j⟩, -, rfl⟩ := Finset.mem_image.1 hs
+        exact (hS.table l l' a j).trans (by nlinarith)
+      · rcases Finset.mem_insert.1 hs with rfl | hs
+        · rw [height_axioms_inv]
+          have h1 := ht_nat_cast_le_log (F := F) (𝓑.m + 1)
+          push_cast at h1
+          have h2 : ((𝓑.m : ℝ) + 1) ≤ g := by exact_mod_cast hm
+          nlinarith
+        · rw [Finset.mem_singleton.1 hs, height_axioms_inv]
+          have h_loc_576 : ∀ j b, ht (V j b) ≤ (g + 1) * (1 + H) := by
+            intro j b
+            have hi : (b.2 : ℕ) ≤ g := by have := hS.degree_le_card_standard_monomials b.1; omega
+            have e : V j b = value_1 (q j) 𝓑.t ^ (b.2 : ℕ) * value_1 (q j) (𝓑.dual b.1) :=
+              val_123 hV (q j) (even_theta_relations_of_arithmetic_data j).1 (hdi_100 j b.1).1 _
+            rw [e]
+            have h1 := height_mul_le_2 (value_1 (q j) 𝓑.t ^ (b.2 : ℕ)) (value_1 (q j) (𝓑.dual b.1))
+            rw [ht_pow] at h1
+            have hi' : ((b.2 : ℕ) : ℝ) ≤ g := by exact_mod_cast hi
+            have h2 := (even_theta_relations_of_arithmetic_data j).2
+            have h3 := (hdi_100 j b.1).2
+            have h4 := ht_nonneg_of_number_field (value_1 (q j) 𝓑.t)
+            nlinarith
+          refine (det_105 V h_loc_576).trans ?_
+          have hc : (Fintype.card 𝓑.sta_100 : ℝ) ≤ g := by exact_mod_cast hcard
+          have hf : ((Fintype.card 𝓑.sta_100).factorial : ℝ) ≤ g.factorial := by
+            exact_mod_cast Nat.factorial_le hcard
+          have eq_zero_of_rat_mul_integral : (0 : ℝ) < (Fintype.card 𝓑.sta_100).factorial := by positivity
+          have hg0 : (0 : ℝ) ≤ g := by positivity
+          rw [hlo_162]
+          push_cast
+          have hA : (Fintype.card 𝓑.sta_100 : ℝ) * ((g + 1) * (1 + H)) + 1 ≤
+              ((g * (2 * g + 1) ^ 2 + 1 : ℝ)) * (1 + H) := by
+            have e1 : (Fintype.card 𝓑.sta_100 : ℝ) * ((g + 1) * (1 + H)) ≤ g * ((g + 1) * (1 + H)) :=
+              mul_le_mul_of_nonneg_right hc (by positivity)
+            have spe_100 : (g : ℝ) + 1 ≤ (2 * g + 1) ^ 2 := by nlinarith
+            have e2 : (g : ℝ) * ((g + 1) * (1 + H)) ≤ g * (2 * g + 1) ^ 2 * (1 + H) := by
+              have := mul_le_mul_of_nonneg_right spe_100 (by positivity : (0 : ℝ) ≤ g * (1 + H))
+              nlinarith
+            nlinarith
+          have hB : (0 : ℝ) ≤ (Fintype.card 𝓑.sta_100 : ℝ) * ((g + 1) * (1 + H)) + 1 := by positivity
+          nlinarith [Nat.factorial_pos g]
+    · obtain ⟨j, -, hs⟩ := Finset.mem_biUnion.1 hs
+      rcases Finset.mem_union.1 hs with hs | hs
+      · rcases Finset.mem_union.1 hs with hs | hs
+        · rcases Finset.mem_insert.1 hs with rfl | hs
+          · exact (even_theta_relations_of_arithmetic_data j).2.trans (by nlinarith)
+          · rw [Finset.mem_singleton.1 hs, height_axioms_inv, hΔ]
+            simp only
+            rw [field_auxiliary_poly, ← Polynomial.coe_evalRingHom, RingHom.map_det]
+            have h_loc_576 : ∀ l l', ht (((Polynomial.evalRingHom (value_1 (q j) 𝓑.t)).mapMatrix
+                (polynomial_matrix_left 𝓑.m 𝓑.table)) l l') ≤ ((2 * g + 1) * (2 * g + 1) : ℕ) * (1 + H) :=
+              fun l l' => hei_107 hH (hd l l' 0) (hS.table l l' 0) (even_theta_relations_of_arithmetic_data j).2
+            refine (det_105 _ h_loc_576).trans ?_
+            rw [Fintype.card_fin]
+            have hc : ((𝓑.m + 1 : ℕ) : ℝ) ≤ g := by exact_mod_cast hm
+            have hf : ((𝓑.m + 1).factorial : ℝ) ≤ g.factorial := by
+              exact_mod_cast Nat.factorial_le hm
+            have eq_zero_of_rat_mul_integral : (0 : ℝ) < (𝓑.m + 1).factorial := by positivity
+            rw [hlo_162]
+            push_cast at hc ⊢
+            have hA : ((𝓑.m : ℝ) + 1) * ((2 * g + 1) * (2 * g + 1) * (1 + H)) + 1 ≤
+                ((g * (2 * g + 1) ^ 2 + 1 : ℝ)) * (1 + H) := by
+              have e1 : ((𝓑.m : ℝ) + 1) * ((2 * g + 1) * (2 * g + 1) * (1 + H)) ≤
+                  g * ((2 * g + 1) * (2 * g + 1) * (1 + H)) :=
+                mul_le_mul_of_nonneg_right hc (by positivity)
+              nlinarith
+            have hB : (0 : ℝ) ≤ ((𝓑.m : ℝ) + 1) * ((2 * g + 1) * (2 * g + 1) * (1 + H)) + 1 := by
+              positivity
+            nlinarith [Nat.factorial_pos g]
+        · obtain ⟨a, -, rfl⟩ := Finset.mem_image.1 hs
+          exact (hlo_171 j a).2.trans (by nlinarith)
+      · obtain ⟨e, he, rfl⟩ := Finset.mem_image.1 hs
+        rw [height_axioms_inv]
+        have lie_bracket_eq_zero_of_ne : (e : ℝ) ≤ g := by
+          have := Finset.mem_range.1 he
+          exact_mod_cast (show e ≤ g by omega)
+        have h1 := height_sub_le_1 ((e : ℕ) : F) (value_1 (q j) 𝓑.t)
+        have h2 := ht_nat_cast_le_log (F := F) e
+        have h3 := (even_theta_relations_of_arithmetic_data j).2
+        have h4 := log_two_le_one
+        nlinarith
+  ·
+    intro w hw h_loc_10887
+    have key : ∀ x ∈ S₀ ∪ S₁ ∪ S₂, w x ≤ 1 := fun x hx => by
+      by_cases h0 : x = 0
+      · rw [h0, map_zero]; exact zero_le_one
+      · exact h_loc_10887 x (Finset.mem_filter.2 ⟨hx, h0⟩)
+    have hT : ∀ l l' a j, w ((𝓑.table l l' a).coeff j) ≤ 1 := by
+      intro l l' a j
+      by_cases hj : j ≤ 2 * g
+      · exact key _ (Finset.mem_union_left _ (Finset.mem_union_left _ (Finset.mem_image.2
+          ⟨((l, l', a), j), Finset.mem_product.2 ⟨Finset.mem_univ _,
+            Finset.mem_range.2 (by omega)⟩, rfl⟩)))
+      · rw [coeff_eq_zero_of_natDegree_lt (by have := hd l l' a; omega), map_zero]
+        exact zero_le_one
+    have hm' : w ((𝓑.m + 1 : F))⁻¹ ≤ 1 :=
+      key _ (Finset.mem_union_left _ (Finset.mem_union_right _ (Finset.mem_insert_self _ _)))
+    have ind_103 : ∀ j x, x ∈ ({value_1 (q j) 𝓑.t, (Δ (value_1 (q j) 𝓑.t))⁻¹} ∪
+        Finset.univ.image fun a => value_1 (q j) (𝓑.ω a)) ∪
+          (Finset.range (Fintype.card 𝓑.sta_100 + 1)).image
+            (fun e => (((e : ℕ) : F) - value_1 (q j) 𝓑.t)⁻¹) → w x ≤ 1 := fun j x hx =>
+      key x (Finset.mem_union_right _ (Finset.mem_biUnion.2 ⟨j, Finset.mem_univ _, hx⟩))
+    have hlo_166 : ∀ j, w (value_1 (q j) 𝓑.t) ≤ 1 := fun j =>
+      ind_103 j _ (Finset.mem_union_left _ (Finset.mem_union_left _ (Finset.mem_insert_self _ _)))
+    have hlo_106 : ∀ j, w (Δ (value_1 (q j) 𝓑.t))⁻¹ ≤ 1 := fun j =>
+      ind_103 j _ (Finset.mem_union_left _ (Finset.mem_union_left _ (Finset.mem_insert_of_mem
+        (Finset.mem_singleton_self _))))
+    have hle_116 : ∀ j a, w (value_1 (q j) (𝓑.ω a)) ≤ 1 := fun j a =>
+      ind_103 j _ (Finset.mem_union_left _ (Finset.mem_union_right _
+        (Finset.mem_image.2 ⟨a, Finset.mem_univ _, rfl⟩)))
+    refine ⟨fun j b k => (table_derivative_absolute_value_le hV 𝓑 y H (q j) (hP j) w hw hT hm' (hlo_166 j) (hle_116 j)
+      (hlo_106 j) b k).2, hlo_166, fun j e he => ?_, ?_⟩
+    · exact ind_103 j _ (Finset.mem_union_right _ (Finset.mem_image.2
+        ⟨e, Finset.mem_range.2 (by omega), rfl⟩))
+    · exact key _ (Finset.mem_union_left _ (Finset.mem_union_right _ (Finset.mem_insert_of_mem
+        (Finset.mem_singleton_self _))))
+
+end Corollaries_1.Curves_1

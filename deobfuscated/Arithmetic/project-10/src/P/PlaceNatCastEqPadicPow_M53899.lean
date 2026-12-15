@@ -1,0 +1,117 @@
+module
+public import P.TowerConstants_M84017
+public import P.FinitePlaceIdealPrime_M64975
+public import P.AbsoluteValueConditionHolds_M78025
+public import P.FiniteValuationNeOne_M13789
+
+@[expose] public section
+
+noncomputable section
+namespace w_arith.V.weighted_order_bound.Moc_101.tower_local_absolute_value_condition
+open NumberField IsDedekindDomain w_arith.V.ArithmeticReduction.DedekindNumberRing_1
+
+variable {F : Type} [Field F] [NumberField F]
+
+theorem place_nat_eq_one_of_not_dvd (w : FinitePlace F) {m : ℕ} (h : ¬ residue_add_char w ∣ m) : w (m : F) = 1 := by
+  have hnot : (m : 𝓞 F) ∉ w.maximalIdeal.asIdeal := by
+    rw [nat_cast_mem_iff_residue_char_dvd_1]
+    exact h
+  have h' := (FinitePlace.norm_eq_one_iff_notMem (K := F) (v := w.maximalIdeal) (m : 𝓞 F)).mpr hnot
+  rw [FinitePlace.norm_embedding_eq] at h'
+  simpa using h'
+
+theorem padic_norm_prime_pow (p : ℕ) [Fact p.Prime] (k : ℕ) : padicNorm p ((p : ℚ) ^ k) = ((p : ℚ)⁻¹) ^ k := by
+  induction k with
+  | zero => simp
+  | succ k ih => rw [pow_succ, padicNorm.mul, ih, padicNorm.padicNorm_p_of_prime, pow_succ]
+
+theorem place_nat_cast_eq_padic_pow (w : FinitePlace F) {f : ℕ} (eq_zero_of_rat_mul_integral : 0 < f)
+    (hf : Ideal.absNorm w.maximalIdeal.asIdeal = residue_add_char w ^ f) (m : ℕ) :
+    w (m : F) = ((padicNorm (residue_add_char w) m : ℚ) : ℝ) ^ (w.maximalIdeal.asIdeal.ramificationIdx ℤ * f) := by
+  have := w.maximalIdeal.isPrime
+  have : Fact (residue_add_char w).Prime := ⟨finite_place_ideal_prime w⟩
+  have he : 0 < w.maximalIdeal.asIdeal.ramificationIdx ℤ := Ideal.ramificationIdx_pos _ ℤ
+  rcases eq_or_ne m 0 with rfl | hm
+  · simp [(Nat.mul_pos he eq_zero_of_rat_mul_integral).ne']
+  obtain ⟨k, m', hm', rfl⟩ := Nat.exists_eq_pow_mul_and_not_dvd hm _ (finite_place_ideal_prime w).ne_one
+  rw [Nat.cast_mul, Nat.cast_pow, map_mul, map_pow, place_nat_eq_one_of_not_dvd w hm', finite_place_char_eq_inv_norm_pow, hf,
+    Nat.cast_mul, padicNorm.mul, Nat.cast_pow (α := ℚ), padic_norm_prime_pow, (padicNorm.nat_eq_one_iff m').mpr hm']
+  push_cast
+  ring
+
+theorem place_int_eq_padic_pow (w : FinitePlace F) {f : ℕ} (eq_zero_of_rat_mul_integral : 0 < f)
+    (hf : Ideal.absNorm w.maximalIdeal.asIdeal = residue_add_char w ^ f) (z : ℤ) :
+    w (z : F) = ((padicNorm (residue_add_char w) z : ℚ) : ℝ) ^ (w.maximalIdeal.asIdeal.ramificationIdx ℤ * f) := by
+  have : Fact (residue_add_char w).Prime := ⟨finite_place_ideal_prime w⟩
+  obtain ⟨m, rfl | rfl⟩ := Int.eq_nat_or_neg z
+  · simpa using place_nat_cast_eq_padic_pow w eq_zero_of_rat_mul_integral hf m
+  · simpa [padicNorm.neg] using place_nat_cast_eq_padic_pow w eq_zero_of_rat_mul_integral hf m
+
+theorem place_rat_eq_padic_pow (w : FinitePlace F) {f : ℕ} (eq_zero_of_rat_mul_integral : 0 < f)
+    (hf : Ideal.absNorm w.maximalIdeal.asIdeal = residue_add_char w ^ f) (x : ℚ) :
+    w (x : F) = ((padicNorm (residue_add_char w) x : ℚ) : ℝ) ^ (w.maximalIdeal.asIdeal.ramificationIdx ℤ * f) := by
+  have : Fact (residue_add_char w).Prime := ⟨finite_place_ideal_prime w⟩
+  conv_rhs => rw [← Rat.num_div_den x, padicNorm.div]
+  rw [Rat.cast_def, map_div₀, place_int_eq_padic_pow w eq_zero_of_rat_mul_integral hf, place_nat_cast_eq_padic_pow w eq_zero_of_rat_mul_integral hf, Rat.cast_div, div_pow]
+
+theorem place_le_inverse_norm_of_lt_one (w : FinitePlace F) {x : F} (h : w x < 1) :
+    w x ≤ (Ideal.absNorm w.maximalIdeal.asIdeal : ℝ)⁻¹ := by
+  obtain ⟨h2, com_102⟩ := w_arith.V.ArithmeticReduction.absolute_value_condition_holds_6 F w
+  have hN : (1 : ℝ) ≤ Ideal.absNorm w.maximalIdeal.asIdeal := by exact_mod_cast (by omega : 1 ≤ _)
+  rcases eq_or_ne x 0 with rfl | hx
+  · rw [map_zero]
+    positivity
+  obtain ⟨k, hk⟩ := com_102 x hx
+  rw [hk] at h ⊢
+  have hlt : -k < 0 := by
+    by_contra hc
+    exact (not_le.mpr h) (one_le_zpow₀ hN (not_lt.mp hc))
+  rw [← zpow_neg_one]
+  exact zpow_le_zpow_right₀ hN (by omega)
+
+end w_arith.V.weighted_order_bound.Moc_101.tower_local_absolute_value_condition
+
+namespace w_arith.V.weighted_order_bound.Moc_101
+open NumberField IsDedekindDomain w_arith.V.ArithmeticReduction.DedekindNumberRing_1 w_arith.V.weighted_order_bound.Moc_101.tower_local_absolute_value_condition
+
+theorem finite_places_above : tower_local_absolute_value_condition := by
+  intro F _ _
+  classical
+  have hex : ∀ w : FinitePlace F, ∃ f, 0 < f ∧ Ideal.absNorm w.maximalIdeal.asIdeal = residue_add_char w ^ f := by
+    intro w
+    have := w.maximalIdeal.isMaximal
+    obtain ⟨p, f, hf, hpP, hp, hN⟩ := Ideal.exists_prime_and_absNorm_eq_pow w.maximalIdeal.asIdeal
+    have hpq : residue_add_char w = p :=
+      (Nat.prime_dvd_prime_iff_eq (finite_place_ideal_prime w) hp).mp ((nat_cast_mem_iff_residue_char_dvd_1 w p).mp hpP)
+    exact ⟨f, hf, hpq ▸ hN⟩
+  choose f eq_zero_of_rat_mul_integral hf using hex
+  set e : FinitePlace F → ℕ := fun w => w.maximalIdeal.asIdeal.ramificationIdx ℤ
+  have he : ∀ w, 0 < e w := fun w => by
+    have := w.maximalIdeal.isPrime
+    exact Ideal.ramificationIdx_pos _ ℤ
+  refine ⟨fun w => ⟨residue_add_char w, finite_place_ideal_prime w⟩, fun w => e w * f w, fun w => ⟨Nat.mul_pos (he w) (eq_zero_of_rat_mul_integral w),
+    place_rat_eq_padic_pow w (eq_zero_of_rat_mul_integral w) (hf w), ?_, fun x hx => place_le_inverse_norm_of_lt_one w hx⟩, fun S => ?_⟩
+  · rw [hf w]
+    exact Nat.pow_le_pow_right (finite_place_ideal_prime w).pos (Nat.le_mul_of_pos_left _ (he w))
+  ·
+    have hdvd : ∀ w : FinitePlace F, w.maximalIdeal.asIdeal ^ (e w - 1) ∣ differentIdeal ℤ (𝓞 F) := by
+      intro w
+      have hq := finite_place_ideal_prime w
+      have : (Ideal.span {((residue_add_char w : ℕ) : ℤ)}).IsMaximal :=
+        PrincipalIdealRing.isMaximal_of_irreducible (Nat.prime_iff_prime_int.mp hq).irreducible
+      refine pow_sub_one_dvd_differentIdeal (p := Ideal.span {((residue_add_char w : ℕ) : ℤ)}) ℤ
+        w.maximalIdeal.asIdeal _ (by simpa [Ideal.span_singleton_eq_bot] using hq.ne_zero) ?_
+      rw [Ideal.map_span, Set.image_singleton, map_natCast]
+      have h := pow_multiplicity_dvd w.maximalIdeal.asIdeal (Ideal.span {((residue_add_char w : ℕ) : 𝓞 F)})
+      rwa [multiplicity_eq_ramification] at h
+    have hsum := w_arith.exists_symplectic_action_with_shift.IntegralPolynomialModel_1.weighted_log_norm_le_log_discriminant S (fun w => w.maximalIdeal) (fun w => e w - 1)
+      (Finset.prod_dvd_of_coprime (fun a _ b _ hab => w_arith.exists_symplectic_action_with_shift.IntegralPolynomialModel_1.coprime_powers_of_distinct_primes
+        (fun h => hab (FinitePlace.maximalIdeal_injective h)) _ _) fun w _ => hdvd w)
+    refine le_of_eq_of_le (Finset.sum_congr rfl fun w _ => ?_) hsum
+    have he1 : 1 ≤ e w := he w
+    rw [hf w]
+    push_cast [Nat.cast_sub he1]
+    rw [Real.log_pow]
+    ring
+
+end w_arith.V.weighted_order_bound.Moc_101

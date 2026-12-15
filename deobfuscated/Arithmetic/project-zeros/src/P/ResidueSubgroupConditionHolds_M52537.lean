@@ -1,0 +1,28 @@
+module
+
+public import P.SmulCoordinateEqZero_M74367
+public import P.PrimeSetConditionHolds_M58221
+public import P.PrimeCongruence_M02886
+public import P.InducedElementMapSmul_M52430
+public import P.SwapLieEquations_M70166
+public import P.ExistsSurjectiveResidueMap_M87709
+public import P.ExistsTranslateDistSq_M16884
+public import P.LieEquationsBaseChange_M97347
+public import P.MatrixAbsoluteValueCoeffBound_M90887
+public import P.LieEquationsSingle_M42088
+public import P.InducedElementMapSmul_M28471
+public import P.TorsionActionEstimate_M99693
+public import P.FiltrationPairCompatibleOfFinite_M78615
+public import P.PrimeResidueActionPreservesWeightCondi_M79570
+public import P.EqOfSquareCornerBounds_M27104
+
+@[expose] public section
+
+namespace ExtendedRiemannHypothesis_1.PrimeReduction_3
+open ExactFibreBounds ExactFibreBounds.discriminant_error_bound
+
+theorem residue_subgroup_condition_holds : residue_subgroup_condition :=
+  prime_residue_conditions_combined prime_submodule_residue prime_residue_estimate_holds prime_residue_constraint_holds prime_congruence_condition_holds weighted_chart_criterion prime_bound_holds_3 (residue_fiber_error_bound prime_set_condition_holds)
+    residue_span_estimate_holds prime_residue_relation_holds prime_congruence prime_residue_compatibility_holds prime_residue_action_preserves_weight_condition prime_residue_bound_holds_1
+
+end ExtendedRiemannHypothesis_1.PrimeReduction_3

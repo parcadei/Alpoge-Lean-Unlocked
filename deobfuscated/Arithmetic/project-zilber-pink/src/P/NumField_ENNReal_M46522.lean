@@ -1,0 +1,9 @@
+import P.HilbertGrowthAndCardBound_M47030
+import P.HasAnalyticBound_M12227
+
+open scoped NNReal ENNReal BigOperators
+noncomputable section
+namespace w_arith.AllDegreesForm_1.EquivariantRadialContraction.PrimeDistributions
+open Ari_102 Ari_102.number_field_zeta_condition MetricCone NumberField translated_modular_norm w_arith.AllDegreesForm_1 w_arith.AllDegreesForm_1.NumberFieldPrimeSets
+
+end w_arith.AllDegreesForm_1.EquivariantRadialContraction.PrimeDistributions

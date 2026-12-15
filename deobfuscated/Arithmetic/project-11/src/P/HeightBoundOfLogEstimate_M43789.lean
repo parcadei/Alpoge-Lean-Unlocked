@@ -1,0 +1,46 @@
+import P.IntegralExtensionNumberRingBound_M27567
+import P.CoreCriterion_M39150
+import P.IntegralMatrixEstimates_M38400
+import P.DescentOfPolynomialCover_M63143
+import P.NumberFieldEvaluationConditionHolds_M64747
+import P.TangentMatrixConditions_M17929
+import P.RecursiveCoefficients_M53621
+import P.BihomogeneousHeightBounds_M98589
+import P.PolynomialAndValuationBounds_M85002
+import P.NumberFieldPolynomialConditionHolds_M16261
+import P.IntermediateFieldPolynomialConditionHo_M41349
+import P.MultivariatePolynomialComparison_M23216
+import P.IntermediateFieldConditionHolds_M90740
+
+namespace ExplicitBounds_1.NumberFieldPolynomials_7.dedekind_domain_field_condition_2
+open w_arith w_arith.V NumberFieldPolynomials_7.FiltrationBreakpoints w_arith.V.EffectiveForm_1 NumberFieldPolynomials_7.number_field_polynomial_criterion
+
+theorem stable_lift_congruence (a : ℕ) : StableLiftFamily (hom_congruence_of_trace_nondegenerate a 7) (number_field_polynomial_size_condition_2 a) :=
+  descent_of_polynomial_cover core_criterion_2 iterated_number_field_polynomial_condition integral_matrix_estimates natural_number_bound
+      number_field_polynomial_condition_holds_10
+    coefficient_condition_of_siegel_step prime_bound_of_siegel_step polynomial_height_condition_holds_11 arithmetic_polynomial_bound_holds
+        arithmetic_coefficient_condition_of_bounds
+    number_field_condition_of_siegel_step arithmetic_polynomial_condition_holds_4 natural_parameter_bound PrimeSumEstimates.uniform_cardinality_bound_for_prime_residue_bound
+        ArithmeticCoefficients.pairing_degree_block_size
+    (PolynomialDifferential_3.extend_polynomial_index integral_polynomial_model_property) MultivariatePolynomialCoefficients.elim
+        ArithmeticPolynomials.number_field_polynomial_condition_holds_20 a
+
+theorem arithmetic_polynomial_bound_of_large_index {i : ℕ} (hi : 8 ≤ i) (a : ℕ) : arithmetic_polynomial_bound_3 a (hom_congruence_of_trace_nondegenerate a i) :=
+  stable_lift_formula_reduction (matrix_choice_of_model FiniteIndexData.number_field_evaluation_condition_holds) PolynomialAlgebra_2.polynomial_model_condition_holds
+      ArithmeticPolynomials.bombieri_lang_height_conjecture_holds core_criterion_2 multivariate_condition_of_prime_field_data
+      polynomial_substitution_of_auxiliary_bound
+    multivariate_criterion_of_polynomial_lifting (fun a => stable_lift_of_trace_congruence (DifferentialMatrixModel.bihomogeneous_height_bounds core_criterion_2) a
+      MultivariateArithmetic.exponential_integrability_inequality.intermediate_field_condition_holds_4 ExplicitBounds_1.ParametricPolynomialPresentation.intermediate_field_polynomial_condition_holds_10
+          ExplicitBounds_1.ParametricPolynomialPresentation.multivariate_polynomial_comparison_1) stable_lift_congruence hi a
+
+theorem arithmetic_polynomial_condition_holds_15 : arithmetic_polynomial_condition_107 := ProjectiveKobayashiChain.tangent_matrix_conditions.witt_transform_of_linear_independent core_criterion_2 absolute_value_comparison_condition_holds_1
+    (arithmetic_polynomial_bound_of_large_index le_rfl)
+
+theorem height_bound_of_log_estimate : (∀ d n : ℕ, AbcStatement_1.SharpInequalityAt_1 d (1 / (n + 1)) (sharp_abc_all_degrees d n)) ∧
+    AbcStatement_1.polynomial_specialization_condition_8 :=
+  ProjectiveKobayashiChain.sharp_inequality_of_arithmetic_bounds core_criterion_2 (arithmetic_polynomial_bound_of_large_index le_rfl) bounded_directional_polynomial_tests.recursive_coefficients integral_extension_number_ring_bound
+      IntegralPolynomialModel.height_lt_log_bound
+
+end ExplicitBounds_1.NumberFieldPolynomials_7.dedekind_domain_field_condition_2
+
+theorem ExplicitBounds_1.sharp_abc_all_degrees : AbcStatement_1.SharpInequalityAllDegrees_1 := ExplicitBounds_1.NumberFieldPolynomials_7.dedekind_domain_field_condition_2.height_bound_of_log_estimate.2

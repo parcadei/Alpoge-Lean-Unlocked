@@ -1,0 +1,76 @@
+import P.FramesExist_M12140
+import P.QuotientMemOfConjugatesLe_M66846
+import P.GaloisInvariantDescent_M54934
+import P.MapDerivationEvalQuotient_M18531
+import P.SmulMemOfProjectorData_M42471
+import P.ExistsUniformTraceBound_M33675
+import P.TensorMapOfPureTensorFormula_M14992
+import P.LocalDegreeEstimate_M23619
+import P.PolynomialBoundHypothesisHolds_M81073
+import P.IndicatorOfGenerateFrom_M72683
+import P.IdealValuationComparison_M23989
+import P.ResidueCongrMul_M11349
+import P.IntermediateFieldIntegerCriterion_M69050
+import P.ExistsLipschitzRemainder_M21359
+import P.NumberFieldAbsoluteValueBound_M76474
+import P.AdjoinRatiosOfSpan_M23729
+import P.ExistsAffineGermFraction_M66671
+import P.ResidueCongrMul_M65831
+import P.ExistsHomogeneousSubstitution_M56481
+import P.AevalScaledAlgebraMapOfHomogeneous_M69612
+import P.ValuationExtensionConditionHolds_M38310
+import P.OneLeProdMaxAbs_M05066
+import P.ExistsIntegralDenominator_M80170
+import P.HeightParameterEstimate_M78406
+import P.TorusApproximationOfLinearMaps_M73491
+import P.FiniteRationalFunctionsOfEvalHeightBou_M92755
+import P.PlaceValLinearCombination_M36984
+import P.ProjectiveTupleZeroNeZero_M13673
+import P.FgTopOfFiniteExtension_M52518
+import P.ExistsHomogeneousDenominator_M70798
+
+namespace w_arith.dyadic_derivation_condition
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  galois_valuation := galois_valuation_result
+  intermediate_valuation_2 := valuation_field_transfer
+  intermediate_field_polynomial_law := valuation_extension_reduction_holds
+  dedekind_field_condition_holds_6 := structural_principle_holds
+  intermediate_field_valuation_4 := valuation_interfield_property_1
+  retraction := core_hypothesis_holds_2
+  localFrame := local_degree_estimate
+  evaluation := polynomial_bound_hypothesis_holds
+  compactness := bombieri_lang_conjecture_holds
+  number_field_valuation_6 := ideal_valuation_comparison
+  integer_condition_4 := absolute_value_valuation_criterion_3
+  polynomial_identity_condition_holds := intermediate_field_integer_criterion_3
+  valuation_matrix_condition_8 := valuation_matrix_criterion_1
+  absolute_value_condition_23 := number_field_absolute_value_bound_47
+  number_field_polynomial_3 := arithmetic_polynomial_core_property
+  intermediate_field_polynomial := polynomial_field_result_1
+  bombieri_lang_condition_holds_3 := number_field_polynomial_estimate_3
+  bombieri_lang_condition_holds_2 := intermediate_field_number_field_bound
+  bombieri_lang_conjecture_holds_1 := intermediate_field_valuation_estimate_6
+
+theorem bombieri_lang_condition_holds_3 : bombieri_lang_condition_3 := (dyadic_derivation_of_model_lifting model_lifting_principles_1 frames_exist).1
+
+theorem bombieri_lang_condition_holds_2 : exists_homogeneous_separator_3 := (dyadic_derivation_of_model_lifting model_lifting_principles_1 frames_exist).2.1
+
+theorem bombieri_lang_conjecture_holds_1 : bombieri_lang_conjecture_12 := (dyadic_derivation_of_model_lifting model_lifting_principles_1 frames_exist).2.2
+
+theorem global_valuation_condition_holds : global_valuation_condition := local_degree_estimate (core_hypothesis_holds_2
+  (structural_principle_holds (valuation_extension_reduction_holds galois_valuation_result valuation_field_transfer)) valuation_interfield_property_1)
+
+theorem integral_symplectic_subgroup : point_transfer_valuation_condition ∧ bombieri_lang_bound_of_not_bombieri_field ∧ finite_generic_points_off_hypersurface :=
+  normalized_coordinate_height_estimate frames_exist global_valuation_condition_holds polynomial_bound_hypothesis_holds bombieri_lang_conjecture_holds ideal_valuation_comparison polynomial_field_result_1
+    specialized_generator_log_height_bound arithmetic_valuation_condition_is_satisfied finite_rational_functions_of_eval_height_bound valuation_extension_condition_holds_6 theta_valuation_of_bombieri_lang_and_valuation
+    valuation_extension_11 number_field_valuation_condition_holds number_field_valuation_condition_131 number_field_valuation_integrality
+    valuation_restriction_bound_2
+
+theorem number_field_valuation_condition_holds_4 : point_transfer_valuation_condition := integral_symplectic_subgroup.1
+
+theorem intermediate_field_integer_relation : bombieri_lang_bound_of_not_bombieri_field := integral_symplectic_subgroup.2.1
+
+theorem number_field_valuation_condition_holds_9 : finite_generic_points_off_hypersurface := integral_symplectic_subgroup.2.2
+
+end w_arith.dyadic_derivation_condition

@@ -1,0 +1,54 @@
+import P.ExistsUniformPolynomialExponent_M50633
+import P.ExistsScaledProjection_M77431
+import P.ExistsBoundedAdjointKernel_M50862
+import P.NumberFieldCoordinateBound_M75215
+import P.ExistsBoundedPrimeMatrixWitness_M27779
+import P.PrimeFintypeProperty_M57225
+import P.CanonicalThetaRelation_M05744
+
+set_option autoImplicit false
+namespace PolynomialMethods.NumberFieldPolynomials_5
+open finite_scale_index integral_polynomial_hypothesis indexed_polynomial_row
+theorem number_field_minpoly_condition : number_field_minpoly_condition_2 := fun lv count_le_succ_height_mul_pi lie_normalizer_reduction_1 _ _ _ _ p r eval_sum_smul_basis S x rk ty => by
+  have ne := prime_measure_bound_condition_1.prime_fintype_property
+  have h_loc_9632 := integer_ring_valuation_condition; have derivative_in_chart := B.derivative_in_chart; have adjoint_transform_sub_valuation_le := B.adjoint_transform_sub_valuation_le; have mul_le_small_rpow := number_field_prime; have mk := nonempty_prime_analytic_family_of_generated; have h_loc_23459 := commutation_and_orthogonal_matrix_decomposition
+  have := admissible_height_parameters_1; have := integral_polynomial_hypothesis.A.polynomial_number_field_valuation; have := integral_polynomial_hypothesis.A.valuation_property_of_number_field; have := integral_polynomial_hypothesis.A.level_presentation_criterion; have := integral_polynomial_hypothesis.A.number_field_valuation_condition_holds_15; have := vector_submodule_of_matrix.valuation_growth_condition_holds; have := EventuallyRingHom.matrix_complexity; have log := polynomial_relation_condition_holds_9
+  have base_bound_of_witness := finitary_prime_condition.EventuallyRingHom.valuation_condition_of_degree_bounds; have := finite_differentiation
+  have : kernel_generator_valuation_condition := polynomial_of_number_field_prime mul_le_small_rpow
+  have uniform_bounds_of_certificates : algebraic_ratio_approximation := by apply analytic_polynomial_of_lie_reduction <;> with_reducible assumption
+  have gen : product_locus_dimension_bound_1 := by apply product_dimension_of_stabilizer_lift <;> with_reducible assumption
+  have ta : root_coroot_compatibility_3 := by apply IntegralLinearAlgebra.uniform_points_of_uniform_bounds <;> with_reducible assumption
+  have weighted_monomial_mem : integral_polynomial_hypothesis.tagged_matrix_inverse_separation_condition := by apply vector_submodule_of_matrix.weighted_monomial_mem <;> with_reducible assumption
+  have prime_ideal_matrix_lift : bounded_product_of_adjoint_comparison := by apply vector_submodule_of_matrix.minpoly_bound_of_valuation <;> with_reducible assumption
+  have mixed_monomial_reconstruction : adjoint_centralizer_inclusions := by apply vector_submodule_of_matrix.valuation_of_lie_reduction <;> with_reducible assumption
+  have differentiable_at_jacobian_det : theta_uniformization_of_tensor_stabilizers := by apply level_subgroup.valuation_bound_of_admissible_height <;> with_reducible assumption
+  have permuted_coordinate_valuation_gap : bounded_padic_conjugation_separation := by apply fin_orthonormal_basis.valuation_comparison_of_local_bound <;> with_reducible assumption
+  have ch : ∀ {R}, NumberFieldPolynomials_5.coordinate_set_bound R → ∃ c ≤ A 9 R, finite_prime_family_1 c := fun a => exists_special_linear_witness a.1 a.2.1 p a.2.2 r
+  have matrix_coordinate_polynomial_of_nondegenerate : ∀ {D U₀ R}, NumberFieldPolynomials_5.coordinate_set_bound R → DyadicComplexityBounds S D U₀ R → ∃ c ≤ A 80 R, finite_prime_data_1 S D c := fun a i => affine_lie_morphism_of_torsion_fixed (E.bivariate_degree_condition.exists_filtered_prime_witness a.1 S _ i.dyadic_quadratic_valuation_bound.2)
+  have matrix_map_mul_1 : ∀ {D U₀ R}, DyadicComplexityBounds S D U₀ R → ∃ c ≤ A 9 R, ∃ n ≤ A 9 R, finite_prime_family S D c n := fun i => i.exists_integral_tuple_nonvanishing.imp fun _ h => ⟨polynomial_sum_range_bound h.1, analytic_at_of_local_condition h.2⟩
+  have pl : ∀ {D U₀ D' h_arg_12012 R}, NumberFieldPolynomials_5.coordinate_set_bound R → DyadicComplexityBounds S D U₀ R → DyadicComplexityBounds S D' h_arg_12012 R → ∃ c ≤ A 80 R, prime_index_family S D D' c := fun a i i' =>
+    image_kernel_factorizations (B.valuation_comparison_of_presentations (exi_138 a.1) (ch a) h_loc_9632 ne mul_le_small_rpow log h_loc_23459 (polynomial_sum_range_bound i.sz.1) (polynomial_sum_range_bound i'.sz.1) (matrix_map_mul_1 i) (matrix_map_mul_1 i'))
+  have not_countable_image_ball : ∀ {D U₀ R}, NumberFieldPolynomials_5.coordinate_set_bound R → DyadicComplexityBounds S D U₀ R → ∃ N ≤ A 80 R, ∃ ζ, is_dependent_over_set (A 80 R) ζ ∧ ∃ c ≤ A 80 R, finite_prime_data S D U₀ c N ζ := fun a i => by
+    have : E.analytic_matrix_condition_17 → absolute_value_bound_statement := fun _ => (ch a).imp fun _ h => h.2
+    obtain ⟨r₀, b, _, r2, definable_vector_combination, ⟨c, c', b', ζ, z, transcendence_basis_specialization_step⟩, -⟩ := i.transcendence_basis_specialization_step
+    exact ⟨r₀, polynomial_sum_range_bound b, ζ, exists_uniform_power_bound_1 z (polynomial_sum_range_bound le_rfl), image_kernel_factorizations (B.field_extension_of_matrix_lift (exi_138 (j := 15) a.1) lie_normalizer_reduction_1 EventuallyRingHom.matrix_norm_property mul_le_small_rpow log h_loc_23459 adjoint_transform_sub_valuation_le uniform_bounds_of_certificates prime_ideal_matrix_lift
+      (by apply B.prime_condition_of_extension_1 <;> with_reducible assumption) x rk i.complexity_select_option r2 definable_vector_combination (polynomial_sum_range_bound b') transcendence_basis_specialization_step (affine_lie_morphism_of_torsion_fixed (E.bivariate_degree_condition.prime_and_adic_estimate a.1 S _ i.dyadic_quadratic_valuation_bound.1))
+        (image_kernel_factorizations (vector_submodule_of_matrix.exists_prime_polynomial_bound (exi_138 a.1) h_loc_23459 _ (polynomial_sum_range_bound i.sz.1) (abs_det_le_of_expression_bound a.1 i.sz))))⟩
+  refine ⟨fun D U₀ R a i => image_kernel_factorizations (coordinate_norm_bound_1.valuation_filtration_coordinate_criterion (exi_138 a.1) h_loc_9632 mk base_bound_of_witness uniform_bounds_of_certificates log count_le_succ_height_mul_pi ty (matrix_coordinate_polynomial_of_nondegenerate a i) (pl a i i) (not_countable_image_ball a i)
+    (image_kernel_factorizations (vector_submodule_of_matrix.exists_scaled_projection (exi_138 a.1) lie_normalizer_reduction_1 D (polynomial_sum_range_bound i.sz.1) (abs_det_le_of_expression_bound a.1 i.sz)))), fun D D' U₀ h_arg_12012 f R a i ⟨cr, cont_diff_at_smul_fderiv_apply, lm, _⟩ i' hf => ?_⟩
+  have c : E.analytic_matrix_condition_17 → absolute_value_bound_statement := fun _ => (ch a).imp fun _ h => h.2
+  have : E.analytic_matrix_condition_17 → finite_place_valuation_condition := fun h => CompatibleLevelOperators.prime_bound_of_valuation admissible_height_parameters_1 (c h) h_loc_9632 derivative_in_chart
+  have st : level_subgroup.N.subgroup_polynomial_list_bounds_of_valuations S := by apply level_subgroup.N.even_theta_relation_estimate <;> with_reducible assumption
+  obtain ⟨r₀, b, _, r2, definable_vector_combination, -, transcendence_basis_specialization_step⟩ := i.transcendence_basis_specialization_step
+  obtain ⟨_, _, _, _, _, _, _, _, d⟩ := cr
+  obtain ⟨c, c', b', transcendence_basis_specialization_step⟩ := transcendence_basis_specialization_step ⟨by_contra fun e => d.cut.exists_limit_polynomial_system.1.1 (funext fun i => absurd i.pos e), d.cut.exists_limit_polynomial_system.1.2⟩
+  have bounded_rename_monomial_mul_var : ArithmeticPolynomial_4.local_number_field_estimate D.n ≤ A 4 R := exists_bounded_conjugate_cocharacter a.1 (trace_mul_nilpotent_eq_zero a.1 (exists_uniform_valuation_bound_of_is_algebraic a.1 (NumberFieldPolynomials_5.ad a.1 (polynomial_sum_range_bound i.sz.1) (algebraic_relation_of_cofinite_specializations a.1 (by decide))) (polynomial_sum_range_bound i.sz.1))) (trace_mul_nilpotent_eq_zero a.1 (polynomial_sum_range_bound i.sz.1))
+  have t := IntegralLinearAlgebra.exists_prime_field_bound a.1 D i.sz lm
+  exact image_kernel_factorizations (coordinate_norm_bound_1.number_field_coordinate_bound_1 (exi_138 a.1) h_loc_9632 mk base_bound_of_witness (st x.ar.2.1 rk ty) (matrix_coordinate_polynomial_of_nondegenerate a i) (matrix_coordinate_polynomial_of_nondegenerate a i') (pl a i i') (not_countable_image_ball a i) (not_countable_image_ball a i') (polynomial_sum_range_bound b)
+    (image_kernel_factorizations (coordinate_norm_bound_1.generation_bound_of_valuation (exi_138 a.1) mixed_monomial_reconstruction prime_arithmetic_bound_2 log h_loc_9632 uniform_bounds_of_certificates base_bound_of_witness ty (exists_rational_commuting_parameter a.1 count_le_succ_height_mul_pi lie_normalizer_reduction_1 uniform_bounds_of_certificates D cont_diff_at_smul_fderiv_apply) (polynomial_sum_range_bound b) r2 definable_vector_combination (polynomial_sum_range_bound b') transcendence_basis_specialization_step))
+    (image_kernel_factorizations (level_subgroup.field_bound_of_product_dimension (exi_138 (j := 41) a.1) (affine_lie_morphism_of_torsion_fixed (ch a)) h_loc_9632 derivative_in_chart mul_le_small_rpow differentiable_at_jacobian_det adjoint_transform_sub_valuation_le gen uniform_bounds_of_certificates finite_differentiation weighted_monomial_mem integral_polynomial_hypothesis.A.valuation_property_of_number_field S ty (polynomial_sum_range_bound hf) D (polynomial_sum_range_bound i.sz.1)
+      (image_kernel_factorizations (fin_orthonormal_basis.bounded_hypersurface_generation (exi_138 (j := 29) a.1) permuted_coordinate_valuation_gap adjoint_transform_sub_valuation_le gen uniform_bounds_of_certificates S x.ar.2.2.2.2.2.2.2 ty D (polynomial_sum_range_bound i.sz.1) (up (abs_det_le_of_expression_bound a.1 i.sz)) (affine_lie_morphism_of_torsion_fixed t)
+        (image_kernel_factorizations (exists_bounded_prime_matrix_witness (exi_138 (j := 15) a.1) D (polynomial_sum_range_bound i.sz.1) (up bounded_rename_monomial_mul_var) (image_kernel_factorizations (eval_sum_smul_basis _ _ (exi_138 (j := 6) a.1) (exists_bounded_conjugate_cocharacter a.1 (NumberFieldPolynomials_5.ad a.1 bounded_rename_monomial_mul_var (algebraic_relation_of_cofinite_specializations a.1 (by decide)))
+          (NumberFieldPolynomials_5.ad a.1 (NumberFieldPolynomials_5.ad a.1 (algebraic_relation_of_cofinite_specializations a.1 (by decide)) (polynomial_sum_range_bound i.sz.1)) (polynomial_sum_range_bound i.sz.1))))))))) (affine_lie_morphism_of_torsion_fixed t)))
+    (coordinate_norm_bound_1.uniform_product_locus_bound lv lie_normalizer_reduction_1 vector_submodule_of_matrix.determinant_equations_of_frame prime_field_principle_holds_1 adjoint_transform_sub_valuation_le log admissible_height_parameters_1 ta weighted_monomial_mem uniform_bounds_of_certificates gen base_bound_of_witness x.transcendence_basis_specialization_step.2.2.2.2.1 ty D' D _))
+end PolynomialMethods.NumberFieldPolynomials_5

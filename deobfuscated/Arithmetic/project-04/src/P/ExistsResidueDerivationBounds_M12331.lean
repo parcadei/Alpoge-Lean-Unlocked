@@ -1,0 +1,47 @@
+import P.LocalCorrectionHypotheses_M63085
+import P.OneMatrixAction_M98669
+import P.MulVecNeZeroOfLeftInverse_M03547
+import P.MulHeightAlgebraMapEqPowFinrank_M97642
+import P.EvalMapChart_M49615
+import P.ExistsLogHeightBoundAeval_M67116
+import P.AdCubeApplyEqAdApply_M94895
+import P.ProjectiveGeneratorsTrdegBound_M25859
+import P.ReductionNeZeroOfEven_M14466
+import P.ContDiffAndPolynomialOfLinearGenerator_M33321
+import P.ContDiffClmApplyOfContDiff_M94619
+import P.ApproximateRatioBound_M98254
+import P.Count_M54583
+import P.FinsetBoundOfSubmoduleGrowth_M67555
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace NumberFieldPolynomials_1
+
+theorem RationalBoxApproximation.graded_word_laws : RationalBoxApproximation.GradedWordLaws where
+  m0 := M.integer_exponents_for_box_approximation
+  m1 := M.free_graded_generators
+  dot_product_singleton_words := M.lie_word_functionals_of_exponents
+  ad_cube_apply_eq_ad_apply := RationalBoxApproximation.ad_cube_apply_eq_ad_apply
+  number_field_polynomial_data_2 := M.rational_box_index_reduction
+  core_condition_22 := M.valued_extension_of_modular_matrix
+  linear_independence_eq := M.polynomial_condition_of_integer_exponents
+  polynomial_property_1 := M.rational_box_field_condition
+  number_field_polynomial_eq_1 := M.box_field_condition_of_analytic_indices
+  number_field_eq := M.arithmetic_polynomial_of_box_field
+  algebra_identity_eq_1 := M.finite_box_bound_of_integer_exponents
+  exponent_condition _ := M.rational_box_approximation
+  f1 := RationalBoxApproximation.coordinate_reduction_hom
+  f2 := RationalBoxApproximation.coordinate_reduction_map
+  fin_102 := RationalBoxApproximation.fin_102
+  number_field_bound_of_joint_filtration := RationalBoxApproximation.number_field_bound_of_joint_filtration
+  condition_of_index_lists := RationalBoxApproximation.condition_of_index_lists
+  map_ring_bifiltration_exp_mul_exp := RationalBoxApproximation.map_ring_bifiltration_exp_mul_exp
+
+theorem exists_residue_derivation_bounds (de : ℕ) : submodule_growth_condition de := RationalBoxApproximation.submodule_growth_of_graded_words RationalBoxApproximation.local_correction_hypotheses RationalBoxApproximation.graded_word_laws de
+
+theorem number_field_finset_bound_5 (de : ℕ) : binary_map_point_card_bound_of_special_linear de :=
+  have ad_cube_apply_eq_ad_apply := RationalBoxApproximation.ad_cube_apply_eq_ad_apply M.integer_exponents_for_box_approximation (M.lie_word_functionals_of_exponents C.exists_small_kernel_vector M.integer_exponents_for_box_approximation)
+  RationalBoxApproximation.finset_bound_of_submodule_growth M.integer_exponents_for_box_approximation ad_cube_apply_eq_ad_apply (RationalBoxApproximation.condition_of_index_lists ad_cube_apply_eq_ad_apply (M.rational_box_index_reduction M.integer_exponents_for_box_approximation ad_cube_apply_eq_ad_apply)) de (exists_residue_derivation_bounds de)
+
+end NumberFieldPolynomials_1

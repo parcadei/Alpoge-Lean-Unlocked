@@ -1,0 +1,21 @@
+module
+public import P.EventuallySiegelFamilyEstimate_M90723
+public import P.WittMulSecondCoordinate_M06927
+public import P.WeightEqZeroIff_M52801
+public import P.AevalConstantCoeffWitt_M71165
+public import P.IsWeightedHomogeneousRename_M02996
+public import P.WittPowMulCoeffZero_M79774
+public import P.TotalDegreeAevalLeOfWeightedHomogeneou_M30074
+
+@[expose] public section
+
+namespace w_arith.AbelianHeights_1.valuation_level_condition
+
+theorem polynomial_certificate_condition_holds : polynomial_certificate_condition :=
+  polynomial_specialization_criterion_8 prime_ring_identity (polynomial_elimination_criterion prime_ring_identity)
+    (polynomial_relation_bound_13 polynomial_ideal_reduction) prime_field_criterion_4
+
+theorem polynomial_relation_criterion_1 : homogeneous_reduction_elimination_condition :=
+  multivariate_polynomial_relation_3 polynomial_certificate_condition_holds
+
+end w_arith.AbelianHeights_1.valuation_level_condition

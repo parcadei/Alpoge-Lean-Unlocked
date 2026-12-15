@@ -1,0 +1,16 @@
+module
+public import P.EffectiveFormBoundMono_M41167
+public import P.PolynomialSizeSumLe_M91104
+public import P.MvPolynomialMulBoundedAdd_M46180
+public import P.PolynomialSizeNeg_M66481
+public import P.EffectiveFormBoundMono_M40388
+public import P.PolynomialSizeSumLe_M36096
+
+@[expose] public section
+
+namespace w_arith.V.EffectiveForm_1.Pol_100
+
+theorem intermediate_field_integrality_criterion_1 : integral_subfield_condition_of_lift :=
+  homogeneous_polynomial_criterion_1 multivariate_relation_1 multivariate_polynomial_law polynomial_degree_estimate_11 polynomial_relation_condition_holds_13 alg_of_size_of_scaled_root_proof
+
+end w_arith.V.EffectiveForm_1.Pol_100

@@ -1,0 +1,5 @@
+'BombieriLangHeightsProofD.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BombieriLangHeightsProofD.chain_iff_projective_kobayashi_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BombieriLangHeightsProofD.hyperbolic_modulo_iff_height_exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BombieriLangHeightsProofD.iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BombieriLangHeightsProofD.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]

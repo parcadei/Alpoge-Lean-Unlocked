@@ -1,0 +1,12 @@
+import Statements.ExtendedRiemannHypothesis
+import P.ProvedExtendedRiemannHypothesisStateme_M80051
+
+set_option autoImplicit false
+
+namespace ExtendedRiemannHypothesisProofB
+
+theorem sta_101 : ExtendedRiemannHypothesis.Statement = ExtendedRiemannHypothesis_1.Statement_3 := rfl
+
+theorem statement_proved_2 : ExtendedRiemannHypothesis.Statement := ExtendedRiemannHypothesis_1.NumberFieldHeightOnePrimes.proved_ExtendedRiemannHypothesis_Statement
+
+end ExtendedRiemannHypothesisProofB

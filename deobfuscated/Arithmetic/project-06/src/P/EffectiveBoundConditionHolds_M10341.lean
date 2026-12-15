@@ -1,0 +1,36 @@
+module
+public import P.PolynomialSizeBounds_M51912
+public import P.IntermediateFieldIntegralityCriterion_M22413
+public import P.EffectiveFormBoundMono_M84715
+public import P.NatAbsCoeffLeOfUnitTorusBound_M02903
+public import P.EffectiveFormBoundMono_M61829
+public import P.EffectiveFormBoundMono_M83809
+public import P.InterfieldIntegralTransfer_M50911
+public import P.EffectiveFormBoundMono_M71204
+public import P.AlgOfSizeMono_M83234
+public import P.AlgOfSizeMono_M97318
+public import P.EffectiveFormBoundMono_M05959
+public import P.EffectiveFormBoundMono_M44883
+public import P.ExistsHomogeneousDotProduct_M24602
+public import P.EffectiveFormBoundMono_M01663
+public import P.EffectiveFormBoundMono_M25546
+public import P.EffectiveFormBoundMono_M16114
+public import P.SpecializeToUnivariate_M73362
+public import P.EffectiveFormBoundMono_M25993
+public import P.AlgOfSizeMono_M50987
+public import P.ExistsMonicRelationWithDegreeBounds_M31319
+public import P.EffectiveFormBoundMono_M38784
+public import P.EffectiveFormBoundMono_M20717
+public import P.MajorantIterateMono_M60981
+
+@[expose] public section
+
+namespace w_arith.V.EffectiveForm_1
+
+theorem effective_bound_condition_holds : effective_bound_condition_9 := fun G G' h =>
+  Pol_100.integral_field_principle Pol_100.intermediate_field_integrality_criterion_1 Pol_100.integral_extension_property_3 Pol_100.height_bound_succ_pow_genus_succ Pol_100.polynomial_jet_space_of_integrality_conditions Pol_100.interfield_integrality Pol_100.interfield_integral_transfer
+    Pol_100.intermediate_field_integrality_holds Pol_100.polynomial_size_integrality_bound Pol_100.interfield_integral_bound Pol_100.intermediate_field_integrality_condition_holds Pol_100.multivariate_polynomial_condition_holds_8 Pol_100.intermediate_field_integrality_holds_3 Pol_100.intermediate_field_integrality_reduction Pol_100.integral_extension_condition_holds_3
+    Pol_100.interfield_integral_criterion Pol_100.specialize_to_univariate_1 Pol_100.interfield_integral_comparison Pol_100.integral_size_bound_1 Pol_100.exists_monic_relation_with_degree_bounds_1 Pol_100.integral_extension_law
+    Pol_100.interfield_integral_extension G G' h
+
+end w_arith.V.EffectiveForm_1

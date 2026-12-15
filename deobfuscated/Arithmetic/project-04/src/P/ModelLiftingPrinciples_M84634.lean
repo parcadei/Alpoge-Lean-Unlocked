@@ -1,0 +1,46 @@
+import P.GrowthSubScaled_M48785
+import P.DifferentiablePointGermMul_M17434
+import P.EvalWeightedHomogeneousScale_M82971
+import P.MemBoundaryOrderIff_M51149
+import P.PolynomialExpressionBoundMapOfMonomial_M59576
+import P.ContDiffClmApplyOfContDiff_M90754
+import P.PolynomialExpressionBoundMapOfMonomial_M38285
+import P.IterateForwardDiffCongrTail_M14720
+import P.AdditionFormulaDerivatives_M75142
+import P.DifferentialContinuityOfMeasure_M30004
+import P.CoordinateDerivativeOfSimpleRoot_M56561
+import P.IdealMorphismTransport_M93173
+import P.UltrametricThetaTorsionCriterion_M48416
+import P.CoeffLeValuationSum_M99360
+import P.TraceSpanOfPairedScalars_M26890
+import P.RadialContractionMapZero_M56260
+import P.ShiftZeroEqValue_M97331
+import P.DifferentiabilityConditionHolds_M40747
+import P.DifferentiablePointGermMul_M18873
+import P.ZeroLocusEstimateAffineCons_M98313
+
+namespace w_arith.PolynomialLinearAlgebra_1.Count_1
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  finite_endomorphism_identity := polynomial_measure_property
+  ae_integral_bound := continuous_measure_to_nnreal
+  exists_basis_with_norm_and_coeff_bounds := integral_lattice_measure
+  differential_matrix_condition_2 := derivative_matrix_property
+  saturation := mv_polynomial_valuation_measure
+  continuous_differential_condition_13 := continuity_of_differentiability
+  arithmetic_polynomial_condition_18 := period_transformation_condition_holds
+  auxiliary_weight := differentiability_continuity_2
+  intermediate_field_of_pair := analytic_pairing_condition_holds
+  differential_continuity_compatibility := regularity_of_measure_estimates
+  pointCount := number_field_finset_measure
+  differentiability_condition_20 := differential_continuity_condition_28
+  differentiability_condition_19 := differential_continuity_of_measure
+  separation := differentiability_condition_holds_3
+  count_continuity := differentiability_continuity
+  polynomial_count_condition := analytic_expansion_condition_holds
+  continuous_derivative_condition_19 := differentiability_condition_holds
+  finite_count_property := differentiability_measure_property
+  chart_compatibility := polynomial_measure_continuity
+  adjunction := differentiability_hypothesis_holds
+
+end w_arith.PolynomialLinearAlgebra_1.Count_1

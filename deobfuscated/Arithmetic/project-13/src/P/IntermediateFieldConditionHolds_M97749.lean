@@ -1,0 +1,14 @@
+import P.CoeffSubstEqAeval_M31493
+import P.BoundedFrameOfValuationEq_M26178
+import P.MonicIrreducibleFractionFieldCriterion_M60393
+
+section
+
+noncomputable section
+namespace w_arith.V.EffectiveHeightBounds.exponential_integrability_inequality
+open w_arith.Variants_1.residue_model_polynomial_vector_condition.PolynomialFieldExtensions_2
+
+theorem intermediate_field_condition_holds_4 : section_frame_intermediate_field_condition :=
+  intermediate_polynomial_reduction_holds intermediate_field_condition_holds_6 intermediate_polynomial_condition_holds intermediate_polynomial_bound_holds
+
+end w_arith.V.EffectiveHeightBounds.exponential_integrability_inequality

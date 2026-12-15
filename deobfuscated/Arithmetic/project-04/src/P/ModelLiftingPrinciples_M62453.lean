@@ -1,0 +1,20 @@
+import P.IntegralIffPrimeContractionEq_M37991
+import P.PrimeSpecializationOfUniformizer_M58676
+import P.HeightParameterEstimate_M46211
+import P.ExistsRightInverseMinorBound_M27199
+import P.FinitePlaceWeightAffineInvariant_M58316
+import P.PowDvdOfMemSupSpan_M63254
+import P.AbsEvalLeOfCoeffBound_M95111
+
+namespace w_arith.PolynomialLinearAlgebra_1.Curves_1
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  number_field_polynomial_data_3 := place_bounds_of_degree
+  dedekind_number_field_data := dedekind_log_property
+  number_field_polynomial_eq := polynomial_of_mv_polynomial
+  number_field_absolute_value_eq := polynomial_property_of_absolute_value
+  polynomial_degree_eq := number_field_polynomial_condition_120
+  number_field_polynomial_1 := number_field_polynomial_condition_verified
+  number_field_mv_polynomial := polynomial_bound_of_degree_estimate
+
+end w_arith.PolynomialLinearAlgebra_1.Curves_1

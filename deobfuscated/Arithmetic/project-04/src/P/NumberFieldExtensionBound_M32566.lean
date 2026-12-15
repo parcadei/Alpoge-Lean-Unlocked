@@ -1,0 +1,24 @@
+module
+public import P.AlgebraicGeometrySchemeCriterion_M94241
+public import P.IntegralIntegerProperty_M69422
+public import P.SchemeFactorizationProperty_M89317
+public import P.AtlasVariablePowerRelation_M22943
+public import P.SchemePolynomialCriterion_M56276
+public import P.SchemeGeometricCriterion_M06747
+public import P.SchemeIntegrality_M34960
+public import P.IntegralityCriterion_M09070
+public import P.IntegralSchemeEstimate_M88608
+public import P.IntegralGeometryBound_M27954
+public import P.SchemeFieldCriterion_M32380
+
+@[expose] public section
+
+namespace w_arith.V.SchemeSetting_1
+
+theorem number_field_extension_bound_11 : number_field_conjugacy_condition :=
+  algebraic_geometry_scheme_criterion integral_integer_property scheme_factorization_property scheme_chart_principle
+    scheme_polynomial_criterion_1 scheme_geometric_criterion scheme_integrality
+    integrality_criterion integral_scheme_estimate integral_geometry_bound
+    scheme_field_criterion
+
+end w_arith.V.SchemeSetting_1

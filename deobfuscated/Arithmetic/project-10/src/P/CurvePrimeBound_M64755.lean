@@ -1,0 +1,116 @@
+module
+public import P.NumberFieldPolynomialBoundHolds_M77214
+public import P.WeierstrassConditionHolds_M56077
+public import P.PadicPowDvdIffLeValuation_M77063
+public import P.WeierstrassIdealReductionBound_M93194
+public import P.LocalExponentEqConductorExponent_M93117
+public import P.PadicSquareDvdOfCubeDvdSquare_M13731
+public import P.LocalWeierstrassPrimeEstimate_M85932
+public import P.PrimeModelReductionBound_M93962
+public import P.WeierstrassPrimeDiscriminantCriterion_M19612
+public import P.PadicReductionCriterion_M62704
+public import P.PadicPowDvdIffNormLe_M34164
+public import P.PadicSubLt_M43607
+public import P.FinitePolynomialSystemEstimate_M34424
+public import P.PadicNormAddLt_M33442
+public import P.PrimeIntegerProperty_M19084
+public import P.IntegralCurvePadicDiscriminant_M83478
+public import P.IntegralCurvePadicDiscriminant_M62120
+public import P.NormYLeOneOfNormXLeOne_M52698
+public import P.ExistsQuotientRepresentative_M67779
+public import P.PrimeCurveValuationEstimate_M76227
+public import P.WeierstrassIntegralModelCriterion_M15595
+public import P.ExistsMonicSameDegree_M12244
+public import P.WeierstrassIntegralRescaling_M22598
+public import P.PadicUnitBallMul_M09659
+public import P.ExistsAffineOfNotNonsingular_M45151
+public import P.PrimeCurveIdealCondition_M73161
+public import P.LocalHeightAddOrSubEqOne_M06023
+public import P.PadicUnitBallMul_M47150
+public import P.IsUnitCastPrimePower_M48835
+public import P.WeierstrassReductionEstimate_M88485
+public import P.WeierstrassLocalNormBound_M75873
+public import P.PadicNormAddLeOne_M20837
+public import P.StarPointDivisibility_M08447
+public import P.CurvePrimeValuationConditionHolds_M75468
+public import P.PadicSquareDvdOfCubeDvdSquare_M73179
+public import P.ValuationIntCastEqPadicVal_M19923
+public import P.ThreeAdicReductionBound_M53087
+public import P.WeierstrassDiscriminantCongruence_M45786
+public import P.IsUnitTwoOfOddChar_M51239
+public import P.PadicPowNotDvdOfReduction_M52170
+public import P.TwoAdicParity_M91590
+public import P.WeierstrassIdealDivisibility_M66710
+public import P.WeierstrassTwoAdicBound_M02885
+public import P.TwoAdicEvenOrOdd_M89048
+
+@[expose] public section
+
+namespace Corollaries_1
+
+open Corollaries_1.ConductorCount_1
+
+theorem weierstrass_curve_property : sharp_szpiro_condition_6 :=
+  rational_weierstrass_prime_criterion local_curve_condition_holds
+
+theorem curve_prime_property_1 : exists_variable_change_reduction_type := weierstrass_integral_rescaling effective_prime_curve_estimate
+
+theorem curve_prime_bound_1 : discr_valuation_bounds_of_reduction_type :=
+  prime_curve_bound_of_small_prime_cases (weierstrass_ideal_reduction_bound weierstrass_prime_property_holds)
+    (prime_ideal_curve_condition prime_ideal_model_estimate curve_prime_ideal_estimate weierstrass_prime_property_holds)
+    (fun _ => prime_curve_condition_at_two dyadic_ideal_condition local_curve_ideal_bound
+      two_adic_curve_bound (weierstrass_two_adic_bound curve_prime_valuation_condition_holds)
+      (weierstrass_ideal_divisibility curve_prime_valuation_condition_holds))
+    fun _ => prime_curve_condition_at_three three_adic_reduction_bound three_adic_curve_bound
+      (weierstrass_discriminant_congruence curve_prime_valuation_condition_holds)
+
+theorem curve_reduction_estimate : curve_prime_estimate :=
+  weierstrass_integral_model_criterion effective_curve_prime_bound curve_prime_property_1 curve_prime_bound_1
+
+theorem sharp_szpiro_condition_holds : conductor_pos_and_dvd :=
+  (local_curve_estimate curve_reduction_estimate).1
+
+theorem sharp_szpiro_bound_condition_holds : sharp_szpiro_bound_condition :=
+  (local_curve_estimate curve_reduction_estimate).2
+
+theorem local_curve_reduction_lemma : sharp_szpiro_auxiliary_condition :=
+  weierstrass_reduction_estimate (weierstrass_local_norm_bound padic_curve_prime_condition)
+
+theorem weierstrass_local_property : sharp_szpiro_height_condition :=
+  prime_curve_valuation_estimate serre_uniformity_statement_holds padic_curve_prime_condition
+    padic_variable_change_criterion
+
+theorem local_curve_case_split : add_mem_nonsingular_points_of_norm_condition := weierstrass_padic_addition_bound prime_curve_estimate
+
+theorem curve_prime_bound_2 : curve_prime_bound := star_point_divisibility prime_integer_property
+
+theorem prime_curve_reduction_criterion : sharp_szpiro_bound :=
+  prime_curve_criterion_of_cases weierstrass_prime_reduction
+    (weierstrass_prime_ideal_theorem group_list_condition prime_curve_estimate) weierstrass_reduction_classification
+    (padic_reduction_criterion prime_integer_property)
+    (weierstrass_prime_discriminant_criterion prime_integer_property)
+    (prime_model_reduction_bound curve_prime_bound_2 (curve_prime_base_case curve_prime_bound_2))
+    (local_weierstrass_prime_estimate prime_integer_property curve_prime_bound_2
+      (curve_prime_base_case curve_prime_bound_2))
+
+theorem weierstrass_prime_comparison : local_index_bounds_of_reduction_multiplicity :=
+  prime_curve_reduction_criterion weierstrass_local_property local_curve_case_split
+
+theorem local_curve_bound : sharp_szpiro_uniform_condition :=
+  local_curve_bound_of_auxiliary_conditions singular_reduction_criterion translated_invariant_congruence fun h =>
+    padic_reduction_estimate group_list_condition prime_model_estimate
+      (prime_curve_ideal_condition prime_integer_property)
+      (padic_absolute_value_condition h prime_model_estimate)
+
+theorem prime_curve_property_1 : sharp_szpiro_uniform_bound :=
+  local_curve_bound weierstrass_local_property serre_uniformity_holds
+
+theorem szpiro_prime_condition_holds : local_index_and_tamagawa_product_bounds :=
+  weierstrass_local_index_estimate curve_prime_property_1 curve_prime_bound_1 weierstrass_local_property
+    weierstrass_prime_comparison prime_curve_property_1
+
+theorem elliptic_curve_property : sharp_szpiro_condition_8 :=
+  ⟨weierstrass_local_ideal_estimate effective_curve_prime_bound,
+    integral_curve_reduction_criterion local_curve_reduction_lemma prime_curve_property_1⟩
+
+end Corollaries_1

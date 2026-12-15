@@ -1,0 +1,8 @@
+import P.BracketQuadraticFormLe_M91966
+set_option autoImplicit false
+namespace SmoothHypersurfaces_1.EffectiveForm_1
+open estimate_le_of_index_le.ConvexCoordinateChart
+
+theorem polynomial_condition_of_normal_level : NormalLevelSubgroup → laurent_arithmetic_geometry_condition → parametric_polynomial_definability := fun k _ => PolynomialSpecialization_22.bracket_quadratic_form_le k
+
+end SmoothHypersurfaces_1.EffectiveForm_1

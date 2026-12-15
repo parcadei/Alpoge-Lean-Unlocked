@@ -1,0 +1,26 @@
+module
+public import P.ExistsAevalCompatibleSpecialization_M20419
+public import P.WeightEqHeadAddSum_M96729
+public import P.ExistsCommonPolynomialDenominator_M43471
+public import P.FiniteIntegerIndexCondition_M08982
+public import P.NumberFieldFiniteConditionHolds_M28399
+public import P.AbsoluteValueConditionHolds_M78025
+public import P.FinitePlaceIdealPrime_M64975
+public import P.AbsoluteValueReductionHolds_M64418
+public import P.LogWeightedRatio_M81783
+public import P.LogHeightNatCastLeFinrankMulLog_M97056
+public import P.OneLeMaximalWeight_M50014
+public import P.MemBinaryPadicWeightFiltrationOfLe_M50491
+public import P.MemBinaryPadicWeightFiltrationOfLe_M20122
+public import P.FinitePolynomialFamilyBound_M18603
+
+@[expose] public section
+
+namespace w_arith.V.ArithmeticReduction
+
+theorem number_field_reduction_of_local_congruence (padic_matrix_local_exactness : ∀ (p : ℕ) [Fact p.Prime], w_arith.exists_symplectic_action_with_shift.DifferentialExactness.comparison_map_specialization_condition p (Ari_102.PrimeLocalAnalysis.padic_matrix_set_transform p))
+    (family : local_taylor_congruence.exists_filtered_scaled_etale_chart) : intermediate_field_hypothesis :=
+  arithmetic_bounds_of_prime_data padic_matrix_local_exactness family polynomial_specialization_bound_5 number_field_absolute_bound_holds_1 absolute_value_product_formula finite_integer_index_condition number_field_finite_condition_holds absolute_value_condition_holds_6
+    contract_prime absolute_value_log_bound_1 absolute_value_extension_condition_holds_2 absolute_value_reduction_holds absolute_value_comparison_condition_holds polynomial_vanishing_criterion number_field_polynomial_prime_bound finite_polynomial_family_bound_2
+
+end w_arith.V.ArithmeticReduction

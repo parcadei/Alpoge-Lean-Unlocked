@@ -1,0 +1,39 @@
+import P.ValuationIdealStatement_M50354
+import P.LocalComponentLifting_M72276
+import P.IntegralOutsideOfPow_M93757
+import P.PrimeSpecializationOfUniformizer_M33104
+import P.FiniteResidueProperty_M54124
+import P.TenVariableDegreeInduction_M47561
+import P.RingMapCompCompatible_M08953
+import P.RingMapCompCompatible_M13767
+import P.BinaryPolynomialValueMap_M79712
+import P.CoordinateFactorMap_M82136
+import P.ExistsQuarticDuplicationMatrix_M08645
+import P.RingMapCompCompatible_M66778
+import P.TenVariableDegreeInduction_M36785
+import P.ValuationCoePosOfNeZero_M58384
+
+namespace w_arith.PolynomialLinearAlgebra_1.valuation_operator_compatibility.germ_derivation_compatibility
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  rational_finset := evaluation_eq_of_intertwining
+  finite_ring_data := auxiliary_bound_condition_holds
+  polynomial_system_eq := arithmetic_finiteness_principle_holds
+  valuation_finset := finite_valuation_result
+  polynomial_valuation_6 := valuation_constraint_of_cell
+  coefficient_valuation_1 := core_property_of_polynomial_valuation
+  algebra_condition_of_core_hypotheses := submodule_valuation_property
+
+theorem algebra_condition_of_core_hypotheses (meromorphic_condition : meromorphic_continuity_condition_1) (cells : Genus_1.OppositeUnipotentFactorization.CoreHypotheses) (finite_valuation_data : ResidueMetricCompatibility) (base_hypothesis_2 : exists_divisor_with_noncoprime_reduction)
+    (analytic_continuity_eq_1 : BoxMeasureSpace.analytic_differentiation_condition) (analytic_fin_spec : BoxMeasureSpace.analytic_splitting_after_power_substitution) : valuation_differential_condition := by
+  have valuation_property_1 := Genus_1.PowerSeriesIntegralModel.valuation_ideal_statement
+  have core_condition_12 := Genus_1.PowerSeriesIntegralModel.analytic_section_property_1
+  have regularity_condition_2 := Genus_1.PowerSeriesIntegralModel.continuous_bound_of_local_data core_condition_12
+  have comparison_condition_7 := Genus_1.PowerSeriesIntegralModel.core_property_of_analytic_valuation analytic_continuity_eq_1 analytic_fin_spec core_condition_12
+  have residue_data_1 := Genus_1.PowerSeriesIntegralModel.finite_residue_property
+  have compatibility_condition_10 := Genus_1.PowerSeriesIntegralModel.finite_nat_result cells
+  have core_condition_20 := Genus_1.PowerSeriesIntegralModel.integral_cell_reduction cells comparison_condition_7
+  exact model_lifting_principles_1.top ⟨meromorphic_condition, cells, finite_valuation_data, base_hypothesis_2, valuation_property_1, core_condition_12, regularity_condition_2, residue_data_1,
+    compatibility_condition_10, core_condition_20⟩
+
+end w_arith.PolynomialLinearAlgebra_1.valuation_operator_compatibility.germ_derivation_compatibility

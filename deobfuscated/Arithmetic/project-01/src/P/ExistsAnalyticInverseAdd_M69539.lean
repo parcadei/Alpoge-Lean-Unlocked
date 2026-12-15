@@ -1,0 +1,5 @@
+import P.RationalBoxApproximation_M48317
+import P.ExistsBoundedCounterexampleCondition_M67016
+set_option autoImplicit false
+
+theorem CanonicalHeights_1.P.exi_104 : CanonicalHeights_1.integral_form_condition := CanonicalHeights_1.P.polynomial_order_condition.exists_quartic_duplication_matrix

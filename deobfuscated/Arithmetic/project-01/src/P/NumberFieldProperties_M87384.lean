@@ -1,0 +1,9 @@
+import P.UniformizationComparisonOfKernelAndAct_M41952
+import P.IntegralFrameRootEstimate_M84887
+import P.ExistsAffineRatioCover_M64154
+
+namespace NumberFieldEmbeddings_1
+
+theorem number_field_properties : arithmetic_geometry_condition_6 ∧ number_field_geometry_condition ∧ arithmetic_variety_condition_5 := ⟨field_extension_condition_holds, number_field_differential_property, arithmetic_variety_condition_holds_1⟩
+
+end NumberFieldEmbeddings_1

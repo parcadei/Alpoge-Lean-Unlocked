@@ -1,0 +1,8 @@
+import P.CommutingNilpotentDerivationReduction_M35277
+import P.OfIntegerRingCondition_M45062
+
+namespace AbelianSetting_1
+
+theorem geometric_core_condition : lang_silverman_ackermann_bounds := of_integer_ring_condition NumberFieldEmbeddings_1.exponential_integrability_flag_lifting.integer_ring_of_bounds
+
+end AbelianSetting_1

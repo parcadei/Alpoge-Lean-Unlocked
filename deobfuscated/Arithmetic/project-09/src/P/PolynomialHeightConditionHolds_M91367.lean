@@ -1,0 +1,41 @@
+import P.AddMulLeIterate_M00028
+import P.AugmentedMinorScaleColumns_M24885
+import P.LogPowerProductExpansion_M72082
+import P.ProdMulPowLePow_M39545
+import P.ExistsBoundedTensorExtension_M27387
+import P.GenusHeightBound_M76530
+import P.SubalgebraFiberEstimate_M25488
+import P.FiniteFieldCriterion_M12895
+import P.HomogeneousLinearCombination_M79363
+import P.IndependentEvaluationCriterion_M55340
+import P.ExistsAuxiliaryOfOrbitApproximation_M23089
+import P.ArithmeticDegreeEstimate_M67748
+import P.EvalSubstEqNestedEval_M50902
+import P.HomogeneousLinearCombination_M75627
+import P.AugmentedMinorDiv_M57846
+import P.AugmentedMinorScaleColumns_M74212
+import P.ExistsSumMulOfMemGen_M84862
+import P.HomogeneousExponentInjective_M88199
+import P.CoeffNatAbsSumAddLe_M24777
+import P.CoeffNatAbsSumAddLe_M29099
+import P.CoeffLinearForm_M67233
+import P.HomogeneousComponentMulLeft_M91828
+import P.HomogeneousActionDetMul_M01896
+import P.SubstMul_M38891
+import P.HomogeneousActionDetFormula_M25227
+import P.HomogeneousActionDetMul_M42880
+
+namespace w_arith.witt_homogeneous_certificate
+
+open polynomial_height_condition_1 AmpleCotangent_1.PolynomialHeights
+
+theorem polynomial_height_condition_holds_1 : polynomial_height_condition_1 :=
+  tangent_height_inequality_1 log_height_le_tangent_height_empty
+    (number_field_absolute_value_bound_26 coordinate_relation_ideal finite_field_criterion_4 common_zero_is_origin absolute_value_estimate_13 intermediate_field_span polynomial_span_condition_4
+      (polynomial_absolute_value_bound_2 finite_field_criterion_4 absolute_value_estimate_13 multivariate_polynomial_identity_7 chart_change_formula exists_normalized_basis_with_minor_bound matrix_entry_bound_2
+        det_homogeneous_substitution (multivariate_polynomial_criterion_32 matrix_substitution_criterion homogeneous_action_det_formula matrix_substitution_condition) mv_polynomial_absolute_value_condition_1 absolute_value_bound_holds_2 local_coefficient_sup_estimate
+        scale_weight_2)
+      arithmetic_degree_estimate_1)
+    exists_bounded_tensor_extension gen_105
+
+end w_arith.witt_homogeneous_certificate

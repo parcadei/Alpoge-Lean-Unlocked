@@ -1,0 +1,42 @@
+import P.FlatBoundOfSurjectiveTests_M80078
+import P.SumProdDivPow_M45668
+import P.ExistsHeightPairAndMatrixConvexity_M67226
+import P.EffectiveFormBoundMono_M42441
+import P.NumberFieldValuationConditionHolds_M28132
+import P.ExistsPolynomialOfIndependentRatios_M54371
+import P.EffectiveFormBoundMono_M44383
+import P.LogHeightCoordinateLe_M23819
+import P.ExceptionalMono_M91683
+import P.UniformBombieriLang_M84141
+import P.PolynomialHeightCriterion_M57268
+import P.TangentTransfer_M01445
+import P.ComputableNumberFieldParameter_M67498
+
+noncomputable section
+namespace w_arith.NumberFieldProjectiveHeights
+
+open w_arith.V w_arith.V.EffectiveForm_1 w_arith.V.EffectiveHeightBounds AbcStatement_1
+
+theorem integral_family_conditions (global_valuation_condition_holds_1 : HeightTransfer_1.arithmetic_field_condition_3) (transfer : HeightTransfer_1.field_absolute_bound)
+    (sections : Lang_1.number_field_extension_condition_10) (effective_form_bombieri_lang_height : bombieri_lang_height_conjecture)
+    (arithmetic_and_local_generator_bounds : computable_field_condition) : derivation_valuation_condition :=
+  (flat_bound_of_surjective_tests global_valuation_condition_holds_1 transfer sections effective_form_bombieri_lang_height bombieri_lang_height_bound_holds_1 bombieri_lang_height_condition_holds_2 number_field_valuation_condition_holds_5 number_field_mv_polynomial_property
+    local_valuation_bound_holds_3 continuous_derivative_1 height_comparison_condition_holds_2).1 arithmetic_and_local_generator_bounds
+
+theorem sharp_abc_reduction (global_valuation_condition_holds_1 : HeightTransfer_1.arithmetic_field_condition_3) (transfer : HeightTransfer_1.field_absolute_bound)
+    (sections : Lang_1.number_field_extension_condition_10) (effective_form_bombieri_lang_height : bombieri_lang_height_conjecture)
+    (arithmetic_and_local_generator_bounds : computable_field_condition_1) : weighted_order_bound :=
+  (flat_bound_of_surjective_tests global_valuation_condition_holds_1 transfer sections effective_form_bombieri_lang_height bombieri_lang_height_bound_holds_1 bombieri_lang_height_condition_holds_2 number_field_valuation_condition_holds_5 number_field_mv_polynomial_property
+    local_valuation_bound_holds_3 continuous_derivative_1 height_comparison_condition_holds_2).2 arithmetic_and_local_generator_bounds
+
+theorem height_bounds_of_derivation_valuation (h : derivation_valuation_condition) : parameter_fiber_height_bound_condition ∧ coordinate_log_height_of_independent_ratios :=
+  ⟨(uniform_bombieri_lang_1 exists_height_pair_and_matrix_convexity weierstrass_scale).1 h.2.1, (uniform_bombieri_lang_1 exists_height_pair_and_matrix_convexity weierstrass_scale).2.2 h.2.2.1⟩
+
+theorem number_field_comparison_of_duality (good : Num_100 height_growth_bound) (h : weighted_order_bound) : chart_fiber_height_condition :=
+  (uniform_bombieri_lang_1 exists_height_pair_and_matrix_convexity height_growth_bound).2.1 good h.2.1
+
+theorem computable_bound_of_witt_certificate (named : witt_homogeneous_certificate.ExplicitInequalities_1) (bound : witt_homogeneous_certificate.universal_parameter_bound)
+    (h : NumberFieldPolynomials_2.degree_coefficient_bounds genus_degree_bound_5 fun g d => genus_degree_bound_5 (g + d)) : number_field_parameter_condition_1 :=
+  ⟨computable_polynomial_degree_scale, computable_polynomial_height_scale, uniform_bound_of_polynomial_height polynomial_height_criterion named bound h⟩
+
+end w_arith.NumberFieldProjectiveHeights

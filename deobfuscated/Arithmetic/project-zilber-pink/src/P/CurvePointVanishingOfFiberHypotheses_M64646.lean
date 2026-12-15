@@ -1,0 +1,5 @@
+import P.AdaptedFamilyOfThetaRelations_M12833
+import P.IsTermGroupedCoefficients_M97021
+
+theorem BasicConstructions.curve_point_vanishing_of_fiber_hypotheses : finite_scale_index.is_adapted_family :=
+  finite_scale_index.WeightedAutomorphyFactor.adapted_family_of_theta_relations BasicConstructions.quadratic_growth_remainder_bounds (BasicConstructions.analytic_ball_condition_of_paired_core ⟨⟩) (BasicConstructions.finite_exponential_bound_of_core ⟨⟩) (BasicConstructions.integral_condition_of_paired ⟨⟩) (BasicConstructions.valuative_matrix_of_paired_core ⟨⟩)

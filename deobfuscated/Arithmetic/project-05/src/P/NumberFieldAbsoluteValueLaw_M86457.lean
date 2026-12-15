@@ -1,0 +1,17 @@
+module
+public import P.LogCoefficientBound_M65505
+public import P.AevalCompAlgHom_M14550
+public import P.AlgOfSizeMono_M48353
+public import P.AlgOfSizeMono_M87041
+public import P.AlgOfSizeMono_M74407
+public import P.AlgOfSizeMono_M15352
+
+@[expose] public section
+
+namespace w_arith.V.EffectiveHeightBounds.HeightTransfer_1
+open w_arith.Variants_1.residue_model_polynomial_vector_condition.AbsoluteValueFamily
+
+theorem number_field_absolute_value_law_1 : global_absolute_value_condition_1 :=
+  is_archimedean_place_2 log_coefficient_bound number_field_absolute_value_condition_53 matrix_absolute_value_bound_6 number_field_absolute_value_bound_18 absolute_value_size_principle
+
+end w_arith.V.EffectiveHeightBounds.HeightTransfer_1

@@ -1,0 +1,15 @@
+module
+public import P.AlgebraMapMemAdjoinOfGenerators_M46107
+public import P.CurveFunctionFieldTensorSquareIsDomain_M82274
+public import P.EtaleChartIsScalarTower_M73742
+public import P.ExistsCountableCompatibleExtension_M39812
+
+@[expose] public section
+
+namespace Corollaries_1.Curves_1
+
+theorem curve_linear_independence : Corollaries_1.Curves_1.invariant_set_absolute_valuation_condition :=
+  w_arith.tower_pairing_criterion.intermediate_field_root_property w_arith.tower_pairing_criterion.curve_function_field_tensor_square_is_domain w_arith.tower_pairing_criterion.tensor_fraction_base_change_holds
+    w_arith.tower_pairing_criterion.tensor_fraction_derivation_exists
+
+end Corollaries_1.Curves_1

@@ -1,0 +1,15 @@
+import P.FiniteFieldSolutionCondition_M75044
+import P.TranslatedModularNormOne_M53048
+import P.QuotientSizeOfReindex_M59942
+import P.SpecializationSumInlIff_M52617
+import P.NumberFieldSolutionCondition_M65662
+import P.OneLeIntegralBound_M70903
+import P.CommutingNilpotentDerivationReduction_M93439
+
+namespace w_arith.FieldPointFunctor
+open w_arith.Variants_1.FieldPointFunctor.number_field_integrality_condition_34
+
+theorem number_field_integrality_condition_holds_2 : number_field_integrality_condition_34 :=
+  commuting_nilpotent_derivation_reduction (polynomial_bound_of_solution_degree finite_field_solution_condition solution_degree_estimate) solution_height_estimate number_field_solution_condition solution_count_estimate
+
+end w_arith.FieldPointFunctor

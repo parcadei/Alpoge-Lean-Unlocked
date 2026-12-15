@@ -1,0 +1,17 @@
+module
+public import P.TotalDegreePderivLeOfLeSucc_M89218
+public import P.PolynomialSpecializationConditionHolds_M77366
+public import P.PolynomialCoefficientConditionHolds_M89201
+public import P.AevalWittConstantCoeff_M38059
+public import P.EvVariable_M74055
+public import P.MultivariateDegreeHypothesisHolds_M05698
+
+@[expose] public section
+
+namespace w_arith.V.CoprimeSumHypotheses
+
+theorem polynomial_evaluation_condition_holds_3 : polynomial_evaluation_condition_39 :=
+  multivariate_degree_hypothesis_holds multivariate_polynomial_condition_holds_6 polynomial_specialization_condition_holds_8 polynomial_coefficient_condition_holds_8
+    polynomial_specialization_criterion_holds polynomial_degree_condition_holds_13
+
+end w_arith.V.CoprimeSumHypotheses

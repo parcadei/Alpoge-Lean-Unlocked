@@ -1,0 +1,27 @@
+module
+
+public import P.SubmodulePreorderSmul_M45478
+public import P.PrimeSetConditionHolds_M58221
+public import P.PrimeFinsetConditionHolds_M12799
+public import P.WeightedMatrixAtZero_M66566
+public import P.FiltrationPairCompatibleIinf_M99630
+public import P.AssemblePadicTermsAppend_M35491
+public import P.SubmodulePreorderTrans_M78345
+public import P.IntegralGeneratorModPrime_M86447
+public import P.InducedElementMapSmul_M83766
+public import P.TorsionUnitAction_M17900
+public import P.CongruenceMapFixesBaseChange_M28949
+public import P.PrimePowerSubmoduleCriterion_M76819
+public import P.CongruenceFixesHyperplane_M30807
+public import P.EventuallyTransferToAlgClosedFields_M13248
+
+@[expose] public section
+
+namespace ExtendedRiemannHypothesis_1.PrimeReduction_3
+open ExactFibreBounds ExactFibreBounds.discriminant_error_bound
+
+theorem prime_residue_condition_is_valid : congruence_lines_of_padic_word_evaluation :=
+  prime_bound_of_digit_estimates prime_set_condition_holds prime_finset_condition_holds_4 square_corner_bound prime_finset_condition_holds_5 prime_list_of_finset_holds prime_set_bound_holds finite_prime_bound_holds_1 prime_subset_condition_holds prime_submodule_criterion_2
+    finite_prime_bound_holds prime_power_submodule_criterion prime_finset_estimate_holds prime_residue_finiteness
+
+end ExtendedRiemannHypothesis_1.PrimeReduction_3

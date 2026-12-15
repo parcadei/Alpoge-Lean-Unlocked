@@ -1,0 +1,110 @@
+import P.DifferentialMembershipIff_M72621
+import P.PlaneInterpolationBound_M38612
+import P.ComparisonBoundConditionHolds_M71609
+import P.WeierstrassCoefficientsOfFrame_M68047
+import P.NonsingularCoordinateInjective_M61804
+import P.IndexedCoordinateData_M13342
+import P.PermEqOfLtIff_M85131
+import P.NormRootLeOfEvalCoeffBounds_M97366
+import P.ExpNatMulAddTwoPi_M99895
+import P.ContinuousPolynomialEstimate_M92103
+import P.IsCoveringMapOnSeparableRoots_M66041
+import P.ValuationComparisonOfLinearForms_M84013
+import P.ContinuousComplexMk_M67117
+import P.EventuallyBallSubsetRectangle_M98078
+import P.ContinuousHorizontalLine_M95010
+import P.WeightedScaleEval_M80797
+import P.ProjectionIsCoveringMap_M05061
+import P.MonotoneSubadditivePullback_M15196
+import P.ListProductAppend_M40662
+import P.AnalyticOrderUnique_M10620
+import P.SumPullbackEqOfBilinearFormEq_M95357
+import P.PolynomialContinuityResult_M39730
+import P.NotClosedOfNotClosed_M09283
+import P.ComplexGroupContinuity_M29824
+import P.ExistsCommonNumberField_M97419
+import P.IntegerContinuityProperty_M17026
+import P.IsOpenMeromorphicDomain_M03039
+import P.FgAdjoinAndIsTranscendenceBasis_M62009
+import P.WeightedScaleEval_M42350
+import P.ExistsContinuousRootBranch_M23826
+import P.EvalProdLinearFactors_M57999
+import P.NotClosedOfNotClosed_M29796
+import P.EventuallyPrescribedLocalFactors_M78954
+import P.EventuallyPrescribedLocalFactors_M69109
+import P.FinitePolynomialCondition_M23125
+import P.FinsetListCondition_M82775
+import P.TendstoMatrixFamilyEstimate_M25764
+import P.ExistsPositiveFiniteSeparation_M84569
+import P.ContinuousPolynomialCriterion_M36583
+import P.IndexEqOfSameStripPoint_M89882
+import P.FiniteTypeFilterCondition_M54765
+import P.ComplexContinuityCondition_M58393
+import P.PolynomialContinuityCriterion_M34376
+import P.EventuallySmallCircles_M46213
+import P.EventuallySmallCircles_M02619
+import P.AnalyticContinuityProperty_M21115
+import P.GrowthExponentUnique_M23993
+
+namespace w_arith.PolynomialLinearAlgebra_1.valuation_operator_compatibility.endpoint_order_condition
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  analytic_result_eq := analytic_continuity_condition_57
+  analytic_witness_eq := continuous_analytic_condition_1
+  continuous_polynomial_eq_1 := continuous_polynomial_condition_19
+  polynomial_finset_eq := polynomial_finset_condition
+  finite_sum_eq := finite_index_condition_21
+  continuous_finset_eq_1 := continuity_finset_condition
+  finite_index_eq_4 := continuity_finite_type_condition
+  finite_polynomial_condition := finite_polynomial_condition_15
+  finite_index_set_condition := finset_list_condition_1
+  integer_filter_condition_1 := integer_filter_condition
+  finset_eq := polynomial_continuity_condition_9
+  polynomial_continuity_eq := continuous_polynomial_criterion
+  finite_set_result_eq := finite_type_finset_condition
+  finite_filter_eq := finite_type_filter_condition
+  continuity_condition_4 := complex_continuity_condition
+  continuous_polynomial_eq_2 := polynomial_continuity_criterion_4
+  continuity_eq_1 := continuous_polynomial_property_2
+  rational_substitution_poly := analytic_continuity_criterion_5
+  analytic_eq := analytic_continuity_property_6
+  analytic_family_condition_holds_1 := logarithmic_continuity_condition
+
+theorem exists_bounded_integral_vectors : Curves_1 := by
+  have group_bound_data := FiniteGroupActions.group_bound_data
+  have group_condition_2 := Order.model_lifting_principles_1.group_condition_2
+  have finite_index_condition_8 := Order.model_lifting_principles_1.finite_index_condition_8
+  have finite_coordinate_condition_6 := Order.model_lifting_principles_1.finite_coordinate_condition_6
+  have real_spec := BoxMeasureSpace.real_continuity_estimate group_condition_2
+  have geometric_matrix_result := BoxMeasureSpace.comparison_bound_condition_holds finite_index_condition_8 finite_coordinate_condition_6
+  have analytic_continuity_eq_1 := BoxMeasureSpace.analytic_differential_estimate
+  have polynomial_finset_eq_1 := BoxMeasureSpace.finite_polynomial_bound_5 geometric_matrix_result analytic_continuity_eq_1
+  have indexed_block_matrix := BoxMeasureSpace.indexed_coordinate_data
+  have finite_index_eq_3 := BoxMeasureSpace.finite_coordinate_continuity_1
+  have analytic_fin_spec := BoxMeasureSpace.analytic_derivative_estimate_2 analytic_continuity_eq_1
+  have nested := BoxMeasureSpace.polynomial_continuity_bound_2 real_spec analytic_continuity_eq_1 indexed_block_matrix finite_index_eq_3
+  have infinity := BoxMeasureSpace.continuous_polynomial_estimate_1 analytic_continuity_eq_1
+  have complex_real_eq := BoxMeasureSpace.differential_continuity_estimate analytic_continuity_eq_1 infinity
+  have continuous_polynomial_eq := BoxMeasureSpace.uniform_arithmetic_estimate_holds infinity complex_real_eq
+  have polynomial_continuity_spec := BoxMeasureSpace.polynomial_continuity_criterion complex_real_eq
+  have polynomial_continuity_6 := BoxMeasureSpace.continuous_polynomial_bound_6 complex_real_eq polynomial_continuity_spec
+  have continuous_polynomial_law := BoxMeasureSpace.polynomial_continuity_principle complex_real_eq polynomial_continuity_spec
+  have valued_polynomial_data := BoxMeasureSpace.valued_ring_property analytic_continuity_eq_1
+  have real_continuity := BoxMeasureSpace.real_continuity_bound
+  have filter_continuity := BoxMeasureSpace.filter_continuity_criterion
+  have polynomial_property := BoxMeasureSpace.finite_polynomial_estimate_2 group_bound_data complex_real_eq polynomial_continuity_spec polynomial_continuity_6
+  have polynomial_finset_spec := BoxMeasureSpace.polynomial_finset_bound_1 group_bound_data analytic_continuity_eq_1 complex_real_eq polynomial_continuity_spec polynomial_continuity_6
+  have generated_cotangent_of_homogeneous_system := BoxMeasureSpace.arithmetic_differential_estimate complex_real_eq
+  have separated := BoxMeasureSpace.polynomial_continuity_result group_bound_data analytic_continuity_eq_1 complex_real_eq polynomial_continuity_spec polynomial_continuity_6 continuous_polynomial_law generated_cotangent_of_homogeneous_system
+  have finite_index_law := BoxMeasureSpace.auxiliary_estimate_holds group_bound_data polynomial_finset_spec separated
+  have complex_continuity_eq := FiltrationBreakpoints.complex_group_continuity
+  have topological_group_condition_1 := FiltrationBreakpoints.complex_lifting_property group_condition_2 complex_continuity_eq
+  have continuity_condition := FiltrationBreakpoints.integer_continuity_property
+  exact ⟨group_bound_data, group_condition_2, real_spec, analytic_continuity_eq_1, polynomial_finset_eq_1, indexed_block_matrix, finite_index_eq_3, analytic_fin_spec, nested, complex_real_eq,
+    continuous_polynomial_eq, polynomial_continuity_spec, valued_polynomial_data, real_continuity, filter_continuity, polynomial_property, polynomial_finset_spec, finite_index_law, topological_group_condition_1, continuity_condition⟩
+
+theorem continuous_polynomial_of_radial_contraction (exists_bihomogeneous_coordinates : EquivariantRadialContraction) : analytic_order_by_discriminant_vanishing := BoxMeasureSpace.multivariate_continuity_estimate exists_bihomogeneous_coordinates exists_bounded_integral_vectors.complex_real_eq
+
+theorem analytic_family_condition_holds_1 : tower_constants_of_boundary_growth := model_lifting_principles_1.top exists_bounded_integral_vectors FiniteGroupActions.finite_filter_laws
+
+end w_arith.PolynomialLinearAlgebra_1.valuation_operator_compatibility.endpoint_order_condition

@@ -1,0 +1,13 @@
+module
+public import P.EffectiveFormBoundMono_M88373
+public import P.SelectedMonomialTransformIsHomogeneous_M16002
+public import P.ExistsChartForParameterFiber_M32172
+
+@[expose] public section
+
+namespace w_arith.AbelianHeights_1.GradedOperatorExpansion
+
+public theorem valuation_comparison_12 : valuation_comparison_bound_2 :=
+  valuation_comparison_bound_2.logarithmic_scale_bounds_1 valuation_comparison_bound_2.homogenize_at valuation_comparison_bound_2.polynomial_specialization_3
+
+end w_arith.AbelianHeights_1.GradedOperatorExpansion

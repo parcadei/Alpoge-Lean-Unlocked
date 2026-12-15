@@ -1,0 +1,7 @@
+import P.ValuationOfLieReduction_M04808
+import P.PolynomialCriterionOfValuationReductio_M34599
+import P.PairedCoreHypotheses_M13852
+
+theorem ArithmeticMatrix.point_direction_relation.finite_scale_matrix_conditions : ArithmeticDifferential.FiniteScaleHypotheses → (finite_scale_index.matrix_differential_hypothesis_1 ∧ finite_scale_index.intermediate_polynomial_condition_3 ∧ finite_scale_index.integral_extension_absolute_height_bound ∧ finite_scale_index.polynomial_degree_condition_1) ∧
+    ArithmeticMatrix.matrix_differential_hypothesis_1 ∧ ArithmeticMatrix.pullback_matrix_submodule_condition ∧ ArithmeticMatrix.intermediate_polynomial_condition_3 ∧ ArithmeticMatrix.matrix_submodule_condition_10 := fun h =>
+  ⟨⟨CoreConstructions.matrix_submodule_bound_combined h, BasicConstructions_1.homogeneous_quotient_span_eq_iff h, CoreConstructions.polynomial_criterion_of_valuation_reduction h⟩, ArithmeticMatrix.point_direction_relation.valuation_of_lie_reduction_1 h⟩

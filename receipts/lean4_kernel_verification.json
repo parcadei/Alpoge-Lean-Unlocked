@@ -1,0 +1,926 @@
+{
+  "lean_toolchain": "leanprover/lean4:v4.34.1",
+  "mathlib_rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "total_targets": 56,
+  "passed": 56,
+  "failed": 0,
+  "total_declared_theorems": 350,
+  "total_verified_axiom_reports": 350,
+  "targets": [
+    {
+      "project": "project-01",
+      "target": "Statements.BombieriLangConjectureProvedB",
+      "status": "PASS",
+      "declared_theorems": 5,
+      "verified_axiom_reports": 5,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'BombieriLangConjectureProofB.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangConjectureProofB.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangConjectureProofB.lang_vojta_generated_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangConjectureProofB.iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangConjectureProofB.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-01",
+      "target": "Statements.LangSilvermanConjectureProved",
+      "status": "PASS",
+      "declared_theorems": 9,
+      "verified_axiom_reports": 9,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'LangSilvermanConjectureProof.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LangSilvermanConjectureProof.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LangSilvermanConjectureProof.below_iff_filtered_model_lift' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LangSilvermanConjectureProof.canonical_height_polynomial_bound_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LangSilvermanConjectureProof.lang_silverman_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LangSilvermanConjectureProof.over_ground_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LangSilvermanConjectureProof.height_gap_iff_bounded_specialization' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LangSilvermanConjectureProof.iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'LangSilvermanConjectureProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-01",
+      "target": "Statements.ShafarevichVarietiesProvedA",
+      "status": "PASS",
+      "declared_theorems": 3,
+      "verified_axiom_reports": 3,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'ShafarevichVarietiesProofA.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ShafarevichVarietiesProofA.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ShafarevichVarietiesProofA.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-01",
+      "target": "Statements.ShafarevichVarietiesProvedB",
+      "status": "PASS",
+      "declared_theorems": 9,
+      "verified_axiom_reports": 9,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'ShafarevichVarietiesProofB.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ShafarevichVarietiesProofB.is_smooth_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ShafarevichVarietiesProofB.is_general_iff_field_condition' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ShafarevichVarietiesProofB.canonically_polarised_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ShafarevichVarietiesProofB.minimal_surface_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ShafarevichVarietiesProofB.general_type_linear_forms_condition' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ShafarevichVarietiesProofB.general_over_iff_field_condition' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ShafarevichVarietiesProofB.iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ShafarevichVarietiesProofB.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-01",
+      "target": "Statements.SzpiroConjectureSharpProvedF",
+      "status": "PASS",
+      "declared_theorems": 6,
+      "verified_axiom_reports": 6,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'SzpiroConjectureSharpProofF.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureSharpProofF.szpiro_field_sharp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureSharpProofF.j_invariant_height_field_sharp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureSharpProofF.generalised_szpiro_field_sharp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureSharpProofF.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureSharpProofF.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-01",
+      "target": "Statements.TorsionConjectureProved",
+      "status": "PASS",
+      "declared_theorems": 6,
+      "verified_axiom_reports": 6,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'TorsionConjectureProof.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'TorsionConjectureProof.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'TorsionConjectureProof.torsion_iff_clause' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'TorsionConjectureProof.clause_of_torsion_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'TorsionConjectureProof.iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'TorsionConjectureProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-02",
+      "target": "Statements.AbcInequalityRelativeProvedB",
+      "status": "PASS",
+      "declared_theorems": 9,
+      "verified_axiom_reports": 9,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'AbcInequalityRelativeProofB.absolute_log_height_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'AbcInequalityRelativeProofB.logarithmic_radical_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'AbcInequalityRelativeProofB.all_fields_at_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'AbcInequalityRelativeProofB.slope_two_with_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'AbcInequalityRelativeProofB.abc_slope_one_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'AbcInequalityRelativeProofB.mordell_field_term_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'AbcInequalityRelativeProofB.mordell_all_degrees_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'AbcInequalityRelativeProofB.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'AbcInequalityRelativeProofB.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-02",
+      "target": "Statements.BogomolovMiyaokaYauProved",
+      "status": "PASS",
+      "declared_theorems": 1,
+      "verified_axiom_reports": 1,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'BogomolovMiyaokaYauProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-02",
+      "target": "Statements.EffectiveFaltingsProved",
+      "status": "PASS",
+      "declared_theorems": 4,
+      "verified_axiom_reports": 4,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'EffectiveFaltingsProof.faltings_coset_bound_eq' does not depend on any axioms",
+        "'EffectiveFaltingsProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsProof.effective_faltings_of_iterated_jump' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-02",
+      "target": "Statements.EffectiveShafarevichProved",
+      "status": "PASS",
+      "declared_theorems": 1,
+      "verified_axiom_reports": 1,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'EffectiveShafarevichProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-02",
+      "target": "Statements.SharpMordellConjectureProved",
+      "status": "PASS",
+      "declared_theorems": 2,
+      "verified_axiom_reports": 2,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'SharpMordellConjectureProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SharpMordellConjectureProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-03",
+      "target": "Statements.EffectiveMordellProved",
+      "status": "PASS",
+      "declared_theorems": 4,
+      "verified_axiom_reports": 4,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'EffectiveMordellProof.plane_genus_iff_intermediate_field_equation' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveMordellProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveMordellProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveMordellProof.row' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-03",
+      "target": "Statements.EffectiveMordellSharpProvedA",
+      "status": "PASS",
+      "declared_theorems": 9,
+      "verified_axiom_reports": 9,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'EffectiveMordellSharpProofA.absolute_log_height_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveMordellSharpProofA.logarithmic_radical_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveMordellSharpProofA.all_fields_at_eq_2' does not depend on any axioms",
+        "'EffectiveMordellSharpProofA.slope_two_with_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveMordellSharpProofA.abc_slope_one_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveMordellSharpProofA.mordell_field_term_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveMordellSharpProofA.mordell_all_degrees_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveMordellSharpProofA.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveMordellSharpProofA.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-03",
+      "target": "Statements.EffectiveRidoutProved",
+      "status": "PASS",
+      "declared_theorems": 3,
+      "verified_axiom_reports": 3,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'EffectiveRidoutProof.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveRidoutProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveRidoutProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-03",
+      "target": "Statements.ErdosSzemerediProved",
+      "status": "PASS",
+      "declared_theorems": 3,
+      "verified_axiom_reports": 3,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'ErdosSzemerediProof.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ErdosSzemerediProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ErdosSzemerediProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-03",
+      "target": "Statements.FueterPolyaExplicitProved",
+      "status": "PASS",
+      "declared_theorems": 3,
+      "verified_axiom_reports": 3,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'FueterPolyaExplicitProof.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FueterPolyaExplicitProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FueterPolyaExplicitProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-03",
+      "target": "Statements.HeightConjectureProved",
+      "status": "PASS",
+      "declared_theorems": 1,
+      "verified_axiom_reports": 1,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'HeightConjectureProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-03",
+      "target": "Statements.SkolemPositivityProved",
+      "status": "PASS",
+      "declared_theorems": 5,
+      "verified_axiom_reports": 5,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'SkolemPositivityProof.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SkolemPositivityProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SkolemPositivityProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SkolemPositivityProof.row' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SkolemPositivityProof.implies' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-03",
+      "target": "Statements.SkolemProblemProved",
+      "status": "PASS",
+      "declared_theorems": 3,
+      "verified_axiom_reports": 3,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'SkolemProblemProof.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SkolemProblemProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SkolemProblemProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-03",
+      "target": "Statements.UniformMordellCountSharpProvedC",
+      "status": "PASS",
+      "declared_theorems": 5,
+      "verified_axiom_reports": 5,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'UniformMordellCountSharpProofC.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'UniformMordellCountSharpProofC.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'UniformMordellCountSharpProofC.points' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'UniformMordellCountSharpProofC.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'UniformMordellCountSharpProofC.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-04",
+      "target": "Statements.BombieriLangHeightsProvedA",
+      "status": "PASS",
+      "declared_theorems": 13,
+      "verified_axiom_reports": 13,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'BombieriLangHeightsProofA.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofA.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofA.chain_iff_projective_kobayashi_chain' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofA.hyperbolic_modulo_iff_height_exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofA.projective_level_with_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofA.general_over_iff_field_condition' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofA.projective_special_with_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofA.projective_hyperbolic_with_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofA.logarithmic_general_with_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofA.logarithmic_special_with_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofA.logarithmic_hyperbolic_with_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofA.iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofA.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-04",
+      "target": "Statements.BombieriLangHypersurfaceProved",
+      "status": "PASS",
+      "declared_theorems": 8,
+      "verified_axiom_reports": 8,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'BombieriLangHypersurfaceProof.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHypersurfaceProof.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHypersurfaceProof.one_hypersurface_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHypersurfaceProof.general_over_iff_field_condition' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHypersurfaceProof.one_hypersurface_over_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHypersurfaceProof.sized_data_exist_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHypersurfaceProof.iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHypersurfaceProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-04",
+      "target": "Statements.SerreUniformityQuestionProvedWB",
+      "status": "PASS",
+      "declared_theorems": 3,
+      "verified_axiom_reports": 3,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'SerreUniformityQuestionProofWB.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SerreUniformityQuestionProofWB.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SerreUniformityQuestionProofWB.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-04",
+      "target": "Statements.UniformBombieriLangProved",
+      "status": "PASS",
+      "declared_theorems": 3,
+      "verified_axiom_reports": 3,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'UniformBombieriLangProof.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'UniformBombieriLangProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'UniformBombieriLangProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-05",
+      "target": "Statements.BombieriLangConjectureProvedA",
+      "status": "PASS",
+      "declared_theorems": 6,
+      "verified_axiom_reports": 6,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'BombieriLangConjectureProofA.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangConjectureProofA.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangConjectureProofA.bombieri_lang_iff_scheme_form' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangConjectureProofA.bombieri_lang_scheme_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangConjectureProofA.iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangConjectureProofA.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-05",
+      "target": "Statements.BombieriLangHeightsProvedC",
+      "status": "PASS",
+      "declared_theorems": 6,
+      "verified_axiom_reports": 6,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'BombieriLangHeightsProofC.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofC.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofC.bombieri_lang_scheme_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofC.divisorial_form_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofC.iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofC.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-05",
+      "target": "Statements.EffectiveFaltingsCosetsProved",
+      "status": "PASS",
+      "declared_theorems": 34,
+      "verified_axiom_reports": 34,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'EffectiveFaltingsCosetsProof.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsCosetsProof.exists_bihomogeneous_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsCosetsProof.exists_edge_representatives' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsCosetsProof.abelian_faltings_coset_bound_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsCosetsProof.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsCosetsProof.log_cotangent_coset_bound_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsCosetsProof.list' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsCosetsProof.listSum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsCosetsProof.constant_size_eq' depends on axioms: [propext]",
+        "'EffectiveFaltingsCosetsProof.comparison_constant_eq' depends on axioms: [propext]",
+        "'EffectiveFaltingsCosetsProof.diagonal_comparison_constant_eq' depends on axioms: [propext]",
+        "'EffectiveFaltingsCosetsProof.auxiliary_constant_eq' depends on axioms: [propext]",
+        "'EffectiveFaltingsCosetsProof.constant_m_eq' depends on axioms: [propext]",
+        "'EffectiveFaltingsCosetsProof.constant_c_eq' depends on axioms: [propext]",
+        "'EffectiveFaltingsCosetsProof.constant_h_eq' depends on axioms: [propext]",
+        "'EffectiveFaltingsCosetsProof.derivative_constant_eq' depends on axioms: [propext]",
+        "'EffectiveFaltingsCosetsProof.constant_zero_eq' depends on axioms: [propext]",
+        "'EffectiveFaltingsCosetsProof.primitive_element_constant_eq' depends on axioms: [propext]",
+        "'EffectiveFaltingsCosetsProof.norm_form_constant_eq' depends on axioms: [propext]",
+        "'EffectiveFaltingsCosetsProof.relative_constant_eq_packing_degree_bound' depends on axioms: [propext]",
+        "'EffectiveFaltingsCosetsProof.block_size_eq' depends on axioms: [propext]",
+        "'EffectiveFaltingsCosetsProof.effective_jump_eq' does not depend on any axioms",
+        "'EffectiveFaltingsCosetsProof.base_bound_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsCosetsProof.vojta_bound_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsCosetsProof.vojta_constant_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsCosetsProof.effective_vojta_iteration' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsCosetsProof.ackermann_bounds_iff_sharp_mordell_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsCosetsProof.cut' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsCosetsProof.cut_out_in_weight_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsCosetsProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsCosetsProof.explicit_faltings_cosets_with_vojta_constant' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsCosetsProof.faltings_cosets_ackermann_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsCosetsProof.faltings_cosets_cut_out_in_weight' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsCosetsProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-05",
+      "target": "Statements.FueterPolyaConjectureProvedB",
+      "status": "PASS",
+      "declared_theorems": 62,
+      "verified_axiom_reports": 62,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'FueterPolyaConjectureProofB.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FueterPolyaConjectureProofB.constantSizeC_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.comparisonConstant_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.comparisonConstantDiagonal_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.auxiliaryConstant_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.constantM_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.constantC_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.constantH_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.derivativeConstant_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.constantZero_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.primitiveElementConstant_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.normFormConstant_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.cRel' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.blockSize_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa2_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa3_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa4_1' does not depend on any axioms",
+        "'FueterPolyaConjectureProofB.kappa5_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa6_1' does not depend on any axioms",
+        "'FueterPolyaConjectureProofB.kappa7_1' does not depend on any axioms",
+        "'FueterPolyaConjectureProofB.kappa8_1' does not depend on any axioms",
+        "'FueterPolyaConjectureProofB.kappa9_1' does not depend on any axioms",
+        "'FueterPolyaConjectureProofB.kappa10_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa11_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa12_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa13_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa14_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa15_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa16_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa17_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa_eq_recursive_packing_bound' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.recursive_packing_bound' depends on axioms: [propext, Quot.sound]",
+        "'FueterPolyaConjectureProofB.kappa19_1' depends on axioms: [propext, Quot.sound]",
+        "'FueterPolyaConjectureProofB.kappa20_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa21_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa22_1' depends on axioms: [propext, Quot.sound]",
+        "'FueterPolyaConjectureProofB.kappa23_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa24_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa25_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa26_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa27_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa28_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa29_1' depends on axioms: [propext, Quot.sound]",
+        "'FueterPolyaConjectureProofB.kappa30_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa31_1' does not depend on any axioms",
+        "'FueterPolyaConjectureProofB.kappa32_1' does not depend on any axioms",
+        "'FueterPolyaConjectureProofB.kappa33_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa34_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa35_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa36_1' does not depend on any axioms",
+        "'FueterPolyaConjectureProofB.kappa37_1' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FueterPolyaConjectureProofB.kappa38_1' depends on axioms: [propext]",
+        "'FueterPolyaConjectureProofB.kappa39_1' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FueterPolyaConjectureProofB.kappa40_1' does not depend on any axioms",
+        "'FueterPolyaConjectureProofB.kappa41_1' depends on axioms: [propext, Quot.sound]",
+        "'FueterPolyaConjectureProofB.subspaceConstant_1' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FueterPolyaConjectureProofB.sumOfTwoBounds_1' does not depend on any axioms",
+        "'FueterPolyaConjectureProofB.termsConst' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FueterPolyaConjectureProofB.rational_values_deduction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FueterPolyaConjectureProofB.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FueterPolyaConjectureProofB.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FueterPolyaConjectureProofB.exists_int_of_linear_tests' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-05",
+      "target": "Statements.SzpiroConjectureProvedA",
+      "status": "PASS",
+      "declared_theorems": 7,
+      "verified_axiom_reports": 7,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'SzpiroConjectureProofA.abc_tower_eq' depends on axioms: [propext]",
+        "'SzpiroConjectureProofA.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureProofA.sharp_constant_eq' depends on axioms: [propext, Quot.sound]",
+        "'SzpiroConjectureProofA.sum_assignment_terms' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureProofA.eq_of_valuation_sub_lt_one' does not depend on any axioms",
+        "'SzpiroConjectureProofA.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureProofA.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-06",
+      "target": "Statements.EffectiveMordellSharpProvedB",
+      "status": "PASS",
+      "declared_theorems": 10,
+      "verified_axiom_reports": 10,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'EffectiveMordellSharpProofB.absolute_log_height_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveMordellSharpProofB.logarithmic_radical_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveMordellSharpProofB.all_fields_at_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveMordellSharpProofB.slope_two_with_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveMordellSharpProofB.abc_slope_one_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveMordellSharpProofB.mordell_field_term_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveMordellSharpProofB.mordell_all_degrees_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveMordellSharpProofB.siegel_eq_arithmetic_siegel' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveMordellSharpProofB.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveMordellSharpProofB.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-06",
+      "target": "Statements.SerreUniformityQuestionProvedWA",
+      "status": "PASS",
+      "declared_theorems": 4,
+      "verified_axiom_reports": 4,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'SerreUniformityQuestionProofWA.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SerreUniformityQuestionProofWA.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SerreUniformityQuestionProofWA.cut' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SerreUniformityQuestionProofWA.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-06",
+      "target": "Statements.VojtaConjectureProved",
+      "status": "PASS",
+      "declared_theorems": 1,
+      "verified_axiom_reports": 1,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'VojtaConjectureProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-07",
+      "target": "Statements.FueterPolyaConjectureProvedA",
+      "status": "PASS",
+      "declared_theorems": 3,
+      "verified_axiom_reports": 3,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'FueterPolyaConjectureProofA.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FueterPolyaConjectureProofA.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FueterPolyaConjectureProofA.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-07",
+      "target": "Statements.PolynomialValuesProvedA",
+      "status": "PASS",
+      "declared_theorems": 6,
+      "verified_axiom_reports": 6,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'PolynomialValuesProofA.absolute_log_height_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'PolynomialValuesProofA.logarithmic_radical_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'PolynomialValuesProofA.all_fields_at_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'PolynomialValuesProofA.slope_two_with_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'PolynomialValuesProofA.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'PolynomialValuesProofA.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-07",
+      "target": "Statements.PolynomialValuesProvedB",
+      "status": "PASS",
+      "declared_theorems": 5,
+      "verified_axiom_reports": 5,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'PolynomialValuesProofB.absolute_log_height_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'PolynomialValuesProofB.logarithmic_radical_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'PolynomialValuesProofB.all_fields_at_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'PolynomialValuesProofB.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'PolynomialValuesProofB.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-07",
+      "target": "Statements.SerreUniformityQuestionProvedWD",
+      "status": "PASS",
+      "declared_theorems": 3,
+      "verified_axiom_reports": 3,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'SerreUniformityQuestionProofWD.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SerreUniformityQuestionProofWD.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SerreUniformityQuestionProofWD.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-08",
+      "target": "Statements.SerreUniformityQuestionProvedWC",
+      "status": "PASS",
+      "declared_theorems": 3,
+      "verified_axiom_reports": 3,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'SerreUniformityQuestionProofWC.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SerreUniformityQuestionProofWC.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SerreUniformityQuestionProofWC.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-08",
+      "target": "Statements.UniformMordellCountProved",
+      "status": "PASS",
+      "declared_theorems": 3,
+      "verified_axiom_reports": 3,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'UniformMordellCountProof.bound' depends on axioms: [propext, Quot.sound]",
+        "'UniformMordellCountProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'UniformMordellCountProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-08",
+      "target": "Statements.UniformMordellCountSharpProvedM",
+      "status": "PASS",
+      "declared_theorems": 8,
+      "verified_axiom_reports": 8,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'UniformMordellCountSharpProofM.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'UniformMordellCountSharpProofM.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'UniformMordellCountSharpProofM.points' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'UniformMordellCountSharpProofM.differential_membership_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'UniformMordellCountSharpProofM.is_model_iff_integral_projective_family' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'UniformMordellCountSharpProofM.model' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'UniformMordellCountSharpProofM.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'UniformMordellCountSharpProofM.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-09",
+      "target": "Statements.BombieriLangHeightsProvedD",
+      "status": "PASS",
+      "declared_theorems": 5,
+      "verified_axiom_reports": 5,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'BombieriLangHeightsProofD.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofD.chain_iff_projective_kobayashi_chain' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofD.hyperbolic_modulo_iff_height_exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofD.iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'BombieriLangHeightsProofD.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-10",
+      "target": "Statements.SzpiroConjectureProvedB",
+      "status": "PASS",
+      "declared_theorems": 10,
+      "verified_axiom_reports": 10,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'SzpiroConjectureProofB.abc_tower_eq' depends on axioms: [propext]",
+        "'SzpiroConjectureProofB.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureProofB.globally_minimal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureProofB.size_root_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureProofB.integer_constant_eq' depends on axioms: [propext, Quot.sound]",
+        "'SzpiroConjectureProofB.ogg_values_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureProofB.period_quadratic_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureProofB.conductor_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureProofB.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureProofB.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-10",
+      "target": "Statements.SzpiroConjectureSharpProvedQ",
+      "status": "PASS",
+      "declared_theorems": 16,
+      "verified_axiom_reports": 16,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'SzpiroConjectureSharpProofQ.abc_tower_eq' depends on axioms: [propext]",
+        "'SzpiroConjectureSharpProofQ.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureSharpProofQ.two_cubic_shifted_form' depends on axioms: [propext]",
+        "'SzpiroConjectureSharpProofQ.curve_area_eq_corollaries_curve_area' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureSharpProofQ.faltings_height_int_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureSharpProofQ.nonsingular_points_eq_corollaries_points' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureSharpProofQ.local_index_eq_root' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureSharpProofQ.tamagawa_product_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureSharpProofQ.globally_minimal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureSharpProofQ.size_root_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureSharpProofQ.integer_constant_eq' depends on axioms: [propext, Quot.sound]",
+        "'SzpiroConjectureSharpProofQ.ogg_values_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureSharpProofQ.period_quadratic_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureSharpProofQ.conductor_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureSharpProofQ.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SzpiroConjectureSharpProofQ.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-11",
+      "target": "Statements.AbcInequalityRationalsProved",
+      "status": "PASS",
+      "declared_theorems": 3,
+      "verified_axiom_reports": 3,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'AbcInequalityRationalsProof.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'AbcInequalityRationalsProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'AbcInequalityRationalsProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-11",
+      "target": "Statements.ClassGroupsAndFieldsProved",
+      "status": "PASS",
+      "declared_theorems": 3,
+      "verified_axiom_reports": 3,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'ClassGroupsAndFieldsProof.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ClassGroupsAndFieldsProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ClassGroupsAndFieldsProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-11",
+      "target": "Statements.EffectiveRothProved",
+      "status": "PASS",
+      "declared_theorems": 3,
+      "verified_axiom_reports": 3,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'EffectiveRothProof.definitions_eq_2' depends on axioms: [propext]",
+        "'EffectiveRothProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveRothProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-11",
+      "target": "Statements.EffectiveSubspaceProved",
+      "status": "PASS",
+      "declared_theorems": 3,
+      "verified_axiom_reports": 3,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'EffectiveSubspaceProof.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveSubspaceProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveSubspaceProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-11",
+      "target": "Statements.MordellPlaneCurvesProved",
+      "status": "PASS",
+      "declared_theorems": 3,
+      "verified_axiom_reports": 3,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'MordellPlaneCurvesProof.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MordellPlaneCurvesProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MordellPlaneCurvesProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-12",
+      "target": "Statements.FourTermEquationProvedA",
+      "status": "PASS",
+      "declared_theorems": 5,
+      "verified_axiom_reports": 5,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'FourTermEquationProofA.absolute_log_height_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FourTermEquationProofA.logarithmic_radical_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FourTermEquationProofA.all_fields_at_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FourTermEquationProofA.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'FourTermEquationProofA.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-13",
+      "target": "Statements.AbcInequalityFieldsProved",
+      "status": "PASS",
+      "declared_theorems": 3,
+      "verified_axiom_reports": 3,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'EffectiveFaltingsProof.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'EffectiveFaltingsProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-13",
+      "target": "Statements.AbcInequalityRelativeProvedA",
+      "status": "PASS",
+      "declared_theorems": 6,
+      "verified_axiom_reports": 6,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'AbcInequalityRelativeProofA.absolute_log_height_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'AbcInequalityRelativeProofA.logarithmic_radical_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'AbcInequalityRelativeProofA.all_fields_at_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'AbcInequalityRelativeProofA.slope_two_with_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'AbcInequalityRelativeProofA.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'AbcInequalityRelativeProofA.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-zeros",
+      "target": "Statements.ArtinHolomorphyProved",
+      "status": "PASS",
+      "declared_theorems": 1,
+      "verified_axiom_reports": 1,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'artin_holomorphy_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-zeros",
+      "target": "Statements.DedekindConjectureProvedC",
+      "status": "PASS",
+      "declared_theorems": 1,
+      "verified_axiom_reports": 1,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'DedekindConjectureProofC.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-zeros",
+      "target": "Statements.DedekindConjectureProvedE",
+      "status": "PASS",
+      "declared_theorems": 5,
+      "verified_axiom_reports": 5,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'DedekindConjectureProofE.dedekind_zeta_eq_of_ring_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'DedekindConjectureProofE.dedekind_zeta_compositum_identity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'DedekindConjectureProofE.dedekind_zeta_compositum_identity_1' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'DedekindConjectureProofE.exists_entire_zeta_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'DedekindConjectureProofE.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-zeros",
+      "target": "Statements.ExtendedRiemannHypothesisProvedB",
+      "status": "PASS",
+      "declared_theorems": 2,
+      "verified_axiom_reports": 2,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'ExtendedRiemannHypothesisProofB.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'ExtendedRiemannHypothesisProofB.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-zilber-pink",
+      "target": "Statements.ZilberPinkConjectureProvedC",
+      "status": "PASS",
+      "declared_theorems": 1,
+      "verified_axiom_reports": 1,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'ZilberPinkConjectureProofC.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "project": "project-zilber-pink",
+      "target": "Statements.ZilberPinkHeightsProvedC",
+      "status": "PASS",
+      "declared_theorems": 1,
+      "verified_axiom_reports": 1,
+      "bad_axioms": [],
+      "axioms_output": [
+        "'ZilberPinkHeightsProofC.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
+  ]
+}

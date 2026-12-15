@@ -1,0 +1,57 @@
+module
+public import P.Local_M12374
+public import P.FiniteTypeFieldCondition_M09392
+public import P.ValuationCompatibilityHolds_M74125
+public import P.IntegralExtensionPrinciple_M51805
+public import P.DedekindPolynomialProperty_M16771
+public import P.StalkResidueOfSubMemMaximalIdeal_M94072
+public import P.AbsoluteValueExtensionLaws_M34244
+public import P.DerivationComplementOfBracket_M54328
+public import P.AbsoluteValueLinearIndependence_M91750
+public import P.SeminormSliceBoundedBelow_M02659
+public import P.PadicNormMulLeOne_M98526
+public import P.IteratedDerivationFinCons_M88142
+public import P.ValuationPolynomialSpec_M92332
+public import P.ValuedFieldCriterion_M74520
+public import P.ValuationProdCoeffLtOne_M96604
+public import P.ExistsDerivationExtensionToAlgebraicCl_M79550
+public import P.PlaceNatCastEqPadicPow_M53899
+public import P.DeterminantRankOneEstimate_M17860
+public import P.LogProductFormulaFiniteSupport_M36917
+public import P.HeightApproximationConditionHolds_M64442
+public import P.LogHeightEqSumOfUnitsOutside_M17116
+public import P.ProjectiveHeightFormulaAndNonneg_M27166
+public import P.AbsoluteHeightConditionHolds_M93650
+public import P.DerivationMvPolynomialAeval_M94781
+
+@[expose] public section
+
+namespace w_arith.Variants_1.residue_model_polynomial_vector_condition.AlgebraicComputation
+open w_arith.V w_arith.V.EffectiveForm_1 w_arith.V.EffectiveForm_1.Field w_arith.V.weighted_order_bound w_arith.V.weighted_order_bound.is_surjective_mod_prime w_arith.V.weighted_order_bound.directional_derivative_nonneg_criterion w_arith.V.bombieri_lang_height_hypothesis
+
+theorem bound_index : w_arith.V.EffectiveHeightBounds.WittHomogeneityHypotheses where
+  dual := FieldExtensionData.finite_type_field_condition
+  projection_mul_transport_absorb := FieldExtensionData.valuation_compatibility_holds_1
+  ext := FieldExtensionData.integral_extension_principle
+  expansion := (dedekind_polynomial_property_1 FieldExtensionData.integral_extension_principle).1
+  weighted_order_integrality := (dedekind_polynomial_property_1 FieldExtensionData.integral_extension_principle).2
+  finite_place_sum_bound := intermediate_field_iteration_condition_holds
+  exists_finsupp_finite_place_exponents := absolute_value_extension_laws
+  bracket := finite_field_independence
+  presentation_relation := valued_independence_hypothesis_holds finite_field_independence
+  short := absolute_value_linear_independence absolute_value_independence_theorem absolute_value_independence_condition_holds
+  wronskian := MatrixImplicationChain.period_matrix_factor
+  simple := valuation_polynomial_spec
+  exists_uniform_weight_relation := valued_field_criterion_3
+  mab_100 := invariant_complex_weight
+  closure := exists_derivation_extension_to_algebraic_closure
+  above := Moc_101.finite_places_above
+  rankOne := Moc_101.determinant_rank_one_estimate
+  compare := has_negligible_height.number_field_absolute_value_condition_holds_5
+  le := has_negligible_height.height_approximation_condition_holds
+  sum := AffineRatioCover.arithmetic_degree_estimate_1
+  count := AffineRatioCover.projective_height_formula_and_nonneg
+  etale := absolute_height_condition_holds_3
+  tangent := absolute_value_reduction_1 FieldExtensionData.finite_type_field_condition FieldExtensionData.integral_extension_principle
+
+end w_arith.Variants_1.residue_model_polynomial_vector_condition.AlgebraicComputation

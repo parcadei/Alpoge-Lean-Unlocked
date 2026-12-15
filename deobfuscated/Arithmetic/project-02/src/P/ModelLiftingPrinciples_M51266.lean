@@ -1,0 +1,50 @@
+import P.DomainIntegralCongr_M07602
+import P.CoordinateDerivativeOfSimpleRoot_M53347
+import P.DetScaledEvaluationsEqSmul_M09293
+import P.DifferentiableExtensionConditionHolds_M41615
+import P.IntermediateFieldOfPolynomialHypothese_M61268
+import P.MeromorphicMeasureEstimate_M84307
+import P.ExistsBoundedRationalRepresentation_M46101
+import P.AnalyticFilterCondition_M81143
+import P.ExistsRationalIntertwinerOfWeightVanis_M03664
+import P.CommutingSpanInvolutionBound_M16528
+import P.DerivationCoordinateValuation_M64193
+import P.PrimeSpecializationOfUniformizer_M38384
+import P.DifferentialRingProperty_M61262
+import P.WittCoordinateLift_M60028
+import P.ExistsSimpleLieAlgebraRealization_M38733
+import P.PrimeSpecializationOfUniformizer_M59886
+import P.AnalyticDifferentiabilityCriterion_M31272
+import P.InertiaActionOfFiniteOrder_M01996
+import P.PadicDepthDifference_M82589
+import P.DifferentiableGermPolynomialEval_M03542
+import P.Points_M02577
+import P.Cond_M19390
+
+namespace w_arith.PolynomialLinearAlgebra_1.ConePolynomialSystem
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  structural_condition_14 := cone_polynomial_condition_1
+  analytic_regularity_9 := series_differentiation
+  dual_intermediate_field_bound := comparison_hypothesis_holds_1
+  finrank_span_aeval_le := smooth_curve_analytic_condition
+  analytic_differential_condition_49 := analytic_filter_condition
+  intermediate_field_valuation_spec := differential_ring_property
+  regularity_condition_1 := continuous_measure_property_2
+  analytic_differential_condition_90 := real_differential_condition_holds
+  number_field_polynomial_condition_220 := arithmetic_polynomial_bound_holds_1
+  polynomial_level_bound_1 := analytic_differentiation
+  differential_compatibility_1 := analytic_volume_condition_holds
+  analytic_regularity_6 := analytic_extension_condition_holds_2
+  tensor := linear_independence_of_height_conditions
+  analytic_bound_2 := analytic_differential_condition_54
+  analytic_derivative_condition_15 := differentiable_extension_condition_holds
+  positive := polynomial_condition_of_smooth_and_analytic
+  adjoin_basis := analytic_bound_of_orbit_height
+  derivative_bound := analytic_differentiability_criterion_1
+  coordinate_frame_of_jacobian_ne_zero := analytic_differentiability_criterion_2
+  exists_large_parameter_threshold := meromorphic_measure_estimate
+  analytic_derivative_condition_5 := analytic_derivative_condition_holds_5
+  analytic_differentiability_10 := analytic_regularity_holds
+
+end w_arith.PolynomialLinearAlgebra_1.ConePolynomialSystem

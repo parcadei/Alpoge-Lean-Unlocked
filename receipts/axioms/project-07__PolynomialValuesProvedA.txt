@@ -1,0 +1,6 @@
+'PolynomialValuesProofA.absolute_log_height_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolynomialValuesProofA.logarithmic_radical_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolynomialValuesProofA.all_fields_at_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolynomialValuesProofA.slope_two_with_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolynomialValuesProofA.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolynomialValuesProofA.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]

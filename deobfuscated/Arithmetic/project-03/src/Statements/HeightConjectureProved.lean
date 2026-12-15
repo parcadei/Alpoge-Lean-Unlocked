@@ -1,0 +1,8 @@
+import Statements.HeightConjectureDefinitions
+import P.ExistsBihomogeneousCoordinates_M67914
+import P.ArithmeticBoundConditionAckermann_M34430
+
+theorem HeightConjectureProof.statement_proved_2 : HeightConjecture.Statement := HeightConjecture_1.iff.2
+  ⟨_root_.w_arith.AbelianHeights_1.WeierstrassModelHeights.ackermann_dedekind_bound, _root_.w_arith.NatBounds.NaturalBounds.uniform_degree_condition_ackermann,
+    _root_.w_arith.AbelianHeights_1.WeierstrassModelHeights.affine_height_conjecture_holds, _root_.w_arith.AbelianHeights_1.WeierstrassModelHeights.group_height_conjecture_holds,
+    _root_.w_arith.NatBounds.NaturalBounds.height_bound_conjecture_holds⟩

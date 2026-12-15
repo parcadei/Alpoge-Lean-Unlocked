@@ -1,0 +1,2763 @@
+import P.ReducedPeriodMatrixMonotone_M23513
+import P.AnalyticityConditionHolds_M26196
+import P.AnalyticMapProperty_M78324
+import P.ArithmeticAction_M19642
+import P.MapMemSpanRange_M93081
+import P.DifferentialIndependenceHolds_M72863
+import P.MatrixSubmoduleContinuity_M63874
+import P.AnalyticContinuityOfMatrixSubmodule_M97504
+import P.ContinuousSubmoduleOfMatrix_M73154
+import P.AnalyticSubmoduleContinuity_M18774
+import P.EllipticDifferentialIndependence_M14424
+import P.AnalyticContinuityPrinciple_M14608
+import P.AnalyticMapConditionHolds_M40986
+import P.AnalyticContinuityConditionHolds_M99211
+import P.AnalyticMapContinuous_M82221
+import P.TraceSpanOfPairedScalars_M94686
+import P.IntegralMatrixMemSymplecticGroup_M33981
+import P.FinitePolynomialCriterion_M97733
+import P.OfRealMatrixMul_M31731
+import P.MatrixMulActionEqCompApply_M35153
+import P.ExistsClearedNumerator_M37587
+import P.BlockMatrixDerivativeBoundHolds_M07547
+import P.DifferentialRegularityConditionHolds_M56294
+import P.DoubleSumBound_M80957
+import P.AnalyticAtMvPolynomialEval_M52020
+import P.AnalyticMatrixContinuity_M90506
+import P.InvariantFunctionOfNonvanishing_M36401
+import P.ContinuousAnalyticBoundHolds_M07323
+import P.AnalyticFamilyContinuity_M26282
+import P.ContinuousEvaluationConditionHolds_M49987
+import P.AnalyticParameterConditionHolds_M40455
+import P.EvalSmulOfHomogeneousTernary_M91558
+import P.EvalSmulOfHomogeneousTernary_M62590
+import P.SubmoduleFamilyIndependence_M52726
+import P.AnalyticNormEstimate_M26915
+import P.AnalyticDifferentialIndependence_M19937
+import P.AnalyticMatrixIndependence_M28590
+import P.FiniteAnalyticFamily_M88739
+import P.ExistsGeometricBoundOfGenerators_M98222
+import P.MatrixFamilyIndependence_M62865
+import P.AnalyticIndependenceOfMatrixData_M46728
+import P.ContinuousFamilyIndependence_M52417
+import P.AnalyticIndependenceOfContinuity_M83544
+import P.FiniteMatrixIndependence_M33595
+import P.AnalyticLinearIndependenceTheorem_M02496
+import P.SymmetricEvaluationOnWeightSubmonoid_M22984
+import P.ExistsSeparatingSubfamily_M81080
+import P.Core_M67540
+import P.ExistsAdmissibleRepresentativeMod_M14982
+import P.ContinuousPolynomialEval_M92872
+import P.ThetaCoefficientReindex_M93997
+import P.FgAdjoinAndIsTranscendenceBasis_M44485
+import P.ExistsQuarticDuplicationMatrix_M42137
+import P.UnlikelyHeightBoundOfMatrixConditions_M16763
+import P.ExistsPolynomialRelationsOfIntegral_M44267
+import P.TransferOfAlgebraicIndependentImages_M55167
+import P.ExistsRingMapsWithNilpotentImages_M15512
+import P.ExistsSectionDerivativeMatrix_M65118
+import P.ContinuousDomainScale_M11058
+import P.ContinuousMatrixIntertwining_M10055
+import P.CoefficientPropertyOfFiniteExpansion_M46257
+import P.EquivariantPrimeFamilyBound_M56088
+import P.ExistsAlgClosedValuationExtension_M90435
+import P.LinearDependenceOfMinpolyDegreeBound_M67102
+import P.ExistsBaseCoordinatesOfGaloisStableLin_M84665
+import P.PairedFrameBoundOfDet_M11080
+import P.BoundedPow_M62002
+import P.HarnackImaginaryPart_M67064
+import P.AnalyticGermConditionHolds_M23805
+import P.EventuallyScaleEstimateOfLiftAndShadow_M91057
+import P.ExistsFrameChangeDetAutomorphy_M21942
+import P.ScaledMatrixProductExpansion_M17791
+import P.FiniteFamilyOfValuationBound_M25201
+import P.UniformBoundOfProjectiveGenerators_M07796
+import P.ExistsSmallNonvanishingNeighborhood_M45580
+import P.AlgebraicIndependentOfAdjoinEqTop_M15898
+import P.ObjectConditionHolds_M35035
+import P.PeriodFunctionInvariance_M24188
+import P.MatrixMulActionEqCompApply_M65590
+import P.ToRealMul_M98459
+import P.TracesZeroOfAnticommute_M69826
+import P.ExistsCenterOfProper_M59289
+import P.IntegerRingCriterionOfSaturation_M35128
+import P.PrimeValuationOfUniformPoints_M38133
+import P.RootCorootAxioms_M07881
+import P.EvalSmulOfHomogeneousTernary_M03539
+import P.GermValueMul_M59156
+import P.SiegelDifferentialExtension_M18432
+import P.SiegelPolynomialBound_M35113
+import P.UniformValuationOfBinaryMap_M51167
+import P.MatrixMulActionEqCompApply_M02430
+import P.LocalAdjointRelationOfHeightBound_M70806
+import P.PolynomialConditionOfElimination_M96836
+import P.PolynomialEliminationOfDifferentiabili_M46934
+import P.SiegelFiniteMatrixCondition_M38251
+import P.EvalSmulOfHomogeneousTernary_M63596
+import P.EvalBinaryFormSmul_M76025
+import P.ExistsSiegelCombinationMatrix_M45261
+import P.ClosedSubsetCone_M43028
+import P.ComplexBinaryMatrixOfSymplecticShift_M41482
+import P.EvalSmulOfHomogeneousTernary_M77357
+import P.EvalSmulOfHomogeneousTernary_M01497
+import P.EvalBinaryFormSmul_M89436
+import P.EliminationDataOfSumEqZero_M85810
+import P.AdmissibleTupleOfChordalProperties_M63079
+import P.MatrixActionMemOfMapsLe_M05067
+import P.ExistsAlgebraicPolynomialLift_M18632
+import P.ClosedMonoCoefficients_M73168
+import P.PolarizationComparison_M74917
+import P.ToRealMul_M53340
+import P.AnalyticContinuationConditionHolds_M01277
+import P.BinaryCubicValueOfModularMatrix_M73394
+import P.UltraproductEqZeroIff_M37900
+import P.SumSmulPderivVariable_M17608
+import P.LiftUniqueOfJacobian_M33115
+import P.IntegralFieldRealization_M12698
+import P.BackwardOrbitLevelCompatibility_M49571
+import P.ExistsAdjointOrbitApproximation_M73679
+import P.ExistsColumnChoiceForDetProduct_M84839
+import P.ClosedProjectiveEmbedding_M58430
+import P.ExistsHermitianQuadraticPotential_M66465
+import P.LieExtensionCompatibility_M74168
+import P.HeightComparisonOfMatrixBounds_M76333
+import P.LevelIntertwinesAdAndPreservesLattice_M16306
+import P.MemExtendedImageIffFixed_M45688
+import P.LatticeSpanningWitness_M90727
+import P.InvariantSubspaceIsometry_M29746
+import P.HypersurfaceBoundOfJacobian_M20895
+import P.IsIntegralOfPrimeLocalTests_M36178
+import P.CurveVanishingOfIntegerExponents_M39395
+import P.AnalyticPolynomialConditionHolds_M55827
+import P.ExistsCongruentFactor_M33314
+import P.ScaledSpanPowMulMem_M85523
+import P.ExistsAlgEquivOfFixedValues_M93760
+import P.CommutingSpanInvolutionBound_M45567
+import P.IntegralSubmoduleOfFieldCondition_M21863
+import P.IntegralFormExists_M21126
+import P.TendstoOfFlatValuationTransfer_M61722
+import P.ExistsExponentialCountingParameters_M24134
+import P.FrobeniusSemilinearGeneration_M84104
+import P.ArithmeticPointMono_M80829
+import P.EventuallyScaleEstimateOfLiftAndShadow_M86213
+import P.OperatorRelationsOfAnticommutation_M74325
+import P.FiniteRelationWitnesses_M30362
+import P.ExistsUniformIntegralSpanBound_M20128
+import P.ExistsUniversalSupportPolynomial_M49896
+import P.IsTranscendenceBasisSumElim_M96349
+import P.PadicComplexValuation_M57056
+import P.IteratedRatioAnalyticCriterion_M96975
+import P.StableFieldBound_M39573
+import P.PolynomialCriterionOfSpecialization_M49695
+import P.PowerSeriesMapOfDerivations_M10892
+import P.ExistsValuationAdaptedCoordinates_M14856
+import P.ValueDirectSumGeLogCard_M82037
+import P.IsolateWeightComponent_M53310
+import P.ExistsUniformAdjointResidualBound_M49622
+import P.IsUnitDetOfOrderedFamilyIso_M05832
+import P.ScaledDetEqOfMemSpan_M93920
+import P.PrimeIdealCriterionOfResidueGenerator_M56993
+import P.ValuationConditionOfContinuity_M43102
+import P.PrimeSpecializationOfUniformizer_M47300
+import P.ExistsRingMapsWithNilpotentImages_M18778
+import P.ScaledDetEqOfMemSpan_M18671
+import P.ModuleConditionOfValuationAndAut_M28824
+import P.ExistsLimitPolynomialSystem_M24861
+import P.ExistsQuarticDuplicationMatrix_M13665
+import P.ExistsChartForParameterFiber_M13102
+import P.CoreOfStructuralHypotheses_M42565
+import P.DifferentialConditionOfModularData_M03459
+import P.ContinuityImpliesFiltration_M76924
+import P.ExistsUniformLocalOscillationBound_M03767
+import P.ExistsBoundedRationalWitness_M32625
+import P.NormBoundOfHeight_M35074
+import P.FiniteReductionBounds_M98954
+import P.PrimeAlgebraOfPolynomialRows_M46610
+import P.LocalComponentLifting_M73109
+import P.TendstoCoeffSumSmul_M76261
+import P.AnalyticAtOrbitCoordinates_M05292
+import P.PrimePowerModulusComparison_M57310
+import P.PrimeIdealCompatibilityHolds_M02284
+import P.IdealConditionOfValuationReduction_M54515
+import P.NormSqMulPowLeSumOfSquares_M12323
+import P.ExistsAdjoinCoeffsOfValuationCover_M62355
+import P.ExistsRightInverseMinorBound_M99863
+import P.ScaledBallMeanLeIntegral_M64230
+import P.IdealConditionImplication_M99366
+import P.CoordinateDerivativeOfSimpleRoot_M53188
+import P.ExistsRingMapsWithNilpotentImages_M97895
+import P.FinitelyGeneratedRelAlgClosedBase_M41051
+import P.MemPointValuationSubringIff_M00591
+import P.NormEqSpectralValueMinpoly_M60516
+import P.MemValuationRingIffValueLeOne_M38838
+import P.BoundedCentralizerWitness_M81357
+import P.ValuationConditionOfTraceBounds_M39587
+import P.ValuationAevalLtOneIffSpecialize_M23889
+import P.TendstoOfFlatValuationTransfer_M00655
+import P.MapExpSubOfIntertwines_M06248
+import P.IsIntegralOfPrimeLocalTests_M18529
+import P.MatrixRelationOfModularCompatibility_M18581
+import P.GenericPointDegreeComparison_M60635
+import P.JacobianMatrixIdentity_M99015
+import P.CoordinateConditionComp_M90245
+import P.TendstoOfCompletionFixed_M09624
+import P.ExistsRescaledParameterBounds_M89841
+import P.HypersurfaceBoundOfJacobian_M94321
+import P.CancelPrimeSucc_M68451
+import P.ExistsAlgEquivOfFixedValues_M88716
+import P.WittPeriodEvaluation_M88338
+import P.AlgebraicIndependentOfAdjoinEqTop_M21203
+import P.ExistsExponentialCountingParameters_M12285
+import P.WeightNegOneConstraint_M00437
+import P.LiftUniqueOfJacobian_M96488
+import P.MulLeSmallRpow_M06950
+import P.ValuationPowDegreeLeOfTotalDegreeLe_M39220
+import P.DerivationEqOnTranscendenceBasis_M09272
+import P.NumberFieldSubextensionConditionHolds_M75079
+import P.SumAbsLogFinitePlacesLe_M66789
+import P.ExistsUniformValuationBoundOfIsAlgebra_M50110
+import P.DetScaledEvaluationsEqSmul_M19144
+import P.AlgebraicRelationOfCofiniteSpecializat_M32333
+import P.PadicComplexValuation_M67148
+import P.PeriodCongruentIffMapZmodEq_M45474
+import P.MatrixLiftMul_M47165
+import P.LieWordFunctionalOfIndexBounds_M91411
+import P.ExistsSimultaneousValuationDecompositi_M13557
+import P.BoundedComplexityPolynomialLocus_M08577
+import P.AdjoinFinrankLeDegreePowCard_M59575
+import P.DenominatorClearedOfDvd_M75483
+import P.BoundedParameterIffLe_M97015
+import P.RatCastMatrixPow_M40567
+import P.EigenvalueMemOfMulVec_M71380
+import P.Core_M03392
+import P.ExistsAdjoinGeneratorSmulSq_M79621
+import P.IsAlgebraicOfMemAdjoin_M46648
+import P.LieSubmoduleCondition_M79555
+import P.PrimePowerMoveEstimate_M42033
+import P.ExistsIntegralTupleNonvanishing_M73182
+import P.FieldRangeLeOfRatiosGenerate_M41910
+import P.ExistsAlgEquivOfFixedValues_M24144
+import P.NormSqMulPowLeSumOfSquares_M88104
+import P.PairedRepresentationBounds_M16370
+import P.SiegelHeightReduction_M52980
+import P.FinrankAdjoinLeCardOfGaloisLabels_M50748
+import P.AnalyticPolynomialTheorem_M71951
+import P.ExistsFiniteFiberOffExceptionalSet_M91225
+import P.TrdegOfIndependentCoordinatePolynomial_M58938
+import P.PadicComplexValuation_M22790
+import P.TendstoOfFlatValuationTransfer_M74124
+import P.ContDiffAtSmulFderivApply_M06169
+import P.AlgebraicAdjoinOfDimensionGap_M20056
+import P.IsTranscendenceBasisSumElim_M58298
+import P.ExistsColumnChoiceForDetProduct_M52969
+import P.ExistsBoundedRationalWitness_M17893
+import P.IntegralBoundOfDifferentialData_M56763
+import P.ExistsQuarticDuplicationMatrix_M76206
+import P.WeightPairingOfTwistedConjugacy_M27194
+import P.DifferentialIntegralConditionOfTrace_M35198
+import P.ExistsSpanningFamiliesOfPowerBound_M34913
+import P.AlgebraicRelationOfCofiniteSpecializat_M51642
+import P.IntegralEstimateHolds_M37547
+import P.MemDomainOfThetaLevel_M10274
+import P.CoordinateFormNonneg_M39762
+import P.FiniteIndexEstimate_M66726
+import P.FiniteSetCardinalityProperty_M72122
+import P.ConvexAffineLinePreimage_M27130
+import P.BoundedDenominatorOfSkewMatrixSpan_M56009
+import P.DenominatorConditionOfDvd_M06951
+import P.ExistsChartForParameterFiber_M25406
+import P.ContinuousDerivativeOfFiniteScale_M43323
+import P.ExistsIntermediateFieldWithIndepGenera_M29043
+import P.UniformPointsOfDehomogenization_M06872
+import P.ExistsBoundedPolynomialConstant_M71746
+import P.PrimePowerMoveEstimate_M12316
+import P.TrdegOfIndependentCoordinatePolynomial_M66734
+import P.ValuationSpecialization_M91484
+import P.IntCastMatrixMul_M51058
+import P.SectionsEqOnPreconnected_M04543
+import P.PowCardLeMultisetProd_M62335
+import P.ComplexFormallySmooth_M82573
+import P.ExistsFractionOfAdjoinEq_M74694
+import P.BallSubsetImageOfDerivBound_M65278
+import P.DifferentiableGermMul_M43486
+import P.EliminationOnChartOverlap_M92966
+import P.PolynomialBoundOnUnitBall_M91455
+import P.ExistsIntermediateFieldWithIndepGenera_M08763
+import P.AlgebraicIndependentOfAdjoinEqTop_M61863
+import P.ColumnReplaceSelf_M96175
+import P.MemCoordinateZeroTubeIff_M12835
+import P.PolynomialExpressionBoundMapOfMonomial_M05304
+import P.ExistsQuarticDuplicationMatrix_M69550
+import P.TrdegOfIndependentCoordinatePolynomial_M99235
+import P.ExistsChartForParameterFiber_M99017
+import P.ExistsUniformValuationBoundOfIsAlgebra_M42333
+import P.AnalyticReductionOfAlgebraicBounds_M62738
+import P.Tower_M96289
+import P.ExistsUniformAdjointResidualBound_M30037
+import P.PowerSeriesLiftOfGenerators_M43631
+import P.HomogeneousVanishingBound_M89964
+
+set_option autoImplicit false
+namespace CoreConstructions
+
+structure PairedCoreHypotheses : Prop where
+  number_field_differential : ArithmeticDifferential.number_field_extension_condition_17
+  analytic_matrix_condition_10 : ArithmeticDifferential.analytic_matrix_condition_17
+
+theorem siegel_condition_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.F.zilber_pink_height_bound_13 :=
+  SiegelGeometry.F.siegel_zilber_pink_height_bound_1
+theorem siegel_condition_of_paired_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.F.complex_automorphism_orbit_laws :=
+  finite_scale_index.period_coordinate_list.MatrixModules.exists_adjoin_generator_smul_sq
+theorem exists_symplectic_shift_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.F.exists_symplectic_action_with_shift :=
+  SiegelGeometry.F.exists_symplectic_action_with_shift_holds
+theorem siegel_field_condition_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.F.special_locus_height_condition :=
+  SiegelGeometry.F.special_locus_height_bound
+theorem complex_norm_condition_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.F.coordinate_field :=
+  SiegelGeometry.F.coordinate_field_of_extension_hypotheses (siegel_field_condition_of_core o)
+theorem finite_field_condition_of_paired_core_2 (_o : PairedCoreHypotheses) : SiegelGeometry.F.projective_image_homogenization_principle :=
+  SiegelGeometry.F.zilber_pink_height_bound_holds_1
+theorem siegel_finiteness_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.F.zilber_pink_height_conjecture :=
+  SiegelGeometry.F.zilber_pink_of_coordinate_field_and_height (complex_norm_condition_of_paired_core o) (finite_field_condition_of_paired_core_2 o)
+theorem prime_level_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.F.prime_level_subgroup_1 :=
+  SiegelGeometry.F.siegel_prime_level_subgroup
+theorem scaled_corrections_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.F.scaled_corrections_mem_valuation_subring :=
+  SiegelGeometry.F.scaled_corrections_mem_valuation_subring_holds
+theorem zilber_pink_height_bound_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.F.frame_zilber_pink_height_bound :=
+  SiegelGeometry.F.zilber_pink_height_bound_reduction (siegel_condition_of_paired_core o)
+theorem binary_polynomial_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.F.BinaryPolynomial_1 :=
+  SiegelGeometry.F.binary_polynomial_of_height_bound (complex_norm_condition_of_paired_core o) (finite_field_condition_of_paired_core_2 o) (siegel_finiteness_of_paired_core o) (scaled_corrections_of_paired_core o) (zilber_pink_height_bound_of_paired_core o)
+theorem finite_count_bound_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.F.monomial_parameter_count_condition :=
+  SiegelGeometry.F.siegel_finite_count_bound
+theorem chordal_distance_properties_of_core (o : PairedCoreHypotheses) : SiegelGeometry.F.finite_place_chordal_distance_properties :=
+  SiegelGeometry.F.chordal_properties_of_symplectic_action (exists_symplectic_shift_of_paired_core o) (finite_count_bound_of_paired_core o) (siegel_finiteness_of_paired_core o) (prime_level_of_paired_core o) (binary_polynomial_of_paired_core o)
+theorem siegel_zilber_pink_height_bound_of_core (o : PairedCoreHypotheses) : SiegelGeometry.F.zilber_pink_height_bound :=
+  SiegelGeometry.F.polynomial_property_of_special_height (siegel_field_condition_of_core o)
+theorem zilber_pink_height_bound_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.F.height_condition_finitely_generated_subfield :=
+  SiegelGeometry.F.height_bound_of_chordal_distance (siegel_zilber_pink_height_bound_of_core o) (finite_field_condition_of_paired_core_2 o) (prime_level_of_paired_core o) (scaled_corrections_of_paired_core o) (binary_polynomial_of_paired_core o) (chordal_distance_properties_of_core o)
+theorem embedding_of_discriminant_divisibility_1 (o : PairedCoreHypotheses) : SiegelGeometry.F.exists_embedding_of_dvd_discr :=
+  SiegelGeometry.F.exists_embedding_of_height_and_distance (siegel_condition_of_paired_core_1 o) (chordal_distance_properties_of_core o)
+theorem admissible_complex_tuple_of_core (o : PairedCoreHypotheses) : SiegelGeometry.F.is_admissible_complex_tuple :=
+  SiegelGeometry.F.admissible_tuple_of_chordal_properties (exists_symplectic_shift_of_paired_core o) (complex_norm_condition_of_paired_core o) (finite_field_condition_of_paired_core_2 o) (siegel_finiteness_of_paired_core o) (binary_polynomial_of_paired_core o) (chordal_distance_properties_of_core o)
+theorem finite_type_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.F.zilber_pink_height_condition :=
+  SiegelGeometry.F.exists_embedding_of_height_bounds (siegel_condition_of_paired_core o) (siegel_condition_of_paired_core_1 o) (exists_symplectic_shift_of_paired_core o) (complex_norm_condition_of_paired_core o) (finite_field_condition_of_paired_core_2 o) (siegel_finiteness_of_paired_core o) (prime_level_of_paired_core o) (binary_polynomial_of_paired_core o) (chordal_distance_properties_of_core o) (zilber_pink_height_bound_of_paired_core_1 o) (embedding_of_discriminant_divisibility_1 o) (admissible_complex_tuple_of_core o)
+theorem fiber_analytic_bound_of_paired_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.even_theta_relations_of_bounds :=
+  finite_scale_index.fib_100.descends_to_subfield.algebraic_polynomial_of_lie_height
+theorem canonical_heights_of_paired_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.F.CanonicalHeights_1 :=
+  finite_scale_index.L.canonical_heights
+theorem lie_norm_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.Lie.bounded_convex_lie_chart_laws :=
+  finite_scale_index.L.lie_norm_bound
+theorem lie_data_of_core (_o : PairedCoreHypotheses) : finite_scale_index.Lie.matrix_extension_property :=
+  finite_scale_index.L.lie_matrix_norm_bound
+theorem lie_trace_nondegenerate_of_core (_o : PairedCoreHypotheses) : finite_scale_index.F.lie_trace_nondegeneracy :=
+  finite_scale_index.indexed_polynomial_row.GeometricallyPrimeLinearPresentation.count_le_succ_height_mul_pi
+theorem polynomial_matrix_property_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.F.small_range_lie_subspace_laws :=
+  finite_scale_index.L.polynomial_continuity_of_trace_nondegenerate (lie_norm_of_paired_core o) (lie_data_of_core o) (lie_trace_nondegenerate_of_core o)
+theorem module_condition_of_paired_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.F.continuous_polynomial_condition_36 :=
+  finite_scale_index.L.group_module_condition_2
+theorem continuous_polynomial_condition_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.F.polynomial_continuity_condition_4 :=
+  finite_scale_index.polynomial_differentiation_condition_1.AnalyticMatrixFamilies.polynomial_continuity_condition_holds_1
+theorem siegel_field_property_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.obs_100 :=
+  SiegelGeometry.arithmetic_polynomial_estimate
+theorem differential_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.unlikely_intersection_height_bound :=
+  finite_scale_index.R.height_bound_of_arithmetic_bound (siegel_field_property_of_paired_core o)
+theorem polynomial_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.F.multivariate_polynomial_hypothesis_2 :=
+  finite_scale_index.local_approximation_bound.find (differential_condition_of_paired_core o)
+theorem analytic_matrix_condition_of_paired_core_2 (_o : PairedCoreHypotheses) : finite_scale_index.N.analytic_matrix_condition_17 :=
+  finite_scale_index.L.hypersurface_analytic_matrix_condition
+theorem polynomial_continuity_of_paired_core_1 (o : PairedCoreHypotheses) : finite_scale_index.F.polynomial_continuity_condition_17 :=
+  finite_scale_index.L.polynomial_continuity_of_lie_extension (lie_norm_of_paired_core o) (lie_data_of_core o) (analytic_matrix_condition_of_paired_core_2 o)
+theorem continuity_of_paired_core_2 (_o : PairedCoreHypotheses) : SiegelGeometry.height_bound_of_continuous_action :=
+  SiegelGeometry.SchemeSetting_1.differential_regularity_holds
+theorem siegel_differential_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.continuous_action_condition :=
+  SiegelGeometry.continuous_action_condition_holds
+theorem siegel_differential_condition_of_core (o : PairedCoreHypotheses) : SiegelGeometry.zilber_pink_height_bound_1 :=
+  continuity_of_paired_core_2 o (siegel_differential_of_core o)
+theorem object_condition_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.object_condition :=
+  SiegelGeometry.object_condition_holds
+theorem continuous_differential_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.differential_continuity_of_continuation :=
+  finite_scale_index.RationalBoxApproximation.analytic_condition_of_graded_generators
+theorem analytic_derivative_on_rational_box (_o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.prime_field_condition_of_lie_extension :=
+  finite_scale_index.RationalBoxApproximation.canonical_height_criterion
+theorem box_approximation_of_paired_core_1 (o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.weighted_irreducibility_automorphism_condition :=
+  analytic_derivative_on_rational_box o (lie_norm_of_paired_core o) (lie_data_of_core o)
+theorem box_approximation_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.differential_continuity_condition_36 :=
+  continuous_differential_of_paired_core o (lie_norm_of_paired_core o) (lie_data_of_core o) (box_approximation_of_paired_core_1 o)
+theorem paired_coordinate_locus_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.paired_coordinate_locus_1 :=
+  SiegelGeometry.paired_coordinate_locus_2
+theorem polynomial_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.F.multivariate_polynomial_data_condition :=
+  finite_scale_index.local_approximation_bound.valuation_derivation_basis_criterion (paired_coordinate_locus_of_core o) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (module_condition_of_paired_core_1 o) (polynomial_of_paired_core o)
+theorem paired_core_implies_field_condition (o : PairedCoreHypotheses) : finite_scale_index.F.mv_polynomial_elimination_property :=
+  finite_scale_index.local_approximation_bound.polynomial_elimination_of_continuity (canonical_heights_of_paired_core_1 o) (polynomial_continuity_of_paired_core_1 o) (module_condition_of_paired_core_1 o) (box_approximation_of_paired_core o) (polynomial_condition_of_paired_core o)
+theorem differentiable_of_box_analytic (_o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.analytic_differential_of_prime_field_condition :=
+  finite_scale_index.RationalBoxApproximation.analytic_derivative_condition_holds_2
+theorem approximation_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.analytic_differential_condition_7 :=
+  differentiable_of_box_analytic o (box_approximation_of_paired_core_1 o) (box_approximation_of_paired_core o)
+theorem analytic_differential_of_box_approximation (_o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.analytic_extension_of_lie_trace :=
+  finite_scale_index.RationalBoxApproximation.analytic_extension_of_tangent_constraints
+theorem box_metric_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.exists_local_differentiable_parametrization :=
+  analytic_differential_of_box_approximation o (lie_norm_of_paired_core o) (lie_data_of_core o) (lie_trace_nondegenerate_of_core o) (box_approximation_of_paired_core_1 o) (box_approximation_of_paired_core o)
+theorem continuous_subfield_map_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.field_continuity_condition :=
+  finite_scale_index.RationalBoxApproximation.exists_column_choice_for_det_product
+theorem box_continuity_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.signed_level_compact_cover_criterion :=
+  continuous_subfield_map_of_paired_core o (box_approximation_of_paired_core o)
+theorem analytic_polynomial_on_ball (_o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.analytic_polynomial_extension_2 :=
+  finite_scale_index.analytic_on_complex_ball.Y.analytic_polynomial_extension_holds
+theorem finite_scale_index_property (_o : PairedCoreHypotheses) : finite_scale_index.N.zilber_pink_height_bound_13 :=
+  finite_scale_index.L.zilber_pink_height_bound_holds_2
+theorem core_dehomogenization_coeff (_o : PairedCoreHypotheses) : finite_scale_index.Lie.dehomogenization_coeff_spec_1 :=
+  finite_scale_index.L.dehomogenization_coefficient_spec
+theorem lie_matrix_descent_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.Lie.matrix_descent_1 :=
+  finite_scale_index.L.lie_matrix_descent
+theorem analytic_ball_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.smooth_continuity_condition_2 :=
+  finite_scale_index.analytic_on_complex_ball.P.exists_bounded_additive_pairing_cone (analytic_matrix_condition_of_paired_core_2 o) (finite_scale_index_property o) (lie_norm_of_paired_core o) (lie_data_of_core o) (core_dehomogenization_coeff o) (lie_matrix_descent_of_paired_core o)
+theorem admissible_form_derivative_criterion (_o : PairedCoreHypotheses) : is_admissible_matrix.holds_for_admissible_forms.analytic_derivative_criterion :=
+  is_admissible_matrix.holds_for_admissible_forms.Q.cont_diff_at_transition
+theorem finite_extension_differential_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.differential_continuity_condition_36 :=
+  finite_scale_index.holds_after_finite_extension.AnalyticDifferentiation_5.analytic_condition_of_graded_generators (lie_norm_of_paired_core o) (lie_data_of_core o) (admissible_form_derivative_criterion o)
+theorem analytic_matrix_condition_of_paired_core_1 (o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.analytic_matrix_hypothesis :=
+  finite_scale_index.analytic_on_complex_ball.P.analytic_matrix_of_canonical_heights (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (canonical_heights_of_paired_core_1 o)
+theorem closed_embedding_of_core (o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.ClosedProjectiveEmbedding :=
+  finite_scale_index.analytic_on_complex_ball.P.closed_projective_embedding (analytic_ball_condition_of_paired_core o) (analytic_matrix_condition_of_paired_core_2 o) (finite_scale_index_property o) (lie_norm_of_paired_core o) (finite_extension_differential_of_paired_core o) (canonical_heights_of_paired_core_1 o)
+theorem polynomial_analyticity_of_paired_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.analytic_polynomial_growth :=
+  finite_scale_index.analytic_on_complex_ball.Y.analytic_polynomial_control
+theorem valuation_reduction_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.valuation_reduction_principle :=
+  SiegelGeometry.SchemeSetting_1.valuation_reduction_principle_holds_1
+theorem nondegenerate_matrix_conditions_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.nondegenerate_matrix_conditions :=
+  SiegelGeometry.nondegenerate_matrix_conditions_hold
+theorem type_a_root_relations_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.TypeARootRelations :=
+  SiegelGeometry.type_a_root_relations_1
+theorem valuation_reduction_of_paired_core_1 (o : PairedCoreHypotheses) : finite_scale_index.valuation_reduction_principle :=
+  finite_scale_index.R.matrix_reduction_of_height_bounds (valuation_reduction_of_paired_core o) (nondegenerate_matrix_conditions_of_core o) (type_a_root_relations_of_paired_core o) (siegel_field_property_of_paired_core o)
+theorem continuous_measure_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.N.continuous_measure_condition_2 :=
+  finite_scale_index.N.AnalyticDerivative_5.mem_of_iterate_smul_relation
+theorem number_field_of_paired_core_1 (o : PairedCoreHypotheses) : finite_scale_index.N.theta_locus_cardinality_criterion :=
+  continuous_measure_of_paired_core o (analytic_matrix_condition_of_paired_core_2 o) (finite_scale_index_property o)
+theorem finite_ball_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.analytic_matrix_condition :=
+  finite_scale_index.N.ContinuousMatrices.finite_index_bound_of_height_count (analytic_matrix_condition_of_paired_core_2 o) (finite_scale_index_property o) (number_field_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o)
+theorem analytic_matrix_on_ball (o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.analytic_matrix_condition_2 :=
+  finite_scale_index.analytic_on_complex_ball.P.analytic_matrix_of_continuity (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o)
+theorem analytic_estimate_of_paired_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.finite_family_type :=
+  finite_scale_index.polynomial_differentiation_condition_1.H.matrix_lattice_of_coprime_level
+theorem analytic_matrix_condition_of_paired_core_3 (_o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.period_uniformization_near_ultrafilter_limit :=
+  finite_scale_index.N.monodromy_comparison_condition.analytic_ball_filter_condition
+theorem finite_set_condition_on_ball (o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.analytic_matrix_criterion_2 :=
+  finite_scale_index.analytic_on_complex_ball.G.exists_adjoint_orbit_approximation_1 (lie_norm_of_paired_core o) (lie_data_of_core o) (finite_scale_index_property o) (analytic_ball_condition_of_paired_core o)
+theorem analytic_matrix_of_core (o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.linear_relations_analytic_matrix_condition :=
+  finite_scale_index.analytic_on_complex_ball.B.polynomial_differentiation_bound (lie_norm_of_paired_core o) (analytic_matrix_condition_of_paired_core_2 o) (finite_scale_index_property o) (canonical_heights_of_paired_core_1 o) (analytic_ball_condition_of_paired_core o) (analytic_matrix_condition_of_paired_core_1 o) (analytic_matrix_on_ball o) (analytic_estimate_of_paired_core_1 o) (analytic_matrix_condition_of_paired_core_3 o) (finite_ball_of_paired_core o) (finite_set_condition_on_ball o)
+theorem analytic_polynomial_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.analytic_multivariate_polynomial_condition :=
+  polynomial_analyticity_of_paired_core_1 o (valuation_reduction_of_paired_core_1 o) (analytic_matrix_condition_of_paired_core_2 o) (finite_scale_index_property o) (number_field_of_paired_core_1 o) (finite_ball_of_paired_core o) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (module_condition_of_paired_core_1 o) (polynomial_condition_of_paired_core o) (analytic_ball_condition_of_paired_core o) (analytic_matrix_condition_of_paired_core_1 o) (analytic_matrix_of_core o) (analytic_estimate_of_paired_core_1 o)
+theorem local_sublevel_bound_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.local_analytic_sublevel_bound_1 :=
+  SiegelGeometry.local_analytic_sublevel_bound
+theorem core_analytic_condition (o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.graded_system_analytic_polynomial_condition :=
+  finite_scale_index.analytic_on_complex_ball.complex_intermediate_field_bound.modular_bound_of_sublevel_bound (local_sublevel_bound_of_core o)
+theorem linear_independence_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.F.differentiability_continuity_condition_3 :=
+  analytic_polynomial_on_ball o (lie_trace_nondegenerate_of_core o) (analytic_matrix_condition_of_paired_core_1 o) (closed_embedding_of_core o) (analytic_polynomial_of_paired_core o) (core_analytic_condition o)
+theorem polynomial_family_of_paired_core_1 (o : PairedCoreHypotheses) : finite_scale_index.F.differential_continuity_condition_14 :=
+  finite_scale_index.local_approximation_bound.polynomial_condition_of_linear_independence (linear_independence_of_paired_core o)
+theorem finite_field_condition_of_core_2 (o : PairedCoreHypotheses) : finite_scale_index.alg_of_size_of_invariant_siegel_quot :=
+  finite_scale_index.local_approximation_bound.hypersurface_bound_of_jacobian (siegel_differential_condition_of_core o) (object_condition_of_core o) (complex_norm_condition_of_paired_core o) (finite_field_condition_of_paired_core_2 o) (siegel_finiteness_of_paired_core o) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (module_condition_of_paired_core_1 o) (paired_core_implies_field_condition o) (box_approximation_of_paired_core o) (approximation_of_paired_core o) (box_metric_of_paired_core o) (box_continuity_of_paired_core o) (polynomial_family_of_paired_core_1 o)
+theorem polynomial_atlas_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.F.extension_polynomial_atlas_condition :=
+  finite_scale_index.local_approximation_bound.polynomial_atlas_of_valuation (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (module_condition_of_paired_core_1 o) (finite_field_condition_of_core_2 o)
+theorem fiber_polynomial_bound_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.unlikely_intersection_height_reduction :=
+  finite_scale_index.fib_100.descends_to_subfield.polynomial_reduction_criterion
+theorem lie_normalizer_reduction_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.F.lie_normalizer_reduction_2 :=
+  finite_scale_index.L.normalizer_reduction_of_continuity (lie_norm_of_paired_core o) (lie_data_of_core o) (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o)
+theorem card_common_zeros_le (o : PairedCoreHypotheses) : finite_scale_index.F.card_common_zeros_le_of_not_dvd :=
+  finite_scale_index.BoundedIntegralSolution.common_zero_bound_of_arithmetic_action (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (lie_normalizer_reduction_of_paired_core o) (module_condition_of_paired_core_1 o)
+theorem integer_exponents_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.integer_exponent_data :=
+  finite_scale_index.fib_100.local_matrix_mul_vec_mem
+theorem fiber_index_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.K :=
+  finite_scale_index.fib_100.k
+theorem continuous_of_box_analytic (_o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.valuation_of_canonical_heights_and_embedding :=
+  finite_scale_index.RationalBoxApproximation.homogeneous_pullback_vanishing
+theorem analytic_box_derivative (_o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.analytic_derivative_condition_26 :=
+  finite_scale_index.RationalBoxApproximation.closed_or_finite_span_obstruction
+theorem box_differentiability_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.finite_fiber_closure_of_canonical_heights :=
+  finite_scale_index.RationalBoxApproximation.exists_exponential_counting_parameters
+theorem finite_fiber_closure_of_paired (o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.finite_fiber_closure :=
+  box_differentiability_of_paired_core o (canonical_heights_of_paired_core_1 o) (analytic_ball_condition_of_paired_core o) (box_approximation_of_paired_core_1 o)
+theorem box_approximation_of_paired (o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.analytic_differential_condition_15 :=
+  analytic_box_derivative o (canonical_heights_of_paired_core_1 o) (box_approximation_of_paired_core o) (approximation_of_paired_core o) (finite_fiber_closure_of_paired o)
+theorem valuation_condition_of_paired_core_1 (o : PairedCoreHypotheses) : finite_scale_index.bounded_relation_of_valuation_cover :=
+  continuous_of_box_analytic o (canonical_heights_of_paired_core_1 o) (box_approximation_of_paired o)
+theorem exists_box_divisor_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.fib_100.exists_dvd_of_box_dimension :=
+  finite_scale_index.fib_100.analytic_derivative_condition_6.box_divisibility_of_separation (valuation_condition_of_paired_core_1 o) (integer_exponents_of_paired_core o)
+theorem finite_extension_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.uniform_valuative_condition :=
+  finite_scale_index.holds_after_finite_extension.AnalyticMap_3.is_integral_quotient_of_prime_tests (lie_norm_of_paired_core o) (lie_data_of_core o) (core_dehomogenization_coeff o) (admissible_form_derivative_criterion o)
+theorem extension_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.analytic_regularity_3 :=
+  finite_scale_index.holds_after_finite_extension.AnalyticContinuation_1.matrix_condition_of_graded_generators (lie_norm_of_paired_core o) (lie_data_of_core o) (finite_extension_condition_of_paired_core o)
+theorem filter_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.complex_intermediate_field_bound.topological_filter_condition :=
+  finite_scale_index.analytic_on_complex_ball.P.number_field_filter_condition (analytic_ball_condition_of_paired_core o) (analytic_matrix_condition_of_paired_core_2 o) (finite_scale_index_property o) (lie_norm_of_paired_core o) (finite_extension_differential_of_paired_core o) (canonical_heights_of_paired_core_1 o)
+theorem intermediate_field_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.algebraic_specialization_condition_1 :=
+  finite_scale_index.analytic_on_complex_ball.Y.uniform_points_of_prime_estimate (finite_scale_index_property o) (analytic_ball_condition_of_paired_core o)
+theorem residue_continuity_of_core (o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.Y.continuous_residue_condition :=
+  finite_scale_index.analytic_on_complex_ball.Y.continuous_residue_condition_of_analytic (valuation_reduction_of_paired_core_1 o) (finite_scale_index_property o) (canonical_heights_of_paired_core_1 o) (module_condition_of_paired_core_1 o) (polynomial_condition_of_paired_core o) (analytic_ball_condition_of_paired_core o) (analytic_matrix_condition_of_paired_core_1 o) (analytic_matrix_of_core o)
+theorem filter_topology_of_core (o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.complex_intermediate_field_bound.filter_topology_condition :=
+  finite_scale_index.analytic_on_complex_ball.Y.field_extension_of_differential_bounds (residue_continuity_of_core o)
+theorem analytic_differential_on_ball (o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.analytic_differential_condition_3 :=
+  finite_scale_index.analytic_on_complex_ball.complex_intermediate_field_bound.differential_condition_of_modular_data (siegel_differential_condition_of_core o) (siegel_field_condition_of_core o) (object_condition_of_core o) (core_analytic_condition o)
+theorem integral_polynomial_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.complex_intermediate_field_bound.exists_projective_image_coordinates :=
+  finite_scale_index.analytic_on_complex_ball.complex_intermediate_field_bound.polynomial_bound_of_lie_action (siegel_differential_condition_of_core o) (core_analytic_condition o) (analytic_differential_on_ball o)
+theorem number_field_bound_of_core (o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.complex_intermediate_field_bound.exists_homogeneous_polynomial_presentation :=
+  finite_scale_index.analytic_on_complex_ball.complex_intermediate_field_bound.analytic_differentiability_of_auxiliary_bounds (analytic_matrix_condition_of_paired_core_2 o) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (finite_extension_differential_of_paired_core o) (finite_extension_condition_of_paired_core o) (extension_condition_of_paired_core o) (analytic_matrix_condition_of_paired_core_1 o) (filter_condition_of_paired_core o) (analytic_estimate_of_paired_core_1 o) (intermediate_field_condition_of_core o) (analytic_polynomial_of_paired_core o) (filter_topology_of_core o) (integral_polynomial_condition_of_paired_core o)
+theorem abs_value_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.absolute_value_hypothesis :=
+  finite_scale_index.analytic_on_complex_ball.complex_intermediate_field_bound.exists_valuation_adapted_coordinates (number_field_bound_of_core o)
+theorem fiber_analytic_bound_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.fib_100.analytic_polynomial_condition_92 :=
+  finite_scale_index.fib_100.analytic_derivative_condition_6.fraction_field_evaluation (finite_count_bound_of_paired_core o) (valuation_condition_of_paired_core_1 o) (integer_exponents_of_paired_core o)
+theorem analytic_derivative_of_box_approximation (_o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.analytic_regularity_condition_10 :=
+  finite_scale_index.RationalBoxApproximation.exists_common_coordinate_indexing
+theorem paired_core_implies_box_condition (o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.paired_indices_of_signed_level_realization :=
+  analytic_derivative_of_box_approximation o (canonical_heights_of_paired_core_1 o)
+theorem exists_fiber_valuation (o : PairedCoreHypotheses) : finite_scale_index.fib_100.exists_small_kernel_vector_3 :=
+  finite_scale_index.fib_100.analytic_derivative_condition_6.integer_ring_criterion_of_saturation (abs_value_condition_of_paired_core o) (valuation_condition_of_paired_core_1 o) (finite_field_condition_of_core_2 o) (module_condition_of_paired_core_1 o) (paired_core_implies_field_condition o) (paired_core_implies_box_condition o) (integer_exponents_of_paired_core o)
+theorem paired_analytic_continuity (_o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.adjoint_span_continuity_hypothesis :=
+  finite_scale_index.holds_after_finite_extension.uniform_analytic_continuity_1
+theorem admissible_polynomial_condition_of_core (_o : PairedCoreHypotheses) : is_admissible_matrix.holds_for_admissible_forms.analytic_differential_condition_12 :=
+  is_admissible_matrix.holds_for_admissible_forms.analytic_differential_condition_holds_7
+theorem analytic_extension_of_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.analytic_continuation_condition_13 :=
+  finite_scale_index.holds_after_finite_extension.analytic_factor_vanishes_of_mul_eq_zero
+theorem polynomial_extension_of_paired_core_2 (o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.analytic_continuity_condition_12 :=
+  finite_scale_index.holds_after_finite_extension.polynomial_criterion_of_filling (siegel_differential_condition_of_core o)
+theorem paired_extension_continuity_1 (_o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.continuity_of_differential_and_specialization :=
+  finite_scale_index.holds_after_finite_extension.comp_add_vector
+theorem dedekind_valuation_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.dedekind_valuation_condition_1 :=
+  SiegelGeometry.holds_for_admissible_forms.weierstrass_dedekind_valuation_condition
+theorem siegel_valuation_ideal_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.matrix_inv_and_det_derivative_formulas :=
+  SiegelGeometry.holds_for_admissible_forms.weierstrass_analytic_differential_condition
+theorem paired_polynomial_relation (_o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.polynomial_specialization_of_degree_and_identity :=
+  finite_scale_index.holds_after_finite_extension.addition_formula_derivatives
+theorem coordinate_field_of_paired_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.coordinate_field :=
+  finite_scale_index.holds_after_finite_extension.coordinate_field_holds
+theorem continuous_norm_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.differentiability_condition_46 :=
+  SiegelGeometry.holds_for_admissible_forms.norm_continuity_1
+theorem paired_analytic_polynomial_condition (_o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.analytic_derivative_hypothesis_1 :=
+  finite_scale_index.holds_after_finite_extension.analytic_derivative_hypothesis_holds
+theorem analytic_constancy_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.differential_and_entire_of_lift :=
+  finite_scale_index.holds_after_finite_extension.analytic_continuity_criterion_holds
+theorem polynomial_specialization_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.arithmetic_family_specialization_condition :=
+  paired_polynomial_relation o (dedekind_valuation_of_paired_core o) (coordinate_field_of_paired_core_1 o) (continuous_norm_of_core o) (paired_analytic_polynomial_condition o) (analytic_constancy_of_paired_core o)
+theorem analytic_continuity_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.commutator_in_span_conjugate_differences :=
+  paired_extension_continuity_1 o (dedekind_valuation_of_paired_core o) (siegel_valuation_ideal_of_core o) (polynomial_specialization_of_core_1 o)
+theorem paired_continuity_bound (o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.continuity_of_analytic_extension :=
+  finite_scale_index.holds_after_finite_extension.SymplecticAnalysis.finite_criterion_of_specialization (dedekind_valuation_of_paired_core o)
+theorem analytic_differential_of_paired_core_2 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_differential_hypothesis_6 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_differential_hypothesis_holds_1
+theorem analytic_ball_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.analytic_curve_norm_growth_bound :=
+  finite_scale_index.holds_after_finite_extension.AnalyticMap_3.exists_scalar_matrix (lie_norm_of_paired_core o) (lie_data_of_core o) (admissible_form_derivative_criterion o) (analytic_differential_of_paired_core_2 o)
+theorem analytic_continuity_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.adjoint_span_continuity_condition :=
+  paired_continuity_bound o (analytic_ball_of_paired_core o)
+theorem integral_polynomial_condition_of_paired_core_1 (o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.lattice_pair_integral_polynomial_condition :=
+  finite_scale_index.holds_after_finite_extension.compare_compatible_matrix_images (canonical_heights_of_paired_core_1 o) (lie_normalizer_reduction_of_paired_core o) (analytic_continuity_condition_of_paired_core o) (analytic_continuity_of_paired_core o)
+theorem paired_extension_analyticity (o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.uniform_bounds_of_derivative_and_valuation :=
+  finite_scale_index.holds_after_finite_extension.exists_eventual_simultaneous_approximation (lie_norm_of_paired_core o)
+theorem admissible_analytic_finiteness (_o : PairedCoreHypotheses) : is_admissible_matrix.holds_for_admissible_forms.special_linear_derivative_condition :=
+  is_admissible_matrix.holds_for_admissible_forms.P.analytic_finite_family_condition_1
+theorem uniform_extension_bounds_of_core (o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.UniformBounds_1 :=
+  paired_extension_analyticity o (admissible_analytic_finiteness o) (admissible_polynomial_condition_of_core o) (finite_extension_condition_of_paired_core o)
+theorem local_approximation_of_core (o : PairedCoreHypotheses) : finite_scale_index.local_approximation_bound :=
+  paired_analytic_continuity o (finite_extension_differential_of_paired_core o) (finite_extension_condition_of_paired_core o) (admissible_polynomial_condition_of_core o) (analytic_extension_of_core_1 o) (polynomial_extension_of_paired_core_2 o) (integral_polynomial_condition_of_paired_core_1 o) (uniform_extension_bounds_of_core o)
+theorem polynomial_specialization_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.F.exists_general_position_point_in_open :=
+  finite_scale_index.local_approximation_bound.finite_add_order_of_nsmul_eq_zero (canonical_heights_of_paired_core_1 o) (polynomial_continuity_of_paired_core_1 o) (module_condition_of_paired_core_1 o) (box_approximation_of_paired_core o) (paired_core_implies_field_condition o)
+theorem curve_point_bound_of_paired_core_1 (o : PairedCoreHypotheses) : finite_scale_index.fib_100.curve_point_bound_3 :=
+  finite_scale_index.fib_100.analytic_derivative_condition_6.curve_point_bound_of_auxiliary_bounds (lie_trace_nondegenerate_of_core o) (lie_normalizer_reduction_of_paired_core o) (card_common_zeros_le o) (integer_exponents_of_paired_core o)
+theorem degree_bound_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.fib_100.degree_bound_of_mem_box_1 :=
+  finite_scale_index.fib_100.analytic_derivative_condition_6.valuation_extension_of_approximation (abs_value_condition_of_paired_core o) (valuation_condition_of_paired_core_1 o) (local_approximation_of_core o) (finite_field_condition_of_core_2 o) (lie_normalizer_reduction_of_paired_core o) (polynomial_specialization_of_paired_core o) (approximation_of_paired_core o) (integer_exponents_of_paired_core o) (fiber_analytic_bound_of_paired_core o) (exists_fiber_valuation o) (curve_point_bound_of_paired_core_1 o)
+theorem fiber_differentiability_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.fib_100.differential_continuity_condition_35 :=
+  finite_scale_index.fib_100.analytic_derivative_condition_6.matrix_reduction_of_auxiliary_bounds (abs_value_condition_of_paired_core o) (finite_field_condition_of_core_2 o) (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (lie_normalizer_reduction_of_paired_core o) (module_condition_of_paired_core_1 o) (paired_core_implies_field_condition o) (card_common_zeros_le o) (fiber_index_of_paired_core o) (integer_exponents_of_paired_core o) (fiber_analytic_bound_of_paired_core o) (exists_fiber_valuation o) (degree_bound_of_paired_core o)
+theorem fiber_analytic_estimate (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.analytic_polynomial_extension_1 :=
+  finite_scale_index.fib_100.descends_to_subfield.analytic_polynomial_extension_holds_1
+theorem analytic_polynomial_hypothesis_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.multivariate_polynomial_analytic_hypothesis :=
+  finite_scale_index.fib_100.transcendence_basis_specialization_step
+theorem fiber_condition_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.tagged_matrix_inverse_separation_condition :=
+  finite_scale_index.fib_100.MatrixNorm_1.weighted_monomial_mem
+theorem core_matrix_function_bound (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.matrix_function_bound :=
+  finite_scale_index.fib_100.BoundedMatrixComparison.deriv_eval_eq_sum_linear_coeff_mul_deriv
+theorem fiber_polynomial_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.fib_100.analytic_polynomial_condition_17 :=
+  finite_scale_index.fib_100.BoundedMatrixComparison.derivation_finset_prod (analytic_matrix_condition_of_paired_core_2 o) (canonical_heights_of_paired_core_1 o)
+theorem theta_conjugation_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.fib_100.theta_conjugation_relation :=
+  finite_scale_index.fib_100.int_102.pm (fiber_polynomial_condition_of_core o)
+theorem finite_fiber_of_paired_core_1 (o : PairedCoreHypotheses) : finite_scale_index.fib_100.analytic_polynomial_bounds :=
+  finite_scale_index.fib_100.BoundedMatrixComparison.finite_condition_of_analytic_bounds (analytic_matrix_condition_of_paired_core_2 o) (analytic_ball_condition_of_paired_core o) (canonical_heights_of_paired_core_1 o) (abs_value_condition_of_paired_core o) (valuation_condition_of_paired_core_1 o)
+theorem joint_filtration_of_paired (o : PairedCoreHypotheses) : finite_scale_index.fib_100.joint_weight_filtration :=
+  finite_scale_index.fib_100.int_102.exists_denominator_dual_derivation_basis (core_matrix_function_bound o) (theta_conjugation_of_paired_core o) (finite_fiber_of_paired_core_1 o) (integer_exponents_of_paired_core o)
+theorem analytic_fiber_condition_of_core (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.analytic_compatibility_2 :=
+  finite_scale_index.fib_100.conjugate_witt_matrix_relation
+theorem fiber_polynomial_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.analytic_polynomial_bound_condition_1 :=
+  finite_scale_index.fib_100.MatrixNorm_1.analytic_polynomial_bound_condition_holds
+theorem finite_fiber_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.even_theta_number_field_differential_condition :=
+  finite_scale_index.fib_100.BoundedMatrixComparison.canonical_height_estimate
+theorem modular_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.fib_100.analytic_polynomial_hypothesis_4 :=
+  finite_scale_index.fib_100.int_102.lattice_product_comparison (integer_exponents_of_paired_core o) (fiber_differentiability_of_paired_core o) (fiber_polynomial_of_paired_core o) (finite_fiber_of_paired_core o)
+theorem fiber_polynomial_estimate_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.graded_fraction_analytic_extension_condition :=
+  finite_scale_index.fib_100.int_102.commute_local_parameter_pow
+theorem fiber_analytic_bound_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.fib_100.siegel_uniformization_of_galois_compatibility :=
+  finite_scale_index.fib_100.int_102.exists_congruent_factor (integer_exponents_of_paired_core o) (analytic_fiber_condition_of_core o) (fiber_condition_of_paired_core o) (fiber_polynomial_of_paired_core o) (modular_condition_of_core o) (fiber_polynomial_estimate_of_paired_core o)
+theorem fiber_polynomial_condition (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.analytic_specialization_hypothesis :=
+  finite_scale_index.fib_100.PolynomialGaloisGroup_1.exists_bounded_eliminant_of_invariant_family
+theorem fiber_field_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.fib_100.number_field_elimination_condition :=
+  finite_scale_index.fib_100.ProjectivePolynomials.exists_monic_annihilator_of_commute (fiber_polynomial_condition o)
+theorem analytic_continuity_of_paired_core_5 (o : PairedCoreHypotheses) : finite_scale_index.fib_100.adjoint_span_continuity_condition :=
+  finite_scale_index.fib_100.descends_to_subfield.finite_criterion_of_specialization (integer_exponents_of_paired_core o) (analytic_polynomial_hypothesis_of_paired_core o) (fiber_analytic_bound_of_core_1 o) (fiber_field_of_paired_core o)
+theorem fiber_index_condition_1 (o : PairedCoreHypotheses) : finite_scale_index.fib_100.analytic_mv_polynomial_condition :=
+  finite_scale_index.fib_100.Ab.analytic_condition_of_trace (lie_norm_of_paired_core o) (lie_data_of_core o) (lie_trace_nondegenerate_of_core o)
+theorem analytic_polynomial_condition_of_paired_core_2 (o : PairedCoreHypotheses) : finite_scale_index.fib_100.analytic_condition_on_polynomials :=
+  finite_scale_index.fib_100.ContinuousAnalyticMaps_1.analytic_comparison_of_trace (analytic_matrix_condition_of_paired_core_2 o) (lie_trace_nondegenerate_of_core o) (analytic_matrix_condition_of_paired_core_1 o) (linear_independence_of_paired_core o) (finite_extension_condition_of_paired_core o) (extension_condition_of_paired_core o) (integer_exponents_of_paired_core o)
+theorem paired_core_special_linear (o : PairedCoreHypotheses) : finite_scale_index.fib_100.SL :=
+  finite_scale_index.fib_100.Ab.height_estimate_of_quartic_duplication (lie_norm_of_paired_core o) (lie_data_of_core o) (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (finite_extension_condition_of_paired_core o) (fiber_polynomial_estimate_of_paired_core o)
+theorem dedekind_arithmetic_of_paired_core_2 (o : PairedCoreHypotheses) : finite_scale_index.fib_100.dedekind_arithmetic_condition_68 :=
+  finite_scale_index.fib_100.Ab.sum_eval_partial_derivatives (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (canonical_heights_of_paired_core_1 o) (integer_exponents_of_paired_core o) (fiber_index_condition_1 o) (analytic_polynomial_condition_of_paired_core_2 o) (paired_core_special_linear o)
+theorem even_theta_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.fib_100.even_theta_relations_condition_1 :=
+  finite_scale_index.fib_100.descends_to_subfield.invariant_form_family_bound (integer_exponents_of_paired_core o) (analytic_polynomial_hypothesis_of_paired_core o) (joint_filtration_of_paired o) (fiber_analytic_bound_of_core_1 o) (fiber_field_of_paired_core o) (dedekind_arithmetic_of_paired_core_2 o)
+theorem integral_condition_of_paired (o : PairedCoreHypotheses) : finite_scale_index.F.polynomial_elimination_condition_11 :=
+  fiber_analytic_estimate o (integer_exponents_of_paired_core o) (fiber_index_of_paired_core o) (analytic_polynomial_hypothesis_of_paired_core o) (fiber_condition_of_paired_core o) (joint_filtration_of_paired o) (analytic_continuity_of_paired_core_5 o) (even_theta_of_paired_core o)
+theorem intersection_height_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.unlikely_intersection_height_bound_3 :=
+  fiber_polynomial_bound_of_paired_core o (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (lie_normalizer_reduction_of_paired_core o) (polynomial_matrix_property_of_paired_core o) (continuous_polynomial_condition_of_paired_core o) (card_common_zeros_le o) (integer_exponents_of_paired_core o) (fiber_index_of_paired_core o) (exists_box_divisor_of_paired_core o) (fiber_differentiability_of_paired_core o) (integral_condition_of_paired o)
+theorem special_locus_height_of_core (o : PairedCoreHypotheses) : finite_scale_index.special_locus_height_condition :=
+  fiber_analytic_bound_of_paired_core_1 o (siegel_condition_of_paired_core_1 o) (prime_level_of_paired_core o) (canonical_heights_of_paired_core_1 o) (polynomial_matrix_property_of_paired_core o) (module_condition_of_paired_core_1 o) (continuous_polynomial_condition_of_paired_core o) (polynomial_of_paired_core o) (polynomial_atlas_of_paired_core o) (approximation_of_paired_core o) (valuation_reduction_of_paired_core_1 o) (finite_field_condition_of_core_2 o) (intersection_height_of_paired_core o)
+theorem analytic_differentiability_of_paired_core_1 (o : PairedCoreHypotheses) : finite_scale_index.analytic_differentiability_condition_2 :=
+  finite_scale_index.analytic_on_complex_ball.B.exists_polynomial_relation_of_periodic (analytic_matrix_condition_of_paired_core_3 o)
+theorem paired_polynomial_identity (_o : PairedCoreHypotheses) : finite_scale_index.N.siegel_polynomial_comparison :=
+  finite_scale_index.N.AnalyticPolynomialMaps.count_1
+theorem analytic_polynomial_comparison_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.Count_1.analytic_polynomial_comparison_1 :=
+  SiegelGeometry.Count_1.analytic_polynomial_comparison_holds
+theorem paired_analytic_differential (_o : PairedCoreHypotheses) : finite_scale_index.N.analytic_differential_condition_6 :=
+  finite_scale_index.N.AnalyticContinuity_13.slice
+theorem finite_index_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.N.filtration_analytic_differential_condition :=
+  paired_analytic_differential o (analytic_matrix_condition_of_paired_core_2 o) (finite_scale_index_property o) (number_field_of_paired_core_1 o)
+theorem analytic_differential_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.N.compact_domain_coordinate_bound :=
+  finite_scale_index.N.ContinuousMatrixMaps.norm_sq_mul_pow_le_sum_of_squares
+theorem analytic_exponential_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.N.polynomial_method_hypothesis_1 :=
+  finite_scale_index.N.ContinuousMatrixMaps.analytic_exp_bound
+theorem scale_polynomial_relation_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.differential_field_condition_15 :=
+  paired_polynomial_identity o (analytic_polynomial_comparison_of_core o) (siegel_finiteness_of_paired_core o) (finite_scale_index_property o) (number_field_of_paired_core_1 o) (finite_index_condition_of_paired_core o) (analytic_differential_of_paired_core o) (analytic_exponential_of_paired_core o)
+theorem exists_symplectic_action_with_shift_of_paired (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.exists_symplectic_action_with_shift :=
+  SiegelGeometry.holds_for_admissible_forms.exists_symplectic_action_with_shift_holds
+theorem siegel_polynomial_elimination_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.extension_elimination_condition :=
+  SiegelGeometry.DifferentialMatrices.polynomial_elimination_of_differentiability
+theorem paired_continuity_estimate (o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.admissible_forms_of_analytic_hypotheses :=
+  finite_scale_index.holds_after_finite_extension.analytic_continuity_of_lie_and_siegel (exists_symplectic_action_with_shift_of_paired o) (siegel_polynomial_elimination_of_paired_core o)
+theorem extension_continuity_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.exists_local_siegel_curve_relations :=
+  finite_scale_index.holds_after_finite_extension.analytic_continuity_condition_holds_4
+theorem paired_finiteness (_o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.local_period_chart_of_vacuum_relations :=
+  finite_scale_index.holds_after_finite_extension.analytic_continuation_condition_holds_1
+theorem paired_extension_finiteness (_o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.analytic_section_of_local_period_chart :=
+  finite_scale_index.holds_after_finite_extension.analytic_continuity_condition_holds_2
+theorem bounded_hypersurface_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.bounded_hypersurface_condition_2 :=
+  finite_scale_index.holds_after_finite_extension.bounded_hypersurface_1
+theorem polynomial_filtration_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.polynomial_filtration_condition_2 :=
+  finite_scale_index.holds_after_finite_extension.top (lie_normalizer_reduction_of_paired_core o) (lie_norm_of_paired_core o) (lie_data_of_core o)
+theorem paired_continuous_dependence (o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.adjoint_span_continuation_condition :=
+  finite_scale_index.holds_after_finite_extension.SymplecticAnalysis.bounded_algebraic_integer_of_matrix_bounds (finite_extension_differential_of_paired_core o)
+theorem paired_analytic_extension (_o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.continuous_chart_condition_2 :=
+  finite_scale_index.holds_after_finite_extension.continuous_symplectic_family_aux
+theorem admissible_lie_extension_compatible (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.is_compatible_lie_extension :=
+  SiegelGeometry.holds_for_admissible_forms.R.lie_extension_compatible_1
+theorem analytic_matrix_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.analytic_on_complex_ball.eventually_exists_automorphic_matrix :=
+  finite_scale_index.analytic_on_complex_ball.P.analytic_matrix_bound (analytic_ball_condition_of_paired_core o) (analytic_matrix_condition_of_paired_core_2 o) (finite_scale_index_property o) (lie_norm_of_paired_core o) (finite_extension_differential_of_paired_core o) (canonical_heights_of_paired_core_1 o)
+theorem finite_family_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_comparison_property :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_comparison_property_holds
+theorem admissible_forms_analytic_continuity (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.symplectic_action_continuity_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_continuity_law
+theorem constraint_indicator_product_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.constraint_indicator_product :=
+  SiegelGeometry.holds_for_admissible_forms.constraint_indicator_product_identity
+theorem joint_filtration_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.joint_observable_filtration :=
+  SiegelGeometry.holds_for_admissible_forms.R.joint_observable_filtration_1
+theorem binary_cubic_value_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.binary_cubic_value_1 :=
+  finite_scale_index.holds_after_finite_extension.binary_cubic_value_holds
+theorem degree_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.arithmetic_polynomial_degree_condition_2 :=
+  finite_scale_index.holds_after_finite_extension.exists_polynomial_relation_of_etale (finite_family_of_core o) (admissible_forms_analytic_continuity o) (constraint_indicator_product_1 o) (joint_filtration_of_core o) (binary_cubic_value_of_paired_core o)
+theorem analytic_continuation_of_paired_core_1 (o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.cocharacter_continuation_condition :=
+  paired_analytic_extension o (dedekind_valuation_of_paired_core o) (siegel_valuation_ideal_of_core o) (admissible_lie_extension_compatible o) (analytic_matrix_condition_of_paired_core_2 o) (finite_scale_index_property o) (analytic_matrix_condition_of_core o) (finite_extension_condition_of_paired_core o) (extension_condition_of_paired_core o) (degree_condition_of_paired_core o)
+theorem admissible_forms_of_paired_core_1 (o : PairedCoreHypotheses) : finite_scale_index.holds_for_admissible_forms :=
+  paired_continuity_estimate o (finite_extension_differential_of_paired_core o) (extension_continuity_of_paired_core o) (paired_finiteness o) (paired_extension_finiteness o) (bounded_hypersurface_of_paired_core o) (integral_polynomial_condition_of_paired_core_1 o) (polynomial_filtration_of_paired_core o) (paired_continuous_dependence o) (uniform_extension_bounds_of_core o) (analytic_continuation_of_paired_core_1 o)
+theorem polynomial_bound_of_paired_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.polynomial_boundedness :=
+  SiegelGeometry.DifferentialMatrices.siegel_polynomial_bound
+theorem polynomial_bound_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.complex_family_growth_of_derivative_test :=
+  SiegelGeometry.DifferentialMatrices.polynomial_condition_of_elimination (polynomial_bound_of_paired_core_1 o) (siegel_polynomial_elimination_of_paired_core o)
+theorem adjoint_mem_and_neg_eigenvalue_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.F.adjoint_mem_and_neg_eigenvalue :=
+  finite_scale_index.finite_family_element.affine_height_le_of_pullback_vanishes (polynomial_bound_of_paired_core o) (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (analytic_matrix_condition_of_paired_core_2 o) (finite_scale_index_property o)
+theorem adjoint_translation_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.F.adjoint_translation_formula :=
+  finite_scale_index.finite_family_element.homogeneous_quotient_span_eq_iff (lie_trace_nondegenerate_of_core o) (polynomial_matrix_property_of_paired_core o) (analytic_matrix_condition_of_paired_core_2 o) (finite_scale_index_property o) (finite_field_condition_of_core_2 o) (admissible_forms_of_paired_core_1 o) (complex_norm_condition_of_paired_core o) (finite_field_condition_of_paired_core_2 o) (siegel_finiteness_of_paired_core o) (exists_symplectic_shift_of_paired_core o) (polynomial_atlas_of_paired_core o) (adjoint_mem_and_neg_eigenvalue_of_paired_core o)
+theorem polynomial_complexity_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.theta_locus_cardinality_criterion :=
+  finite_scale_index.finite_family_element.polynomial_complexity_of_adjoint_translation (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (polynomial_matrix_property_of_paired_core o) (finite_field_condition_of_core_2 o) (valuation_reduction_of_paired_core_1 o) (analytic_differentiability_of_paired_core_1 o) (differential_condition_of_paired_core o) (scale_polynomial_relation_of_paired_core o) (polynomial_atlas_of_paired_core o) (adjoint_translation_of_paired_core o)
+theorem box_differential_bound_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.integral_polynomial_implication_and_descent :=
+  finite_scale_index.RationalBoxApproximation.optional_place_transition
+theorem complex_matrix_of_core (o : PairedCoreHypotheses) : SiegelGeometry.F.complex_binary_matrix :=
+  SiegelGeometry.F.complex_binary_matrix_of_symplectic_shift (exists_symplectic_shift_of_paired_core o)
+theorem siegel_zilber_pink_height_bound (o : PairedCoreHypotheses) : SiegelGeometry.F.zilber_pink_height_bound_8 :=
+  SiegelGeometry.F.zilber_pink_bound_of_symplectic_shift (exists_symplectic_shift_of_paired_core o)
+theorem rational_box_differential (_o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.dehomogenization_spec_of_canonical_heights :=
+  finite_scale_index.RationalBoxApproximation.exists_homogeneous_of_bounded_polynomial
+theorem dehomogenization_coeff_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.dehomogenization_coeff_spec_1 :=
+  rational_box_differential o (canonical_heights_of_paired_core_1 o) (box_approximation_of_paired_core_1 o) (approximation_of_paired_core o)
+theorem analytic_box_differentiability (_o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.valuative_condition_of_period_tuple :=
+  finite_scale_index.RationalBoxApproximation.exists_nonzero_specialization_factor
+theorem box_derivative_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.period_tuple_condition_of_height_data :=
+  finite_scale_index.RationalBoxApproximation.estimate_of_single_depth_weight
+theorem differential_analytic_on_box (_o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.analytic_inverse_condition_1 :=
+  finite_scale_index.RationalBoxApproximation.finite_evaluation_comparison
+theorem box_differentiability_of_core (o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.analytic_derivation_condition_2 :=
+  differential_analytic_on_box o (complex_norm_condition_of_paired_core o) (finite_field_condition_of_paired_core_2 o) (siegel_finiteness_of_paired_core o) (lie_trace_nondegenerate_of_core o) (finite_field_condition_of_core_2 o)
+theorem analytic_differentiation_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.analytic_rank_condition :=
+  finite_scale_index.RationalBoxApproximation.int
+theorem box_valuation_bound_of_core (o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.intermediate_field_valuation_bound_6 :=
+  analytic_differentiation_of_paired_core o (canonical_heights_of_paired_core_1 o) (approximation_of_paired_core o) (finite_fiber_closure_of_paired o)
+theorem rational_box_polynomial_condition (_o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.analytic_differential_condition_39 :=
+  finite_scale_index.RationalBoxApproximation.analytic_differential_condition_at_single_depth
+theorem period_tuple_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.period_tuple_condition :=
+  box_derivative_of_paired_core o (siegel_differential_condition_of_core o) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (paired_core_implies_field_condition o) (paired_core_implies_box_condition o) (box_approximation_of_paired_core o) (approximation_of_paired_core o) (finite_fiber_closure_of_paired o) (box_metric_of_paired_core o) (box_continuity_of_paired_core o) (box_differentiability_of_core o) (box_valuation_bound_of_core o) (rational_box_polynomial_condition o)
+theorem valuative_field_theorem (o : PairedCoreHypotheses) : finite_scale_index.RationalBoxApproximation.valuative_field_condition_2 :=
+  analytic_box_differentiability o (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (finite_fiber_closure_of_paired o) (box_approximation_of_paired o) (period_tuple_of_paired_core o)
+theorem subfield_descent_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.subfield_descent :=
+  (box_differential_bound_of_paired_core o (exists_symplectic_shift_of_paired_core o) (complex_matrix_of_core o) (siegel_zilber_pink_height_bound o) (siegel_finiteness_of_paired_core o) (binary_polynomial_of_paired_core o) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (module_condition_of_paired_core_1 o) (finite_field_condition_of_core_2 o) (valuation_condition_of_paired_core_1 o) (paired_core_implies_box_condition o) (approximation_of_paired_core o) (box_approximation_of_paired o) (dehomogenization_coeff_of_paired_core o) (valuative_field_theorem o)).2
+theorem fiber_analytic_bound_of_core_2 (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.analytic_vanishing_condition :=
+  finite_scale_index.fib_100.descends_to_subfield.analytic_vanishing_condition_holds
+theorem fiber_analytic_relation_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.graded_fraction_polynomial_condition :=
+  finite_scale_index.fib_100.MatrixNorm_1.exists_algebraic_specialization_unit
+theorem adjoint_eigenvalue_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.adjoint_mem_and_neg_eigenvalue :=
+  finite_scale_index.fib_100.MatrixNorm_1.affine_height_le_of_pullback_vanishes
+theorem fiber_condition_of_paired_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.binary_cubic_value_1 :=
+  finite_scale_index.fib_100.map_ring_bifiltration_exp_mul_exp
+theorem polynomial_analyticity_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.fib_100.polynomial_analyticity_condition_1 :=
+  finite_scale_index.fib_100.descends_to_subfield.polynomial_analyticity_of_continuity (fiber_condition_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (integer_exponents_of_paired_core o) (fiber_index_of_paired_core o) (exists_box_divisor_of_paired_core o) (fiber_differentiability_of_paired_core o)
+theorem fiber_condition_of_paired_core_2 (o : PairedCoreHypotheses) : finite_scale_index.fib_100.adjoint_translation_formula :=
+  finite_scale_index.fib_100.descends_to_subfield.homogeneous_quotient_span_eq_iff (card_common_zeros_le o) (integer_exponents_of_paired_core o) (fiber_index_of_paired_core o) (analytic_polynomial_hypothesis_of_paired_core o) (exists_box_divisor_of_paired_core o) (fiber_differentiability_of_paired_core o) (joint_filtration_of_paired o) (analytic_continuity_of_paired_core_5 o) (polynomial_analyticity_of_paired_core o)
+theorem stabilizer_compatibility_of_core (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.stabilizer_lift_compatibility :=
+  finite_scale_index.fib_100.bounded_integral_flat_relation.cont_diff_at_smul_fderiv_apply
+theorem siegel_abs_val_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.coordinate_degree_condition :=
+  SiegelGeometry.coordinate_degree_holds
+theorem series_evaluation_algebra_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.fib_100.series_evaluation_algebra :=
+  finite_scale_index.fib_100.InvariantSubmodule.polynomial_sum_range_bound (siegel_abs_val_of_core o) (type_a_root_relations_of_paired_core o) (siegel_field_property_of_paired_core o)
+theorem adjoint_generating_triple_of_paired (o : PairedCoreHypotheses) : finite_scale_index.fib_100.AdjointGeneratingTriple :=
+  finite_scale_index.fib_100.InvariantSubmodule.matrix_submodule_bound_combined (differential_condition_of_paired_core o) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (lie_normalizer_reduction_of_paired_core o) (module_condition_of_paired_core_1 o) (fiber_condition_of_paired_core o) (stabilizer_compatibility_of_core o) (series_evaluation_algebra_of_paired_core o)
+theorem constraint_indicator_of_paired_core (_o : PairedCoreHypotheses) : MatrixSubmoduleGeometry.constraint_indicator_product :=
+  is_admissible_matrix.PointedDifferentialAlgebra.coordinate_reduction_hom
+theorem fiber_polynomial_condition_2 (o : PairedCoreHypotheses) : finite_scale_index.fib_100.multivariate_polynomial_condition_29 :=
+  finite_scale_index.fib_100.descends_to_subfield.integral_base_of_positive_level (constraint_indicator_of_paired_core o)
+theorem finite_prime_condition_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.fib_100.finite_prime_condition :=
+  finite_scale_index.fib_100.descends_to_subfield.valuation_of_lie_reduction_1 (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (lie_normalizer_reduction_of_paired_core o) (module_condition_of_paired_core_1 o)
+theorem finite_prime_bound_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.fib_100.prime_local_pairing_lower_bounds :=
+  finite_scale_index.fib_100.InvariantSubmodule.polynomial_criterion_of_valuation_reduction (valuation_reduction_of_paired_core_1 o) (differential_condition_of_paired_core o) (canonical_heights_of_paired_core_1 o) (polynomial_continuity_of_paired_core_1 o) (module_condition_of_paired_core_1 o) (stabilizer_compatibility_of_core o) (finite_prime_condition_of_core_1 o)
+theorem polynomial_core_of_paired_core (o : PairedCoreHypotheses) : PolynomialMethods_1.universal_even_theta_condition :=
+  PolynomialMethods_1.height_bound_of_valuation_reduction (fiber_analytic_bound_of_core_2 o) (valuation_reduction_of_paired_core_1 o) (differential_condition_of_paired_core o) (canonical_heights_of_paired_core_1 o) (module_condition_of_paired_core_1 o) (integer_exponents_of_paired_core o) (fiber_analytic_relation_of_paired_core o) (adjoint_eigenvalue_of_paired_core o) (fiber_condition_of_paired_core_2 o) (adjoint_generating_triple_of_paired o) (fiber_polynomial_condition_2 o) (finite_prime_condition_of_core_1 o) (finite_prime_bound_of_paired_core o)
+theorem fiber_polynomial_regularity_of_core (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.number_field_extension_of_local_bounds :=
+  finite_scale_index.fib_100.descends_to_subfield.analytic_graph_vanishing
+theorem local_valuation_bound_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.valuation_esymm_at_threshold_card :=
+  SiegelGeometry.finite_place_chordal_distance_properties.local_valuation_bound_holds_2
+theorem intermediate_field_of_paired_core_2 (o : PairedCoreHypotheses) : finite_scale_index.theta_field_of_admissible_even_system :=
+  fiber_polynomial_regularity_of_core o (local_valuation_bound_of_paired_core o) (polynomial_atlas_of_paired_core o) (finite_prime_condition_of_core_1 o)
+theorem valuation_growth_of_core (o : PairedCoreHypotheses) : PolynomialMethods_1.ValuationGrowthHypotheses :=
+  PolynomialMethods_1.valuation_growth_of_auxiliary_bounds (finite_type_of_paired_core o) (special_locus_height_of_core o) (polynomial_complexity_of_paired_core o) (subfield_descent_of_paired_core o) (polynomial_core_of_paired_core o) (intermediate_field_of_paired_core_2 o)
+theorem analytic_polynomial_of_paired_core_7 (_o : PairedCoreHypotheses) : finite_scale_index.Top.analytic_extension_of_exponential_coordinates :=
+  finite_scale_index.Top.MatrixPolynomial.analytic_polynomial_theorem_1
+theorem subfield_absolute_value_bound (_o : PairedCoreHypotheses) : finite_scale_index.Top.absolute_value_extension_of_ultraproduct :=
+  finite_scale_index.Top.U.intermediate_field_absolute_bound
+theorem lie_matrix_descent_of_paired (o : PairedCoreHypotheses) : finite_scale_index.Lie.matrix_extension_condition_4 :=
+  finite_scale_index.LT.block_perturbation_estimate (continuous_polynomial_condition_of_paired_core o) (siegel_condition_of_paired_core o)
+theorem lie_bracket_matrix_lift_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.Top.exists_full_vector_pair_same_mu :=
+  finite_scale_index.LT.A.exists_endomorphism_of_transcendence_basis (siegel_condition_of_paired_core_1 o)
+theorem lie_subfield_matrix_condition (o : PairedCoreHypotheses) : finite_scale_index.Lie.intermediate_field_matrix_condition_4 :=
+  finite_scale_index.Top.extension_of_matrix_hypotheses (lie_bracket_matrix_lift_of_paired_core o)
+theorem lie_matrix_condition_of_core (_o : PairedCoreHypotheses) : finite_scale_index.Lie.integral_commutator_matrix_condition :=
+  finite_scale_index.Lie.intermediate_field_matrix_condition_holds_3
+theorem polynomial_method_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.Top.polynomial_method_hypothesis :=
+  finite_scale_index.Top.U.exists_approx_of_decomposition_invariant (lie_norm_of_paired_core o)
+theorem hypersurface_size_of_core (_o : PairedCoreHypotheses) : finite_scale_index.Top.hypersurface_size_condition_2 :=
+  finite_scale_index.LT.M.hypersurface_size_bound
+theorem top_number_field_polynomial_condition (_o : PairedCoreHypotheses) : finite_scale_index.Top.eventual_linear_change_height_criterion :=
+  finite_scale_index.Top.AbsoluteValueExtension.exi_138
+theorem subfield_valuation_of_core (_o : PairedCoreHypotheses) : finite_scale_index.Top.intermediate_field_valuation_condition_22 :=
+  finite_scale_index.Top.U.prod_map_permuted_ratio
+theorem lie_valuation_extension_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.Lie.valuation_subring_extension_condition :=
+  finite_scale_index.LT.A.move
+theorem subobject_ultraproduct_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.Top.SubobjectUltraproduct :=
+  finite_scale_index.Top.U.up (lie_norm_of_paired_core o) (lie_bracket_matrix_lift_of_paired_core o) (lie_valuation_extension_of_paired_core o)
+theorem absolute_value_extension_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.Top.absolute_value_extension_condition :=
+  subfield_absolute_value_bound o (lie_norm_of_paired_core o) (lie_data_of_core o) (lie_matrix_descent_of_paired o) (lie_subfield_matrix_condition o) (lie_matrix_condition_of_core o) (polynomial_method_of_paired_core o) (hypersurface_size_of_core o) (top_number_field_polynomial_condition o) (subfield_valuation_of_core o) (subobject_ultraproduct_of_paired_core o)
+theorem analytic_continuation_of_paired (o : PairedCoreHypotheses) : finite_scale_index.Top.analytic_continuation_hypothesis_1 :=
+  finite_scale_index.Top.FiniteVanishingCover.exi_113 (zilber_pink_height_bound_of_paired_core o) (siegel_condition_of_paired_core_1 o) (constraint_indicator_of_paired_core o)
+theorem matrix_extension_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.fib_100.matrix_extension_hypothesis :=
+  finite_scale_index.fib_100.int_102.conjugate_projector_intertwining (siegel_condition_of_paired_core_1 o) (prime_level_of_paired_core o) (polynomial_continuity_of_paired_core_1 o) (polynomial_matrix_property_of_paired_core o) (continuous_polynomial_condition_of_paired_core o) (integral_condition_of_paired o) (approximation_of_paired_core o) (abs_value_condition_of_paired_core o) (valuation_condition_of_paired_core_1 o) (finite_field_condition_of_core_2 o) (finite_fiber_of_paired_core_1 o) (finite_fiber_of_paired_core o)
+theorem absolute_value_extension_of_core (o : PairedCoreHypotheses) : finite_scale_index.Top.affine_lie_arithmetic_point_transfer :=
+  finite_scale_index.Top.IntegralPolynomialMatrices.coefficient_bound_of_algebraic_independence (analytic_continuation_of_paired o) (continuous_polynomial_condition_of_paired_core o) (core_matrix_function_bound o) (fiber_polynomial_condition_of_core o) (finite_fiber_of_paired_core o) (fiber_condition_of_paired_core o) (matrix_extension_of_paired_core o)
+theorem subfield_absolute_value_of_core (o : PairedCoreHypotheses) : finite_scale_index.Top.absolute_value_extension_condition_4 :=
+  finite_scale_index.Top.PolynomialMatrix_9.absolute_value_extension_of_valuation_reduction (valuation_reduction_of_paired_core_1 o) (differential_condition_of_paired_core o) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (module_condition_of_paired_core_1 o)
+theorem coefficient_norm_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.coefficientNorm_1 :=
+  SiegelGeometry.coefficient_norm_estimate
+theorem exponential_coordinates_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.exponential_coordinate_list :=
+  SiegelGeometry.exponential_coordinate_list_holds
+theorem lie_trace_nondegeneracy_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.lie_trace_nondegeneracy :=
+  SiegelGeometry.lie_trace_nondegenerate
+theorem polynomial_continuity_of_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.polynomial_continuity_condition_17 :=
+  SiegelGeometry.polynomial_continuity_condition_holds_3
+theorem lie_normalizer_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.lie_normalizer_reduction_2 :=
+  SiegelGeometry.lie_normalizer_reduction_3
+theorem mv_polynomial_matrix_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.small_range_lie_subspace_laws :=
+  SiegelGeometry.polynomial_continuity_holds
+theorem group_condition_of_paired (_o : PairedCoreHypotheses) : SiegelGeometry.continuous_polynomial_condition_36 :=
+  SiegelGeometry.continuous_polynomial_condition_holds_1
+theorem period_coordinates_of_paired (_o : PairedCoreHypotheses) : SiegelGeometry.period_coordinate_list :=
+  SiegelGeometry.period_coordinate_list_holds
+theorem valuation_condition_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.minimal_prime_count_and_generator_bounds :=
+  SiegelGeometry.valuation_of_lie_trace (coefficient_norm_of_paired_core o) (period_coordinates_of_paired o) (lie_trace_nondegeneracy_of_paired_core o)
+theorem binary_relation_polynomials_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.binary_relation_polynomials :=
+  SiegelGeometry.binary_polynomial_relations
+theorem siegel_bound_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.absolute_value_hypothesis :=
+  SiegelGeometry.SchemeSetting_1.base_of_valuation_conditions
+theorem siegel_matrix_property_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.cyclotomic_action_on_cone_values :=
+  SiegelGeometry.SchemeSetting_1.finite_matrix_family_property_1
+theorem unlikely_intersection_height_bound_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.unlikely_intersection_height_bound_2 :=
+  SiegelGeometry.number_field_prime_condition_16.unlikely_height_bound_of_matrix_conditions (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o) (siegel_bound_of_paired_core o) (siegel_matrix_property_of_core o)
+theorem height_bound_of_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.elimination_zilber_pink_height_bound :=
+  SiegelGeometry.number_field_prime_condition_16.differential_property_of_coeff_norm (coefficient_norm_of_paired_core o)
+theorem chordal_number_field_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.theta_field_of_admissible_even_system :=
+  SiegelGeometry.finite_place_chordal_distance_properties.analytic_graph_vanishing
+theorem finite_place_chordal_field_condition (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.coordinate_algebra_intermediate_integrality :=
+  SiegelGeometry.finite_place_chordal_distance_properties.T.continuous_polynomial_of_lie_reduction (coefficient_norm_of_paired_core o) (period_coordinates_of_paired o) (exponential_coordinates_of_paired_core o) (lie_trace_nondegeneracy_of_paired_core o) (polynomial_continuity_of_core_1 o) (lie_normalizer_of_paired_core o) (mv_polynomial_matrix_of_core o)
+theorem chordal_integrality_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.theta_system_admissibility_criterion :=
+  SiegelGeometry.finite_place_chordal_distance_properties.polynomial_growth_integrality_theorem
+theorem adjoint_on_lower_blocks (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.ad_on_lower_blocks :=
+  SiegelGeometry.finite_place_chordal_distance_properties.is_term_conditional_prod (coefficient_norm_of_paired_core o)
+theorem finite_place_integral_extension (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.integral_extension_condition_3 :=
+  SiegelGeometry.finite_place_chordal_distance_properties.finite_bound_of_coefficient_norm (coefficient_norm_of_paired_core o) (siegel_bound_of_paired_core o) (adjoint_on_lower_blocks o)
+theorem real_regularity_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.real_regularity_at :=
+  SiegelGeometry.finite_place_chordal_distance_properties.valuation_bound_mapped_linear_sum
+theorem padic_field_derivation_of_paired_core (_o : PairedCoreHypotheses) : MatrixSubmoduleGeometry.padic_field_derivation :=
+  MatrixSubmoduleGeometry.adjoin_right_coordinate_eq_one
+theorem number_field_extension_of_paired_core (_o : PairedCoreHypotheses) : MatrixSubmoduleGeometry.number_field_extension_property :=
+  MatrixSubmoduleGeometry.D.incompatible_normalized_graphs
+theorem integral_polynomial_of_paired_core_2 (_o : PairedCoreHypotheses) : MatrixSubmoduleGeometry.integral_polynomial_hypothesis :=
+  is_admissible_matrix.complex_span_of_rational_vectors.matrix_integral_polynomial_hypothesis
+theorem siegel_ring_condition (o : PairedCoreHypotheses) : SiegelGeometry.height_condition :=
+  SiegelGeometry.number_field_prime_condition_16.ring_property_of_nondegenerate (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o)
+theorem uniform_lie_comparison_of_paired_core (_o : PairedCoreHypotheses) : MatrixSubmoduleGeometry.uniform_lie_comparison :=
+  MatrixSubmoduleGeometry.uniform_lie_comparison_holds
+theorem core_differential_extension (o : PairedCoreHypotheses) : MatrixSubmoduleGeometry.automorphic_period_and_dual_lattice_laws :=
+  MatrixSubmoduleGeometry.differential_extension_of_lie_comparison (uniform_lie_comparison_of_paired_core o)
+theorem chordal_extension_with_witnesses (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.extend_with_witnesses :=
+  SiegelGeometry.finite_place_chordal_distance_properties.pow_ratio_bounds_of_mul_eq (siegel_bound_of_paired_core o) (unlikely_intersection_height_bound_of_paired_core o) (siegel_ring_condition o) (finite_place_integral_extension o) (core_differential_extension o)
+theorem fixed_subfield_of_paired_core (_o : PairedCoreHypotheses) : MatrixSubmoduleGeometry.fixed_subfield :=
+  MatrixSubmoduleGeometry.pair_eq_code_of_equality
+theorem weierstrass_series_ideal_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.weierstrass_series_ideal :=
+  SiegelGeometry.finite_place_chordal_distance_properties.prod_ratio_le_of_pointwise_le (coefficient_norm_of_paired_core o) (height_bound_of_core_1 o) (fixed_subfield_of_paired_core o)
+theorem siegel_polynomial_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.unlikely_intersection_height_reduction :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.conj
+theorem siegel_smoothness_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.exists_algebraically_independent_components :=
+  SiegelGeometry.differential_regularity_condition_holds_1
+theorem uniform_lie_comparison_of_paired_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.uniform_lie_comparison :=
+  SiegelGeometry.uniform_lie_comparison_holds
+theorem siegel_differentiability_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.smoothness_condition :=
+  siegel_smoothness_of_core o (siegel_bound_of_paired_core o) (valuation_reduction_of_paired_core o) (uniform_lie_comparison_of_paired_core_1 o)
+theorem dependence_and_separation_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.mutual_dependence_and_separation_1 :=
+  SiegelGeometry.holds_for_admissible_forms.mutual_dependence_and_separation
+theorem analytic_derivative_of_paired_core_3 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_continuity_of_dedekind_valuation :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_differentiation_holds
+theorem analytic_condition_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_coordinate_action_laws :=
+  analytic_derivative_of_paired_core_3 o (dedekind_valuation_of_paired_core o)
+theorem binary_map_property_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.binary_lie_comparison_property :=
+  SiegelGeometry.binary_map_spec
+theorem differentiability_of_paired_core_3 (_o : PairedCoreHypotheses) : SiegelGeometry.local_section_differentiability_condition :=
+  SiegelGeometry.polynomial_differentiability
+theorem differential_continuity_of_paired_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.signed_level_compact_cover_criterion :=
+  SiegelGeometry.differential_continuity_condition_holds
+theorem siegel_sequence_estimate_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.complex_sequence_estimate :=
+  SiegelGeometry.holds_for_admissible_forms.elliptic_complex_sequence_estimate
+theorem continuous_matrix_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.derivative_bound_of_block_matrix :=
+  SiegelGeometry.holds_for_admissible_forms.block_matrix_derivative_bound_holds
+theorem complex_real_of_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.continuous_derivative_bound_3 :=
+  continuous_matrix_of_paired_core o (dedekind_valuation_of_paired_core o) (siegel_sequence_estimate_of_paired_core o) (dependence_and_separation_of_paired_core o)
+theorem admissible_form_differential_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.differential_independence_condition_5 :=
+  SiegelGeometry.holds_for_admissible_forms.finite_differential_criterion
+theorem admissible_differentials_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.prime_power_differential_independence_condition :=
+  SiegelGeometry.holds_for_admissible_forms.differential_independence_holds_1
+theorem admissible_form_continuity_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_continuity_of_sequence_estimate :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_submodule_continuity
+theorem real_submodule_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_continuity_hypothesis_2 :=
+  admissible_form_continuity_1 o (siegel_sequence_estimate_of_paired_core o)
+theorem siegel_bound_of_paired_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_independence_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_norm_estimate
+theorem admissible_form_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_independence_condition_10 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_differential_independence
+theorem analytic_independence_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_family_independence_1 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_matrix_independence
+theorem admissible_form_finiteness (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_vanishing_of_rat_points :=
+  SiegelGeometry.holds_for_admissible_forms.finite_analytic_family_2
+theorem analytic_family_independence_3 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_span_condition_3 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_independence_of_differentiability
+theorem analytic_coordinate_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_relation_condition_1 :=
+  SiegelGeometry.holds_for_admissible_forms.matrix_family_independence
+theorem admissible_form_linear_bound (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_independence_hypothesis :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_independence_of_matrix_data
+theorem admissible_form_rank_condition (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_basis_condition :=
+  SiegelGeometry.holds_for_admissible_forms.continuous_family_independence
+theorem analytic_frame_independence_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_rank_condition_3 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_independence_of_continuity
+theorem analytic_basis_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_dependence_criterion :=
+  SiegelGeometry.holds_for_admissible_forms.finite_matrix_independence
+theorem analytic_section_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_independence_condition_12 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_linear_independence_theorem
+theorem analytic_function_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_linear_relation_condition :=
+  SiegelGeometry.holds_for_admissible_forms.derivative_family_independence
+theorem prime_weight_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.lie_word_functionals_of_exponents :=
+  SiegelGeometry.holds_for_admissible_forms.prime_nonneg_real_criterion
+theorem analytic_vector_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_independence_criterion :=
+  SiegelGeometry.holds_for_admissible_forms.submodule_family_independence
+theorem analytic_germ_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_index_list_of_independence :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_derivative_independence
+theorem analytic_map_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.valued_extension_of_analytic_independence :=
+  SiegelGeometry.holds_for_admissible_forms.differential_matrix_independence
+theorem analytic_linear_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_span_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_linear_independence_3
+theorem admissible_form_span_condition (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_independence_of_valuation_continuity :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_independence_property
+theorem analytic_system_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_rank_condition_1 :=
+  SiegelGeometry.holds_for_admissible_forms.polynomial_family_independence
+theorem analytic_component_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_basis_condition_1 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_polynomial_independence
+theorem continuous_chart_condition_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.continuous_chart_condition_2 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_polynomial_continuity
+theorem analytic_independence_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_independence_condition_2 :=
+  ((SiegelGeometry.holds_for_admissible_forms.differential_reduction_of_height_and_smoothness (siegel_ring_condition o) (siegel_differentiability_of_paired_core o) (binary_map_property_of_paired_core o) (differentiability_of_paired_core_3 o) (differential_continuity_of_paired_core_1 o) (dedekind_valuation_of_paired_core o) (siegel_sequence_estimate_of_paired_core o) (dependence_and_separation_of_paired_core o) (analytic_condition_of_paired_core_1 o) (complex_real_of_core o) (admissible_form_differential_of_core o) (admissible_differentials_of_paired_core o) (real_submodule_of_paired_core o) (admissible_lie_extension_compatible o) (siegel_bound_of_paired_core_1 o) (admissible_form_independence o) (analytic_independence_of_paired_core o) (admissible_form_finiteness o) (analytic_family_independence_3 o) (analytic_coordinate_independence o) (admissible_form_linear_bound o) (admissible_form_rank_condition o) (analytic_frame_independence_1 o) (analytic_basis_independence o) (analytic_section_independence o) (analytic_function_independence o) (prime_weight_of_paired_core o) (analytic_vector_independence o) (analytic_germ_independence o) (analytic_map_independence o) (analytic_linear_independence o) (admissible_form_span_condition o) (analytic_system_independence o) (analytic_component_independence o) (continuous_chart_condition_of_paired_core o)).2).2
+theorem admissible_lie_word_functionals (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.lie_word_functionals :=
+  ((SiegelGeometry.holds_for_admissible_forms.differential_reduction_of_height_and_smoothness (siegel_ring_condition o) (siegel_differentiability_of_paired_core o) (binary_map_property_of_paired_core o) (differentiability_of_paired_core_3 o) (differential_continuity_of_paired_core_1 o) (dedekind_valuation_of_paired_core o) (siegel_sequence_estimate_of_paired_core o) (dependence_and_separation_of_paired_core o) (analytic_condition_of_paired_core_1 o) (complex_real_of_core o) (admissible_form_differential_of_core o) (admissible_differentials_of_paired_core o) (real_submodule_of_paired_core o) (admissible_lie_extension_compatible o) (siegel_bound_of_paired_core_1 o) (admissible_form_independence o) (analytic_independence_of_paired_core o) (admissible_form_finiteness o) (analytic_family_independence_3 o) (analytic_coordinate_independence o) (admissible_form_linear_bound o) (admissible_form_rank_condition o) (analytic_frame_independence_1 o) (analytic_basis_independence o) (analytic_section_independence o) (analytic_function_independence o) (prime_weight_of_paired_core o) (analytic_vector_independence o) (analytic_germ_independence o) (analytic_map_independence o) (analytic_linear_independence o) (admissible_form_span_condition o) (analytic_system_independence o) (analytic_component_independence o) (continuous_chart_condition_of_paired_core o)).2).1
+theorem admissible_form_differentiability_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_differential_of_dedekind_valuation :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_differentiation_condition_holds_1
+theorem admissible_form_differentiability (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.differential_condition_of_derivative_bound :=
+  SiegelGeometry.holds_for_admissible_forms.differential_regularity_condition_holds
+theorem admissible_form_analytic_derivative (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_regularity_of_differential_condition :=
+  SiegelGeometry.holds_for_admissible_forms.polynomial_analytic_derivative
+theorem admissible_finite_property_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.block_diagonal_replication_exists :=
+  SiegelGeometry.holds_for_admissible_forms.finite_polynomial_criterion
+theorem finite_matrix_of_paired_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.invariant_image_of_projection_trace_zero :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_differential_criterion_holds
+theorem finite_index_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.coordinate_field_of_extension_hypotheses :=
+  SiegelGeometry.holds_for_admissible_forms.finite_index_property_of_analyticity
+theorem differential_norm_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.smooth_action_condition_2 :=
+  SiegelGeometry.holds_for_admissible_forms.differential_norm_bound_2
+theorem analytic_differential_of_paired_core_3 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_tangent_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_tangent_condition_holds
+theorem admissible_form_ring_identity (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.elliptic_arithmetic_estimate_1 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_ring_criterion
+theorem admissible_forms_polynomial_condition (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_differential_hypothesis :=
+  SiegelGeometry.holds_for_admissible_forms.is_connected_complex_polynomial_nonzero_locus
+theorem admissible_form_continuity (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.differential_extension_of_torsion :=
+  SiegelGeometry.holds_for_admissible_forms.H.differential_extension_of_torsion_holds
+theorem continuous_family_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.differential_subfield_of_analytic_continuity :=
+  SiegelGeometry.holds_for_admissible_forms.H.analytic_regularity_condition_holds
+theorem admissible_form_analytic_continuity (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_continuity_transfer :=
+  SiegelGeometry.holds_for_admissible_forms.H.analytic_domain_condition_holds
+theorem admissible_form_continuous_extension (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_extension_of_continuity_conditions :=
+  SiegelGeometry.holds_for_admissible_forms.H.analytic_family_continuity_1
+theorem admissible_form_measure_norm (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.finite_norm_bound_of_continuous :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_measure_norm_bound
+theorem admissible_form_continuous_restriction (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_local_continuity :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_matrix_continuity
+theorem admissible_form_local_continuity_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_neighborhood_of_height_bound :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_derivative_continuity
+theorem admissible_form_continuous_map (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.continuous_analytic_bound :=
+  SiegelGeometry.holds_for_admissible_forms.continuous_analytic_bound_holds
+theorem admissible_form_continuous_family (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_uniformity_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_family_continuity_2
+theorem admissible_form_continuous_evaluation (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.intermediate_field_analyticity_of_translation :=
+  SiegelGeometry.holds_for_admissible_forms.translation_analyticity_over_intermediate_field
+theorem admissible_norm_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.effective_fiber_hypotheses_of_bounds :=
+  SiegelGeometry.holds_for_admissible_forms.continuous_norm_property
+theorem admissible_forms_continuity_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.germ_subgroup_scalar_extension :=
+  SiegelGeometry.holds_for_admissible_forms.matrix_submodule_continuity
+theorem admissible_analytic_property_of_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_regularity_4 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_regularity_holds_1
+theorem integral_polynomial_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.lattice_pair_integral_polynomial_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_criterion_of_differential_bounds (dedekind_valuation_of_paired_core o) (admissible_form_differentiability_1 o) (siegel_sequence_estimate_of_paired_core o) (dependence_and_separation_of_paired_core o) (analytic_derivative_of_paired_core_3 o) (continuous_matrix_of_paired_core o) (admissible_form_differentiability o) (admissible_form_analytic_derivative o) (admissible_finite_property_of_core o) (finite_matrix_of_paired_core_1 o) (finite_index_of_paired_core o) (differential_norm_of_paired_core o) (analytic_differential_of_paired_core_3 o) (analytic_differential_of_paired_core_2 o) (admissible_form_ring_identity o) (admissible_forms_polynomial_condition o) (admissible_form_continuity o) (continuous_family_of_paired_core o) (admissible_form_analytic_continuity o) (admissible_form_continuous_extension o) (continuous_norm_of_core o) (admissible_form_measure_norm o) (admissible_form_continuous_restriction o) (admissible_form_local_continuity_1 o) (admissible_form_continuous_map o) (admissible_form_continuous_family o) (admissible_form_continuous_evaluation o) (admissible_norm_of_core o) (admissible_form_differential_of_core o) (admissible_differentials_of_paired_core o) (admissible_forms_continuity_1 o) (admissible_analytic_property_of_core_1 o)
+theorem admissible_analytic_map_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.siegel_condition_of_analytic_hypotheses :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_map_property
+theorem admissible_forms_differential_condition (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.orthogonal_projection_differential_condition :=
+  admissible_form_differentiability o (dedekind_valuation_of_paired_core o) (siegel_sequence_estimate_of_paired_core o) (complex_real_of_core o)
+theorem differential_subfield_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.differential_subfield_condition :=
+  continuous_family_of_paired_core o (analytic_condition_of_paired_core_1 o)
+theorem admissible_analytic_polynomial (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_extension_condition_37 :=
+  admissible_form_continuous_family o (complex_real_of_core o) (differential_subfield_of_paired_core o)
+theorem siegel_continuity_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.lie_commutator_closure_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_continuity_of_matrix_submodule
+theorem admissible_forms_of_paired_core_3 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.intersection_finrank_constant :=
+  SiegelGeometry.holds_for_admissible_forms.continuous_submodule_of_matrix
+theorem differential_independence_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.differential_independence_3 :=
+  SiegelGeometry.holds_for_admissible_forms.elliptic_differential_independence_1
+theorem admissible_polynomial_relation_1 (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.siegel_analytic_condition :=
+  admissible_analytic_map_of_core o (siegel_sequence_estimate_of_paired_core o) (complex_real_of_core o) (admissible_forms_differential_condition o) (admissible_analytic_polynomial o) (siegel_continuity_of_paired_core o) (admissible_forms_of_paired_core_3 o) (differential_independence_of_core o)
+theorem admissible_form_continuity_on (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_weight_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_continuity_principle
+theorem admissible_form_local_continuity (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.weierstrass_of_torsion_and_differential :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_map_condition_holds_1
+theorem admissible_forms_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.uniformized_torsion_subgroup :=
+  SiegelGeometry.holds_for_admissible_forms.uniformized_torsion_subgroup_1
+theorem analytic_finiteness_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_local_inverse_criterion :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_differential_of_local_inverse
+theorem admissible_forms_arithmetic (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.weierstrass_arithmetic_condition_12 :=
+  admissible_form_local_continuity o (admissible_forms_of_paired_core o) (analytic_finiteness_of_paired_core o)
+theorem admissible_form_continuity_at (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.continuous_parameter_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_map_continuous
+theorem admissible_form_polynomial_relation (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_continuity_condition_7 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_continuity_condition_holds_3
+theorem analytic_continuity_of_paired_core_6 (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.local_section_analytic_continuity_condition :=
+  admissible_form_continuity_at o (admissible_forms_arithmetic o) (admissible_form_polynomial_relation o)
+theorem exists_divisor_of_box_dimension_1 (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.exists_dvd_of_box_dimension :=
+  admissible_form_continuity_on o (analytic_condition_of_paired_core_1 o) (admissible_forms_arithmetic o) (analytic_continuity_of_paired_core_6 o)
+theorem admissible_form_analyticity (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.differential_extension_of_lie_comparison :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_neighborhood_condition_holds
+theorem admissible_forms_extension (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.automorphic_period_and_dual_lattice_laws :=
+  admissible_form_analyticity o (analytic_condition_of_paired_core_1 o)
+theorem admissible_continuous_map_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_continuation_of_differential_subfield :=
+  SiegelGeometry.holds_for_admissible_forms.continuous_evaluation_condition_holds
+theorem admissible_form_chart_continuity (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_parameter_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_parameter_condition_holds_1
+theorem admissible_form_transition_continuity (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_family_continuity_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_extension_continuous
+theorem admissible_polynomial_eval_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analyticity_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analyticity_condition_holds
+theorem analytic_polynomial_condition_of_core_2 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_polynomial_hypothesis_1 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_polynomial_condition_holds
+theorem admissible_polynomial_family_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_polynomial_transfer_of_separation :=
+  SiegelGeometry.holds_for_admissible_forms.multivariate_analytic_criterion
+theorem admissible_analytic_family_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.adjoint_span_continuity_hypothesis :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_continuity_hypothesis_holds
+theorem local_approximation_bound_of_core (o : PairedCoreHypotheses) : SiegelGeometry.local_approximation_bound :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_criterion_of_field_tower (siegel_differentiability_of_paired_core o) (siegel_differential_condition_of_core o) (dependence_and_separation_of_paired_core o) (analytic_condition_of_paired_core_1 o) (analytic_independence_of_paired_core_1 o) (admissible_lie_word_functionals o) (integral_polynomial_of_paired_core o) (admissible_polynomial_relation_1 o) (finite_family_of_core o) (admissible_forms_analytic_continuity o) (exists_divisor_of_box_dimension_1 o) (analytic_continuity_of_paired_core_6 o) (admissible_forms_polynomial_condition o) (admissible_forms_extension o) (differential_subfield_of_paired_core o) (admissible_continuous_map_of_core o) (constraint_indicator_product_1 o) (joint_filtration_of_core o) (admissible_form_chart_continuity o) (admissible_form_transition_continuity o) (admissible_polynomial_eval_of_core o) (analytic_polynomial_condition_of_core_2 o) (admissible_polynomial_family_of_core o) (admissible_analytic_family_of_core o)
+theorem siegel_polynomial_continuity_1 (_o : PairedCoreHypotheses) : SiegelGeometry.polynomial_continuity_condition_4 :=
+  SiegelGeometry.polynomial_continuity_condition_holds_2
+theorem continuous_polynomial_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.continuous_polynomial_condition_17 :=
+  SiegelGeometry.analytic_matrix_locus_countable_and_sd_zero
+theorem finite_group_condition_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.zilber_pink_height_condition_3 :=
+  SiegelGeometry.number_field_prime_condition_16.group_condition_of_nondegenerate_matrix (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o)
+theorem uniformized_torsion_subgroup_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.uniformized_torsion_subgroup :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.annihilate_creation_prod_of_vanish (nondegenerate_matrix_conditions_of_core o) (finite_group_condition_of_paired_core o) (height_bound_of_core_1 o)
+theorem finite_matrix_condition_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.polynomial_comparison_principle_1 :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.finite_matrix_property_holds_1
+theorem curve_vanishing_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.vanishing_of_many_curve_points_2 :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.curve_point_vanishing_of_fiber_hypotheses (finite_matrix_condition_of_paired_core o)
+theorem polynomial_elimination_of_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.mv_polynomial_elimination_property :=
+  SiegelGeometry.polynomial_elimination_of_matrix_data
+theorem root_pairing_trichotomy_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.root_pairing_trichotomy_2 :=
+  SiegelGeometry.root_pairing_cases
+theorem derivative_independence_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.derivative_independence :=
+  SiegelGeometry.weierstrass_derivative_independence
+theorem finite_differential_condition_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.differential_regularity_6 :=
+  SiegelGeometry.differential_regularity_holds_1
+theorem siegel_smooth_continuity (o : PairedCoreHypotheses) : SiegelGeometry.smooth_continuity_condition_2 :=
+  SiegelGeometry.DifferentiableContinuity_3.smooth_continuity_of_height_bound (siegel_differential_condition_of_core o)
+theorem uniform_valuative_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.uniform_valuative_condition :=
+  SiegelGeometry.DifferentialMatrices.uniform_valuation_of_binary_map (binary_map_property_of_paired_core o)
+theorem siegel_polynomial_condition_of_core (o : PairedCoreHypotheses) : SiegelGeometry.multivariate_polynomial_system_condition :=
+  SiegelGeometry.DifferentialMatrices.siegel_height_bound (nondegenerate_matrix_conditions_of_core o) (polynomial_continuity_of_core_1 o) (binary_map_property_of_paired_core o) (root_pairing_trichotomy_of_core o) (derivative_independence_of_paired_core o) (differentiability_of_paired_core_3 o) (finite_differential_condition_of_paired_core o) (object_condition_of_core o) (siegel_smooth_continuity o) (uniform_valuative_of_paired_core o) (complex_norm_condition_of_paired_core o) (finite_field_condition_of_paired_core_2 o) (siegel_finiteness_of_paired_core o)
+theorem polynomial_growth_of_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.mv_polynomial_growth_condition_1 :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.exists_coordinate_translation_1
+theorem siegel_polynomial_relation (o : PairedCoreHypotheses) : SiegelGeometry.polynomial_growth_condition_1 :=
+  SiegelGeometry.number_field_prime_condition_16.polynomial_relation_of_unlikely_height (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o) (unlikely_intersection_height_bound_of_paired_core o)
+theorem box_dimension_divisibility_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.exists_dvd_of_box_dimension :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.box_divisibility_of_separation (polynomial_growth_of_core_1 o) (siegel_polynomial_relation o) (uniformized_torsion_subgroup_of_paired_core o)
+theorem exists_small_kernel_vector_of_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.exists_small_kernel_vector_3 :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.integer_ring_criterion_of_saturation (nondegenerate_matrix_conditions_of_core o) (group_condition_of_paired o) (polynomial_elimination_of_core_1 o) (binary_map_property_of_paired_core o) (siegel_ring_condition o) (polynomial_growth_of_core_1 o) (siegel_polynomial_condition_of_core o) (box_dimension_divisibility_of_paired_core o) (finite_count_bound_of_paired_core o)
+theorem polynomial_relation_of_paired_core_2 (_o : PairedCoreHypotheses) : SiegelGeometry.exists_general_position_point_in_open :=
+  SiegelGeometry.arithmetic_action_image_analytic_locus
+theorem multivariate_relation_bound (_o : PairedCoreHypotheses) : SiegelGeometry.multivariate_relation_bound_1 :=
+  SiegelGeometry.multivariate_relation_estimate
+theorem differential_extension_of_paired_core_2 (_o : PairedCoreHypotheses) : SiegelGeometry.automorphic_period_and_dual_lattice_laws :=
+  SiegelGeometry.DifferentialMatrices.siegel_differential_extension
+theorem card_common_zeros_le_of_not_dvd_1 (o : PairedCoreHypotheses) : SiegelGeometry.card_common_zeros_le_of_not_dvd :=
+  SiegelGeometry.DifferentialMatrices.common_zeros_bound_of_relations (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o) (period_coordinates_of_paired o) (polynomial_continuity_of_core_1 o) (lie_normalizer_of_paired_core o) (group_condition_of_paired o) (multivariate_relation_bound o) (differential_extension_of_paired_core_2 o)
+theorem curve_point_bound_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.curve_point_bound_3 :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.curve_point_bound_of_auxiliary_bounds (lie_trace_nondegeneracy_of_paired_core o) (lie_normalizer_of_paired_core o) (uniformized_torsion_subgroup_of_paired_core o) (card_common_zeros_le_of_not_dvd_1 o) (finite_matrix_condition_of_paired_core o) (curve_vanishing_of_paired_core o)
+theorem degree_bound_of_box_of_core (o : PairedCoreHypotheses) : SiegelGeometry.degree_bound_of_mem_box_1 :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.valuation_extension_of_approximation (nondegenerate_matrix_conditions_of_core o) (polynomial_continuity_of_core_1 o) (lie_normalizer_of_paired_core o) (polynomial_relation_of_paired_core_2 o) (binary_map_property_of_paired_core o) (siegel_ring_condition o) (siegel_polynomial_condition_of_core o) (box_dimension_divisibility_of_paired_core o) (exists_small_kernel_vector_of_core_1 o) (curve_point_bound_of_paired_core o) (finite_count_bound_of_paired_core o)
+theorem exists_small_irreducible_factors_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.exists_small_irreducible_factor_set_1 :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.polynomial_reduction_of_finite_count (nondegenerate_matrix_conditions_of_core o) (polynomial_continuity_of_core_1 o) (lie_normalizer_of_paired_core o) (group_condition_of_paired o) (polynomial_elimination_of_core_1 o) (siegel_polynomial_condition_of_core o) (uniformized_torsion_subgroup_of_paired_core o) (box_dimension_divisibility_of_paired_core o) (curve_vanishing_of_paired_core o) (exists_small_kernel_vector_of_core_1 o) (degree_bound_of_box_of_core o) (finite_count_bound_of_paired_core o)
+theorem critical_locus_bound_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.curve_critical_locus_bound :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.polynomial_criterion_of_valuation_bounds (nondegenerate_matrix_conditions_of_core o) (polynomial_continuity_of_core_1 o) (lie_normalizer_of_paired_core o) (group_condition_of_paired o) (polynomial_elimination_of_core_1 o) (uniformized_torsion_subgroup_of_paired_core o) (card_common_zeros_le_of_not_dvd_1 o) (curve_vanishing_of_paired_core o) (degree_bound_of_box_of_core o)
+theorem polynomial_elimination_of_core (o : PairedCoreHypotheses) : SiegelGeometry.polynomial_elimination_condition_11 :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.polynomial_elimination_of_local_criteria (height_bound_of_core_1 o) (uniformized_torsion_subgroup_of_paired_core o) (finite_matrix_condition_of_paired_core o)
+theorem unlikely_intersection_height_of_core (o : PairedCoreHypotheses) : SiegelGeometry.unlikely_intersection_height_bound_3 :=
+  siegel_polynomial_of_paired_core o (siegel_differentiability_of_paired_core o) (local_approximation_bound_of_core o) (exponential_coordinates_of_paired_core o) (polynomial_continuity_of_core_1 o) (lie_normalizer_of_paired_core o) (mv_polynomial_matrix_of_core o) (siegel_polynomial_continuity_1 o) (continuous_polynomial_of_paired_core o) (uniformized_torsion_subgroup_of_paired_core o) (curve_vanishing_of_paired_core o) (exists_small_irreducible_factors_of_paired_core o) (critical_locus_bound_of_paired_core o) (polynomial_elimination_of_core o)
+theorem assemble_complex_blocks_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.assemble_complex_blocks :=
+  SiegelGeometry.finite_place_chordal_distance_properties.lift_compatibility_of_intertwining (lie_normalizer_of_paired_core o) (unlikely_intersection_height_of_core o) (finite_place_integral_extension o)
+theorem chordal_distance_level_subgroup (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.level_subgroup :=
+  SiegelGeometry.finite_place_chordal_distance_properties.level_subgroup_of_matrix_and_polynomial (nondegenerate_matrix_conditions_of_core o) (group_condition_of_paired o)
+theorem exists_dvd_of_box_dimension_1 (_o : PairedCoreHypotheses) : MatrixSubmoduleGeometry.exists_dvd_of_box_dimension :=
+  MatrixSubmoduleGeometry.exists_box_divisor_of_rational_span
+theorem joint_observable_filtration_of_paired_core (o : PairedCoreHypotheses) : MatrixSubmoduleGeometry.joint_observable_filtration :=
+  MatrixSubmoduleGeometry.coordinate_reduction_map (exists_dvd_of_box_dimension_1 o)
+theorem finite_place_local_valuation_bound (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.bounded_integral_relation_of_rational :=
+  SiegelGeometry.finite_place_chordal_distance_properties.polynomial_bound_of_joint_filtration (binary_relation_polynomials_of_paired_core o) (joint_observable_filtration_of_paired_core o)
+theorem matrix_submodule_polynomial_identity (_o : PairedCoreHypotheses) : MatrixSubmoduleGeometry.polynomial_identity_property_1 :=
+  is_admissible_matrix.complex_span_of_rational_vectors.matrix_polynomial_identity_1
+theorem siegel_polynomial_property_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.multivariate_equation_condition :=
+  SiegelGeometry.polynomial_condition_of_matrix_submodule
+theorem unlikely_intersection_height_bound_1 (o : PairedCoreHypotheses) : SiegelGeometry.unlikely_intersection_height_bound :=
+  siegel_polynomial_property_of_core o (coefficient_norm_of_paired_core o) (period_coordinates_of_paired o) (lie_trace_nondegeneracy_of_paired_core o) (siegel_abs_val_of_core o) (type_a_root_relations_of_paired_core o) (binary_relation_polynomials_of_paired_core o) (siegel_field_property_of_paired_core o)
+theorem field_extension_bound_of_core (_o : PairedCoreHypotheses) : MatrixSubmoduleGeometry.rational_matrix_subspace_power_bounds :=
+  MatrixSubmoduleGeometry.Z.map_zeta_ratio_inv_action
+theorem valuation_normalization_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.valuation_normalization_condition :=
+  SiegelGeometry.finite_place_chordal_distance_properties.determinant_bounds_of_local_subgroups (lie_trace_nondegeneracy_of_paired_core o) (unlikely_intersection_height_bound_1 o) (field_extension_bound_of_core o)
+theorem divisor_count_cube_bound_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.divisor_count_cube_bound_1 :=
+  SiegelGeometry.finite_place_chordal_distance_properties.T.matrix_bound_of_auxiliary_estimates (exponential_coordinates_of_paired_core o) (mv_polynomial_matrix_of_core o) (finite_place_integral_extension o) (matrix_submodule_polynomial_identity o) (valuation_normalization_of_paired_core o) (finite_place_chordal_field_condition o)
+theorem admissible_theta_system_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.is_admissible_theta_system :=
+  chordal_integrality_of_paired_core o (siegel_bound_of_paired_core o) (valuation_reduction_of_paired_core o) (nondegenerate_matrix_conditions_of_core o) (lie_trace_nondegeneracy_of_paired_core o) (lie_normalizer_of_paired_core o) (finite_place_integral_extension o) (real_regularity_of_paired_core o) (padic_field_derivation_of_paired_core o) (number_field_extension_of_paired_core o) (integral_polynomial_of_paired_core_2 o) (chordal_extension_with_witnesses o) (weierstrass_series_ideal_of_paired_core o) (assemble_complex_blocks_of_paired_core o) (chordal_distance_level_subgroup o) (finite_place_local_valuation_bound o) (finite_place_chordal_field_condition o) (divisor_count_cube_bound_of_paired_core o)
+theorem chordal_analytic_polynomial_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.analytic_vanishing_condition :=
+  SiegelGeometry.finite_place_chordal_distance_properties.analytic_vanishing_condition_holds
+theorem polynomial_continuity_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.mv_polynomial_continuity_condition :=
+  SiegelGeometry.polynomial_continuity
+theorem padic_comparison_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.PadicLieComparison :=
+  SiegelGeometry.padic_lie_comparison
+theorem continuous_bound_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.continuous_polynomial_bound :=
+  SiegelGeometry.continuous_polynomial_bound_holds
+theorem adjoint_negative_eigenvalue_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.adjoint_mem_and_neg_eigenvalue :=
+  SiegelGeometry.finite_place_chordal_distance_properties.T.affine_height_le_of_pullback_vanishes (coefficient_norm_of_paired_core o) (period_coordinates_of_paired o) (lie_trace_nondegeneracy_of_paired_core o) (polynomial_continuity_of_core o) (padic_comparison_of_core o) (continuous_bound_of_paired_core o) (polynomial_continuity_of_core_1 o)
+theorem matrix_submodule_of_paired_core_1 (_o : PairedCoreHypotheses) : MatrixSubmoduleGeometry.matrix_submodule :=
+  MatrixSubmoduleGeometry.com_109
+theorem coordinate_field_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.coordinate_field :=
+  SiegelGeometry.finite_place_chordal_distance_properties.T.shifted_commutator_sandwich_eq_zero
+theorem adjoint_translation_formula_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.adjoint_translation_formula :=
+  SiegelGeometry.finite_place_chordal_distance_properties.T.homogeneous_quotient_span_eq_iff (nondegenerate_matrix_conditions_of_core o) (period_coordinates_of_paired o) (lie_trace_nondegeneracy_of_paired_core o) (lie_normalizer_of_paired_core o) (group_condition_of_paired o) (height_bound_of_core_1 o) (unlikely_intersection_height_of_core o) (matrix_submodule_of_paired_core_1 o) (coordinate_field_of_paired_core o)
+theorem coordinate_field_integrality_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.analytic_subfield_condition_6 :=
+  SiegelGeometry.finite_place_chordal_distance_properties.T.integral_relation_of_submodule_bounds (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o) (period_coordinates_of_paired o) (lie_trace_nondegeneracy_of_paired_core o) (siegel_abs_val_of_core o) (type_a_root_relations_of_paired_core o) (binary_relation_polynomials_of_paired_core o) (siegel_field_property_of_paired_core o) (multivariate_relation_bound o)
+theorem integral_field_comparison_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.analytic_subfield_condition_1 :=
+  SiegelGeometry.finite_place_chordal_distance_properties.T.integral_relation_of_continuity (coefficient_norm_of_paired_core o) (period_coordinates_of_paired o) (exponential_coordinates_of_paired_core o) (polynomial_continuity_of_core_1 o) (mv_polynomial_matrix_of_core o)
+theorem adjoint_generating_triple_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.AdjointGeneratingTriple :=
+  SiegelGeometry.finite_place_chordal_distance_properties.T.matrix_submodule_bound_combined (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o) (period_coordinates_of_paired o) (exponential_coordinates_of_paired_core o) (lie_trace_nondegeneracy_of_paired_core o) (polynomial_continuity_of_core_1 o) (lie_normalizer_of_paired_core o) (group_condition_of_paired o) (binary_relation_polynomials_of_paired_core o) (siegel_field_property_of_paired_core o) (unlikely_intersection_height_bound_1 o) (finite_place_integral_extension o) (matrix_submodule_polynomial_identity o) (valuation_normalization_of_paired_core o) (coordinate_field_integrality_of_paired_core o) (integral_field_comparison_of_paired_core o)
+theorem multivariate_polynomial_condition_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.multivariate_polynomial_condition_29 :=
+  SiegelGeometry.finite_place_chordal_distance_properties.T.integral_base_of_positive_level (nondegenerate_matrix_conditions_of_core o) (finite_place_integral_extension o) (constraint_indicator_of_paired_core o)
+theorem finite_prime_condition_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.finite_prime_condition :=
+  SiegelGeometry.finite_place_chordal_distance_properties.T.valuation_of_lie_reduction_1 (coefficient_norm_of_paired_core o) (exponential_coordinates_of_paired_core o) (lie_normalizer_of_paired_core o)
+theorem finite_prime_bound_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.prime_local_pairing_lower_bounds :=
+  SiegelGeometry.finite_place_chordal_distance_properties.T.polynomial_criterion_of_valuation_reduction (valuation_reduction_of_paired_core o) (nondegenerate_matrix_conditions_of_core o) (exponential_coordinates_of_paired_core o) (polynomial_continuity_of_core_1 o) (mv_polynomial_matrix_of_core o) (group_condition_of_paired o) (matrix_submodule_polynomial_identity o) (chordal_distance_level_subgroup o) (valuation_normalization_of_paired_core o)
+theorem chordal_polynomial_condition_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.even_theta_relations_condition_4 :=
+  chordal_analytic_polynomial_of_paired_core o (siegel_bound_of_paired_core o) (valuation_reduction_of_paired_core o) (nondegenerate_matrix_conditions_of_core o) (group_condition_of_paired o) (unlikely_intersection_height_bound_1 o) (chordal_extension_with_witnesses o) (chordal_distance_level_subgroup o) (adjoint_negative_eigenvalue_of_paired_core o) (adjoint_translation_formula_of_paired_core o) (adjoint_generating_triple_of_paired_core o) (multivariate_polynomial_condition_of_paired_core o) (finite_prime_condition_of_paired_core o) (finite_prime_bound_of_paired_core_1 o)
+theorem weighted_degree_valuation_bound (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.weighted_degree_of_theta_and_valuation_data :=
+  SiegelGeometry.weighted_degree_sequence_condition.log_height_le_finrank_mul_2
+theorem weighted_valuation_of_core_2 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.local_valuation_bound_1 :=
+  SiegelGeometry.SchemeSetting_1.valuation_estimate_of_lie_comparison (uniform_lie_comparison_of_paired_core_1 o)
+theorem weighted_degree_theta_valuation (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.even_theta_relations_valuation_condition :=
+  SiegelGeometry.SchemeSetting_1.theta_valuation_condition_holds
+theorem weighted_degree_scalar_extension (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.scalar_extension_hypothesis :=
+  SiegelGeometry.ArithmeticMatrixTheory.van_200
+theorem number_field_valuation_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.number_field_valuation_property :=
+  SiegelGeometry.ArithmeticMatrixTheory.exists_integral_tuple_nonvanishing (siegel_condition_of_paired_core o)
+theorem weighted_degree_field_valuation (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.theta_valuation_of_lie_and_matrix_hypotheses :=
+  SiegelGeometry.weighted_degree_sequence_condition.local_analytic_sublevel_bound_1.number_field_condition_of_orbit_comparison
+theorem weighted_degree_valuation_estimate (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.number_field_valuation_condition_20 :=
+  SiegelGeometry.weighted_degree_sequence_condition.local_analytic_sublevel_bound_1.arithmetic_reduction_of_trace_nondegeneracy
+theorem polynomial_scalar_extension_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.scalar_extension_condition_1.valuation_absolute_value_condition :=
+  SiegelGeometry.scalar_extension_condition_1.box_parametrization_principle.polynomial_bound_property
+theorem valuation_scalar_extension_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.scalar_extension_condition_1.uniform_valuation_power_relation_condition :=
+  SiegelGeometry.scalar_extension_condition_1.box_parametrization_principle.affine_relation_system_and
+theorem scalar_extension_field_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.scalar_extension_condition_1.binary_polynomial_valuation_condition :=
+  SiegelGeometry.scalar_extension_condition_1.box_parametrization_principle.star
+theorem scaled_corrections_mem_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.scalar_extension_condition_1.scaled_corrections_mem_valuation_subring :=
+  SiegelGeometry.scalar_extension_condition_1.level_subgroup.analytic_composition_bound
+theorem weighted_valuation_of_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.siegel_family_number_field_valuation_condition :=
+  SiegelGeometry.weighted_degree_sequence_condition.I.rel (scaled_corrections_mem_of_paired_core o) (scalar_extension_field_of_core o)
+theorem weighted_degree_finite_field_condition (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.union_intersection_density_bound :=
+  SiegelGeometry.weighted_degree_sequence_condition.I.projective_image_estimate_1 (weighted_valuation_of_core o)
+theorem weighted_degree_valuation_condition (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.number_field_valuation_condition_169 :=
+  SiegelGeometry.weighted_degree_sequence_condition.valuation_polynomial_estimate_of_field_hypotheses
+theorem weighted_differential_of_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_differential_principle_of_bounds :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.analytic_derivative_bound_holds_1
+theorem weighted_degree_ring_condition (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.period_block_hom_condition :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.finite_ring_criterion_1
+theorem weighted_degree_differentiability_1 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_differential_principle :=
+  weighted_differential_of_core_1 o (coefficient_norm_of_paired_core o) (dependence_and_separation_of_paired_core o) (complex_real_of_core o) (weighted_degree_ring_condition o)
+theorem weighted_analytic_derivative_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_differentiability_condition_1 :=
+  SiegelGeometry.weighted_degree_sequence_condition.polynomial_relation_of_analytic_bounds
+theorem differential_extension_of_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.differential_extension_condition_2 :=
+  admissible_form_continuity o (admissible_forms_polynomial_condition o)
+theorem computable_induction_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.com_125 :=
+  SiegelGeometry.weighted_degree_sequence_condition.analytic_induction_bound
+theorem weighted_continuity_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.fiber_joined_in_line_criterion :=
+  SiegelGeometry.weighted_degree_sequence_condition.analytic_continuation_condition_holds_5
+theorem admissible_forms_analytic_continuity_1 (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_continuity_condition_33 :=
+  admissible_form_analytic_continuity o (analytic_condition_of_paired_core_1 o)
+theorem weighted_continuity_bound_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_regularity_condition_4 :=
+  SiegelGeometry.weighted_degree_sequence_condition.analytic_regularity_condition_holds_1
+theorem differential_continuity_of_paired_core_2 (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.eliminant_differential_continuity_condition :=
+  SiegelGeometry.weighted_degree_sequence_condition.differential_continuity_condition_holds_1
+theorem continuous_differential_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.continuous_differential_condition :=
+  SiegelGeometry.weighted_degree_sequence_condition.continuous_differential_condition_holds_1
+theorem weighted_analytic_continuity_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuation_extension_of_residue_and_polynomial :=
+  SiegelGeometry.weighted_degree_sequence_condition.analytic_continuity_hypothesis_holds_1
+theorem residue_subgroup_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.residue_subgroup :=
+  SiegelGeometry.weighted_degree_sequence_condition.residue_subgroup_theorem
+theorem weighted_analytic_polynomial_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.witt_lift_analytic_polynomial_condition :=
+  SiegelGeometry.weighted_degree_sequence_condition.analytic_polynomial_condition_holds_1
+theorem valuation_extension_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuation_subring_extension_condition :=
+  weighted_analytic_continuity_of_core o (residue_subgroup_of_paired_core o) (weighted_analytic_polynomial_of_core o)
+theorem weighted_polynomial_identity_of_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.joined_in_transfer_between_directions :=
+  weighted_continuity_bound_of_core o (admissible_forms_polynomial_condition o) (differential_continuity_of_paired_core_2 o) (continuous_differential_of_core o) (valuation_extension_of_paired_core o)
+theorem weighted_polynomial_estimate_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.polynomial_nonvanishing_locus_properties :=
+  SiegelGeometry.weighted_degree_sequence_condition.polynomial_continuity_condition_holds
+theorem weighted_analytic_continuity_bound_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.continuous_family_hypothesis :=
+  SiegelGeometry.weighted_degree_sequence_condition.analytic_continuation_property_1
+theorem weighted_continuous_polynomial_of_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.continuous_section_eventually_joined :=
+  weighted_analytic_continuity_bound_of_core o (residue_subgroup_of_paired_core o) (differential_continuity_of_paired_core_2 o)
+theorem linear_map_analyticity_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.linear_map_analytic_condition :=
+  weighted_continuity_of_paired_core o (complex_real_of_core o) (admissible_forms_analytic_continuity_1 o) (weighted_polynomial_identity_of_core o) (weighted_polynomial_estimate_of_core o) (weighted_continuous_polynomial_of_core o)
+theorem weighted_analytic_continuity_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.bounded_orbit_lifting_criterion :=
+  SiegelGeometry.weighted_degree_sequence_condition.analytic_continuity_of_stabilizer_and_extension
+theorem weighted_continuity_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.filtration_integrability_of_analytic_extension :=
+  SiegelGeometry.weighted_degree_sequence_condition.analytic_continuity_condition_holds_9
+theorem log_bound_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.segment_estimate_of_transverse_separation :=
+  SiegelGeometry.weighted_degree_sequence_condition.logarithmic_polynomial_estimate
+theorem filtration_integrability_of_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.filtration_integrability_condition_1 :=
+  weighted_continuity_of_core o (computable_induction_of_paired_core o) (log_bound_of_core o)
+theorem weighted_place_bound_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.stabilizer_lift_compatibility_of_local_data :=
+  SiegelGeometry.weighted_degree_sequence_condition.arithmetic_estimate_of_core_hypotheses
+theorem stabilizer_lift_compatibility_of_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.stabilizer_lift_compatibility :=
+  weighted_place_bound_of_core o (computable_induction_of_paired_core o)
+theorem weighted_continuous_family_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_lift_family_criterion :=
+  SiegelGeometry.weighted_degree_sequence_condition.analytic_extension_chain_principle
+theorem continuous_weighted_polynomials (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_continuity_condition_5 :=
+  SiegelGeometry.weighted_degree_sequence_condition.analytic_continuity_condition_holds_6
+theorem weighted_field_valuation_of_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.number_field_valuation_of_dehomogenization :=
+  SiegelGeometry.weighted_degree_sequence_condition.continuous_valuation_extension
+theorem admissible_analytic_property_of_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_extension_condition_41 :=
+  admissible_form_continuous_extension o (analytic_condition_of_paired_core_1 o) (admissible_forms_analytic_continuity_1 o)
+theorem weighted_number_field_valuation_of_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.normalized_weight_valuation_condition :=
+  weighted_field_valuation_of_core_1 o (admissible_analytic_property_of_core o)
+theorem weighted_polynomial_condition_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.joined_points_relation_chain :=
+  weighted_continuous_family_of_paired_core o (dependence_and_separation_of_paired_core o) (complex_real_of_core o) (continuous_weighted_polynomials o) (weighted_number_field_valuation_of_core o)
+theorem weighted_polynomial_family_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.uniform_orbit_representative_condition :=
+  weighted_analytic_continuity_of_paired_core o (dependence_and_separation_of_paired_core o) (admissible_forms_analytic_continuity_1 o) (computable_induction_of_paired_core o) (valuation_extension_of_paired_core o) (filtration_integrability_of_core o) (stabilizer_lift_compatibility_of_core o) (weighted_polynomial_condition_of_paired_core o)
+theorem weighted_differentiability_of_core_2 (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.paired_representation_differential_bound :=
+  SiegelGeometry.weighted_degree_sequence_condition.valuation_aeval_eq_one_map
+theorem core_differential_hypothesis (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_differential_hypothesis_2 :=
+  weighted_differentiability_of_core_2 o (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o)
+theorem weighted_analytic_differential_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_matrix_of_differential_hypotheses :=
+  SiegelGeometry.weighted_degree_sequence_condition.exi_103
+theorem weighted_derivative_condition_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_derivative_condition_4 :=
+  SiegelGeometry.weighted_degree_sequence_condition.polynomial_differentiation
+theorem weighted_differential_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_derivative_condition_13 :=
+  SiegelGeometry.weighted_degree_sequence_condition.harnack_imaginary_part
+theorem analytic_diff_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.symmetric_comparison_on_ball :=
+  weighted_derivative_condition_of_core o (siegel_sequence_estimate_of_paired_core o) (dependence_and_separation_of_paired_core o) (complex_real_of_core o) (weighted_differential_of_core o)
+theorem analytic_matrix_of_core_2 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_matrix_condition_17 :=
+  weighted_analytic_differential_of_core o (dependence_and_separation_of_paired_core o) (complex_real_of_core o) (computable_induction_of_paired_core o) (analytic_diff_of_paired_core o) (core_differential_hypothesis o)
+theorem weighted_analytic_derivative_bound_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.paired_representation_derivative_condition :=
+  SiegelGeometry.weighted_degree_sequence_condition.constant_prod_pow_pred_eq_one
+theorem weighted_analytic_differential_bound_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.sym_pair_equiv_of_differential_hypotheses :=
+  SiegelGeometry.weighted_degree_sequence_condition.analytic_germ_condition_holds
+theorem weighted_analytic_ring_of_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.sym_pair_equiv_of_weight_compatibility :=
+  weighted_analytic_differential_bound_of_core o (analytic_diff_of_paired_core o) (core_differential_hypothesis o)
+theorem parabolic_automorphism_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.parabolic_automorphism_condition_1 :=
+  SiegelGeometry.weighted_degree_sequence_condition.exists_universal_support_polynomial
+theorem weighted_analytic_differentiability_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_differential_relation_3 :=
+  SiegelGeometry.weighted_degree_sequence_condition.eve_101
+theorem weighted_analyticity_of_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_derivative_condition_10 :=
+  weighted_analytic_differentiability_of_core o (analytic_diff_of_paired_core o) (core_differential_hypothesis o)
+theorem analytic_weighted_degree_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_derivative_hypothesis_2 :=
+  weighted_analytic_derivative_bound_of_core o (dependence_and_separation_of_paired_core o) (complex_real_of_core o) (core_differential_hypothesis o) (weighted_analytic_ring_of_core o) (parabolic_automorphism_of_core o) (weighted_analyticity_of_core o)
+theorem weighted_differentiability_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.minor_function_space_of_analytic_hypotheses :=
+  SiegelGeometry.weighted_degree_sequence_condition.exists_integral_commutator_expansion
+theorem minor_function_space_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.minor_function_space :=
+  weighted_differentiability_of_paired_core o (dependence_and_separation_of_paired_core o) (complex_real_of_core o) (admissible_analytic_property_of_core o) (continuous_weighted_polynomials o)
+theorem weighted_differential_condition_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.local_analytic_condition_1 :=
+  SiegelGeometry.weighted_degree_sequence_condition.mab_100
+theorem weighted_polynomial_relation_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.local_fiber_equivalence_mod_three :=
+  weighted_differential_condition_of_paired_core o (dependence_and_separation_of_paired_core o) (complex_real_of_core o) (analytic_diff_of_paired_core o) (core_differential_hypothesis o)
+theorem differentiability_of_paired_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_differentiability_condition_3 :=
+  SiegelGeometry.weighted_degree_sequence_condition.ContinuousPolynomial.algebraic_independent_of_adjoin_eq_top
+theorem weighted_analytic_differentiability (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_regularity_condition_3 :=
+  SiegelGeometry.weighted_degree_sequence_condition.bounded_pow
+theorem weighted_degree_analytic_differential (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.integer_polynomial_root_and_separation_bounds :=
+  SiegelGeometry.weighted_degree_sequence_condition.bounded_integral_relation_of_rational.coefficient_property_of_finite_expansion
+theorem weighted_degree_analytic_bound (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_map_differential_bound :=
+  SiegelGeometry.MatrixSpecialization.analytic_differential_bound_holds
+theorem weighted_degree_polynomial_condition (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_extension_condition_3 :=
+  SiegelGeometry.weighted_degree_sequence_condition.auxiliary_polynomial_condition_holds
+theorem analytic_derivative_of_paired_core_2 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_derivative_condition_6 :=
+  weighted_analytic_differentiability o (differential_continuity_of_paired_core_2 o) (weighted_degree_analytic_differential o) (weighted_degree_analytic_bound o) (weighted_degree_polynomial_condition o)
+theorem analytic_weight_derivative_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.even_theta_of_differential_hypotheses :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.even_theta_of_derivative_estimate
+theorem weighted_analytic_differential_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.derivative_estimate_of_analytic_regularity_1 :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.derivative_estimate_of_analytic_regularity
+theorem analytic_derivation_of_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_regularity_hypothesis :=
+  admissible_form_analytic_derivative o (dedekind_valuation_of_paired_core o) (siegel_sequence_estimate_of_paired_core o) (dependence_and_separation_of_paired_core o) (complex_real_of_core o) (admissible_forms_differential_condition o)
+theorem weighted_analytic_derivative_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_extension_condition_6 :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.analytic_extension_condition_holds_1
+theorem weighted_finite_type_of_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.kronecker_sum_representation_condition :=
+  weighted_analytic_derivative_of_core o (dedekind_valuation_of_paired_core o) (complex_real_of_core o)
+theorem admissible_finite_norm_of_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.differential_continuity_condition_1 :=
+  admissible_form_measure_norm o (dedekind_valuation_of_paired_core o) (complex_real_of_core o) (coordinate_field_of_paired_core_1 o)
+theorem zilber_pink_height_bound_of_core_2 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.projective_image_homogenization_principle :=
+  finite_scale_index.holds_after_finite_extension.zilber_pink_height_bound_of_core_1
+theorem prime_level_subgroup_of_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.prime_level_subgroup_1 :=
+  admissible_form_ring_identity o (analytic_differential_of_paired_core_2 o)
+theorem admissible_analytic_polynomial_of_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.log_growth_on_upper_strip :=
+  admissible_form_continuous_restriction o (analytic_condition_of_paired_core_1 o) (admissible_analytic_property_of_core o) (prime_level_subgroup_of_core o)
+theorem admissible_polynomial_of_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_neighborhood_condition_1 :=
+  admissible_form_local_continuity_1 o (differential_extension_of_core o) (zilber_pink_height_bound_of_core_2 o) (admissible_analytic_polynomial_of_core o)
+theorem admissible_form_field_condition (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.intermediate_field_analyticity_2 :=
+  admissible_form_continuous_evaluation o (complex_real_of_core o) (continuous_norm_of_core o) (admissible_finite_norm_of_core o) (admissible_polynomial_of_core_1 o) (admissible_form_continuous_map o) (admissible_analytic_polynomial o)
+theorem weighted_polynomial_bound_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.derivative_estimate :=
+  weighted_analytic_differential_of_paired_core o (analytic_derivation_of_core o) (weighted_finite_type_of_core o) (admissible_form_field_condition o)
+theorem weighted_differential_family_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_variation_condition :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.analytic_differentiation_criterion
+theorem intermediate_field_condition_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.tagged_matrix_inverse_separation_condition :=
+  weighted_differential_family_of_paired_core o (complex_real_of_core o) (integral_polynomial_of_paired_core o) (admissible_forms_continuity_1 o) (lie_trace_nondegeneracy_of_paired_core o)
+theorem even_theta_condition_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.even_theta_parameter_criterion :=
+  analytic_weight_derivative_of_paired_core o (dependence_and_separation_of_paired_core o) (weighted_degree_ring_condition o) (weighted_degree_differentiability_1 o) (weighted_polynomial_bound_of_paired_core o) (intermediate_field_condition_of_paired_core o)
+theorem weighted_polynomial_criterion_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_regular_condition :=
+  weighted_analytic_derivative_of_paired_core o (dependence_and_separation_of_paired_core o) (complex_real_of_core o) (differential_extension_of_core o) (computable_induction_of_paired_core o) (linear_map_analyticity_of_paired_core o) (weighted_polynomial_family_of_paired_core o) (core_differential_hypothesis o) (analytic_matrix_of_core_2 o) (analytic_weighted_degree_of_paired_core o) (minor_function_space_of_paired_core o) (weighted_polynomial_relation_of_paired_core o) (differentiability_of_paired_core_1 o) (analytic_derivative_of_paired_core_2 o) (weighted_degree_differentiability_1 o) (even_theta_condition_of_paired_core o)
+theorem weighted_polynomial_relation_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.bounded_word_polynomial_nonvanishing :=
+  SiegelGeometry.weighted_degree_sequence_condition.polynomial_filtration_condition_holds
+theorem weighted_finite_group_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.bounded_idempotent_decomposition_exists :=
+  SiegelGeometry.weighted_degree_sequence_condition.minimal_relation_of_independent_eval
+theorem weighted_polynomial_bound_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.modular_matrix_of_filtration_and_measure :=
+  SiegelGeometry.weighted_degree_sequence_condition.localized_indicator_weight_sub_eq
+theorem weighted_independence_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.polynomial_expansion_property_2 :=
+  SiegelGeometry.weighted_degree_sequence_condition.sum_100
+theorem weighted_polynomial_system_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.prime_power_residue_ring_of_expansion :=
+  SiegelGeometry.weighted_degree_sequence_condition.exists_generic_point_of_prime
+theorem polynomial_family_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.polynomial_family_property_1 :=
+  SiegelGeometry.weighted_degree_sequence_condition.G.germ_polynomial_compatibility_laws
+theorem weighted_polynomial_condition_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.polynomial_relation_of_family :=
+  SiegelGeometry.weighted_degree_sequence_condition.frobenius_semilinear_generation
+theorem matrix_linear_independence_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.polynomial_system_reduction_1 :=
+  SiegelGeometry.weighted_degree_sequence_condition.symplectic_phase_eq
+theorem weighted_polynomial_constraint_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.polynomial_filtration_of_coeff_norm_and_family :=
+  SiegelGeometry.weighted_degree_sequence_condition.G.matrix_polynomial_property
+theorem weighted_polynomial_family_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.polynomial_elimination_of_filtration :=
+  SiegelGeometry.weighted_degree_sequence_condition.G.polynomial_specialization_condition_holds_10
+theorem weighted_polynomial_identity_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.polynomial_fiber_condition_3 :=
+  SiegelGeometry.weighted_degree_sequence_condition.G.absolute_value_polynomial_bound_1
+theorem weighted_polynomial_property_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.polynomial_elimination_of_matrix_nondegeneracy :=
+  SiegelGeometry.weighted_degree_sequence_condition.G.conjugate_mem_real_lattice_span
+theorem weighted_polynomial_data_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.finite_variable_polynomial_coefficient_condition :=
+  SiegelGeometry.weighted_degree_sequence_condition.G.intertwine_and_conjugate_hom
+theorem weighted_polynomial_comparison_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.prescribed_valuation_weights_of_polynomial_data :=
+  SiegelGeometry.weighted_degree_sequence_condition.G.weighted_growth_inequality
+theorem weighted_polynomial_hypothesis_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.polynomial_height_from_coefficient_norm :=
+  SiegelGeometry.weighted_degree_sequence_condition.G.local_valuation_transfer_of_bounds
+theorem weighted_differentiability_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.aeval_congruence_differentiability_condition :=
+  SiegelGeometry.weighted_degree_sequence_condition.scaled_matrix_product_expansion
+theorem weighted_polynomial_differential_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.polynomial_derivative_of_differentiability :=
+  SiegelGeometry.weighted_degree_sequence_condition.proportional_of_torsion
+theorem weighted_ring_algebra_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.differential_polynomial_hypothesis_1 :=
+  SiegelGeometry.weighted_degree_sequence_condition.bounded_integral_relation_of_rational.continuous_matrix_intertwining
+theorem weighted_polynomial_derivative_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.differentiability_of_coefficient_norm :=
+  SiegelGeometry.weighted_degree_sequence_condition.bounded_integral_relation_of_rational.polynomial_differentiability_3
+theorem polynomial_differential_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.differential_degree_condition :=
+  SiegelGeometry.weighted_degree_sequence_condition.polynomial_differentiation_property_holds
+theorem weighted_differential_polynomial_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.polynomial_derivative_condition :=
+  SiegelGeometry.weighted_degree_sequence_condition.bounded_integral_relation_of_rational.differential_polynomial_criterion
+theorem polynomial_differential_family_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.differential_relation_condition_2 :=
+  SiegelGeometry.weighted_degree_sequence_condition.bounded_integral_relation_of_rational.parametrization_of_weighted_sum
+theorem polynomial_derivative_condition_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.differential_elimination_condition_1 :=
+  SiegelGeometry.weighted_degree_sequence_condition.exists_frame_change_det_automorphy
+theorem polynomial_differential_condition_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.polynomial_differential_condition_1 :=
+  SiegelGeometry.weighted_degree_sequence_condition.G.map_one_intertwine_iff
+theorem weighted_polynomial_derivative_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.polynomial_derivative_condition_1 :=
+  SiegelGeometry.weighted_degree_sequence_condition.G.two_le_parameter
+theorem weighted_polynomial_differential_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.polynomial_differentiability_condition_2 :=
+  SiegelGeometry.weighted_degree_sequence_condition.exists_iterate_stable_prime_subset
+theorem weighted_degree_intermediate_field_polynomial (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.intermediate_field_polynomial_condition_15 :=
+  SiegelGeometry.weighted_degree_sequence_condition.derivative_relation_of_local_bounds (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o) (period_coordinates_of_paired o) (exponential_coordinates_of_paired_core o) (lie_trace_nondegeneracy_of_paired_core o) (polynomial_continuity_of_core_1 o) (lie_normalizer_of_paired_core o) (mv_polynomial_matrix_of_core o) (group_condition_of_paired o) (valuation_condition_of_paired_core o) (dependence_and_separation_of_paired_core o) (complex_real_of_core o) (weighted_degree_differentiability_1 o) (weighted_polynomial_criterion_of_paired_core o) (computable_induction_of_paired_core o) (analytic_diff_of_paired_core o) (core_differential_hypothesis o) (analytic_matrix_of_core_2 o) (weighted_polynomial_relation_of_core o) (weighted_finite_group_of_core o) (weighted_polynomial_bound_of_core o) (weighted_independence_of_paired_core o) (weighted_polynomial_system_of_paired_core o) (polynomial_family_of_paired_core o) (weighted_polynomial_condition_of_core o) (matrix_linear_independence_of_paired_core o) (weighted_polynomial_constraint_of_core o) (weighted_polynomial_family_of_core o) (weighted_polynomial_identity_of_paired_core o) (weighted_polynomial_property_of_core o) (weighted_polynomial_data_of_paired_core o) (weighted_polynomial_comparison_of_paired_core o) (weighted_polynomial_hypothesis_of_paired_core o) (weighted_differentiability_of_core o) (weighted_polynomial_differential_of_core o) (weighted_ring_algebra_of_core o) (weighted_polynomial_derivative_of_core o) (polynomial_differential_of_paired_core o) (weighted_differential_polynomial_of_core o) (polynomial_differential_family_of_paired_core o) (polynomial_derivative_condition_of_paired_core o) (polynomial_differential_condition_of_paired_core o) (weighted_polynomial_derivative_of_paired_core o) (weighted_polynomial_differential_of_paired_core o)
+theorem scalar_extension_matrix_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.scalar_extension_condition_1.intermediate_field_matrix_condition_4 :=
+  SiegelGeometry.scalar_extension_condition_1.ApproximateDerivation_1.ext
+theorem weighted_degree_differentiability (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_differential_bound :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.analytic_differential_bound_holds_3
+theorem weighted_polynomial_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.paired_principal_open_realization :=
+  weighted_degree_differentiability o (dependence_and_separation_of_paired_core o) (weighted_degree_ring_condition o) (weighted_degree_differentiability_1 o)
+theorem valuation_extension_condition_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuation_extension_condition_22 :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.valuation_extension_of_height_bound (siegel_condition_of_paired_core_1 o)
+theorem adjoint_relation_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.adjoint_relation_of_local_coordinates :=
+  SiegelGeometry.DifferentialMatrices.local_adjoint_relation_of_height_bound (continuous_polynomial_of_paired_core o) (polynomial_growth_of_core_1 o) (polynomial_elimination_of_core o) (siegel_condition_of_paired_core_1 o)
+theorem weighted_degree_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.finite_equations_for_tangent_minor_image :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.polynomial_condition_of_adjoint_relation (valuation_extension_condition_of_paired_core_1 o) (adjoint_relation_of_paired_core o)
+theorem finite_chordal_distance_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.scalar_extension_condition_1.finite_place_chordal_distance_properties :=
+  SiegelGeometry.scalar_extension_condition_1.level_subgroup.projection_eq_of_bracket_eq_zero
+theorem scalar_extension_arithmetic_condition (_o : PairedCoreHypotheses) : SiegelGeometry.scalar_extension_condition_1.binary_cubic_covariant :=
+  SiegelGeometry.scalar_extension_condition_1.box_parametrization_principle.binary_cubic_covariant_holds
+theorem differential_continuity_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.scalar_extension_condition_1.eliminant_differential_continuity_condition :=
+  SiegelGeometry.scalar_extension_condition_1.box_parametrization_principle.scaled_ball_mean_le_integral
+theorem weighted_degree_polynomial_relation (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuation_restriction_neighborhood_condition :=
+  SiegelGeometry.weighted_degree_sequence_condition.constraint_indicator_product.exists_polynomial_relations_of_integral (finite_chordal_distance_of_core o) (scalar_extension_arithmetic_condition o) (differential_continuity_of_paired_core o)
+theorem integral_tensor_lattice_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.scalar_extension_condition_1.integral_differential_tensor_lattice :=
+  SiegelGeometry.scalar_extension_condition_1.ApproximateDerivation_1.lie_residual_commutes
+theorem intermediate_valuation_bound_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.intermediate_field_valuation_bound_7 :=
+  SiegelGeometry.weighted_degree_sequence_condition.constraint_indicator_product.exists_finite_valuation_neighborhood (integral_tensor_lattice_of_paired_core o)
+theorem weighted_degree_matrix_growth (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.matrix_growth_condition_1 :=
+  SiegelGeometry.weighted_degree_sequence_condition.I.local_orbit_comparison (nondegenerate_matrix_conditions_of_core o) (binary_map_property_of_paired_core o) (dependence_and_separation_of_paired_core o) (analytic_condition_of_paired_core_1 o) (admissible_forms_of_paired_core o) (admissible_forms_arithmetic o) (admissible_forms_extension o) (admissible_lie_word_functionals o) (scaled_corrections_mem_of_paired_core o) (scalar_extension_matrix_of_core o) (weighted_degree_ring_condition o) (weighted_degree_differentiability_1 o) (weighted_polynomial_of_paired_core o) (weighted_degree_of_paired_core_1 o) (weighted_valuation_of_core o) (weighted_degree_polynomial_relation o) (intermediate_valuation_bound_of_paired_core o)
+theorem weighted_degree_radius_bound (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.radius_degree_condition :=
+  SiegelGeometry.weighted_degree_sequence_condition.R.exists_uniform_integral_span_bound (nondegenerate_matrix_conditions_of_core o) (scaled_corrections_mem_of_paired_core o) (scalar_extension_arithmetic_condition o) (chordal_distance_level_subgroup o) (finite_place_local_valuation_bound o)
+theorem valuative_matrix_of_paired_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuative_matrix_condition_2 :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.valuative_matrix_condition_1
+theorem weighted_degree_finite_field_condition_2 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.bounded_intermediate_field_generators :=
+  SiegelGeometry.weighted_degree_sequence_condition.R.finite_family_of_valuation_bound (valuative_matrix_of_paired_core_1 o)
+theorem weighted_degree_valuative_descent (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuative_descent_condition :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.valuative_descent_of_analytic_independence (analytic_independence_of_paired_core_1 o)
+theorem valuative_field_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuative_field_condition_2 :=
+  SiegelGeometry.weighted_degree_sequence_condition.Int_100.valuative_field_condition_of_matrix_bounds (differential_subfield_of_paired_core o) (complex_real_of_core o) (weighted_degree_valuative_descent o) (valuative_matrix_of_paired_core_1 o) (scalar_extension_matrix_of_core o)
+theorem weighted_degree_complex_tuple (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.complex_tuple_arithmetic_condition :=
+  SiegelGeometry.MatrixSpecialization.upper_half_plane_action_of_period_eq (binary_map_property_of_paired_core o) (siegel_ring_condition o) (polynomial_growth_of_core_1 o)
+theorem polynomial_extension_of_paired_core_3 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.stabilizer_index_and_conjugate_bounds :=
+  SiegelGeometry.weighted_degree_sequence_condition.Int_100.polynomial_extension_of_nondegenerate (siegel_differential_condition_of_core o) (scaled_corrections_of_paired_core o) (complex_real_of_core o) (weighted_degree_valuative_descent o) (weighted_degree_complex_tuple o) (nondegenerate_matrix_conditions_of_core o)
+theorem valuation_extension_hypothesis_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuation_extension_neighborhood_hypothesis :=
+  SiegelGeometry.weighted_degree_sequence_condition.constraint_indicator_product.exists_valuation_extension_adjoin
+theorem weighted_degree_of_paired_core_2 (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valued_intermediate_field_condition_1 :=
+  SiegelGeometry.weighted_degree_sequence_condition.I.valued_intermediate_field_condition_holds_1
+theorem valuation_polynomial_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.neighborhood_valuation_extension_condition :=
+  SiegelGeometry.weighted_degree_sequence_condition.I.valued_polynomial_criterion_2
+theorem weighted_degree_valuation_extension (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuation_extension_condition_9 :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.valuation_extension_of_height_1 (nondegenerate_matrix_conditions_of_core o) (siegel_ring_condition o)
+theorem weighted_degree_height_bound (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.height_bound_condition_3 :=
+  SiegelGeometry.MatrixSpecialization.ideal_degree_of_height_bound (weighted_degree_valuation_extension o) (siegel_condition_of_paired_core o) (polynomial_growth_of_core_1 o)
+theorem polynomial_relation_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.subfield_valuation_hypothesis :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.polynomial_condition_of_valuation_extension_1 (weighted_degree_valuation_extension o) (valuative_matrix_of_paired_core_1 o) (weighted_degree_finite_field_condition_2 o) (siegel_condition_of_paired_core o)
+theorem weighted_degree_finite_field_condition_1 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuation_extension_neighborhood_principle :=
+  SiegelGeometry.weighted_degree_sequence_condition.R.field_bound_of_polynomial_condition (valuative_matrix_of_paired_core_1 o) (weighted_degree_valuative_descent o)
+theorem siegel_polynomial_family (o : PairedCoreHypotheses) : SiegelGeometry.signed_level_action_growth_bounds :=
+  SiegelGeometry.polynomial_family_of_binary_relations (nondegenerate_matrix_conditions_of_core o) (binary_relation_polynomials_of_paired_core o) (binary_map_property_of_paired_core o)
+theorem valuation_extension_condition_of_paired_core_2 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.paired_orbit_test_and_nontriviality :=
+  SiegelGeometry.weighted_degree_sequence_condition.R.uniform_bound_of_projective_generators (nondegenerate_matrix_conditions_of_core o) (valuative_matrix_of_paired_core_1 o) (weighted_degree_valuative_descent o) (siegel_polynomial_family o) (weighted_degree_of_paired_core_2 o) (weighted_degree_finite_field_condition_1 o)
+theorem weighted_finset_condition_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_differentiation_principle :=
+  SiegelGeometry.weighted_degree_sequence_condition.paired_frame_bound_of_det
+theorem norm_group_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.group_image_intersection_density_bound :=
+  SiegelGeometry.weighted_degree_sequence_condition.I.equivariant_prime_family_bound (weighted_finset_condition_of_paired_core o)
+theorem finite_condition_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.density_bound_on_disjoint_union :=
+  SiegelGeometry.weighted_degree_sequence_condition.I.finite_valuation_condition_holds
+theorem valued_extension_of_paired_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuation_conditions_comap_iff :=
+  SiegelGeometry.weighted_degree_sequence_condition.I.height_data_reindex
+theorem weighted_degree_prime_valuation (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.theta_congruence_up_to_sign :=
+  SiegelGeometry.ArithmeticMatrixTheory.homogeneous_relation_of_graded_vanishing (valuative_matrix_of_paired_core_1 o)
+theorem weighted_degree_finite_prime_condition (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.intermediate_valuation_condition_50 :=
+  SiegelGeometry.weighted_degree_sequence_condition.R.phase_congruence_action (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o)
+theorem prime_field_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.intermediate_valuation_hypothesis_4 :=
+  SiegelGeometry.weighted_degree_sequence_condition.R.prime_field_condition_of_nondegenerate (nondegenerate_matrix_conditions_of_core o) (weighted_degree_valuative_descent o) (weighted_degree_of_paired_core_2 o) (weighted_degree_finite_field_condition_1 o) (weighted_degree_complex_tuple o) (weighted_degree_prime_valuation o) (weighted_degree_finite_prime_condition o)
+theorem weighted_degree_canonical_heights (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.CanonicalHeights_1 :=
+  weighted_degree_valuation_condition o (weighted_degree_intermediate_field_polynomial o) (weighted_degree_matrix_growth o) (weighted_degree_radius_bound o) (weighted_degree_finite_field_condition_2 o) (valuative_field_of_paired_core o) (polynomial_extension_of_paired_core_3 o) (valuation_extension_hypothesis_of_paired_core o) (weighted_degree_of_paired_core_2 o) (valuation_polynomial_of_paired_core o) (weighted_degree_height_bound o) (polynomial_relation_of_paired_core o) (weighted_degree_finite_field_condition_1 o) (valuation_extension_condition_of_paired_core_2 o) (norm_group_of_paired_core o) (finite_condition_of_paired_core o) (weighted_degree_complex_tuple o) (valued_extension_of_paired_core_1 o) (prime_field_of_paired_core o) (dependence_and_separation_of_paired_core o) (analytic_condition_of_paired_core_1 o) (differential_extension_of_core o)
+theorem scalar_extension_valuation_condition (_o : PairedCoreHypotheses) : SiegelGeometry.scalar_extension_condition_1.valuation_power_relation_over_basis :=
+  SiegelGeometry.scalar_extension_condition_1.absolute_valuation_compatibility_holds
+theorem valued_polynomial_of_paired_core_2 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuation_comparison_of_small_coordinate :=
+  SiegelGeometry.ArithmeticMatrixTheory.valuation_of_coordinate_field (weighted_degree_finite_field_condition_2 o) (weighted_degree_height_bound o) (scalar_extension_valuation_condition o) (valuative_matrix_of_paired_core_1 o)
+theorem valuation_compatibility_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.tripotent_valuation_extension_condition :=
+  SiegelGeometry.ArithmeticMatrixTheory.valuation_extension_of_scalar_extension (scalar_extension_valuation_condition o)
+theorem prime_field_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.prime_field_principle :=
+  ((((((SiegelGeometry.ArithmeticMatrixTheory.all).2).2).2).2).2).1 (scalar_extension_arithmetic_condition o) (scaled_corrections_mem_of_paired_core o)
+theorem weighted_degree_arithmetic_valuation (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.number_field_valuation_hypothesis_10 :=
+  (((((SiegelGeometry.ArithmeticMatrixTheory.all).2).2).2).2).1 (siegel_condition_of_paired_core o)
+theorem weighted_valuation_extension_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuation_extension_condition_17 :=
+  SiegelGeometry.weighted_degree_sequence_condition.local_analytic_sublevel_bound_1.linear_dependence_of_minpoly_degree_bound
+theorem weighted_degree_polynomial_method (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.polynomial_method_condition :=
+  weighted_degree_valuation_estimate o (polynomial_scalar_extension_of_core o) (valuation_scalar_extension_of_core o) (scalar_extension_field_of_core o) (weighted_degree_finite_field_condition o) (weighted_degree_canonical_heights o) (weighted_degree_finite_field_condition_2 o) (weighted_degree_height_bound o) (valued_polynomial_of_paired_core_2 o) (valuation_compatibility_of_paired_core o) (prime_field_of_paired_core_1 o) (weighted_degree_arithmetic_valuation o) (weighted_valuation_extension_of_core o)
+theorem weighted_field_valuation_of_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.galois_level_intertwining_congruence :=
+  SiegelGeometry.MatrixSpecialization.field_valuation_of_integrality (coefficient_norm_of_paired_core o) (exponential_coordinates_of_paired_core o) (lie_trace_nondegeneracy_of_paired_core o) (polynomial_continuity_of_core_1 o) (mv_polynomial_matrix_of_core o) (uniformized_torsion_subgroup_of_paired_core o) (weierstrass_series_ideal_of_paired_core o) (assemble_complex_blocks_of_paired_core o) (finite_place_chordal_field_condition o)
+theorem prime_valuation_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.etale_coordinate_intertwining :=
+  SiegelGeometry.MatrixSpecialization.prime_valuation_of_height (weighted_degree_valuation_extension o) (weighted_field_valuation_of_core o) (uniformized_torsion_subgroup_of_paired_core o) (siegel_ring_condition o) (valuative_matrix_of_paired_core_1 o)
+theorem valuation_prime_condition_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.growth_ideal_transform_congruence :=
+  SiegelGeometry.MatrixSpecialization.prime_valuation_of_uniform_points (weighted_degree_valuation_extension o) (weighted_field_valuation_of_core o) (siegel_condition_of_paired_core o) (valuative_matrix_of_paired_core_1 o)
+theorem arithmetic_valuation_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.polynomial_arithmetic_valuation_condition :=
+  SiegelGeometry.ArithmeticMatrixTheory.affine_relation_arithmetic_action (siegel_condition_of_paired_core o)
+theorem weighted_degree_polynomial_bound (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.eventual_linear_change_height_criterion :=
+  ((((SiegelGeometry.ArithmeticMatrixTheory.all).2).2).2).1
+theorem binary_cubic_value (_o : PairedCoreHypotheses) : MatrixSubmoduleGeometry.binary_cubic_value_1 :=
+  MatrixSubmoduleGeometry.binary_cubic_value_of_modular_matrix
+theorem theta_field_of_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.theta_field_condition :=
+  SiegelGeometry.weighted_degree_sequence_condition.local_analytic_sublevel_bound_1.theta_field_of_binary_cubic_value (binary_cubic_value o)
+theorem weighted_degree_number_field_prime_condition (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.theta_bounded_subalgebra_condition :=
+  weighted_degree_field_valuation o (weighted_degree_polynomial_method o) (prime_valuation_of_paired_core o) (valuation_prime_condition_of_paired_core o) (arithmetic_valuation_of_paired_core_1 o) (weighted_degree_polynomial_bound o) (theta_field_of_core o) (adjoint_relation_of_paired_core o) (lie_trace_nondegeneracy_of_paired_core o) (valuative_matrix_of_paired_core_1 o)
+theorem weighted_degree_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.weighted_degree_sequence_condition :=
+  weighted_degree_valuation_bound o (weighted_valuation_of_core_2 o) (unlikely_intersection_height_bound_of_paired_core o) (admissible_theta_system_of_paired_core o) (weighted_degree_theta_valuation o) (weighted_degree_scalar_extension o) (number_field_valuation_of_paired_core o) (weighted_degree_number_field_prime_condition o) (binary_cubic_value o) (lie_normalizer_of_paired_core o)
+theorem theta_field_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.theta_relations_field_condition :=
+  chordal_number_field_of_paired_core o (finite_place_chordal_field_condition o) (local_valuation_bound_of_paired_core o) (admissible_theta_system_of_paired_core o) (chordal_polynomial_condition_of_paired_core o) (weighted_degree_of_paired_core o)
+theorem finite_lie_matrix_condition (_o : PairedCoreHypotheses) : finite_scale_index.Lie.dynkin_type_classification :=
+  finite_scale_index.LT.intermediate_field_matrix_condition_holds_1
+theorem vanishing_of_many_curve_points_3 (o : PairedCoreHypotheses) : finite_scale_index.F.vanishing_of_many_curve_points_2 :=
+  finite_scale_index.fib_100.curve_vanishing_of_integer_exponents (fiber_index_of_paired_core o) (integer_exponents_of_paired_core o)
+theorem fiber_analytic_polynomial_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.analytic_polynomial_condition_52 :=
+  finite_scale_index.fib_100.coordinate_neighborhood.eq_of_coefficient_map_eq
+theorem symplectic_polynomial_condition_1 (o : PairedCoreHypotheses) : Sym_100.etale_solution_specialization_lift :=
+  Sym_100.SymplecticSubspaces.adjoint_positivity_criterion (coefficient_norm_of_paired_core o) (exponential_coordinates_of_paired_core o) (polynomial_continuity_of_core_1 o) (mv_polynomial_matrix_of_core o) (root_pairing_trichotomy_of_core o)
+theorem symplectic_analytic_matrix_condition (o : PairedCoreHypotheses) : Sym_100.local_automorphism_compatibility_criterion :=
+  Sym_100.MatrixTopology_1.exists_theta_mem_mul_with_smul_identity (coefficient_norm_of_paired_core o) (exponential_coordinates_of_paired_core o)
+theorem fiber_analytic_bound_of_core (o : PairedCoreHypotheses) : finite_scale_index.fib_100.graded_fraction_analytic_growth_condition :=
+  finite_scale_index.fib_100.coordinate_neighborhood.span_products_eq_prod_span (coefficient_norm_of_paired_core o) (exponential_coordinates_of_paired_core o) (symplectic_polynomial_condition_1 o) (symplectic_analytic_matrix_condition o)
+theorem fiber_valuation_extension_of_core (o : PairedCoreHypotheses) : finite_scale_index.fib_100.valuation_extension_condition_9 :=
+  finite_scale_index.fib_100.coordinate_neighborhood.uniform_points_of_local_bounds_2 (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o) (uniformized_torsion_subgroup_of_paired_core o) (siegel_ring_condition o) (siegel_polynomial_relation o) (canonical_heights_of_paired_core_1 o)
+theorem finite_fiber_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.fib_100.symplectic_action_integral_basis_condition :=
+  finite_scale_index.fib_100.PolynomialDifferential_1.siegel_geometry_of_local_estimates (siegel_differential_condition_of_core o) (lie_norm_of_paired_core o) (lie_data_of_core o) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (box_approximation_of_paired_core_1 o) (box_approximation_of_paired_core o) (approximation_of_paired_core o) (box_approximation_of_paired o) (abs_value_condition_of_paired_core o) (box_differentiability_of_core o) (box_valuation_bound_of_core o)
+theorem finite_fiber_index_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.fib_100.theta_level_product_condition :=
+  finite_scale_index.fib_100.PolynomialDifferential_1.coefficient_ratio_formula (fiber_polynomial_condition_of_core o)
+theorem lie_comparison_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.LieComparisonWitness :=
+  SiegelGeometry.lie_comparison_witness
+theorem siegel_matrix_condition_1 (_o : PairedCoreHypotheses) : SiegelGeometry.extension_polynomial_relation_hypothesis :=
+  SiegelGeometry.DifferentialMatrices.siegel_finite_matrix_condition
+theorem polynomial_relation_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.polynomial_degree_condition_73 :=
+  SiegelGeometry.DifferentialMatrices.polynomial_bound_of_nondegenerate (nondegenerate_matrix_conditions_of_core o) (lie_comparison_of_paired_core o) (binary_map_property_of_paired_core o) (siegel_matrix_condition_1 o)
+theorem dehomogenization_coefficients_of_paired_core (o : PairedCoreHypotheses) : Sym_100.dehomogenization_coeff_spec_1 :=
+  Sym_100.AnalyticCoordinates_1.exists_homogeneous_of_bounded_polynomial (symplectic_polynomial_condition_1 o) (symplectic_analytic_matrix_condition o)
+theorem finite_fiber_matrix_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.fib_100.exists_theta_family_with_projective_transform :=
+  finite_scale_index.fib_100.coordinate_neighborhood.siegel_geometry_criterion (siegel_differentiability_of_paired_core o) (binary_map_property_of_paired_core o) (polynomial_relation_of_paired_core_1 o) (differential_continuity_of_paired_core_1 o) (polynomial_growth_of_core_1 o) (uniformized_torsion_subgroup_of_paired_core o) (siegel_polynomial_relation o) (dependence_and_separation_of_paired_core o) (analytic_independence_of_paired_core_1 o) (dehomogenization_coefficients_of_paired_core o) (box_approximation_of_paired_core_1 o) (canonical_heights_of_paired_core_1 o)
+theorem closed_projective_embedding_of_core (o : PairedCoreHypotheses) : finite_scale_index.fib_100.ClosedProjectiveEmbedding :=
+  finite_scale_index.fib_100.PolynomialDifferential_1.zero_free_polydisc_iff_ring_bifiltration (canonical_heights_of_paired_core_1 o) (box_continuity_of_paired_core o) (core_matrix_function_bound o) (fiber_polynomial_condition_of_core o) (theta_conjugation_of_paired_core o) (integer_exponents_of_paired_core o) (finite_fiber_condition_of_paired_core o) (finite_fiber_index_of_paired_core o) (finite_fiber_matrix_of_paired_core o)
+theorem real_bound_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.coefficient_family_field_extension_condition :=
+  fiber_analytic_polynomial_of_paired_core o (integer_exponents_of_paired_core o) (fiber_index_of_paired_core o) (analytic_fiber_condition_of_core o) (modular_condition_of_core o) (fiber_analytic_bound_of_core o) (fiber_valuation_extension_of_core o) (closed_projective_embedding_of_core o)
+theorem fiber_analytic_polynomial_condition (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.intermediate_field_of_joint_weight_filtration :=
+  finite_scale_index.fib_100.int_102.analytic_polynomial_condition_holds_2
+theorem finite_scale_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.galois_level_hom_compatibility :=
+  fiber_analytic_polynomial_condition o (lie_normalizer_reduction_of_paired_core o) (integer_exponents_of_paired_core o) (fiber_index_of_paired_core o) (analytic_polynomial_hypothesis_of_paired_core o) (analytic_fiber_condition_of_core o) (fiber_condition_of_paired_core o) (fiber_polynomial_of_paired_core o) (joint_filtration_of_paired o) (modular_condition_of_core o) (analytic_continuity_of_paired_core_5 o) (even_theta_of_paired_core o)
+theorem fiber_analytic_condition (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.analytic_polynomial_estimate_1 :=
+  finite_scale_index.fib_100.descends_to_subfield.analytic_polynomial_estimate_holds
+theorem scale_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_family_property_1 :=
+  fiber_analytic_condition o (fiber_condition_of_paired_core_1 o) (integer_exponents_of_paired_core o) (analytic_polynomial_hypothesis_of_paired_core o) (fiber_condition_of_paired_core o) (joint_filtration_of_paired o) (analytic_continuity_of_paired_core_5 o)
+theorem valuation_integral_polynomial_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.integral_polynomial_condition_4 :=
+  finite_scale_index.has_prescribed_valuation_exponents.integral_height_estimate
+theorem number_field_extension_of_core (o : PairedCoreHypotheses) : ArithmeticDifferential.number_field_extension_condition_17 :=
+  o.number_field_differential
+theorem analytic_matrix_condition_of_core_1 (o : PairedCoreHypotheses) : ArithmeticDifferential.analytic_matrix_condition_17 :=
+  o.analytic_matrix_condition_10
+theorem finite_scale_of_paired_core_1 (o : PairedCoreHypotheses) : ArithmeticDifferential.FiniteScaleHypotheses :=
+  ⟨(number_field_extension_of_core o), (analytic_matrix_condition_of_core_1 o)⟩
+theorem analytic_matrix_of_paired (o : PairedCoreHypotheses) : finite_scale_index.E.analytic_matrix_condition_17 :=
+  PolynomialMethods_1.exi_103 (finite_scale_of_paired_core_1 o)
+theorem valued_extension_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.IntegralValuations_3.valuation_conditions_comap_iff :=
+  finite_scale_index.IntegralValuations_3.height_data_reindex
+theorem core_integral_valuation_polynomials (o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.integral_polynomial_condition_9 :=
+  valuation_integral_polynomial_of_paired_core o (analytic_matrix_of_paired o) (valued_extension_of_paired_core o)
+theorem differential_condition_of_core (_o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.integer_polynomial_root_and_separation_bounds :=
+  finite_scale_index.has_prescribed_valuation_exponents.polynomial_differential_condition_7
+theorem minpoly_condition_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.field_extension_polynomial_condition :=
+  finite_scale_index.has_prescribed_valuation_exponents.field_extension_polynomial
+theorem complex_family_of_core (_o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.complex_family_condition :=
+  finite_scale_index.has_prescribed_valuation_exponents.complex_family_criterion
+theorem continuity_of_paired_core_1 (o : PairedCoreHypotheses) : finite_scale_index.analytic_matrix_data.monic_division_continuity_condition :=
+  finite_scale_index.analytic_matrix_data.Ab.exists_cone_coordinates_1 (lie_norm_of_paired_core o) (lie_data_of_core o) (finite_extension_differential_of_paired_core o)
+theorem matrix_reduction_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.analytic_matrix_data.exists_compatible_graded_theta_family :=
+  (finite_scale_index.analytic_matrix_data.height_comparison_of_matrix_bounds (siegel_condition_of_paired_core o) (siegel_condition_of_paired_core_1 o) (scaled_corrections_of_paired_core o) (complex_norm_condition_of_paired_core o) (siegel_abs_val_of_core o) (type_a_root_relations_of_paired_core o) (siegel_field_property_of_paired_core o) (lie_norm_of_paired_core o) (lie_data_of_core o) (analytic_matrix_condition_of_paired_core_2 o) (finite_scale_index_property o) (number_field_of_paired_core_1 o) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (lie_normalizer_reduction_of_paired_core o) (continuous_polynomial_condition_of_paired_core o) (card_common_zeros_le o) (paired_core_implies_field_condition o) (analytic_ball_condition_of_paired_core o) (analytic_matrix_condition_of_paired_core_1 o) (analytic_matrix_condition_of_core o) (number_field_bound_of_core o) (finite_extension_differential_of_paired_core o) (finite_extension_condition_of_paired_core o) (paired_core_implies_box_condition o) (box_approximation_of_paired o) (box_differentiability_of_core o) (valuation_reduction_of_paired_core_1 o) (abs_value_condition_of_paired_core o) (local_approximation_of_core o) (finite_field_condition_of_core_2 o)).2
+theorem analytic_matrix_polynomial_condition_2 (o : PairedCoreHypotheses) : finite_scale_index.analytic_matrix_data.splitting_analytic_polynomial_bound :=
+  finite_scale_index.analytic_matrix_data.PolynomialMatrixReduction.iff_exists_bounded_block_data (continuity_of_paired_core_1 o) (matrix_reduction_of_paired_core o)
+theorem valuative_matrix_of_paired_core (o : PairedCoreHypotheses) : PolynomialMethods_1.valuative_matrix_condition_2 :=
+  PolynomialMethods_1.exists_bounded_rational_witness (analytic_matrix_polynomial_condition_2 o)
+theorem analytic_number_field_of_core_2 (o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.analytic_number_field_condition_1 :=
+  Nonempty.elim (valuative_matrix_of_paired_core o) fun S => finite_scale_index.has_prescribed_valuation_exponents.lie_word_functional_of_index_bounds (S := S) (intersection_height_of_paired_core o) (continuous_polynomial_condition_of_paired_core o)
+theorem valuation_analytic_polynomial_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.even_theta_condition_of_analytic_hypotheses :=
+  finite_scale_index.has_prescribed_valuation_exponents.valuation_analytic_polynomial
+theorem ranked_polynomial_valuation_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.polynomial_valuation_condition_13 :=
+  finite_scale_index.RankedValueSpace.PolynomialSpecialization_13.exists_polynomial_split_frame
+theorem ranked_value_condition_of_core (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.automorphic_norm_condition_1 :=
+  finite_scale_index.RankedValueSpace.automorphic_norm_bound
+theorem ranked_field_condition (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.ranked_value_intermediate_field_condition :=
+  finite_scale_index.SelfAdjointLieProjection.lie_projection_bound_mono
+theorem ranked_matrix_property_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.padic_intertwiner_criterion :=
+  finite_scale_index.SelfAdjointLieProjection.linear_differential_operator_identity
+theorem ranked_finiteness_condition (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.is_admissible_selector :=
+  finite_scale_index.SelfAdjointLieProjection.exists_congruent_lift_of_small_coordinates
+theorem ranked_prime_integrality_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.prime_integrality_condition_1 :=
+  finite_scale_index.RankedValueSpace.MonotoneOrbitBounds.ring_criterion_of_congruent_lifts (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o)
+theorem complex_matrix_hypotheses (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.ComplexMatrixHypotheses :=
+  finite_scale_index.SelfAdjointLieProjection.projection_inverse_identities
+theorem prescribed_exponents_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.subfield_polynomial_condition :=
+  finite_scale_index.has_prescribed_valuation_exponents.ranked_height_criterion (ranked_polynomial_valuation_of_paired_core o) (ranked_value_condition_of_core o) (canonical_heights_of_paired_core_1 o) (card_common_zeros_le o) (integer_exponents_of_paired_core o) (minpoly_condition_of_paired_core o) (ranked_prime_integrality_of_paired_core o) (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (complex_matrix_hypotheses o) (ranked_finiteness_condition o)
+theorem finite_matrix_condition_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.H.finite_matrix_condition_43 :=
+  finite_scale_index.analytic_on_complex_ball.G.finite_matrix_condition_of_reduction (valuation_reduction_of_paired_core_1 o) (analytic_matrix_condition_of_paired_core_3 o)
+theorem arithmetic_polynomial_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.H.polynomial_condition_over_number_field :=
+  finite_scale_index.Z.box_parametrization_principle.exists_polynomial_relation_of_finrank_lt (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (analytic_estimate_of_paired_core_1 o) (finite_matrix_condition_of_core_1 o)
+theorem analytic_differential_of_paired_core_hypotheses (_o : PairedCoreHypotheses) : finite_scale_index.Z.analytic_differential_condition_3 :=
+  finite_scale_index.Z.Ari_100.differential_condition_of_modular_data
+theorem admissible_differential_of_paired (o : PairedCoreHypotheses) : finite_scale_index.admissible_weight.analytic_differential_condition_3 :=
+  PolynomialMethods_1.differential_condition_of_modular_data (analytic_differential_of_paired_core_hypotheses o)
+theorem valuation_hypothesis_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.Z.number_field_valuation_hypothesis_1 :=
+  finite_scale_index.Z.A.admissible_weight_of_valuation_hypothesis
+theorem weight_valuation_hypothesis_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.admissible_weight.number_field_valuation_hypothesis_1 :=
+  PolynomialMethods_1.admissible_weight_of_valuation_hypothesis (valuation_hypothesis_of_paired_core o)
+theorem weight_polynomial_bound_of_paired (o : PairedCoreHypotheses) : finite_scale_index.weight_submonoid.hypersurface_data :=
+  finite_scale_index.weight_submonoid.P.exists_simultaneous_valuation_decomposition (siegel_condition_of_paired_core_1 o) (lie_norm_of_paired_core o) (lie_data_of_core o) (analytic_ball_condition_of_paired_core o) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (extension_condition_of_paired_core o) (fiber_index_condition_1 o) (analytic_polynomial_condition_of_paired_core_2 o) (paired_core_special_linear o)
+theorem matrix_descent_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.H.matrix_descent_1 :=
+  finite_scale_index.weight_submonoid.P.isi_100 (lie_norm_of_paired_core o) (lie_data_of_core o) (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (fiber_index_condition_1 o) (joint_filtration_of_paired o) (fiber_analytic_bound_of_core_1 o) (weight_polynomial_bound_of_paired o)
+theorem fiber_norm_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.fib_100.adjoint_exp_orbit_criterion :=
+  finite_scale_index.fib_100.MatrixNorm_1.symplectic_matrix_identity
+theorem matrix_polynomial_of_core (_o : PairedCoreHypotheses) : finite_scale_index.analytic_matrix_data.local_fiber_equivalence_mod_three :=
+  finite_scale_index.analytic_matrix_data.PolynomialShifts.mab_100
+theorem idempotent_component_hom_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.analytic_matrix_data.idempotent_component_hom :=
+  finite_scale_index.analytic_matrix_data.MatrixNorms.f670928 (matrix_polynomial_of_core o)
+theorem real_matrix_condition_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.analytic_matrix_data.analytic_continuity_condition_6 :=
+  finite_scale_index.analytic_matrix_data.MatrixNorms.real_matrix_estimate_1
+theorem analytic_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.fib_100.polynomial_approximation_condition :=
+  finite_scale_index.fib_100.ResidueMatrixSubmodule.analytic_polynomial_of_weight_filtration (fiber_condition_of_paired_core_1 o) (integer_exponents_of_paired_core o) (analytic_polynomial_hypothesis_of_paired_core o) (joint_filtration_of_paired o) (analytic_continuity_of_paired_core_5 o) (continuous_polynomial_condition_of_paired_core o)
+theorem analytic_estimate_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.analytic_matrix_data.orthogonal_splitting_polynomial_estimate :=
+  finite_scale_index.analytic_matrix_data.ProjectiveCoordinates.analytic_estimate_of_common_zero_bound (siegel_condition_of_paired_core_1 o) (canonical_heights_of_paired_core_1 o) (lie_normalizer_reduction_of_paired_core o) (continuous_polynomial_condition_of_paired_core o) (card_common_zeros_le o)
+theorem growth_ideal_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.growth_subalgebra.polynomial_valuation_condition_9 :=
+  finite_scale_index.growth_subalgebra.number_field_valuation_bound_holds_1
+theorem field_valuation_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.growth_subalgebra.siegel_family_number_field_valuation_condition :=
+  finite_scale_index.growth_subalgebra.number_field_valuation_condition_holds_1
+theorem growth_polynomial_of_paired (_o : PairedCoreHypotheses) : finite_scale_index.growth_subalgebra.eventual_linear_change_height_criterion :=
+  finite_scale_index.growth_subalgebra.contains_special_linear
+theorem growth_subalgebra_finite_set_condition (_o : PairedCoreHypotheses) : finite_scale_index.growth_subalgebra.valuative_polynomial_hypothesis :=
+  finite_scale_index.growth_subalgebra.binary_lie_comparison_property.valuative_polynomial_hypothesis_holds
+theorem growth_subalgebra_condition (_o : PairedCoreHypotheses) : finite_scale_index.growth_subalgebra.zilber_pink_height_bound_13 :=
+  finite_scale_index.growth_subalgebra.zilber_pink_height_bound_holds_2
+theorem growth_subalgebra_integral_form (_o : PairedCoreHypotheses) : finite_scale_index.growth_subalgebra.integral_form_condition :=
+  finite_scale_index.growth_subalgebra.integral_form_exists
+theorem differentiability_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.analytic_matrix_data.analytic_differentiability_condition_5 :=
+  finite_scale_index.analytic_matrix_data.Ab.det_pow_mul_prod_det_eq (finite_extension_differential_of_paired_core o) (finite_extension_condition_of_paired_core o)
+theorem dedekind_arithmetic_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.analytic_matrix_data.arithmetic_dedekind_domain_condition :=
+  finite_scale_index.analytic_matrix_data.AnalyticContinuity_5.complex_differentiable_iff_antilinear_zero (finite_scale_index_property o) (analytic_matrix_condition_of_paired_core_2 o) (finite_extension_condition_of_paired_core o)
+theorem theta_field_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.analytic_matrix_data.theta_relations_field_condition :=
+  finite_scale_index.analytic_matrix_data.AnalyticContinuity_5.complex_of_rooted_direction_system (finite_scale_index_property o) (analytic_matrix_condition_of_paired_core_2 o) (number_field_of_paired_core_1 o)
+theorem intermediate_field_prime_bound (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.integral_matrix_polynomial_bound.even_theta_ideal_condition_1 S :=
+  finite_scale_index.rational_subspace_weight_condition.core_condition_of_finite_extension (S := S) (siegel_condition_of_paired_core_1 o) (continuous_polynomial_condition_of_paired_core o) (card_common_zeros_le o) (lie_norm_of_paired_core o) (lie_data_of_core o) (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (finite_extension_condition_of_paired_core o) (lie_trace_nondegenerate_of_core o) (module_condition_of_paired_core_1 o) (integral_condition_of_paired o) (extension_condition_of_paired_core o) (fiber_index_condition_1 o) (analytic_polynomial_condition_of_paired_core_2 o) (analytic_matrix_condition_of_paired_core_1 o) (linear_independence_of_paired_core o) (paired_core_implies_box_condition o) (box_approximation_of_paired o) (joint_filtration_of_paired o) (fiber_analytic_bound_of_core_1 o) (approximation_of_paired_core o) (finite_scale_of_paired_core o) (scale_condition_of_paired_core o) (fiber_condition_of_paired_core o) (arithmetic_polynomial_condition_of_paired_core o) (admissible_differential_of_paired o) (scaled_corrections_of_paired_core o) (zilber_pink_height_bound_of_paired_core o) (weight_valuation_hypothesis_of_paired_core o) (canonical_heights_of_paired_core_1 o) (analytic_matrix_condition_of_paired_core_2 o) (integer_exponents_of_paired_core o) (siegel_condition_of_paired_core o) (polynomial_continuity_of_paired_core_1 o) (lie_normalizer_reduction_of_paired_core o) (box_approximation_of_paired_core o) (valuation_condition_of_paired_core_1 o) (local_approximation_of_core o) (finite_field_condition_of_core_2 o) (intersection_height_of_paired_core o) (special_locus_height_of_core o) (matrix_descent_of_paired_core o) (core_matrix_function_bound o) (modular_condition_of_core o) (matrix_extension_of_paired_core o) (fiber_norm_of_paired_core o) (fiber_polynomial_of_paired_core o) (fiber_differentiability_of_paired_core o) (idempotent_component_hom_of_paired_core o) (real_matrix_condition_of_paired_core o) (analytic_condition_of_paired_core o) (fiber_condition_of_paired_core_1 o) (abs_value_condition_of_paired_core o) (paired_core_implies_field_condition o) (finite_scale_index_property o) (number_field_of_paired_core_1 o) (fiber_polynomial_condition_of_core o) (finite_fiber_of_paired_core o) (fiber_field_of_paired_core o) (continuity_of_paired_core_1 o) (analytic_estimate_of_paired_core o) (growth_ideal_of_paired_core o) (field_valuation_of_paired_core o) (growth_polynomial_of_paired o) (growth_subalgebra_finite_set_condition o) (growth_subalgebra_condition o) (growth_subalgebra_integral_form o) (differentiability_of_paired_core o) (dedekind_arithmetic_of_paired_core o) (theta_field_of_paired_core o) (closed_embedding_of_core o) (differential_condition_of_core o) (minpoly_condition_of_paired_core o)
+theorem even_theta_integrality_of_paired_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.integral_matrix_polynomial_bound.even_theta_integrality S :=
+  finite_scale_index.rational_subspace_weight_condition.core_condition_of_height_bound (S := S) (siegel_condition_of_paired_core_1 o) (continuous_polynomial_condition_of_paired_core o) (card_common_zeros_le o) (lie_norm_of_paired_core o) (lie_data_of_core o) (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (finite_extension_condition_of_paired_core o) (lie_trace_nondegenerate_of_core o) (module_condition_of_paired_core_1 o) (integral_condition_of_paired o) (extension_condition_of_paired_core o) (fiber_index_condition_1 o) (analytic_polynomial_condition_of_paired_core_2 o) (analytic_matrix_condition_of_paired_core_1 o) (linear_independence_of_paired_core o) (paired_core_implies_box_condition o) (box_approximation_of_paired o) (joint_filtration_of_paired o) (fiber_analytic_bound_of_core_1 o) (approximation_of_paired_core o) (finite_scale_of_paired_core o) (scale_condition_of_paired_core o) (fiber_condition_of_paired_core o) (arithmetic_polynomial_condition_of_paired_core o) (admissible_differential_of_paired o) (scaled_corrections_of_paired_core o) (zilber_pink_height_bound_of_paired_core o) (weight_valuation_hypothesis_of_paired_core o)
+theorem number_field_polynomial_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.integral_matrix_polynomial_bound.eventual_linear_change_height_criterion :=
+  finite_scale_index.integral_matrix_polynomial_bound.AbsoluteValueExtension.exi_138 (siegel_condition_of_paired_core_1 o)
+theorem ranked_value_condition_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.exists_compatible_level_operators :=
+  finite_scale_index.RankedValueSpace.M.exists_generators_and_derivations
+theorem ranked_prime_of_even_theta (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.RankedValueSpace.theta_relation_condition S :=
+  finite_scale_index.RankedValueSpace.graded_fraction_submodule_bound (S := S) (intermediate_field_prime_bound o S) (even_theta_integrality_of_paired_core o S) (number_field_polynomial_condition_of_paired_core o) (ranked_value_condition_of_core o) (ranked_value_condition_of_paired_core o)
+theorem even_theta_of_relations (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.has_prescribed_valuation_exponents.even_theta_compatibility S :=
+  valuation_analytic_polynomial_of_paired_core o (scale_condition_of_paired_core o) (differential_condition_of_core o) (minpoly_condition_of_paired_core o) (analytic_number_field_of_core_2 o) (prescribed_exponents_of_paired_core o) S (ranked_prime_of_even_theta o S)
+theorem number_field_prime_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.number_field_prime_condition :=
+  finite_scale_index.integral_polynomial_hypothesis.number_field_prime
+theorem integral_polynomial_of_core (o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.kernel_generator_valuation_condition :=
+  finite_scale_index.integral_polynomial_hypothesis.polynomial_of_number_field_prime (number_field_prime_of_paired_core o)
+theorem core_row_field_condition (_o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.intermediate_field_condition_46 :=
+  finite_scale_index.indexed_polynomial_row.EventuallyRingHom.matrix_complexity
+theorem core_absolute_value_bound (o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.absolute_value_bound_statement :=
+  finite_scale_index.integral_polynomial_hypothesis.absolute_value_bound_of_valuation_property (analytic_matrix_of_paired o) (valued_extension_of_paired_core o) (weighted_degree_scalar_extension o) (number_field_valuation_of_paired_core o)
+theorem integral_polynomial_valuation_of_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.chart_index_and_discriminant_condition :=
+  finite_scale_index.integral_polynomial_hypothesis.integer_ring_valuation_condition
+theorem number_field_valuation_of_paired_core_3 (_o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.frobenius_intertwining_matrix_criterion :=
+  finite_scale_index.integral_polynomial_hypothesis.number_field_valuation_estimate_3
+theorem indexed_row_relation_of_core (_o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.polynomial_relation_condition_18 :=
+  finite_scale_index.indexed_polynomial_row.polynomial_relation_condition_holds_9
+theorem valuation_condition_of_core_2 (_o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.valuation_condition_over_number_fields_1 :=
+  finite_scale_index.integral_polynomial_hypothesis.commutation_and_orthogonal_matrix_decomposition
+theorem integral_minpoly_condition (o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.integer_kernel_valuation_condition :=
+  finite_scale_index.integral_polynomial_hypothesis.vector_submodule_of_matrix.clear_denominators_of_polynomial_relation (valuation_condition_of_core_2 o)
+theorem integral_valuation_of_core (_o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.number_field_data_nonempty :=
+  finite_scale_index.integral_polynomial_hypothesis.nonempty_prime_analytic_family_of_generated
+theorem lie_matrix_growth (_o : PairedCoreHypotheses) : finite_scale_index.Lie.matrix_growth_condition_1 :=
+  finite_scale_index.LT.M.matrix_growth
+theorem uniform_lie_valuation (_o : PairedCoreHypotheses) : finite_scale_index.Lie.uniform_valuative_condition :=
+  finite_scale_index.LT.M.uniform_valuative_bound
+theorem lie_submodule_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.Lie.derivation_mul_period_eq_sub :=
+  finite_scale_index.LT.R.lie_submodule_condition_1
+theorem lie_intermediate_field_matrix_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.Lie.intermediate_field_matrix_condition_8 :=
+  finite_scale_index.LT.is_algebraic_of_mem_adjoin_1 (siegel_field_condition_of_core o)
+theorem polynomial_support_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.E.polynomial_support_condition_2 :=
+  finite_scale_index.LT.prime_power_move_estimate (lie_matrix_condition_of_core o) (uniform_lie_valuation o)
+theorem finite_field_condition_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.E.measure_continuity_condition_5 :=
+  finite_scale_index.E.ArithmeticCoordinates_2.matrix_estimate_of_smooth_continuity
+theorem matrix_extension_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.matrix_extension_hypothesis :=
+  finite_scale_index.bounded_affine_hypersurface_realization.matrix_extension_of_height (siegel_condition_of_paired_core_1 o)
+theorem absolute_value_extension_of_paired_core_1 (o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.absolute_value_extension_condition :=
+  finite_scale_index.Top.U.absolute_value_extension_of_matrix_extension (coefficient_norm_of_paired_core o) (symplectic_analytic_matrix_condition o) (lie_norm_of_paired_core o) (lie_matrix_descent_of_paired o) (lie_matrix_growth o) (lie_matrix_condition_of_core o) (top_number_field_polynomial_condition o) (lie_bracket_matrix_lift_of_paired_core o) (lie_valuation_extension_of_paired_core o) (matrix_extension_of_core o)
+theorem theta_module_condition_of_paired_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.E.arithmetic_point_bound_under_hom S :=
+  finite_scale_index.Top.IntegralMatrices_2.is_unit_of_matrix_base_change (S := S) (analytic_continuation_of_paired o) (continuous_polynomial_condition_of_paired_core o) (core_matrix_function_bound o) (fiber_polynomial_condition_of_core o) (finite_fiber_of_paired_core o) (fiber_condition_of_paired_core o) (matrix_extension_of_paired_core o)
+theorem theta_matrix_condition_of_paired_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.E.conjugate_period_lattice_comparison S :=
+  finite_scale_index.Top.IntegralMatrices_2.theta_criterion_of_weight_filtration (S := S) (siegel_condition_of_paired_core_1 o) (fiber_condition_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (lie_normalizer_reduction_of_paired_core o) (fiber_condition_of_paired_core o) (integer_exponents_of_paired_core o) (fiber_index_of_paired_core o) (analytic_fiber_condition_of_core o) (fiber_differentiability_of_paired_core o) (joint_filtration_of_paired o) (finite_fiber_of_paired_core o) (modular_condition_of_core o) (fiber_polynomial_condition_2 o)
+theorem matrix_reduction_prime_of_core (_o : PairedCoreHypotheses) : finite_scale_index.MatrixReduction.arithmetic_valuation_hypothesis_1 :=
+  finite_scale_index.joint_observable_filtration.prime_matrix_reduction_1
+theorem ranked_value_field_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.number_field_extension_condition_39 :=
+  finite_scale_index.RankedValueSpace.ranked_value_field_condition
+theorem valuation_intermediate_field_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.even_theta_of_valuation_hypotheses :=
+  finite_scale_index.has_prescribed_valuation_exponents.valuation_intermediate_field_condition_4
+theorem valuation_polynomial_integrality_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.integral_multivariate_condition :=
+  finite_scale_index.has_prescribed_valuation_exponents.integral_polynomial_criterion_7
+theorem prescribed_number_field_valuation (_o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.field_valuation_bound :=
+  finite_scale_index.has_prescribed_valuation_exponents.exists_polynomial_on_weight_spaces
+theorem integral_polynomial_valuation_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.integral_polynomial_condition_8 :=
+  finite_scale_index.has_prescribed_valuation_exponents.integral_polynomial_relation_3
+theorem height_bound_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.height_bound_condition_3 :=
+  finite_scale_index.has_prescribed_valuation_exponents.abs_norm_eq_prime
+theorem finite_set_integrality_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.finite_extension_of_coprime_index :=
+  integral_polynomial_valuation_of_paired_core o (height_bound_of_paired_core o)
+theorem integral_minpoly_of_core (o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.integral_specialization_condition_2 :=
+  valuation_polynomial_integrality_of_paired_core o (prescribed_number_field_valuation o) (finite_set_integrality_of_paired_core o)
+theorem ranked_even_theta_of_paired_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.RankedValueSpace.even_theta_relations_condition_1 S :=
+  valuation_intermediate_field_of_paired_core o (integer_exponents_of_paired_core o) (fiber_polynomial_condition_2 o) (scale_condition_of_paired_core o) (differential_condition_of_core o) (minpoly_condition_of_paired_core o) (complex_family_of_core o) (analytic_number_field_of_core_2 o) (integral_minpoly_of_core o) S (even_theta_of_relations o S)
+theorem intermediate_field_polynomial_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.polynomial_descent_condition_11 :=
+  finite_scale_index.has_prescribed_valuation_exponents.intermediate_field_polynomial_bound_11
+theorem integral_valuation_polynomial_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.integral_polynomial_condition_6 :=
+  finite_scale_index.has_prescribed_valuation_exponents.ProjectiveRealization.integral_polynomial_condition_44
+theorem valuation_polynomial_of_core (_o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.hypersurface_data :=
+  finite_scale_index.has_prescribed_valuation_exponents.ProjectiveRealization.exists_simultaneous_valuation_decomposition
+theorem minimal_polynomial_prime_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.integral_polynomial_extension_condition :=
+  integral_valuation_polynomial_of_paired_core o (core_integral_valuation_polynomials o) (prescribed_number_field_valuation o) (valuation_polynomial_of_core o)
+theorem intermediate_field_analyticity_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.projector_of_arbitrarily_small_translates :=
+  finite_scale_index.has_prescribed_valuation_exponents.ProjectiveRealization.exists_intertwining_endomorphism
+theorem continuous_differential_of_paired_core_1 (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.continuous_differential_condition :=
+  intermediate_field_polynomial_of_paired_core o (minpoly_condition_of_paired_core o) (minimal_polynomial_prime_of_paired_core o) (intermediate_field_analyticity_of_paired_core o)
+theorem ranked_prime_condition_of_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.prime_ideal_condition_5 :=
+  finite_scale_index.RankedValueSpace.analytic_slice_decomposition.prime_ideal_criterion
+theorem finite_ideal_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.matrix_ideal_hypothesis :=
+  finite_scale_index.RankedValueSpace.BoundedLieFiltration.ideal_bound_of_congruent_lifts (ranked_field_condition o) (complex_matrix_hypotheses o) (ranked_finiteness_condition o) (ranked_prime_condition_of_core_1 o)
+theorem ranked_value_finite_ring (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.ideal_condition_6 :=
+  finite_scale_index.RankedValueSpace.analytic_slice_decomposition.derivation_triple (complex_matrix_hypotheses o)
+theorem ranked_value_ring_condition (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.pair_lift_with_constant_coefficients :=
+  finite_scale_index.RankedValueSpace.BoundedLieFiltration.exists_primitive_element_over_basis (ranked_prime_condition_of_core_1 o)
+theorem modular_matrix_of_paired_core_2 (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.modular_matrix_condition_9 :=
+  finite_scale_index.RankedValueSpace.has_prescribed_valuation_weights_1.tendsto_of_completion_fixed
+theorem ranked_prime_ideal (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.siegel_family_prime_ideal_condition :=
+  finite_scale_index.RankedValueSpace.has_prescribed_valuation_weights_1.mem_adjoin_iff_exists_preimage (ranked_prime_condition_of_core_1 o) (modular_matrix_of_paired_core_2 o) (ranked_value_condition_of_core o)
+theorem core_ranked_ideal_condition (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.prime_ideal_lifting_condition_1 :=
+  finite_scale_index.RankedValueSpace.has_prescribed_valuation_weights_1.ideal_condition_of_translation (ranked_prime_condition_of_core_1 o) (ranked_value_condition_of_core o)
+theorem ranked_finsupp_algebra_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.prime_ideal_lift_condition :=
+  finite_scale_index.RankedValueSpace.has_prescribed_valuation_weights_1.norm_algebraic_embeddings_eq (ranked_value_condition_of_core o)
+theorem ranked_field_matrix_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.intermediate_field_matrix_condition_4 :=
+  finite_scale_index.RankedValueSpace.has_prescribed_valuation_weights_1.ext (ranked_prime_condition_of_core_1 o) (ranked_value_condition_of_core o)
+theorem ranked_ring_ideal (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.prime_ideal_extension_condition :=
+  finite_scale_index.RankedValueSpace.BoundedLieFiltration.intermediate_field_ideal_bound (ranked_field_condition o) (complex_matrix_hypotheses o) (ranked_finiteness_condition o) (ranked_prime_condition_of_core_1 o) (core_ranked_ideal_condition o) (ranked_finsupp_algebra_of_core o) (ranked_field_matrix_of_paired_core o)
+theorem witt_lift_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.growth_subalgebra.witt_coordinate_lift_condition :=
+  finite_scale_index.growth_subalgebra.coordinate_relation_set.witt_lift_condition_holds
+theorem ranked_group_of_core (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.local_number_field_condition_2 :=
+  finite_scale_index.RankedValueSpace.PolynomialMatrices_3.homogeneous_triple_comparison
+theorem ranked_prime_polynomial_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.prime_polynomial_of_even_theta :=
+  finite_scale_index.RankedValueSpace.B.norm_lt_one_of_trace_bounds
+theorem prime_polynomial_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.ring_filtration_prime_polynomial_condition :=
+  ranked_prime_polynomial_of_paired_core o (field_valuation_of_paired_core o) (growth_subalgebra_condition o)
+theorem core_analytic_differential_condition (o : PairedCoreHypotheses) : finite_scale_index.analytic_matrix_data.MatrixNorms_1.compact_domain_coordinate_bound :=
+  finite_scale_index.analytic_matrix_data.MatrixNorms_1.norm_sq_mul_pow_le_sum_of_squares (abs_value_condition_of_paired_core o) (local_approximation_of_core o) (finite_field_condition_of_core_2 o) (paired_core_implies_field_condition o) (lie_normalizer_reduction_of_paired_core o)
+theorem analytic_polynomial_bound_of_paired_core_1 (o : PairedCoreHypotheses) : finite_scale_index.E.graded_fraction_analytic_polynomial_bound :=
+  finite_scale_index.E.comm_ring_condition.analytic_polynomial_of_matrix_bounds (core_analytic_differential_condition o) (valuation_reduction_of_paired_core o) (nondegenerate_matrix_conditions_of_core o)
+theorem growth_subalgebra_field_valuation (_o : PairedCoreHypotheses) : finite_scale_index.growth_subalgebra.valuation_ring_membership_and_factorization :=
+  finite_scale_index.growth_subalgebra.binary_lie_comparison_property.field_valuation_condition_16
+theorem ranked_prime_matrix_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.B.uniform_good_reduction_at_prime_1 :=
+  finite_scale_index.RankedValueSpace.B.prime_matrix_of_intermediate_field (field_valuation_of_paired_core o) (growth_subalgebra_condition o) (growth_subalgebra_field_valuation o) (analytic_polynomial_bound_of_paired_core_1 o) (ranked_value_condition_of_paired_core o)
+theorem even_theta_of_paired_core_1 (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.even_theta_relations_condition_5 :=
+  finite_scale_index.RankedValueSpace.B.rel_index_bound_and_finite_cover (witt_lift_of_paired_core o) (ranked_group_of_core o) (prime_polynomial_of_paired_core o) (ranked_value_condition_of_paired_core o) (analytic_polynomial_bound_of_paired_core_1 o) (ranked_prime_matrix_of_paired_core o)
+theorem ranked_natural_ring (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.subspace_weight_under_matrix_action :=
+  finite_scale_index.RankedValueSpace.X.exists_local_automorphic_expansion
+theorem prescribed_valuation_matrix (o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.factors_through_of_is_unit_jacobian :=
+  finite_scale_index.has_prescribed_valuation_exponents.nilpotent_matrix_lifting (ranked_polynomial_valuation_of_paired_core o) (ranked_value_condition_of_core o)
+theorem growth_subalgebra_ideal_valuation (_o : PairedCoreHypotheses) : finite_scale_index.growth_subalgebra.valued_field_specialization_condition :=
+  finite_scale_index.growth_subalgebra.binary_lie_comparison_property.valuation_ideal_criterion_7
+theorem growth_number_field_absolute_bound (_o : PairedCoreHypotheses) : finite_scale_index.growth_subalgebra.independent_multiples_small_span_bound :=
+  finite_scale_index.growth_subalgebra.number_field_abs_bound_holds
+theorem matrix_module_algebra_of_core (o : PairedCoreHypotheses) : finite_scale_index.period_coordinate_list.MatrixModules.local_lifts_and_unit_condition :=
+  finite_scale_index.period_coordinate_list.PolynomialIdeal_4.algebraic_of_automorphic_norm (ranked_value_condition_of_core o)
+theorem period_polynomial_coefficients_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.period_coordinate_list.MatrixModules.polynomial_coefficient_condition_5 :=
+  finite_scale_index.period_coordinate_list.PolynomialIdeal_4.level_presentation_criterion (siegel_condition_of_paired_core_1 o) (matrix_module_algebra_of_core o)
+theorem period_coordinate_continuity (o : PairedCoreHypotheses) : finite_scale_index.period_coordinate_list.cocharacter_continuity_condition :=
+  finite_scale_index.period_coordinate_list.MatrixModules.exists_unique_adic_variable_lift (ranked_value_condition_of_core o) (matrix_module_algebra_of_core o) (period_polynomial_coefficients_of_paired_core o)
+theorem period_lattice_pairing_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.period_coordinate_list.period_lattice_pairing_1 :=
+  finite_scale_index.period_coordinate_list.MatrixModules.period_lattice_pairing (ranked_value_condition_of_core o)
+theorem sized_presentation_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.sized_presentation_condition :=
+  (finite_scale_index.period_coordinate_list.top (ranked_value_condition_of_core o) (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (finite_ideal_of_paired_core o) (ranked_value_finite_ring o) (ranked_prime_condition_of_core_1 o) (ranked_value_ring_condition o) (ranked_prime_ideal o) (ranked_ring_ideal o) (ranked_prime_integrality_of_paired_core o) (even_theta_of_paired_core_1 o) (ranked_natural_ring o) (ranked_value_condition_of_paired_core o) (ranked_group_of_core o) (prime_polynomial_of_paired_core o) (prescribed_valuation_matrix o) (field_valuation_of_paired_core o) (growth_subalgebra_condition o) (growth_ideal_of_paired_core o) (growth_subalgebra_ideal_valuation o) (growth_number_field_absolute_bound o) (witt_lift_of_paired_core o) (siegel_condition_of_paired_core_1 o) (period_coordinate_continuity o) (period_lattice_pairing_of_core_1 o)).1
+theorem growth_field_valuation_of_core (o : PairedCoreHypotheses) : finite_scale_index.growth_subalgebra.galois_level_intertwining_congruence :=
+  finite_scale_index.growth_subalgebra.binary_lie_comparison_property.field_valuation_of_integrality (growth_polynomial_of_paired o)
+theorem integral_analytic_derivative_of_core (_o : PairedCoreHypotheses) : finite_scale_index.IntegralValuations_3.analytic_estimate_condition :=
+  finite_scale_index.growth_subalgebra.analytic_integral_estimate
+theorem integral_valuation_polynomial_of_core (_o : PairedCoreHypotheses) : finite_scale_index.IntegralValuations_3.weighted_integrality_over_valuation_subring :=
+  finite_scale_index.growth_subalgebra.valuation_integral_estimate
+theorem ranked_analytic_polynomial_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.polynomial_atlas_prime_condition :=
+  finite_scale_index.RankedValueSpace.MatrixPolynomial_1.analytic_at_orbit_coordinates (ranked_value_condition_of_core o) (growth_subalgebra_field_valuation o) (growth_field_valuation_of_core o) (integral_analytic_derivative_of_core o) (integral_valuation_polynomial_of_core o)
+theorem polynomial_valuation_on_algebra_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.A.exists_group_element_intertwining :=
+  finite_scale_index.RankedValueSpace.B.valuation_condition_of_trace_bounds (witt_lift_of_paired_core o) (ranked_group_of_core o) (prime_polynomial_of_paired_core o)
+theorem valuation_reduction_of_paired_core_2 (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.valuation_reduction_principle :=
+  finite_scale_index.RankedValueSpace.A.dist_le_of_rare_residue_error (even_theta_of_paired_core_1 o) (polynomial_valuation_on_algebra_of_core o) (ranked_value_condition_of_core o) (ranked_polynomial_valuation_of_paired_core o) (ranked_prime_integrality_of_paired_core o) (complex_matrix_hypotheses o) (growth_subalgebra_field_valuation o)
+theorem ranked_integrality_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.box_prime_integrality_condition :=
+  finite_scale_index.RankedValueSpace.MonotoneOrbitBounds.integral_prime_property_1 (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (growth_subalgebra_condition o) (ranked_value_condition_of_core o) (valuation_reduction_of_paired_core_2 o)
+theorem ranked_prime_integrality_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.rational_box_prime_integrality :=
+  finite_scale_index.RankedValueSpace.A.integral_prime_of_group_and_rationality (even_theta_of_paired_core_1 o) (finite_scale_of_paired_core o)
+theorem ranked_ideal_ring_relation (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.prime_ideal_compatibility_2 :=
+  finite_scale_index.RankedValueSpace.MatrixPolynomial_1.prime_ideal_compatibility_holds
+theorem multivariate_valuation_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.valuation_polynomial_hypothesis :=
+  finite_scale_index.RankedValueSpace.X.valuation_polynomial_of_integrality (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (ranked_value_condition_of_core o) (ranked_ideal_ring_relation o) (valuation_reduction_of_paired_core_2 o) (ranked_integrality_of_core o)
+theorem ranked_value_prime_ideal_1 (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.subspace_weight_descent :=
+  (finite_scale_index.period_coordinate_list.top (ranked_value_condition_of_core o) (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (finite_ideal_of_paired_core o) (ranked_value_finite_ring o) (ranked_prime_condition_of_core_1 o) (ranked_value_ring_condition o) (ranked_prime_ideal o) (ranked_ring_ideal o) (ranked_prime_integrality_of_paired_core o) (even_theta_of_paired_core_1 o) (ranked_natural_ring o) (ranked_value_condition_of_paired_core o) (ranked_group_of_core o) (prime_polynomial_of_paired_core o) (prescribed_valuation_matrix o) (field_valuation_of_paired_core o) (growth_subalgebra_condition o) (growth_ideal_of_paired_core o) (growth_subalgebra_ideal_valuation o) (growth_number_field_absolute_bound o) (witt_lift_of_paired_core o) (siegel_condition_of_paired_core_1 o) (period_coordinate_continuity o) (period_lattice_pairing_of_core_1 o)).2
+theorem ranked_value_ideal (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.ideal_reduction_condition :=
+  finite_scale_index.RankedValueSpace.BasicRelations_1.ideal_condition_implication (ranked_field_condition o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (core_ranked_ideal_condition o)
+theorem ring_condition_of_core (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.ring_bifiltration_of_corrected_pair :=
+  finite_scale_index.RankedValueSpace.BoundedLieFiltration.valuation_pow_degree_le_of_total_degree_le
+theorem ranked_value_prime_ideal (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.prime_ideal_congruence_condition :=
+  finite_scale_index.RankedValueSpace.MatrixPolynomial_1.prime_ideal_of_ring_and_support (ranked_value_ring_condition o) (ring_condition_of_core o) (ranked_finsupp_algebra_of_core o)
+theorem ranked_finite_type (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.polynomial_elimination_hypothesis :=
+  finite_scale_index.RankedValueSpace.BasicRelations_1.finite_type_of_ideal_bounds (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (ranked_value_condition_of_core o) (ranked_prime_condition_of_core_1 o) (finite_ideal_of_paired_core o) (ranked_value_prime_ideal_1 o) (ranked_value_ideal o) (core_ranked_ideal_condition o) (ranked_value_prime_ideal o) (ranked_ideal_ring_relation o) (growth_subalgebra_condition o) (ranked_integrality_of_core o) (ranked_polynomial_valuation_of_paired_core o) (ranked_ring_ideal o)
+theorem finite_algebra_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.valuation_intermediate_condition :=
+  finite_scale_index.RankedValueSpace.X.finite_algebra_of_prime_polynomial (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (ranked_value_condition_of_core o) (ranked_prime_condition_of_core_1 o) (finite_ideal_of_paired_core o) (ranked_value_prime_ideal_1 o) (ranked_value_ideal o) (core_ranked_ideal_condition o) (ranked_value_prime_ideal o) (ranked_finite_type o) (ranked_integrality_of_core o) (ranked_ideal_ring_relation o) (growth_subalgebra_condition o) (witt_lift_of_paired_core o) (ranked_group_of_core o) (prime_polynomial_of_paired_core o)
+theorem filtration_integrability_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.filtration_integrability_condition_1 :=
+  finite_scale_index.RankedValueSpace.has_prescribed_valuation_weights_1.exists_rescaled_parameter_bounds (ranked_prime_condition_of_core_1 o)
+theorem ranked_prime_ideal_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.rational_box_approximation_transfer :=
+  finite_scale_index.RankedValueSpace.BasicRelations_1.prime_ideal_of_filtration (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (ranked_value_condition_of_core o) (ranked_prime_condition_of_core_1 o) (finite_ideal_of_paired_core o) (modular_matrix_of_paired_core_2 o) (filtration_integrability_of_core_1 o)
+theorem ideal_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.ideal_matrix_compatibility :=
+  finite_scale_index.RankedValueSpace.Y.ideal_condition_of_valuation_reduction (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (growth_subalgebra_condition o) (ranked_value_condition_of_core o) (valuation_reduction_of_paired_core_2 o)
+theorem ranked_field_matrix_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.intermediate_field_matrix_condition_2 :=
+  finite_scale_index.RankedValueSpace.BasicRelations_1.field_matrix_of_prime_integrality (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (ranked_value_condition_of_core o) (ranked_prime_condition_of_core_1 o) (finite_ideal_of_paired_core o) (modular_matrix_of_paired_core_2 o) (ranked_integrality_of_core o) (ideal_condition_of_core o)
+theorem prime_ideal_property_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.prime_ideal_condition_8 :=
+  finite_scale_index.RankedValueSpace.X.prime_ideal_of_even_theta (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (ranked_value_condition_of_core o) (ranked_prime_condition_of_core_1 o) (finite_ideal_of_paired_core o) (ranked_value_prime_ideal_1 o) (ranked_value_ideal o) (core_ranked_ideal_condition o) (ranked_value_prime_ideal o) (ranked_finite_type o) (valuation_reduction_of_paired_core_2 o) (ranked_integrality_of_core o) (even_theta_of_paired_core_1 o)
+theorem prime_ideal_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.box_approximation_map_sigma :=
+  finite_scale_index.RankedValueSpace.Y.prime_ideal_of_integral_selector (finite_scale_of_paired_core o) (scale_condition_of_paired_core o) (ranked_value_condition_of_core o) (ranked_prime_condition_of_core_1 o) (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (even_theta_of_paired_core_1 o) (ranked_prime_integrality_of_core o)
+theorem ideal_index_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.differential_system_prime_ideal_lifting :=
+  finite_scale_index.RankedValueSpace.X.ideal_index_bound_1 (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (ranked_value_condition_of_core o)
+theorem auxiliary_prime_ideal_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.prime_ideal_reduction_condition :=
+  finite_scale_index.RankedValueSpace.X.prime_ideal_of_finite_type (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (ranked_value_condition_of_core o) (ranked_prime_condition_of_core_1 o) (finite_ideal_of_paired_core o) (ranked_value_prime_ideal_1 o) (ranked_value_ideal o) (core_ranked_ideal_condition o) (ranked_value_prime_ideal o) (ranked_finite_type o)
+theorem prime_ideal_criterion_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.exists_matrix_and_inverse_with_valuation_bounds :=
+  finite_scale_index.RankedValueSpace.Y.prime_ideal_lifting_criterion (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (growth_subalgebra_condition o) (ranked_value_condition_of_core o) (valuation_reduction_of_paired_core_2 o) (ranked_prime_condition_of_core_1 o) (finite_ideal_of_paired_core o) (ranked_value_finite_ring o) (ranked_value_ring_condition o) (ranked_analytic_polynomial_of_core o) (ranked_value_prime_ideal o) (core_ranked_ideal_condition o) (ranked_value_condition_of_paired_core o) (ideal_index_of_core o) (ranked_natural_ring o) (auxiliary_prime_ideal_of_core o) (ranked_value_ideal o) (ranked_field_matrix_of_core o) (ranked_prime_ideal_of_core o)
+theorem ranked_valuation_extension_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.valued_extension_condition_3 :=
+  finite_scale_index.RankedValueSpace.BasicRelations_1.intermediate_valuation_of_presentation (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (ranked_value_condition_of_core o) (sized_presentation_of_core_1 o) (ranked_prime_ideal o) (ranked_analytic_polynomial_of_core o) (ranked_integrality_of_core o) (ranked_prime_integrality_of_core o) (multivariate_valuation_of_core o) (finite_algebra_of_core_1 o) (ranked_prime_ideal_of_core o) (ranked_field_matrix_of_core o) (prime_ideal_property_of_core o) (prime_ideal_condition_of_core o) (prime_ideal_criterion_of_core o)
+theorem differential_integrality_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.differential_integrality_property :=
+  finite_scale_index.RankedValueSpace.B.split_frame_polynomial_bound (witt_lift_of_paired_core o) (ranked_group_of_core o) (prime_polynomial_of_paired_core o) (ranked_value_condition_of_paired_core o)
+theorem absolute_value_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.absolute_value_hypothesis :=
+  finite_scale_index.RankedValueSpace.exists_valuation_adapted_coordinates (ranked_value_condition_of_core o) (ranked_prime_integrality_of_paired_core o) (complex_matrix_hypotheses o) (prescribed_valuation_matrix o) (even_theta_of_paired_core_1 o) (ranked_integrality_of_core o)
+theorem theta_valuation_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.theta_valuation_condition :=
+  finite_scale_index.RankedValueSpace.exists_intermediate_field_with_indep_generators (even_theta_of_paired_core_1 o) (valuation_reduction_of_paired_core_2 o) (ranked_integrality_of_core o) (ranked_prime_integrality_of_core o) (ranked_value_condition_of_paired_core o)
+theorem polynomial_valuation_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.exists_separated_fixed_matrix_sequence :=
+  finite_scale_index.RankedValueSpace.support_bound_of_total_degree_le (ranked_value_condition_of_core o)
+theorem ranked_finite_set (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.exists_pair_with_linear_pullback :=
+  finite_scale_index.RankedValueSpace.B.exists_fiber_sum_ge_div (witt_lift_of_paired_core o) (ranked_group_of_core o) (prime_polynomial_of_paired_core o) (ranked_value_condition_of_paired_core o) (valuation_reduction_of_paired_core_2 o) (ranked_prime_integrality_of_core o)
+theorem number_field_subextension_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.intermediate_extension_bound_1 :=
+  finite_scale_index.RankedValueSpace.field_condition_of_theta_valuation (polynomial_valuation_of_core_1 o) (ranked_valuation_extension_of_core o) (even_theta_of_paired_core_1 o) (valuation_reduction_of_paired_core_2 o) (ranked_integrality_of_core o) (ranked_prime_integrality_of_core o) (theta_valuation_of_core_1 o) (ranked_finite_set o)
+theorem finite_set_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.finite_matrix_set_condition :=
+  finite_scale_index.RankedValueSpace.B.valuation_finset_criterion (witt_lift_of_paired_core o) (ranked_group_of_core o) (prime_polynomial_of_paired_core o) (ranked_value_condition_of_paired_core o) (valuation_reduction_of_paired_core_2 o) (ranked_prime_integrality_of_core o)
+theorem intermediate_number_field_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.relation_locus_of_analytic_parametrization :=
+  finite_scale_index.RankedValueSpace.intermediate_field_of_finite_bound (even_theta_of_paired_core_1 o) (differential_integrality_of_core o) (valuation_reduction_of_paired_core_2 o) (theta_valuation_of_core_1 o) (finite_set_condition_of_core o)
+theorem ranked_value_prime_matrix (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.prime_matrix_condition :=
+  finite_scale_index.RankedValueSpace.prime_matrix_of_polynomial_family (polynomial_continuity_of_paired_core_1 o) (lie_normalizer_reduction_of_paired_core o) (polynomial_analyticity_of_paired_core o) (scale_condition_of_paired_core o)
+theorem ranked_prime_algebra_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.ad_kernel_eq_padic_fixed_space :=
+  finite_scale_index.RankedValueSpace.A.prime_algebra_of_polynomial_rows (indexed_row_relation_of_core o)
+theorem ranked_field_condition_of_core (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.prime_matrix_bound_condition_1 :=
+  finite_scale_index.RankedValueSpace.MinimalPolynomialRelations.algebraic_subalgebra_bound
+theorem matrix_index_list_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.matrix_index_list_1 :=
+  finite_scale_index.RankedValueSpace.matrix_criterion_of_valuation_reduction (even_theta_of_paired_core_1 o) (differential_integrality_of_core o) (valuation_reduction_of_paired_core_2 o) (theta_valuation_of_core_1 o) (ranked_finite_set o) (intermediate_number_field_of_core o) (ranked_value_prime_matrix o) (scale_condition_of_paired_core o) (ranked_prime_algebra_of_core o) (ranked_field_condition_of_core o) (minpoly_condition_of_paired_core o)
+theorem growth_subalgebra_witness_locus (_o : PairedCoreHypotheses) : finite_scale_index.growth_subalgebra.rel_101 :=
+  finite_scale_index.growth_subalgebra.integral_relation
+theorem arithmetic_geometry_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.rational_box_arithmetic_condition :=
+  finite_scale_index.joint_observable_filtration.tor (growth_subalgebra_witness_locus o) (ranked_value_condition_of_core o)
+theorem intermediate_field_valuation_of_core (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.intermediate_field_valuation_condition_47 :=
+  finite_scale_index.growth_subalgebra.ValuedPolynomialModules.lie_word_functional_of_index_bounds
+theorem valuation_on_subfield_of_core (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.intermediate_field_valuation_of_norm_and_prime :=
+  finite_scale_index.RankedValueSpace.valued_intermediate_field_criterion
+theorem number_field_prime_of_core (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.number_field_prime_condition_16 :=
+  finite_scale_index.RankedValueSpace.number_field_prime_condition_70
+theorem ranked_intermediate_valuation_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.exists_base_change_compatible_term :=
+  valuation_on_subfield_of_core o (ranked_value_condition_of_core o) (number_field_prime_of_core o)
+theorem scalar_extension_of_core (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.scalar_extension_hypothesis :=
+  finite_scale_index.growth_subalgebra.ValuedPolynomialModules.van_200
+theorem matrix_descent_of_core (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.matrix_descent_1 :=
+  finite_scale_index.growth_subalgebra.ValuedPolynomialModules.isi_100
+theorem polynomial_identity_of_core_2 (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.polynomial_identity_condition_5 :=
+  finite_scale_index.growth_subalgebra.ValuedPolynomialModules.low
+theorem arithmetic_polynomial_of_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.arithmetic_polynomial_hypothesis_2 :=
+  finite_scale_index.growth_subalgebra.ValuedPolynomialModules.exists_quartic_duplication_matrix
+theorem growth_valuative_polynomial_of_core (_o : PairedCoreHypotheses) : finite_scale_index.growth_subalgebra.valuative_polynomial_condition :=
+  finite_scale_index.growth_subalgebra.bounded_sum_of_field_conditions
+theorem bounded_hypersurface_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.bounded_hypersurface_condition_2 :=
+  arithmetic_polynomial_of_core_1 o (growth_ideal_of_paired_core o) (growth_valuative_polynomial_of_core o)
+theorem analytic_number_field_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.analytic_number_field_condition_1 :=
+  intermediate_field_valuation_of_core o (ranked_intermediate_valuation_of_core o) (scalar_extension_of_core o) (matrix_descent_of_core o) (polynomial_identity_of_core_2 o) (bounded_hypersurface_of_core_1 o)
+theorem finite_ring_index_of_core (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.paired_coordinate_frobenius_lift :=
+  finite_scale_index.RankedValueSpace.analytic_slice_decomposition.matrix_ideal_condition_holds_1
+theorem ranked_differential_continuity_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.eliminant_differential_continuity_condition :=
+  finite_scale_index.RankedValueSpace.MonotoneOrbitBounds.scaled_ball_mean_le_integral (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (growth_subalgebra_condition o) (ranked_value_condition_of_core o) (valuation_reduction_of_paired_core_2 o) (finite_ring_index_of_core o) (finite_ideal_of_paired_core o)
+theorem matrix_finite_set_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.frobenius_lift_bifiltration_condition :=
+  finite_scale_index.RankedValueSpace.MonotoneOrbitBounds.matrix_condition_of_ring_condition (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (growth_subalgebra_condition o) (ranked_value_condition_of_core o) (valuation_reduction_of_paired_core_2 o) (ranked_value_finite_ring o)
+theorem finite_prime_set_of_core (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.singleton_height_prime_set_condition :=
+  finite_scale_index.RankedValueSpace.B.exists_homogeneous_monomial_sum
+theorem finite_index_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.projective_image_with_scalar_integrality :=
+  finite_scale_index.RankedValueSpace.pass (analytic_number_field_of_core o) (even_theta_of_paired_core_1 o) (valuation_reduction_of_paired_core_2 o) (ranked_integrality_of_core o) (ranked_prime_integrality_of_core o) (ranked_differential_continuity_of_core o) (matrix_finite_set_of_core o) (finite_prime_set_of_core o)
+theorem rational_minpoly_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.intermediate_field_property_1 :=
+  finite_scale_index.joint_observable_filtration.germ_bound_of_invertible_intertwiner
+theorem ranked_rational_field_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.fixed_space_and_image_decomposition :=
+  finite_scale_index.joint_observable_filtration.exists_uniform_power_kernel_bound (minpoly_condition_of_paired_core o)
+theorem ranked_field_property_of_core (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.prime_matrix_level_condition :=
+  finite_scale_index.joint_observable_filtration.commutant_of_repeated_blocks
+theorem valuative_field_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.valuative_field_condition_2 :=
+  finite_scale_index.RankedValueSpace.exists_nonzero_specialization_factor (differential_integrality_of_core o) (rational_minpoly_of_paired_core o) (ranked_rational_field_of_core o) (ranked_field_property_of_core o)
+theorem ranked_intermediate_field (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.bounded_witness_of_ad_mul_vec_eq_zero :=
+  finite_scale_index.RankedValueSpace.H.exists_aeval_compatible_specialization (minpoly_condition_of_paired_core o)
+theorem intermediate_field_polynomial_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.intermediate_field_polynomial_condition_5 :=
+  finite_scale_index.RankedValueSpace.H.den (differential_condition_of_core o) (minpoly_condition_of_paired_core o)
+theorem lie_analytic_polynomial_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.even_theta_condition_of_analytic_hypotheses :=
+  finite_scale_index.PadicLieComparison.Q.valuation_pow_degree_le_of_total_degree_le (finite_field_condition_of_core_2 o) (valuation_condition_of_paired_core_1 o) (module_condition_of_paired_core_1 o)
+theorem padic_lie_comparison_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.zero_free_polydisc_criterion :=
+  finite_scale_index.PadicLieComparison.Q.analytic_condition_of_extension (number_field_of_paired_core_1 o) (finite_extension_differential_of_paired_core o)
+theorem padic_lie_polynomial_comparison (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.polynomial_valuation_test_1 :=
+  finite_scale_index.PadicLieComparison.Q.analytic_simple_root_family (padic_lie_comparison_of_paired_core o) (module_condition_of_paired_core_1 o)
+theorem padic_analytic_polynomial_of_core (_o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.analytic_substitution_hypothesis :=
+  finite_scale_index.PadicLieComparison.Q.analytic_polynomial_criterion_4
+theorem core_padic_analytic_comparison (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.local_bounded_lie_filtration_condition :=
+  finite_scale_index.PadicLieComparison.Q.analytic_bound_of_commutator_expansion (analytic_matrix_condition_of_paired_core_2 o) (lie_trace_nondegenerate_of_core o) (padic_lie_polynomial_comparison o)
+theorem padic_lie_intermediate_field_valuation (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.intermediate_field_valuation_condition_22 :=
+  finite_scale_index.PadicLieComparison.Q.prod_map_permuted_ratio (analytic_ball_condition_of_paired_core o) (paired_core_special_linear o) (approximation_of_paired_core o)
+theorem core_modular_matrix_condition (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.signed_level_modular_matrix_condition :=
+  finite_scale_index.PadicLieComparison.T.localized_indicator_weight_sub_eq (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (growth_subalgebra_condition o) (ranked_value_condition_of_core o) (valuation_reduction_of_paired_core_2 o) (padic_lie_comparison_of_paired_core o)
+theorem padic_lie_analytic_polynomial (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.frobenius_lift_coordinate_realization :=
+  finite_scale_index.PadicLieComparison.T.exists_uniform_correspondence_bound_1 (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (growth_subalgebra_condition o) (ranked_value_condition_of_core o) (valuation_reduction_of_paired_core_2 o) (padic_lie_comparison_of_paired_core o) (ranked_value_finite_ring o)
+theorem lie_polynomial_analyticity_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.analytic_polynomial_growth_condition :=
+  finite_scale_index.PadicLieComparison.Q.exists_nonzero_unit_weight_parametrization (approximation_of_paired_core o)
+theorem weight_valuation_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.weight_submonoid.substitution_intermediate_valuation_condition :=
+  finite_scale_index.weight_submonoid.Q.valuation_condition_of_continuity (analytic_ball_condition_of_paired_core o)
+theorem valuation_extension_of_paired_core_5 (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.substitution_valuation_extension_condition :=
+  finite_scale_index.PadicLieComparison.Q.etale_multiplicity_eq_mul (analytic_ball_condition_of_paired_core o) (paired_core_special_linear o) (weight_valuation_condition_of_core o) (valuation_condition_of_paired_core_1 o)
+theorem core_finite_ring_condition (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.analytic_polynomial_family_condition :=
+  finite_scale_index.PadicLieComparison.witt_period_evaluation (ranked_value_condition_of_core o)
+theorem padic_residue_matrix_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.exists_bounded_signed_level_realization :=
+  finite_scale_index.PadicLieComparison.T.exists_etale_chart_auxiliary (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (growth_subalgebra_condition o) (ranked_value_condition_of_core o) (valuation_reduction_of_paired_core_2 o) (padic_lie_comparison_of_paired_core o) (valuation_extension_of_paired_core_5 o)
+theorem lie_differential_continuity_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.analytic_continuation_of_valued_polynomial :=
+  finite_scale_index.PadicLieComparison.T.exists_branched_fibers_and_pullback (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (growth_subalgebra_condition o) (ranked_value_condition_of_core o) (valuation_reduction_of_paired_core_2 o)
+theorem padic_lie_polynomial_relation (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.analytic_growth_condition :=
+  finite_scale_index.PadicLieComparison.Q.eventually_exists_separating_form (analytic_ball_condition_of_paired_core o) (paired_core_special_linear o) (weight_valuation_condition_of_core o) (card_common_zeros_le o)
+theorem padic_polynomial_analyticity_of_core (_o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.generic_fiberwise_relations_uniqueness :=
+  finite_scale_index.PadicLieComparison.M.analytic_polynomial_criterion_holds
+theorem padic_analytic_evaluation_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.generic_fiberwise_taylor_realization :=
+  finite_scale_index.PadicLieComparison.M.polynomial_condition_of_analytic_family (padic_lie_comparison_of_paired_core o)
+theorem lie_ring_ideal_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.power_series_lift_of_ad_cube_eq_zero :=
+  finite_scale_index.PadicLieComparison.ideal_condition_of_automorphic_bound (ranked_value_condition_of_core o)
+theorem padic_lie_analytic_continuation (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.analytic_continuation_condition_1 :=
+  lie_differential_continuity_of_core o (valuation_reduction_of_paired_core_2 o) (ranked_integrality_of_core o) (ranked_prime_integrality_of_paired_core o) (padic_lie_comparison_of_paired_core o) (valuation_extension_of_paired_core_5 o) (padic_lie_polynomial_relation o) (padic_polynomial_analyticity_of_core o) (padic_analytic_evaluation_of_core o) (lie_ring_ideal_of_core o) (core_finite_ring_condition o) (core_modular_matrix_condition o) (padic_residue_matrix_of_core o)
+theorem padic_analytic_polynomial_condition (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.analytic_polynomial_compatibility_1 :=
+  lie_polynomial_analyticity_of_core o (valuation_reduction_of_paired_core_2 o) (padic_lie_comparison_of_paired_core o) (valuation_extension_of_paired_core_5 o) (core_finite_ring_condition o) (core_modular_matrix_condition o) (padic_residue_matrix_of_core o) (padic_lie_analytic_continuation o) (padic_lie_analytic_polynomial o)
+theorem lie_analytic_polynomial_condition_of_core (_o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.analytic_polynomial_extension_condition_2 :=
+  finite_scale_index.PadicLieComparison.Q.pri_108
+theorem lie_analytic_polynomial_property_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.analytic_polynomial_hypothesis_15 :=
+  finite_scale_index.PadicLieComparison.Q.analytic_bound_of_normalizer_reduction (core_matrix_function_bound o) (finite_fiber_of_paired_core o) (fiber_polynomial_condition_of_core o) (matrix_extension_of_paired_core o) (lie_normalizer_reduction_of_paired_core o)
+theorem lie_analytic_polynomial_criterion_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.transport_up_to_two_group_actions :=
+  lie_analytic_polynomial_property_of_core o (padic_lie_comparison_of_paired_core o) (valuation_extension_of_paired_core_5 o) (core_finite_ring_condition o) (core_modular_matrix_condition o) (padic_lie_analytic_continuation o)
+theorem lie_analytic_polynomial_comparison_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.exists_translate_with_prime_power_estimate :=
+  lie_analytic_polynomial_condition_of_core o (valuation_reduction_of_paired_core_2 o) (padic_lie_comparison_of_paired_core o) (padic_lie_intermediate_field_valuation o) (core_modular_matrix_condition o) (padic_lie_analytic_polynomial o) (padic_analytic_polynomial_condition o) (lie_analytic_polynomial_criterion_of_core o)
+theorem padic_prime_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.finite_place_action_factorization :=
+  finite_scale_index.PadicLieComparison.Q.prime_condition_of_elimination (polynomial_continuity_of_paired_core_1 o) (lie_normalizer_reduction_of_paired_core o) (card_common_zeros_le o) (paired_core_implies_field_condition o)
+theorem even_theta_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.even_theta_compatibility :=
+  lie_analytic_polynomial_of_core o (valuation_reduction_of_paired_core_2 o) (ranked_differential_continuity_of_core o) (ranked_integrality_of_core o) (padic_lie_comparison_of_paired_core o) (padic_lie_polynomial_comparison o) (padic_analytic_polynomial_of_core o) (core_padic_analytic_comparison o) (padic_lie_intermediate_field_valuation o) (core_modular_matrix_condition o) (padic_lie_analytic_polynomial o) (padic_analytic_polynomial_condition o) (lie_analytic_polynomial_comparison_of_core o) (padic_prime_of_core o)
+theorem ranked_core_of_theta_relations (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.RankedValueSpace.Core S :=
+  ⟨(ranked_prime_of_even_theta o S), ⟨(ranked_even_theta_of_paired_core o S), ⟨(continuous_differential_of_paired_core_1 o), ⟨(ranked_valuation_extension_of_core o), ⟨(even_theta_of_paired_core_1 o), ⟨(valuation_reduction_of_paired_core_2 o), ⟨(differential_integrality_of_core o), ⟨(absolute_value_of_core o), ⟨(theta_valuation_of_core_1 o), ⟨(number_field_subextension_of_core o), ⟨(matrix_index_list_of_core o), ⟨(arithmetic_geometry_of_core o), ⟨(finite_index_of_core o), ⟨(valuative_field_of_core_1 o), ⟨(ranked_intermediate_field o), ⟨(rational_minpoly_of_paired_core o), ⟨(intermediate_field_polynomial_of_core_1 o), ⟨(even_theta_of_core_1 o), ⟨(ranked_integrality_of_core o), (scale_condition_of_paired_core o)⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+theorem lie_analytic_polynomial_relation_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.analytic_polynomial_condition_129 :=
+  finite_scale_index.PadicLieComparison.Q.analytic_polynomial_condition_of_special_linear (analytic_ball_condition_of_paired_core o) (paired_core_special_linear o)
+theorem padic_finset_of_core (_o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.bounded_finite_place_representatives :=
+  finite_scale_index.PadicLieComparison.Q.analytic_polynomial_bound_holds
+theorem finite_type_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.height_lower_bound_under_transport :=
+  lie_analytic_polynomial_relation_of_core o (valuation_extension_of_paired_core_5 o) (padic_finset_of_core o)
+theorem ranked_finset_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.simultaneous_centralizer_valuation_compatibility :=
+  finite_scale_index.RankedValueSpace.B.finite_set_of_integrality (witt_lift_of_paired_core o) (ranked_group_of_core o) (prime_polynomial_of_paired_core o) (ranked_value_condition_of_paired_core o) (valuation_reduction_of_paired_core_2 o) (ranked_prime_integrality_of_core o)
+theorem prime_polynomial_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.local_comparison_at_prime_power :=
+  finite_scale_index.RankedValueSpace.IntegralPolynomial_2.prime_polynomial_of_automorphisms (valuation_reduction_of_paired_core o) (nondegenerate_matrix_conditions_of_core o) (type_a_root_relations_of_paired_core o) (siegel_field_property_of_paired_core o) (even_theta_of_paired_core_1 o) (valuation_reduction_of_paired_core_2 o) (theta_valuation_of_core_1 o) (ranked_value_condition_of_core o) (ranked_finset_of_core o) (differential_integrality_of_core o) (minpoly_condition_of_paired_core o)
+theorem integral_prime_of_theta_relations (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.IntegralValuations_3.theta_presentation_condition S :=
+  ranked_value_field_of_paired_core o S (ranked_core_of_theta_relations o S) (finite_type_of_core o) (prime_polynomial_of_core o)
+theorem matrix_submodule_of_core (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.matrix_submodule_compatibility_1 :=
+  finite_scale_index.RankedValueSpace.matrix_relation_of_modular_compatibility
+theorem lie_number_field_subextension_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.number_field_descent_condition :=
+  finite_scale_index.PadicLieComparison.auxiliary_matrix_minor.inner_pow_adjoint (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (growth_subalgebra_condition o)
+theorem padic_lie_valuation_comparison (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.prime_power_valuation_comparison :=
+  finite_scale_index.RankedValueSpace.MatrixPolynomial_1.associated_valuation (matrix_extension_of_core o)
+theorem padic_lie_field_comparison (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.exists_bifiltered_root_lattice_data :=
+  finite_scale_index.PadicLieComparison.Q.subfield_bound_of_relation_witness (growth_subalgebra_witness_locus o)
+theorem padic_lie_extension_comparison (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.mem_growth_locus_iff_ad_zero_and_automorphy :=
+  finite_scale_index.PadicLieComparison.Q.subfield_of_nondegenerate_trace (analytic_matrix_condition_of_paired_core_2 o) (lie_trace_nondegenerate_of_core o)
+theorem padic_lie_polynomial_identity (_o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.matrix_vector_condition_of_zariski_density :=
+  finite_scale_index.PadicLieComparison.Q.polynomial_comparison_bound
+theorem lie_intermediate_field_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.branched_fiber_eventual_transport :=
+  finite_scale_index.PadicLieComparison.M.intermediate_field_of_integer_exponents (padic_lie_comparison_of_paired_core o) (padic_lie_polynomial_relation o) (valuation_condition_of_paired_core_1 o) (integer_exponents_of_paired_core o)
+theorem padic_number_field_of_theta_relations (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.PadicLieComparison.even_theta_arithmetic_condition S :=
+  finite_scale_index.PadicLieComparison.PolynomialSpan_3.integer_ring_analytic_bound (S := S) (intersection_height_of_paired_core o) (polynomial_analyticity_of_paired_core o) (scale_condition_of_paired_core o) (finite_field_condition_of_core_2 o) (valuation_condition_of_paired_core_1 o) (lie_normalizer_reduction_of_paired_core o) (module_condition_of_paired_core_1 o) (paired_core_implies_field_condition o) (ranked_intermediate_field o) (padic_lie_comparison_of_paired_core o) (padic_lie_polynomial_comparison o) (core_padic_analytic_comparison o) (padic_lie_field_comparison o) (padic_lie_extension_comparison o) (padic_lie_polynomial_identity o) (lie_intermediate_field_of_core o)
+theorem lie_number_field_comparison_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.number_field_extension_condition_159 :=
+  finite_scale_index.PadicLieComparison.PolynomialSpan_3.affineHeight_1 (analytic_matrix_condition_of_paired_core_2 o)
+theorem row_polynomial_valuation_of_core_1 (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.indexed_polynomial_row.valuation_polynomial_condition S :=
+  finite_scale_index.indexed_polynomial_row.AlgebraicFunctions.valuation_polynomial_of_nondegeneracy (S := S) (analytic_ball_condition_of_paired_core o) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o)
+theorem polynomial_identity_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.Z.polynomial_identity_condition_5 :=
+  finite_scale_index.Z.box_parametrization_principle.low (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (analytic_estimate_of_paired_core_1 o)
+theorem finite_exponential_bound_of_core (o : PairedCoreHypotheses) : finite_scale_index.H.theta_exponential_bounds :=
+  finite_scale_index.Z.box_parametrization_principle.finite_exponential_bound_1 (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (analytic_estimate_of_paired_core_1 o)
+theorem row_polynomial_relation_of_core (_o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.scaled_integrality_and_embedding_bounds :=
+  finite_scale_index.indexed_polynomial_row.EventuallyRingHom.eq_zero_of_grid_vanishing
+theorem core_hypersurface_size (o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.hypersurface_size_condition_1 :=
+  finite_scale_index.indexed_polynomial_row.AlgebraicFunctions.number_field_property_of_siegel (siegel_condition_of_paired_core_1 o)
+theorem row_complex_norm_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.indexed_polynomial_row.absolute_value_height_condition S :=
+  finite_scale_index.indexed_polynomial_row.GeometricallyPrimeLinearPresentation.operator_family_lipschitz_bound (S := S) (siegel_condition_of_paired_core o) (valuation_reduction_of_paired_core_1 o) (analytic_differentiability_of_paired_core_1 o) (differential_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (finite_extension_condition_of_paired_core o) (analytic_ball_condition_of_paired_core o) (polynomial_identity_of_core_1 o) (finite_exponential_bound_of_core o) (row_polynomial_relation_of_core o) (core_hypersurface_size o)
+theorem row_polynomial_condition_of_core (_o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.field_restriction_condition :=
+  finite_scale_index.indexed_polynomial_row.PolynomialExtension.exists_derivative_valuation_step
+theorem component_analytic_prime_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.idempotent_component_hom.analytic_prime_condition S :=
+  finite_scale_index.idempotent_component_hom.Q.analytic_prime_of_continuity (S := S) (finite_extension_differential_of_paired_core o)
+theorem differential_valuation_of_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.differential_valuation_condition_3 :=
+  finite_scale_index.W.PolynomialDifferentials_4.polynomial_differentiation_property
+theorem component_integer_index_of_core (_o : PairedCoreHypotheses) : finite_scale_index.idempotent_component_hom.bounded_arithmetic_theta_after_scaling :=
+  finite_scale_index.idempotent_component_hom.Q.finite_integer_condition_2
+theorem idempotent_component_finite_type (o : PairedCoreHypotheses) : finite_scale_index.idempotent_component_hom.arithmetic_field_condition_2 :=
+  finite_scale_index.idempotent_component_hom.Q.dou_100 (finite_extension_differential_of_paired_core o) (lie_trace_nondegenerate_of_core o) (component_integer_index_of_core o)
+theorem component_analytic_continuation (o : PairedCoreHypotheses) : finite_scale_index.idempotent_component_hom.annihilator_analytic_continuation :=
+  finite_scale_index.idempotent_component_hom.Q.pull (lie_norm_of_paired_core o) (lie_data_of_core o) (finite_extension_differential_of_paired_core o)
+theorem polynomial_filtration_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differential_condition_15.polynomial_filtration_condition_2 :=
+  PolynomialMethods_1.continuity_implies_filtration (finite_extension_differential_of_paired_core o)
+theorem valued_polynomial_of_paired_core_1 (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differential_condition_15.unit_valuation_locus_realization :=
+  finite_scale_index.polynomial_differential_condition_15.ContinuousMatrix_1.valuation_criterion_of_auxiliary_hypotheses (lie_norm_of_paired_core o) (lie_data_of_core o) (finite_extension_differential_of_paired_core o)
+theorem prime_power_residue_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.prime_power_residue_ring :=
+  finite_scale_index.polynomial_differentiation_condition_1.A.exists_generic_point_of_prime
+theorem differential_integrality_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.differential_integrality_property :=
+  (finite_scale_index.AdmissibleHeightParameters.split_frame_polynomial_bound (prime_power_residue_of_paired_core o)).1
+theorem finite_differentiation_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.zilber_pink_height_conjecture :=
+  finite_scale_index.polynomial_differentiation_condition_1.A.mem_bounded_family_of_inverse_bound (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o)
+theorem paired_core_finite_fiber_closure (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.finite_fiber_closure :=
+  finite_scale_index.SeparatingCoordinateFamily.exists_exponential_counting_parameters (finite_differentiation_of_paired_core o)
+theorem differential_valuation_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.power_series_evaluation_valuation_condition :=
+  finite_scale_index.polynomial_differentiation_condition_1.number_field_valuation_property_11
+theorem analytic_differential_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.analytic_derivative_bound_2 :=
+  finite_scale_index.polynomial_differentiation_condition_1.U.analytic_of_nondegenerate_matrix (valuation_reduction_of_paired_core o) (nondegenerate_matrix_conditions_of_core o)
+theorem finite_differential_index_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.short_relation_gap_approximation :=
+  finite_scale_index.polynomial_differentiation_condition_1.finite_index_property_10
+theorem differentiation_finset_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.analytic_derivative_condition_22 :=
+  analytic_differential_of_core o (paired_core_finite_fiber_closure o) (finite_differential_index_of_core o)
+theorem differentiation_log_submodule (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.analytic_differential_hypothesis_5 :=
+  finite_scale_index.polynomial_differentiation_condition_1.U.submodule_log_bound_1
+theorem differential_number_field_prime_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.graded_vanishing_filtration_bound_2 :=
+  finite_scale_index.polynomial_differentiation_condition_1.H.canonical_height_reduction (differentiation_log_submodule o)
+theorem differential_finite_set_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.norm_power_le_sum_of_linear_products :=
+  finite_scale_index.polynomial_differentiation_condition_1.finite_set_cardinality_property
+theorem analytic_matrix_differentiation (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.linear_relations_analytic_matrix_condition :=
+  finite_scale_index.analytic_on_complex_ball.G.I.polynomial_differentiation_bound (abs_value_condition_of_paired_core o) (lie_trace_nondegenerate_of_core o) (finite_extension_differential_of_paired_core o) (differential_integrality_of_paired_core o) (paired_core_finite_fiber_closure o) (differential_valuation_of_core o) (differentiation_finset_of_core_1 o) (differentiation_log_submodule o) (differential_number_field_prime_of_core o) (differential_finite_set_of_core o)
+theorem core_adjoint_weight_condition (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.filtered_section_integrality :=
+  finite_scale_index.is_adjoint_weight_basis.PolynomialRelations_8.finite_log_norm_support (abs_value_condition_of_paired_core o) (period_tuple_of_paired_core o) (box_valuation_bound_of_core o) (box_metric_of_paired_core o) (valuation_hypothesis_of_paired_core o) (lie_trace_nondegenerate_of_core o) (box_differentiability_of_core o)
+theorem central_matrix_valuation (o : PairedCoreHypotheses) : finite_scale_index.Z.valuative_matrix_condition_2 :=
+  finite_scale_index.Z.PolynomialDifferentials_2.exists_bounded_rational_witness (analytic_ball_condition_of_paired_core o)
+theorem valuative_matrix_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.J.valuative_matrix_condition_2 :=
+  finite_scale_index.polynomial_differentiation_condition_1.J.exists_bounded_rational_witness (central_matrix_valuation o)
+theorem core_polynomial_differentiation (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.coordinate_decomposition_on_convex_domain :=
+  finite_scale_index.polynomial_differentiation_condition_1.finite_index_estimate_6
+theorem analytic_derivative_of_core_2 (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.derivative_bound_of_analytic_derivative :=
+  finite_scale_index.polynomial_differentiation_condition_1.PrimeIdealEstimates.analytic_differential_criterion_1
+theorem analytic_condition_of_core_3 (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.graded_generator_separating_origin :=
+  analytic_derivative_of_core_2 o (core_polynomial_differentiation o)
+theorem differential_analyticity_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.differentiable_germ_decomposition_criterion :=
+  finite_scale_index.polynomial_differentiation_condition_1.AbelianUniformizationData_1.analytic_bound_of_differential_continuity (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o)
+theorem dedekind_ideal_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.dedekind_ideal_property :=
+  finite_scale_index.polynomial_differentiation_condition_1.J.exists_glued_residue_data (analytic_matrix_condition_of_paired_core_2 o) (finite_scale_index_property o) (lie_norm_of_paired_core o) (lie_data_of_core o) (core_dehomogenization_coeff o) (canonical_heights_of_paired_core_1 o) (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (finite_extension_condition_of_paired_core o) (analytic_estimate_of_paired_core_1 o) (filter_topology_of_core o) (valuative_matrix_of_core o) (fiber_index_condition_1 o) (core_polynomial_differentiation o) (abs_value_condition_of_paired_core o) (analytic_condition_of_core_3 o) (differential_analyticity_of_core o)
+theorem differentiation_valuation_condition (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.valuation_regularity_condition :=
+  finite_scale_index.polynomial_differentiation_condition_1.AnalyticMatrixFamilies.valuation_bound_of_matrix_estimates (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (finite_matrix_condition_of_core_1 o)
+theorem analytic_differential_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.analytic_differential_compatibility_1 :=
+  finite_scale_index.polynomial_differentiation_condition_1.J.analytic_criterion_of_sublevel_bound (analytic_matrix_condition_of_paired_core_2 o) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (analytic_ball_condition_of_paired_core o) (analytic_estimate_of_paired_core_1 o) (intermediate_field_condition_of_core o) (filter_topology_of_core o) (local_sublevel_bound_of_core o)
+theorem finite_count_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.monomial_parameter_count_condition :=
+  finite_scale_index.polynomial_differentiation_condition_1.A.trdeg_of_independent_coordinate_polynomials (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o)
+theorem core_valuation_extension (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.scale_dominance_valuation_extension :=
+  finite_scale_index.SeparatingCoordinateFamily.uniform_points_aux (finite_differentiation_of_paired_core o)
+theorem polynomial_extension_of_paired_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.polynomial_extension_criterion :=
+  finite_scale_index.polynomial_differentiation_condition_1.A.exists_common_multiple_of_cone_action
+theorem analytic_derivative_condition_of_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.analytic_condition_of_derivative_continuity :=
+  finite_scale_index.polynomial_differentiation_condition_1.U.analytic_differential_of_polynomial_method
+theorem analytic_differentiation_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.adjoint_approximation_fixed_point_transfer :=
+  finite_scale_index.polynomial_differentiation_condition_1.U.analytic_differential_criterion_6
+theorem analytic_derivative_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.wronskian_bounded_approximation :=
+  analytic_derivative_condition_of_core_1 o (paired_core_finite_fiber_closure o) (differentiation_finset_of_core_1 o) (analytic_differentiation_of_core o)
+theorem analytic_differential_property_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.differential_growth_condition_1 :=
+  finite_scale_index.polynomial_differentiation_condition_1.H.analytic_matrix_differentiability
+theorem exponential_differential_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.periodic_half_plane_decay :=
+  finite_scale_index.polynomial_differentiation_condition_1.differential_exponential_condition_1
+theorem differential_number_field_valuation_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.power_series_local_valuation_condition :=
+  finite_scale_index.polynomial_differentiation_condition_1.H.difference_eq_sum_self_pairings
+theorem polynomial_method_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.polynomial_method_hypothesis :=
+  analytic_differential_property_of_core o (finite_count_of_paired_core o) (differentiation_finset_of_core_1 o) (analytic_differentiation_of_core o) (differentiation_log_submodule o) (exponential_differential_of_core o) (differential_number_field_valuation_of_core o)
+theorem differential_measure_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.measure_regularity_condition_2 :=
+  finite_scale_index.polynomial_differentiation_condition_1.E.faithful_killing_representation
+theorem reduced_period_matrix_bounds_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.ReducedPeriodMatrixBounds :=
+  finite_scale_index.polynomial_differentiation_condition_1.reduced_bounds_of_nondegenerate (valuation_reduction_of_paired_core o) (nondegenerate_matrix_conditions_of_core o)
+theorem differential_measure_condition_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.analytic_continuity_of_continuation_and_residues :=
+  finite_scale_index.polynomial_differentiation_condition_1.E.exists_maximal_ideal_of_valuation
+theorem analytic_continuity_of_core_6 (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.adjoint_span_continuation_condition :=
+  finite_scale_index.polynomial_differentiation_condition_1.analytic_continuation_condition_holds_4
+theorem analytic_continuity_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.iterate_continuity_condition :=
+  differential_measure_condition_of_core o (prime_power_residue_of_paired_core o) (analytic_continuity_of_core_6 o)
+theorem differentiation_integral_submodule (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.measure_differentiability_condition :=
+  finite_scale_index.joint_observable_filtration.exists_finite_level_transforms
+theorem polynomial_witness_bound_of_core (o : PairedCoreHypotheses) : finite_scale_index.W.polynomial_witness_bound :=
+  differential_measure_of_core o (finite_count_of_paired_core o) (finite_differentiation_of_paired_core o) (prime_power_residue_of_paired_core o) (paired_core_finite_fiber_closure o) (core_valuation_extension o) (reduced_period_matrix_bounds_of_core o) (analytic_continuity_condition_of_core o) (differentiation_integral_submodule o)
+theorem measure_differential_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.measure_comparison_hypotheses :=
+  finite_scale_index.polynomial_differentiation_condition_1.measure_bound_of_differential_continuity (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o)
+theorem measure_differential_condition_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.derivative_integrability_condition :=
+  finite_scale_index.polynomial_differentiation_condition_1.differential_measure_estimate_4
+theorem differentiation_finset_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.differential_measure_condition :=
+  finite_scale_index.polynomial_differentiation_condition_1.finite_measure_family_criterion
+theorem differentiation_intermediate_field (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.differential_growth_condition :=
+  measure_differential_condition_of_core o (finite_differentiation_of_paired_core o) (paired_core_finite_fiber_closure o) (differentiation_finset_of_core o)
+theorem differential_measure_of_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.adjoint_differential_measure_condition :=
+  finite_scale_index.polynomial_differentiation_condition_1.differential_measure_estimate_1
+theorem arithmetic_analytic_parametrization (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.ArithmeticAnalyticParametrization :=
+  measure_differential_of_core o (finite_differentiation_of_paired_core o) (paired_core_finite_fiber_closure o) (differentiation_intermediate_field o) (differential_measure_of_core_1 o)
+theorem analytic_derivative_property_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.valuation_extension_of_local :=
+  finite_scale_index.polynomial_differentiation_condition_1.U.valuation_extension_of_derivative_bound
+theorem differentiation_valuation_extension (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.intermediate_field_valuation_extension_property :=
+  analytic_derivative_property_of_core o (paired_core_finite_fiber_closure o) (differential_measure_of_core_1 o)
+theorem finite_linear_independence_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.orbit_analytic_derivative_condition :=
+  analytic_differential_condition_of_core o (finite_count_of_paired_core o) (finite_differentiation_of_paired_core o) (prime_power_residue_of_paired_core o) (paired_core_finite_fiber_closure o) (core_valuation_extension o) (polynomial_extension_of_paired_core_1 o) (analytic_derivative_of_paired_core o) (polynomial_method_of_core o) (polynomial_witness_bound_of_core o) (arithmetic_analytic_parametrization o) (differentiation_valuation_extension o)
+theorem integral_differential_tensor_lattice_1 (_o : PairedCoreHypotheses) : finite_scale_index.E.integral_differential_tensor_lattice :=
+  finite_scale_index.E.lie_residual_commutes
+theorem core_continuous_differentiation (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.continuous_differential_condition_4 :=
+  finite_scale_index.polynomial_differentiation_condition_1.J.dim (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (weight_valuation_condition_of_core o) (abs_value_condition_of_paired_core o) (analytic_matrix_differentiation o) (core_adjoint_weight_condition o) (dedekind_ideal_of_core o) (finite_linear_independence_of_core o) (integral_differential_tensor_lattice_1 o)
+theorem analytic_differential_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.minor_vanishing_differential_condition :=
+  finite_scale_index.polynomial_differentiation_condition_1.H.homogeneous_dehomogenization_bound (finite_extension_differential_of_paired_core o) (finite_extension_condition_of_paired_core o) (filter_topology_of_core o) (paired_core_finite_fiber_closure o)
+theorem valuation_extension_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.valuation_extension_assumption :=
+  finite_scale_index.polynomial_differentiation_condition_1.J.exists_map_of_aeval_eq_zero_iff (analytic_matrix_condition_of_paired_core_2 o) (lie_norm_of_paired_core o) (lie_data_of_core o) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (abs_value_condition_of_paired_core o) (analytic_matrix_differentiation o) (core_adjoint_weight_condition o) (dedekind_ideal_of_core o) (differentiation_valuation_condition o) (core_continuous_differentiation o) (analytic_differential_condition_of_paired_core o)
+theorem growth_subalgebra_integral_bound (o : PairedCoreHypotheses) : finite_scale_index.growth_subalgebra.valued_polynomial_condition_4 :=
+  finite_scale_index.growth_subalgebra.binary_lie_comparison_property.integral_submodule_of_field_condition (abs_value_condition_of_paired_core o) (finite_field_condition_of_core_2 o) (local_approximation_of_core o) (canonical_heights_of_paired_core_1 o) (paired_core_implies_field_condition o) (lie_normalizer_reduction_of_paired_core o) (fiber_condition_of_paired_core o)
+theorem box_commuting_adjoint_family (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differential_condition_15.box_parametrization_principle.CommutingAdjointFamily_1 :=
+  ⟨(analytic_ball_condition_of_paired_core o), (finite_extension_differential_of_paired_core o), (finite_extension_condition_of_paired_core o), (filter_topology_of_core o), (lie_trace_nondegenerate_of_core o), (valuation_reduction_of_paired_core o), (nondegenerate_matrix_conditions_of_core o), (growth_subalgebra_integral_bound o), (analytic_polynomial_bound_of_paired_core_1 o)⟩
+theorem analytic_map_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.analytic_differential_criterion :=
+  finite_scale_index.polynomial_differential_condition_15.box_parametrization_principle.torsion_vanishing_of_degree_bound (box_commuting_adjoint_family o) (differential_measure_of_core_1 o)
+theorem weight_integral_differential_of_core (_o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.even_theta_independence_of_integrality_comparison :=
+  finite_scale_index.is_adjoint_weight_basis.PolynomialRelations_8.exists_bounded_int_eval_ne_zero
+theorem weight_basis_integral_derivative_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.integral_differential_condition_3 :=
+  finite_scale_index.is_adjoint_weight_basis.LocalMatrixAlgebraData.differential_integral_condition_of_trace (lie_trace_nondegenerate_of_core o) (fiber_condition_of_paired_core o) (differential_measure_of_core_1 o) (differential_valuation_of_core o) (differentiation_valuation_extension o) (analytic_derivative_of_paired_core o)
+theorem weight_differential_integral_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.integral_differential_hypothesis_1 :=
+  finite_scale_index.is_adjoint_weight_basis.analytic_line_restriction.exp_smul_mem_of_tendsto (analytic_ball_condition_of_paired_core o) (finite_differentiation_of_paired_core o) (differential_integrality_of_paired_core o)
+theorem weight_integral_derivative_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.derivative_integral_condition :=
+  finite_scale_index.is_adjoint_weight_basis.analytic_line_restriction.integral_bound_of_differential_data (differential_measure_of_core_1 o) (differential_valuation_of_core o) (analytic_derivative_of_paired_core o)
+theorem field_polynomial_compatibility_2 (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.field_polynomial_compatibility_1 :=
+  finite_scale_index.polynomial_differentiation_condition_1.T.total_degree_rename_mul_var_le (siegel_bound_of_paired_core o)
+theorem intermediate_valuation_of_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.substitution_intermediate_valuation_condition :=
+  finite_scale_index.polynomial_differentiation_condition_1.intermediate_valuation_criterion_9
+theorem core_binary_polynomial_valuation (_o : PairedCoreHypotheses) : finite_scale_index.BinaryPolynomial_1.polynomial_valuation_condition_2 :=
+  finite_scale_index.BinaryPolynomial_1.W.exists_uniform_distance_coefficient
+theorem modular_matrix_of_paired_core_1 (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.signed_level_modular_matrix_condition :=
+  finite_scale_index.LT.A.is_polynomial_map.localized_indicator_weight_sub_eq (core_binary_polynomial_valuation o)
+theorem weight_submodule_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.integral_differentiability_condition :=
+  finite_scale_index.is_adjoint_weight_basis.Int_101.pushout_pushout (paired_core_finite_fiber_closure o) (differentiation_integral_submodule o)
+theorem weight_matrix_differential_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.matrix_differential_condition_3 :=
+  finite_scale_index.is_adjoint_weight_basis.NumberFieldLinearAlgebra.norm_leading_coeff_mul_le (differentiation_integral_submodule o) (weight_submodule_of_core o)
+theorem weight_minimal_polynomial_of_core (_o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.minimal_polynomial_condition_7 :=
+  finite_scale_index.is_adjoint_weight_basis.int_102.uniform_points_of_dehomogenization_2
+theorem weight_algebraic_dependence_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.algebraic_dependence_condition_2 :=
+  weight_minimal_polynomial_of_core o (prime_power_residue_of_paired_core o) (paired_core_finite_fiber_closure o) (differential_measure_of_core_1 o) (differential_valuation_of_core o) (analytic_derivative_of_paired_core o) (differential_integrality_of_paired_core o)
+theorem finite_minimal_polynomial_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.polynomial_minpoly_condition :=
+  finite_scale_index.is_adjoint_weight_basis.MinimalPolynomial_2.minimal_polynomial_of_modularity (modular_matrix_of_paired_core_1 o)
+theorem weight_polynomial_support_of_core (_o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.polynomial_support_condition_2 :=
+  finite_scale_index.is_adjoint_weight_basis.PolynomialMatrixFunctions.prime_power_move_estimate
+theorem weight_subfield_polynomial_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.intermediate_field_polynomial_condition_85 :=
+  finite_scale_index.is_adjoint_weight_basis.exists_bounded_polynomial_constant (intermediate_valuation_of_core_1 o)
+theorem integral_matrix_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.PolynomialMatrixIntegrals.matrix_compatibility :=
+  finite_scale_index.PolynomialMatrixIntegrals.matrix_condition_of_modular_data (modular_matrix_of_paired_core_1 o) (weight_basis_integral_derivative_of_core o)
+theorem integral_differential_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.integral_differential_condition_4 :=
+  finite_scale_index.is_adjoint_weight_basis.AnalyticMatrixFamily.integral_differential_of_frame_bound (differential_integrality_of_paired_core o) (intermediate_valuation_of_core_1 o) (modular_matrix_of_paired_core_1 o) (weight_matrix_differential_of_core o) (weight_algebraic_dependence_of_core o) (finite_minimal_polynomial_of_core o) (weight_polynomial_support_of_core o) (weight_subfield_polynomial_of_core o) (weight_submodule_of_core o) (integral_matrix_condition_of_core o)
+theorem valuative_descent_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.valuative_descent_condition :=
+  finite_scale_index.polynomial_differentiation_condition_1.R.analytic_of_finite_condition (finite_differentiation_of_paired_core o)
+theorem analytic_polynomial_differentiation_1 (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.analytic_polynomial_condition_4 :=
+  finite_scale_index.polynomial_differentiation_condition_1.bounded_denominator_of_skew_matrix_span
+theorem analytic_differential_estimate_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.analytic_differential_condition_89 :=
+  finite_scale_index.polynomial_differentiation_condition_1.U.matrix_analytic_differential
+theorem number_field_valuation_hypothesis_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.bounded_relation_of_valuation_cover :=
+  finite_scale_index.SeparatingCoordinateFamily.homogeneous_pullback_vanishing
+theorem finite_differentiation_indices (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.differential_valuation_condition_5 :=
+  analytic_differential_estimate_of_core o (paired_core_finite_fiber_closure o) (differential_measure_of_core_1 o) (differential_valuation_of_core o) (number_field_valuation_hypothesis_of_core o)
+theorem weight_differential_integral_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.integral_differentiability_condition_1 :=
+  finite_scale_index.polynomial_differentiation_condition_1.R.adjoint_weight_integral_criterion (finite_differentiation_of_paired_core o) (valuation_reduction_of_paired_core o) (paired_core_finite_fiber_closure o) (differential_measure_of_core_1 o) (differential_valuation_of_core o) (analytic_polynomial_differentiation_1 o) (analytic_derivative_of_paired_core o) (finite_differentiation_indices o)
+theorem analytic_multivariate_polynomial_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.analytic_polynomial_bound_16 :=
+  finite_scale_index.polynomial_differentiation_condition_1.R.analytic_polynomial_condition_of_reduction (finite_differentiation_of_paired_core o) (valuation_reduction_of_paired_core o)
+theorem analytic_polynomial_estimate_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.analytic_polynomial_condition_128 :=
+  finite_scale_index.polynomial_differentiation_condition_1.R.analytic_polynomial_of_height (finite_differentiation_of_paired_core o)
+theorem differentiation_submodule_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.polynomial_analyticity_condition :=
+  analytic_polynomial_estimate_of_core o (valuation_reduction_of_paired_core o) (paired_core_finite_fiber_closure o) (differential_measure_of_core_1 o) (differential_valuation_of_core o)
+theorem analytic_polynomial_property_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.analytic_growth_hypothesis_1 :=
+  analytic_multivariate_polynomial_of_core o (paired_core_finite_fiber_closure o) (differential_measure_of_core_1 o) (differential_valuation_of_core o) (analytic_derivative_of_paired_core o) (finite_differentiation_indices o) (analytic_polynomial_differentiation_1 o) (differentiation_submodule_of_core o)
+theorem weight_integral_differential_condition_of_core (_o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.differential_integrality_bound_1 :=
+  finite_scale_index.polynomial_differentiation_condition_1.R.differential_integral_of_submodule_bounds
+theorem integer_submodule_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.polynomial_system_condition_28 :=
+  finite_scale_index.polynomial_differentiation_condition_1.T.submodule_condition_of_degree (siegel_bound_of_paired_core o) (valuation_reduction_of_paired_core o) (unlikely_intersection_height_bound_of_paired_core o) (weighted_degree_of_paired_core o)
+theorem analytic_polynomial_relation_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.polynomial_hypothesis_of_group_and_derivative :=
+  finite_scale_index.polynomial_differentiation_condition_1.T.symplectic_similitude_product_transport
+theorem polynomial_group_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.polynomial_group_condition :=
+  finite_scale_index.polynomial_differentiation_condition_1.T.exists_rational_intertwiner_of_weight_vanishing (siegel_bound_of_paired_core o)
+theorem integer_polynomial_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.bounded_symmetric_polynomial_square_root :=
+  finite_scale_index.polynomial_differentiation_condition_1.PolynomialMatrixEvaluation.exists_uniform_spectral_bounds
+theorem number_field_polynomial_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.square_corner_polynomial_hypothesis :=
+  analytic_polynomial_relation_of_core o (polynomial_group_of_core_1 o) (integer_polynomial_of_core o)
+theorem weight_integral_derivative_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.integral_differential_condition_2 :=
+  weight_integral_differential_condition_of_core o (differential_measure_of_core_1 o) (differentiation_submodule_of_core o) (integer_submodule_of_core o) (number_field_polynomial_of_core o)
+theorem core_analytic_differentiation (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.signed_level_equivariance :=
+  finite_scale_index.polynomial_differentiation_condition_1.R.analytic_polynomial_criterion_of_reduction (valuation_reduction_of_paired_core o) (differential_measure_of_core_1 o) (analytic_derivative_of_paired_core o)
+theorem even_theta_compatibility_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.theta_stabilizer_action_norm_bound :=
+  finite_scale_index.polynomial_differentiation_condition_1.U.exists_uniform_lattice_bound_1 (siegel_bound_of_paired_core o) (valuation_reduction_of_paired_core o) (valuation_reduction_of_paired_core_1 o) (analytic_differentiability_of_paired_core_1 o) (core_analytic_differentiation o)
+theorem core_differential_integrality (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.differential_integrality_1 :=
+  finite_scale_index.is_adjoint_weight_basis.PolynomialRelations_8.differential_integrality_holds (abs_value_condition_of_paired_core o) (period_tuple_of_paired_core o) (box_valuation_bound_of_core o) (box_metric_of_paired_core o) (valuation_hypothesis_of_paired_core o) (lie_trace_nondegenerate_of_core o)
+theorem multivariate_polynomial_relation_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.U.homogeneous_quotient_representation_condition :=
+  finite_scale_index.polynomial_differentiation_condition_1.U.analytic_reduction_of_algebraic_bounds (siegel_bound_of_paired_core o) (valuation_reduction_of_paired_core o) (siegel_differential_condition_of_core o) (lie_trace_nondegenerate_of_core o) (valued_polynomial_of_paired_core_1 o) (field_polynomial_compatibility_2 o) (core_analytic_differentiation o) (even_theta_compatibility_of_paired_core o) (core_differential_integrality o) (core_continuous_differentiation o) (analytic_matrix_differentiation o) (analytic_differential_condition_of_paired_core o)
+theorem differential_measure_property_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.differential_measure_condition_5 :=
+  finite_scale_index.polynomial_differentiation_condition_1.differential_measure_bound_2
+theorem analytic_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.W.analytic_lipschitz_on_inner_domain :=
+  differential_measure_property_of_core o (finite_differentiation_of_paired_core o) (paired_core_finite_fiber_closure o) (core_valuation_extension o)
+theorem weight_matrix_finite_set_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.V.uniform_local_nonvanishing_condition :=
+  finite_scale_index.is_adjoint_weight_basis.V.matrix_condition_of_parametrization (analytic_ball_condition_of_paired_core o) (lie_trace_nondegenerate_of_core o) (finite_differentiation_of_paired_core o) (paired_core_finite_fiber_closure o) (analytic_derivative_of_paired_core o) (differentiation_valuation_extension o) (polynomial_method_of_core o) (analytic_condition_of_core o) (arithmetic_analytic_parametrization o)
+theorem valuation_differential_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.differential_valuation_condition_4 :=
+  finite_scale_index.is_adjoint_weight_basis.V.valuation_condition_of_finite_bound (weight_matrix_finite_set_of_core o) (finite_differentiation_indices o)
+theorem multivariate_polynomial_identity_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.U.galois_rigid_equations_of_embedding_parameters :=
+  finite_scale_index.polynomial_differentiation_condition_1.LevelEliminationConditions.lifted_constraint_subspace (siegel_differentiability_of_paired_core o) (binary_map_property_of_paired_core o) (lie_trace_nondegenerate_of_core o) (analytic_ball_condition_of_paired_core o) (analytic_matrix_condition_of_paired_core_1 o) (field_polynomial_compatibility_2 o) (polynomial_group_of_core_1 o) (core_analytic_differentiation o) (even_theta_compatibility_of_paired_core o) (multivariate_polynomial_relation_of_core o) (core_continuous_differentiation o) (differentiation_valuation_condition o) (valuation_differential_of_core o)
+theorem weight_polynomial_complexity_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.PolynomialRelations_8.theta_locus_cardinality_criterion :=
+  finite_scale_index.is_adjoint_weight_basis.PolynomialRelations_8.mem_of_iterate_smul_relation (prime_power_residue_of_paired_core o) (differential_integrality_of_paired_core o) (differentiation_valuation_extension o) (analytic_derivative_of_paired_core o) (weight_submodule_of_core o)
+theorem weight_submodule_norm_of_core (_o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.analytic_chart_condition_5 :=
+  finite_scale_index.is_adjoint_weight_basis.exi_200
+theorem weight_integral_differential_property_of_core (_o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.differential_integrality_condition_3 :=
+  finite_scale_index.is_adjoint_weight_basis.Int_101.galois_compatibility_of_surjective_hom
+theorem weight_differential_integral_property_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.integral_derivative_condition_2 :=
+  finite_scale_index.is_adjoint_weight_basis.differential_integral_comparison (finite_count_of_paired_core o) (finite_differentiation_of_paired_core o) (polynomial_extension_of_paired_core_1 o) (polynomial_witness_bound_of_core o) (weight_submodule_of_core o) (weight_integral_differential_property_of_core o)
+theorem weight_log_exp_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.integral_derivative_condition_1 :=
+  finite_scale_index.is_adjoint_weight_basis.V.differential_height_reduction (analytic_ball_condition_of_paired_core o) (finite_differentiation_of_paired_core o) (paired_core_finite_fiber_closure o) (core_valuation_extension o) (weight_submodule_norm_of_core o) (analytic_derivative_of_paired_core o) (differentiation_valuation_extension o) (polynomial_method_of_core o) (analytic_condition_of_core o) (arithmetic_analytic_parametrization o) (weight_differential_integral_property_of_core o) (weight_submodule_of_core o)
+theorem weight_integral_derivative_property_of_core (_o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.integral_differential_condition_5 :=
+  finite_scale_index.is_adjoint_weight_basis.complex_matrix_integral_differential
+theorem coordinate_field_generation_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.coordinate_field_generation :=
+  finite_scale_index.polynomial_differential_condition_15.box_parametrization_principle.exists_independent_iterated_preimage (box_commuting_adjoint_family o) (differential_measure_of_core_1 o)
+theorem polynomial_coefficient_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.polynomial_coefficient_condition_5 :=
+  finite_scale_index.polynomial_differentiation_condition_1.exists_holomorphic_approx_of_slice_approx
+theorem finite_submodule_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.analytic_parameter_condition_1 :=
+  finite_scale_index.polynomial_differentiation_condition_1.analytic_parameter_condition_holds
+theorem differential_measure_estimate_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.integral_degree_of_finite_fiber_closure :=
+  finite_scale_index.polynomial_differentiation_condition_1.integral_degree_bound_of_height_and_fiber_data
+theorem integral_degree_bound_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.field_integral_degree_bound_condition :=
+  differential_measure_estimate_of_core o (finite_differentiation_of_paired_core o) (prime_power_residue_of_paired_core o) (paired_core_finite_fiber_closure o) (differentiation_finset_of_core o)
+theorem finite_submodule_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.integrability_condition :=
+  finite_scale_index.filtration_degree_additivity.proj (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (finite_count_of_paired_core o) (finite_differentiation_of_paired_core o) (prime_power_residue_of_paired_core o) (paired_core_finite_fiber_closure o) (core_valuation_extension o) (finite_submodule_of_core o) (integral_degree_bound_of_core o)
+theorem intermediate_field_of_core (o : PairedCoreHypotheses) : finite_scale_index.W.saturated_subfield_valuation_obstruction :=
+  finite_scale_index.filtration_degree_additivity.con_101 (analytic_ball_condition_of_paired_core o) (finite_count_of_paired_core o) (finite_differentiation_of_paired_core o) (prime_power_residue_of_paired_core o) (paired_core_finite_fiber_closure o) (core_valuation_extension o) (polynomial_coefficient_of_core o) (finite_submodule_condition_of_core o)
+theorem weight_integral_differential_relation_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.integral_derivative_condition :=
+  finite_scale_index.is_adjoint_weight_basis.Std.exists_uniformization_lattice (analytic_ball_condition_of_paired_core o) (finite_count_of_paired_core o) (finite_differentiation_of_paired_core o) (prime_power_residue_of_paired_core o) (paired_core_finite_fiber_closure o) (polynomial_extension_of_paired_core_1 o) (differential_integrality_of_paired_core o) (coordinate_field_generation_of_core o) (finite_differentiation_indices o) (intermediate_field_of_core o) (weight_submodule_of_core o)
+theorem real_exponential_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.differential_integrality_bound :=
+  weight_integral_derivative_property_of_core o (weight_integral_differential_relation_of_core o) (polynomial_method_of_core o)
+theorem integral_estimate_of_core (_o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.differentiable_function_integral_estimate :=
+  finite_scale_index.is_adjoint_weight_basis.integral_estimate_holds
+theorem weight_index_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.differential_integrality_condition_1 :=
+  finite_scale_index.is_adjoint_weight_basis.finite_estimate_of_integral_bounds (analytic_ball_condition_of_paired_core o) (core_continuous_differentiation o) (real_exponential_of_core o) (weight_log_exp_of_core o) (integral_estimate_of_core o)
+theorem adjoint_absolute_value_bound (_o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.absolute_value_condition_56 :=
+  finite_scale_index.is_adjoint_weight_basis.absolute_value_estimate_4
+theorem analytic_continuation_of_core_2 (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.cocharacter_analytic_continuation :=
+  finite_scale_index.is_adjoint_weight_basis.PolynomialRelations_8.flat_bound_of_surjective_tests (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (lie_trace_nondegenerate_of_core o) (weight_polynomial_complexity_of_core o) (analytic_matrix_differentiation o) (core_adjoint_weight_condition o) (core_continuous_differentiation o) (analytic_map_of_core o) (weight_log_exp_of_core o) (weight_index_of_core o) (adjoint_absolute_value_bound o)
+theorem weight_absolute_value_comparison (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.number_field_absolute_value_comparison :=
+  finite_scale_index.is_adjoint_weight_basis.PolynomialRelations_8.homogeneous_bound_of_uniqueness (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (lie_trace_nondegenerate_of_core o) (weight_polynomial_complexity_of_core o) (core_continuous_differentiation o) (analytic_map_of_core o) (analytic_continuation_of_core_2 o)
+theorem number_field_valuation_of_core_2 (_o : PairedCoreHypotheses) : finite_scale_index.W.siegel_family_number_field_valuation_condition :=
+  finite_scale_index.W.IntegralPolynomials_2.rel
+theorem analytic_polynomial_condition_of_core_3 (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.iterate_growth_polynomial_condition :=
+  finite_scale_index.is_adjoint_weight_basis.PolynomialRelations_8.paired_bounds_of_parity_reduction (nondegenerate_matrix_conditions_of_core o) (lie_trace_nondegenerate_of_core o) (field_polynomial_compatibility_2 o) (core_analytic_differentiation o) (even_theta_compatibility_of_paired_core o) (core_differential_integrality o) (core_continuous_differentiation o) (analytic_map_of_core o) (weight_absolute_value_comparison o) (number_field_valuation_of_core_2 o)
+theorem differential_integrality_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.differential_integrality_condition_2 :=
+  finite_scale_index.is_adjoint_weight_basis.Ab.valuation_bound_of_trace_nondegeneracy (weight_basis_integral_derivative_of_core o) (weight_differential_integral_of_core o) (weight_integral_derivative_of_core o) (analytic_ball_condition_of_paired_core o) (field_polynomial_compatibility_2 o) (differential_integrality_of_paired_core o) (integral_differential_of_core o) (valuative_descent_of_core o) (weight_differential_integral_condition_of_core o) (analytic_polynomial_property_of_core o) (weight_integral_derivative_condition_of_core o) (multivariate_polynomial_identity_of_core o) (analytic_polynomial_condition_of_core_3 o)
+theorem even_theta_independence_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.even_theta_independence :=
+  weight_integral_differential_of_core o (differential_integrality_of_core_1 o) (weight_absolute_value_comparison o)
+theorem differentiation_of_theta_relations (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.polynomial_differentiation_condition_1.theta_relation_condition_2 S :=
+  finite_scale_index.polynomial_differentiation_condition_1.AnalyticMatrixFamilies.bounded_complexity_polynomial_locus (S := S) (siegel_condition_of_paired_core_1 o) (integral_condition_of_paired o) (finite_extension_differential_of_paired_core o) (extension_condition_of_paired_core o) (analytic_polynomial_condition_of_paired_core_2 o) (joint_filtration_of_paired o) (fiber_analytic_bound_of_core_1 o) (differentiation_valuation_condition o)
+theorem polynomial_analytic_derivative_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differential_condition_15.theta_valuation_of_analytic_differential :=
+  finite_scale_index.polynomial_differential_condition_15.ArithmeticProjectorData.exists_intermediate_field_with_indep_generators (siegel_condition_of_paired_core_1 o) (valuation_extension_condition_of_paired_core_1 o) (card_common_zeros_le o) (finite_extension_differential_of_paired_core o)
+theorem core_differential_polynomial_bound (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differential_condition_15.polynomial_boundedness :=
+  finite_scale_index.polynomial_differential_condition_15.ContinuousIndependentFamilies.exists_section_derivative_matrix (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o)
+theorem theta_valuation_of_relations (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.W.theta_valuation_condition S :=
+  polynomial_analytic_derivative_of_core o (valued_polynomial_of_paired_core_1 o) (core_differential_polynomial_bound o) (intersection_height_of_paired_core o) (finite_scale_of_paired_core o) (special_locus_height_of_core o) S
+theorem polynomial_derivative_continuity_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differential_condition_15.continuous_derivative_condition_25 :=
+  finite_scale_index.polynomial_differential_condition_15.SeparatingLevelCoordinates.lam
+theorem polynomial_differential_continuity_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differential_condition_15.analytic_continuation_of_valued_polynomial :=
+  finite_scale_index.polynomial_differential_condition_15.continuous_differentiability_1
+theorem analytic_continuation_of_core (o : PairedCoreHypotheses) : finite_scale_index.W.analytic_continuation_condition_1 :=
+  polynomial_differential_continuity_of_core o (valued_polynomial_of_paired_core_1 o)
+theorem field_analytic_continuity_of_core (o : PairedCoreHypotheses) : finite_scale_index.W.analytic_continuation_hypothesis :=
+  polynomial_derivative_continuity_of_core o (valued_polynomial_of_paired_core_1 o) (analytic_differential_condition_of_paired_core o) (analytic_continuation_of_core o)
+theorem continuous_polynomial_derivative_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differential_condition_15.differential_continuity_condition_13 :=
+  finite_scale_index.polynomial_differential_condition_15.K.exists_chart_for_parameter_fiber
+theorem core_polynomial_bound (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differential_condition_15.field_range_continuous_differential_condition :=
+  finite_scale_index.polynomial_differential_condition_15.multivariate_polynomial_condition_93
+theorem differential_matrix_growth (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differential_condition_15.matrix_growth_condition_1 :=
+  finite_scale_index.polynomial_differential_condition_15.matrix_growth_condition_holds
+theorem differential_continuity_of_paired_core_3 (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differential_condition_15.differential_operator_continuity_condition :=
+  finite_scale_index.polynomial_differential_condition_15.finite_differential
+theorem differential_valuation_extension_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differential_condition_15.valuation_subring_cover_condition :=
+  continuous_polynomial_derivative_of_core o (abs_value_condition_of_paired_core o) (valued_polynomial_of_paired_core_1 o) (analytic_differential_condition_of_paired_core o) (core_polynomial_bound o) (differential_matrix_growth o) (differential_continuity_of_paired_core_3 o)
+theorem continuous_polynomial_differential_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differential_condition_15.intermediate_valuation_of_field_descent :=
+  finite_scale_index.polynomial_differential_condition_15.H.X.continuous_derivative_of_finite_scale
+theorem finite_field_differential_condition (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differential_condition_15.derivation_with_prescribed_basis_values :=
+  finite_scale_index.polynomial_differential_condition_15.finite_field_condition_8
+theorem metric_differential_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differential_condition_15.unit_ball_jacobian_sq_bound :=
+  finite_scale_index.polynomial_differential_condition_15.ContinuousIndependentFamilies.metric_estimate_of_continuity (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o)
+theorem metric_derivative_of_core (_o : PairedCoreHypotheses) : finite_scale_index.W.valuation_extension_condition_1 :=
+  finite_scale_index.W.differential_metric_criterion
+theorem field_index_of_core (o : PairedCoreHypotheses) : finite_scale_index.W.integral_lift_analytic_polynomial_hypothesis :=
+  finite_scale_index.LT.A.CompatibleLevelOperators.tower_1 (metric_derivative_of_core o)
+theorem valued_field_descent_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.W.valued_field_descent :=
+  finite_scale_index.W.polynomial_nullity
+theorem field_polynomial_relation_of_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.W.polynomial_bound_off_small_set_transfer :=
+  finite_scale_index.W.polynomial_relation_13
+theorem real_logarithm_of_core (o : PairedCoreHypotheses) : finite_scale_index.W.intermediate_field_valuation_condition_73 :=
+  continuous_polynomial_differential_of_core o (abs_value_condition_of_paired_core o) (valued_polynomial_of_paired_core_1 o) (analytic_differential_condition_of_paired_core o) (core_polynomial_bound o) (finite_field_differential_condition o) (metric_differential_of_core o) (core_differential_polynomial_bound o) (field_index_of_core o) (valued_field_descent_of_paired_core o) (field_polynomial_relation_of_core_1 o) (metric_derivative_of_core o) (differential_valuation_extension_of_core o)
+theorem derivative_continuity_condition_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differential_condition_15.differentiable_extension_condition_1 :=
+  finite_scale_index.polynomial_differential_condition_15.RationalSymplecticTransport.exists_residue_specialization
+theorem analytic_differential_bound_of_core (o : PairedCoreHypotheses) : finite_scale_index.W.analytic_map_differential_bound :=
+  derivative_continuity_condition_of_core o (valued_polynomial_of_paired_core_1 o) (analytic_continuation_of_core o)
+theorem weight_basis_core (_o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.paired_core_condition_1 :=
+  finite_scale_index.is_adjoint_weight_basis.IntegralMatrixPolynomials.exists_adic_lift_of_saturated
+theorem weight_integer_index_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.integer_coordinate_condition_1 :=
+  finite_scale_index.is_adjoint_weight_basis.analytic_line_restriction.integer_index_bound (analytic_ball_condition_of_paired_core o) (finite_differentiation_of_paired_core o) (differential_integrality_of_paired_core o) (valuation_reduction_of_paired_core_1 o) (polynomial_condition_of_paired_core o) (analytic_matrix_condition_of_paired_core_1 o) (analytic_matrix_of_core o) (finite_ball_of_paired_core o) (analytic_estimate_of_paired_core_1 o) (core_differential_integrality o) (weight_basis_core o)
+theorem valuation_frame_of_core (o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.valuation_frame_condition_3 :=
+  finite_scale_index.joint_observable_filtration.factorial_mem_prime_of_log_norm_bound (differential_measure_of_core_1 o) (differential_valuation_of_core o) (weight_integer_index_of_core o)
+theorem weight_prime_ideal_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.analytic_differentiability_hypothesis_2 :=
+  finite_scale_index.polynomial_differential_condition_15.box_parametrization_principle.ideal_prime_bound_of_galois_estimate (box_commuting_adjoint_family o) (differential_measure_of_core_1 o)
+theorem weight_integral_polynomial_of_core (o : PairedCoreHypotheses) : finite_scale_index.is_adjoint_weight_basis.prime_power_window_integral_polynomial_condition :=
+  finite_scale_index.is_adjoint_weight_basis.analytic_line_restriction.is_algebraic_of_trdeg_eq (analytic_ball_condition_of_paired_core o) (finite_differentiation_of_paired_core o) (differential_integrality_of_paired_core o) (valuation_reduction_of_paired_core_1 o) (polynomial_condition_of_paired_core o) (analytic_matrix_condition_of_paired_core_1 o) (analytic_matrix_of_core o) (finite_ball_of_paired_core o) (analytic_estimate_of_paired_core_1 o) (core_differential_integrality o) (weight_basis_core o)
+theorem even_theta_size (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.polynomial_differential_condition_15.even_theta_size_condition S :=
+  polynomial_filtration_of_core_1 o S (valued_polynomial_of_paired_core_1 o) (valuation_extension_of_core_1 o) (analytic_map_of_core o) (even_theta_independence_of_core o) (differentiation_of_theta_relations o S) (theta_valuation_of_relations o S) (field_analytic_continuity_of_core o) (differential_valuation_extension_of_core o) (real_logarithm_of_core o) (analytic_differential_bound_of_core o) (valuation_frame_of_core o) (weight_prime_ideal_of_core o) (weight_integral_polynomial_of_core o)
+theorem even_theta_size_of_relations (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.polynomial_differentiation_condition_1.even_theta_size_condition S :=
+  finite_scale_index.polynomial_differential_condition_15.even_theta_size_transfer (S := S) (even_theta_size o S)
+theorem row_log_of_theta_relations (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.indexed_polynomial_row.local_test_polynomial_differential_condition S :=
+  (component_analytic_prime_of_core o S (differential_valuation_of_core_1 o) (idempotent_component_finite_type o) (component_analytic_continuation o) (even_theta_size_of_relations o S)).2
+theorem intermediate_field_integrality_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.W.galois_label_integrality_condition :=
+  finite_scale_index.W.IntegralLinearIndependence.integral_linear_independence
+theorem row_index_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.differential_polynomial_condition_5 :=
+  finite_scale_index.indexed_polynomial_row.differential_independence_3.finite_type_of_differential_continuity (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o)
+theorem theta_absolute_value_bound (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.indexed_polynomial_row.number_field_absolute_value_condition_17 S :=
+  row_polynomial_valuation_of_core_1 o S (row_complex_norm_of_core o S) (row_polynomial_condition_of_core o) (row_log_of_theta_relations o S) (intermediate_field_integrality_of_paired_core o) (row_index_condition_of_core o)
+theorem row_matrix_submodule_of_core_1 (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.indexed_polynomial_row.even_theta_compatibility_8 S :=
+  finite_scale_index.indexed_polynomial_row.MatrixSubmodules_5.successor_field_condition (S := S) (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (abs_value_condition_of_paired_core o) (finite_field_condition_of_core_2 o) (prime_level_of_paired_core o) (binary_polynomial_of_paired_core o)
+theorem row_matrix_submodule_condition_of_core (_o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.matrix_submodule_generation_criterion :=
+  finite_scale_index.finitary_prime_condition.Adj_101.row_matrix_submodule
+theorem row_finite_submodule_of_core (_o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.uniform_modulus_separating_integer_span :=
+  finite_scale_index.indexed_polynomial_row.finite_submodule_condition_7
+theorem row_polynomial_measure (_o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.irreducibility_polynomial_measure_condition :=
+  finite_scale_index.indexed_polynomial_row.polynomial_measure_bound_9
+theorem row_finite_matrix_of_core (_o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.finite_matrix_compatibility :=
+  finite_scale_index.indexed_polynomial_row.GeometricallyPrimeLinearPresentation.exists_bounded_coordinate_translates
+theorem integral_polynomial_field_condition (_o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.nonempty_equivariant_projection_of_commuting :=
+  finite_scale_index.integral_polynomial_hypothesis.vector_submodule_of_matrix.valuation_growth_condition_holds
+theorem row_matrix_span_of_core (o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.matrix_submodule_stability :=
+  finite_scale_index.indexed_polynomial_row.MatrixPolynomialSpectrum.compatibility_of_iteration (siegel_condition_of_paired_core_1 o) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (module_condition_of_paired_core_1 o) (valuation_reduction_of_paired_core_1 o) (differential_condition_of_paired_core o) (row_finite_matrix_of_core o) (core_row_field_condition o) (integral_polynomial_field_condition o)
+theorem finite_prime_integral_polynomial_of_core (_o : PairedCoreHypotheses) : finite_scale_index.finitary_prime_condition.hypersurface_size_condition :=
+  finite_scale_index.finitary_prime_condition.integral_polynomial_condition_34
+theorem finite_prime_scalar_extension_of_core (_o : PairedCoreHypotheses) : finite_scale_index.finitary_prime_condition.scalar_extension_hypothesis :=
+  finite_scale_index.finitary_prime_condition.EventuallyRingHom.van_200
+theorem finite_prime_number_field_of_core (o : PairedCoreHypotheses) : finite_scale_index.finitary_prime_condition.scaled_presentation_condition :=
+  finite_scale_index.finitary_prime_condition.Adj_101.number_field_condition_of_height_bound (siegel_condition_of_paired_core o)
+theorem finite_prime_intermediate_field_matrix (_o : PairedCoreHypotheses) : finite_scale_index.finitary_prime_condition.intermediate_field_matrix_condition_4 :=
+  finite_scale_index.finitary_prime_condition.intermediate_field_matrix_condition_holds
+theorem finite_prime_integrality (_o : PairedCoreHypotheses) : finite_scale_index.finitary_prime_condition.integral_field_condition :=
+  finite_scale_index.finitary_prime_condition.MatrixAction.prime_matrix_integrality
+theorem row_index_of_core (o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.matrix_submodule_generation :=
+  row_matrix_submodule_condition_of_core o (row_finite_submodule_of_core o) (row_polynomial_measure o) (row_matrix_span_of_core o) (finite_prime_integral_polynomial_of_core o) (finite_prime_scalar_extension_of_core o) (finite_prime_number_field_of_core o) (finite_prime_intermediate_field_matrix o) (finite_prime_integrality o)
+theorem row_matrix_submodule_of_core (o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.weighted_pullback_of_analytic_tests :=
+  finite_scale_index.indexed_polynomial_row.MatrixRowActions.submodule_bound_of_compatible_valuations (lie_norm_of_paired_core o) (lie_data_of_core o) (finite_prime_integrality o) (finite_count_of_paired_core o) (analytic_ball_condition_of_paired_core o) (analytic_matrix_condition_of_paired_core_1 o) (canonical_heights_of_paired_core_1 o)
+theorem row_polynomial_identity_property_of_core (_o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.minimal_prime_principal_extension_bound :=
+  finite_scale_index.indexed_polynomial_row.weierstrass_series_ideal.integral_polynomial_principle_1
+theorem row_finiteness_of_core (o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.prime_field_condition_10 :=
+  finite_scale_index.indexed_polynomial_row.PolynomialExtension.pow_mem_span_of_homogeneous (exists_symplectic_shift_of_paired_core o) (finite_field_condition_of_paired_core_2 o) (siegel_finiteness_of_paired_core o) (row_polynomial_identity_property_of_core o)
+theorem polynomial_row_field_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.prime_map_matrix_norm_bound :=
+  Nonempty.elim (valuative_matrix_of_paired_core o) fun S => row_matrix_submodule_of_core_1 o S (even_theta_size_of_relations o S) (row_index_of_core o) (row_matrix_submodule_of_core o) (row_finiteness_of_core o)
+theorem padic_analytic_derivative_of_core (_o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.tripotent_decomposition_of_adjoint_approximation :=
+  finite_scale_index.PadicLieComparison.polynomial_of_analytic_comparison
+theorem padic_polynomial_comparison_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.intermediate_field_descent_condition_1 :=
+  finite_scale_index.PadicLieComparison.M.polynomial_relation_of_analytic_family (padic_lie_comparison_of_paired_core o)
+theorem padic_comparison_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.polynomial_extension_condition :=
+  finite_scale_index.PadicLieComparison.analytic_slice_decomposition.augmented_inverse_family
+theorem padic_finite_support_of_core (_o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.bounded_kernel_presentation_of_series_data :=
+  finite_scale_index.PadicLieComparison.analytic_slice_decomposition.finsupp_comparison_of_core
+theorem theta_field_of_core_1 (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.PadicLieComparison.theta_field_condition S :=
+  lie_number_field_comparison_of_core o S (theta_absolute_value_bound o S) (polynomial_row_field_of_paired_core o) (ranked_intermediate_field o) (padic_lie_comparison_of_paired_core o) (core_padic_analytic_comparison o) (padic_lie_field_comparison o) (padic_lie_extension_comparison o) (padic_analytic_derivative_of_core o) (padic_polynomial_comparison_of_core o) (padic_comparison_of_paired_core o) (padic_finite_support_of_core o)
+theorem padic_arithmetic_valuation_of_core (_o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.polynomial_arithmetic_valuation_condition :=
+  finite_scale_index.PadicLieComparison.affine_relation_arithmetic_action
+theorem padic_intermediate_field_of_core (_o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.number_field_extension_condition_19 :=
+  finite_scale_index.PadicLieComparison.number_field_of_subfield_condition
+theorem theta_subfield_valuation_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.RankedValueSpace.even_theta_number_field_witnesses S :=
+  lie_number_field_subextension_of_core o S (analytic_continuation_of_paired o) (field_valuation_of_paired_core o) (ranked_value_condition_of_core o) (ranked_prime_integrality_of_paired_core o) (complex_matrix_hypotheses o) (valuation_reduction_of_paired_core_2 o) (ranked_integrality_of_core o) (ranked_prime_integrality_of_core o) (padic_lie_valuation_comparison o) (padic_lie_field_comparison o) (padic_number_field_of_theta_relations o S) (theta_field_of_core_1 o S) (padic_arithmetic_valuation_of_core o) (padic_intermediate_field_of_core o)
+theorem lie_number_field_extension_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.number_field_extension_condition_152 :=
+  finite_scale_index.PadicLieComparison.polynomial_base.number_field_extension_of_idempotents (siegel_condition_of_paired_core o) (siegel_condition_of_paired_core_1 o) (continuous_polynomial_condition_of_paired_core o) (integral_condition_of_paired o) (analytic_ball_condition_of_paired_core o) (paired_core_special_linear o) (valued_polynomial_of_paired_core_1 o) (idempotent_component_finite_type o)
+theorem bounded_representation_of_paired_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.RankedValueSpace.has_bounded_valuation_representation S :=
+  lie_number_field_extension_of_core o S (even_theta_size_of_relations o S) (matrix_descent_of_paired_core o) (finite_scale_of_paired_core o) (padic_lie_valuation_comparison o) (valuation_extension_of_paired_core_5 o)
+theorem lie_number_field_subfield_of_core (_o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.field_extension_condition_12 :=
+  finite_scale_index.PadicLieComparison.Q.field_extension_condition_holds_1
+theorem padic_natural_prime_of_core (_o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.exists_ad_polynomial_with_fixed_space_eq_ker :=
+  finite_scale_index.PadicLieComparison.prime_index_condition_3
+theorem lie_number_field_tower_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.ad_kernel_equiv_under_matrix_action :=
+  finite_scale_index.PadicLieComparison.auxiliary_matrix_minor.number_field_condition_of_modular_bounds (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (growth_subalgebra_condition o) (ranked_value_condition_of_core o) (valuation_reduction_of_paired_core_2 o) (padic_natural_prime_of_core o) (differential_integrality_of_core o) (theta_valuation_of_core_1 o) (core_modular_matrix_condition o)
+theorem lie_intermediate_field_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.intermediate_field_condition_55 :=
+  finite_scale_index.PadicLieComparison.auxiliary_matrix_minor.jacobian_matrix_identity (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (complex_matrix_hypotheses o) (growth_subalgebra_condition o) (ranked_value_condition_of_core o) (valuation_reduction_of_paired_core_2 o) (valuation_reduction_of_paired_core_1 o) (polynomial_of_paired_core o) (lie_trace_nondegenerate_of_core o) (box_differentiability_of_core o)
+theorem lie_polynomial_relation_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.exists_bounded_invariant_family_and_order :=
+  finite_scale_index.PadicLieComparison.T.normalized_inverse_of_scaling (ranked_field_condition o) (ranked_matrix_property_of_paired_core o) (ranked_finiteness_condition o) (complex_matrix_hypotheses o) (growth_subalgebra_condition o) (ranked_value_condition_of_core o) (valuation_reduction_of_paired_core_2 o) (padic_lie_comparison_of_paired_core o)
+theorem padic_polynomial_relation_of_core (_o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.exists_eventually_eq_of_polynomial_relations :=
+  finite_scale_index.PadicLieComparison.number_field_subextension_condition_holds_1
+theorem lie_real_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.analytic_polynomial_condition_112 :=
+  lie_intermediate_field_condition_of_core o (even_theta_of_paired_core_1 o) (theta_valuation_of_core_1 o) (ranked_integrality_of_core o) (ranked_finiteness_condition o) (padic_lie_comparison_of_paired_core o) (core_padic_analytic_comparison o) (valuation_extension_of_paired_core_5 o) (core_finite_ring_condition o) (core_modular_matrix_condition o) (padic_lie_analytic_continuation o) (lie_polynomial_relation_of_core o) (padic_polynomial_relation_of_core o) (padic_lie_polynomial_identity o)
+theorem lie_number_field_prime_of_core (o : PairedCoreHypotheses) : finite_scale_index.PadicLieComparison.number_field_prime_condition :=
+  finite_scale_index.growth_subalgebra.mul_le_small_rpow (ranked_value_condition_of_core o) (growth_number_field_absolute_bound o)
+theorem ranked_submodule_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.compatible_galois_orbit_of_witt_lift :=
+  lie_number_field_subfield_of_core o (field_valuation_of_paired_core o) (core_modular_matrix_condition o) (padic_lie_extension_comparison o) (lie_number_field_tower_of_core o) (lie_real_condition_of_core o) (lie_number_field_prime_of_core o)
+theorem ranked_real_condition_of_core (_o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.exists_period_pairing_of_finite_orbit :=
+  finite_scale_index.joint_observable_filtration.torsion_estimate_of_differential
+theorem ranked_rational_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.inverse_mul_vec_mem_root_coroot_span :=
+  finite_scale_index.RankedValueSpace.B.mem_of_scaled_integral (minpoly_condition_of_paired_core o)
+theorem iterated_bound_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.iterated_bound_of_le :=
+  finite_scale_index.RankedValueSpace.A.tendsto_coeff_sum_smul (even_theta_of_paired_core_1 o) (differential_integrality_of_core o) (rational_minpoly_of_paired_core o) (ranked_real_condition_of_core o) (ranked_rational_condition_of_core o) (ranked_value_prime_matrix o) (scale_condition_of_paired_core o) (minpoly_condition_of_paired_core o)
+theorem integral_minimal_polynomial_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.exists_rank_bound_by_minpoly_degree :=
+  finite_scale_index.RankedValueSpace.A.small (even_theta_of_paired_core_1 o) (differential_integrality_of_core o) (ranked_finite_set o) (theta_valuation_of_core_1 o) (rational_minpoly_of_paired_core o) (minpoly_condition_of_paired_core o) (constraint_indicator_of_paired_core o) (number_field_valuation_of_paired_core o) (weighted_degree_scalar_extension o) (fun _ => (analytic_matrix_of_paired o))
+theorem ranked_polynomial_relation_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.local_fiber_equivalence_mod_three :=
+  finite_scale_index.RankedValueSpace.B.valuation_aeval_lt_one_iff_specialize (growth_subalgebra_ideal_valuation o) (minpoly_condition_of_paired_core o)
+theorem natural_index_of_core (o : PairedCoreHypotheses) : finite_scale_index.RankedValueSpace.prime_polynomial_condition :=
+  finite_scale_index.RankedValueSpace.IntegralPolynomial_2.natural_bound_of_minimal_polynomial (valuation_reduction_of_paired_core o) (nondegenerate_matrix_conditions_of_core o) (type_a_root_relations_of_paired_core o) (siegel_field_property_of_paired_core o) (even_theta_of_paired_core_1 o) (valuation_reduction_of_paired_core_2 o) (theta_valuation_of_core_1 o) (ranked_value_condition_of_core o) (ranked_finset_of_core o) (differential_integrality_of_core o) (scale_condition_of_paired_core o) (rational_minpoly_of_paired_core o)
+theorem theta_analytic_differential_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.RankedValueSpace.theta_presentation_condition_1 S :=
+  matrix_submodule_of_core o S (ranked_core_of_theta_relations o S) (theta_subfield_valuation_of_core o S) (bounded_representation_of_paired_core o S) (ranked_submodule_of_core o) (iterated_bound_of_core o) (integral_minimal_polynomial_of_core o) (ranked_polynomial_relation_of_core o) (natural_index_of_core o)
+theorem finite_parameter_family_of_core (_o : PairedCoreHypotheses) : finite_scale_index.Z.relation_ideal_of_orbit_vanishing :=
+  finite_scale_index.Z.A.tensor_map_valuation_extension_condition_holds
+theorem parameter_number_field_prime_of_core (o : PairedCoreHypotheses) : finite_scale_index.Z.number_field_prime_condition_16 :=
+  finite_scale_index.Z.Ari_100.exists_independent_descent (fiber_analytic_bound_of_core_1 o) (joint_filtration_of_paired o)
+theorem parameter_multivariate_polynomial_of_core (o : PairedCoreHypotheses) : finite_scale_index.Z.multivariate_polynomial_condition_14 :=
+  finite_scale_index.Z.Ari_100.norm_kronecker_eq_mul (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (siegel_condition_of_paired_core_1 o) (finite_parameter_family_of_core o) (parameter_number_field_prime_of_core o)
+theorem arithmetic_geometry_of_paired (o : PairedCoreHypotheses) : finite_scale_index.H.rational_box_arithmetic_condition :=
+  finite_scale_index.H.AlgebraicFunctions.tor (siegel_condition_of_paired_core o)
+theorem binary_polynomial_valuation (_o : PairedCoreHypotheses) : finite_scale_index.BinaryPolynomial_1.polynomial_arithmetic_valuation_condition :=
+  finite_scale_index.BinaryPolynomial_1.arithmetic_valuation_property_1
+theorem prescribed_prime_integrality_of_core (_o : PairedCoreHypotheses) : finite_scale_index.has_prescribed_valuation_exponents.integral_series_condition_1 :=
+  finite_scale_index.has_prescribed_valuation_exponents.ProjectiveRealization.types
+theorem matrix_reduction_of_theta_relations (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.MatrixReduction.even_theta_valuation_condition_2 S :=
+  finite_scale_index.IntegralExtensions.box_parametrization_principle.core_of_structural_hypotheses (S := S) (siegel_condition_of_paired_core o) (siegel_condition_of_paired_core_1 o) (scalar_extension_matrix_of_core o) (finite_scale_of_paired_core o) (scale_condition_of_paired_core o) (lie_trace_nondegenerate_of_core o) (lie_normalizer_reduction_of_paired_core o) (fiber_condition_of_paired_core_1 o) (fiber_condition_of_paired_core o) (integer_exponents_of_paired_core o) (fiber_index_of_paired_core o) (analytic_fiber_condition_of_core o) (fiber_differentiability_of_paired_core o) (joint_filtration_of_paired o) (finite_fiber_of_paired_core o) (modular_condition_of_core o) (fiber_polynomial_condition_2 o) (parameter_multivariate_polynomial_of_core o) (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (arithmetic_geometry_of_paired o) (witt_lift_of_paired_core o) (lie_norm_of_paired_core o) (lie_matrix_descent_of_paired o) (top_number_field_polynomial_condition o) (subobject_ultraproduct_of_paired_core o) (lie_bracket_matrix_lift_of_paired_core o) (binary_polynomial_valuation o) (ranked_value_condition_of_core o) (matrix_reduction_prime_of_core o) (core_integral_valuation_polynomials o) (analytic_number_field_of_core_2 o) (differential_condition_of_core o) (minpoly_condition_of_paired_core o) (complex_family_of_core o) (prescribed_prime_integrality_of_core o) (ranked_prime_of_even_theta o S) (even_theta_of_relations o S) (integral_prime_of_theta_relations o S)
+theorem reduction_number_field_valuation_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.MatrixReduction.even_theta_valuation_condition S :=
+  finite_scale_index.MatrixReduction.completion_limit_of_lie_relations (S := S) (polynomial_continuity_of_paired_core_1 o) (lie_normalizer_reduction_of_paired_core o) (polynomial_analyticity_of_paired_core o) (scale_condition_of_paired_core o)
+theorem row_number_field_valuation_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.indexed_polynomial_row.number_field_valuation_property S :=
+  finite_scale_index.rational_subspace_weight_condition.exists_integral_tuple_nonvanishing (S := S) (siegel_condition_of_paired_core_1 o) (idempotent_component_hom_of_paired_core o) (real_matrix_condition_of_paired_core o) (integer_exponents_of_paired_core o) (analytic_condition_of_paired_core o) (lie_norm_of_paired_core o) (lie_data_of_core o) (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (finite_extension_condition_of_paired_core o) (lie_trace_nondegenerate_of_core o) (module_condition_of_paired_core_1 o) (continuous_polynomial_condition_of_paired_core o) (integral_condition_of_paired o) (card_common_zeros_le o) (extension_condition_of_paired_core o) (fiber_index_condition_1 o) (analytic_polynomial_condition_of_paired_core_2 o) (analytic_matrix_condition_of_paired_core_1 o) (linear_independence_of_paired_core o) (paired_core_implies_box_condition o) (box_approximation_of_paired o) (joint_filtration_of_paired o) (fiber_analytic_bound_of_core_1 o) (approximation_of_paired_core o) (canonical_heights_of_paired_core_1 o) (polynomial_continuity_of_paired_core_1 o) (lie_normalizer_reduction_of_paired_core o) (fiber_condition_of_paired_core o) (box_approximation_of_paired_core o) (valuation_condition_of_paired_core_1 o) (local_approximation_of_core o) (finite_field_condition_of_core_2 o) (intersection_height_of_paired_core o) (finite_scale_of_paired_core o) (scale_condition_of_paired_core o) (special_locus_height_of_core o) (arithmetic_polynomial_condition_of_paired_core o) (matrix_descent_of_paired_core o) (core_matrix_function_bound o) (modular_condition_of_core o) (matrix_extension_of_paired_core o) (fiber_norm_of_paired_core o) (fiber_polynomial_of_paired_core o) (weight_valuation_hypothesis_of_paired_core o) (fiber_differentiability_of_paired_core o) (fiber_condition_of_paired_core_1 o) (abs_value_condition_of_paired_core o) (paired_core_implies_field_condition o) (analytic_matrix_condition_of_paired_core_2 o) (siegel_condition_of_paired_core o) (admissible_differential_of_paired o) (scaled_corrections_of_paired_core o) (zilber_pink_height_bound_of_paired_core o) (finite_scale_index_property o) (number_field_of_paired_core_1 o) (fiber_polynomial_condition_of_core o) (finite_fiber_of_paired_core o)
+theorem weight_submonoid_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.weight_submonoid :=
+  finite_scale_index.polynomial_differentiation_condition_1.DedekindDomains.power_series_lift_of_generators
+theorem field_extension_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.number_field_extension_condition_17 :=
+  PolynomialMethods_1.valuation_subring_coordinate_criterion (finite_scale_of_paired_core_1 o)
+theorem even_theta_log_bound (_o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.E.subfield_descent_with_bounds S :=
+  finite_scale_index.E.bivariate_degree_condition.even_theta_field_estimate (S := S)
+theorem theta_analytic_number_field_of_core (_o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.E.analytic_number_field_condition_1 S :=
+  finite_scale_index.E.bivariate_degree_condition.lie_word_functional_of_index_bounds (S := S)
+theorem extension_derivative_continuity_of_core (_o : PairedCoreHypotheses) : finite_scale_index.E.continuous_differential_condition_3 :=
+  finite_scale_index.E.ContinuousPrimeFamilies.exists_finite_valuation_neighborhood
+theorem extension_polynomial_continuity_of_core (o : PairedCoreHypotheses) : finite_scale_index.E.continuous_analytic_bound_1 :=
+  finite_scale_index.E.comm_ring_condition.local_component_lifting (valuation_reduction_of_paired_core o) (nondegenerate_matrix_conditions_of_core o)
+theorem integral_polynomial_submodule_of_core (o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.A.lie_submodule_condition :=
+  Nonempty.elim (valuative_matrix_of_paired_core o) fun S => finite_scale_index.integral_polynomial_hypothesis.A.matrix_reduction_of_common_zero_estimates (S := S) (abs_value_condition_of_paired_core o) (valuation_condition_of_paired_core_1 o) (local_approximation_of_core o) (finite_field_condition_of_core_2 o) (lie_normalizer_reduction_of_paired_core o) (module_condition_of_paired_core_1 o) (polynomial_specialization_of_paired_core o) (paired_core_implies_field_condition o) (approximation_of_paired_core o) (exists_box_divisor_of_paired_core o) (card_common_zeros_le o) (exists_fiber_valuation o)
+theorem row_prime_submodule_of_core (o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.number_field_valuation_bounds_1 :=
+  finite_scale_index.integral_polynomial_hypothesis.A.prime_submodule_of_nondegenerate (lie_trace_nondegenerate_of_core o) (lie_normalizer_reduction_of_paired_core o) (integral_polynomial_submodule_of_core o) (valuation_reduction_of_paired_core o) (nondegenerate_matrix_conditions_of_core o)
+theorem polynomial_row_ext_of_paired_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.indexed_polynomial_row.Ext S :=
+  ⟨⟨(lie_matrix_descent_of_paired o), ⟨(lie_matrix_growth o), ⟨(uniform_lie_valuation o), ⟨(lie_submodule_of_paired_core o), ⟨(lie_intermediate_field_matrix_of_paired_core o), ⟨(polynomial_support_of_paired_core o), (finite_field_condition_of_paired_core o)⟩⟩⟩⟩⟩⟩, ⟨(absolute_value_extension_of_paired_core_1 o), ⟨(theta_module_condition_of_paired_core o S), ⟨(theta_matrix_condition_of_paired_core o S), (polynomial_method_of_paired_core o)⟩⟩⟩, ⟨(matrix_reduction_prime_of_core o), ⟨(integral_prime_of_theta_relations o S), ⟨(theta_analytic_differential_of_core o S), ⟨(matrix_reduction_of_theta_relations o S), ⟨(reduction_number_field_valuation_of_core o S), (row_number_field_valuation_of_core o S)⟩⟩⟩⟩⟩, ⟨(even_theta_size_of_relations o S), ⟨(valuation_extension_of_core_1 o), ⟨(weight_submonoid_of_core o), (differential_valuation_of_core_1 o)⟩⟩⟩, ⟨(field_extension_of_paired_core o), ⟨(analytic_matrix_of_paired o), ⟨(even_theta_log_bound o S), ⟨(theta_analytic_number_field_of_core o S), ⟨(extension_derivative_continuity_of_core o), ⟨(extension_polynomial_continuity_of_core o), ⟨(analytic_polynomial_bound_of_paired_core_1 o), (row_prime_submodule_of_core o)⟩⟩⟩⟩⟩⟩⟩⟩
+theorem homogeneous_descent_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.differential_subfield_condition :=
+  finite_scale_index.holds_after_finite_extension.differential_subfield_holds
+theorem siegel_chart_polynomial_relation (o : PairedCoreHypotheses) : finite_scale_index.H.SiegelPolynomialCharts.descent_polynomial_specialization_condition :=
+  finite_scale_index.H.SiegelPolynomialCharts.polynomial_descent_of_valuation (dedekind_valuation_of_paired_core o) (siegel_valuation_ideal_of_core o) (polynomial_specialization_of_core_1 o) (analytic_continuity_of_paired_core o) (finite_extension_differential_of_paired_core o) (finite_extension_condition_of_paired_core o) (admissible_polynomial_condition_of_core o) (homogeneous_descent_of_paired_core o) (analytic_extension_of_core_1 o) (polynomial_extension_of_paired_core_2 o) (integral_polynomial_condition_of_paired_core_1 o) (uniform_extension_bounds_of_core o)
+theorem algebraic_dependence_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.Z.algebraic_dependence_condition_2 :=
+  finite_scale_index.Z.Ari_100.uniform_points_of_dehomogenization_2 (finite_extension_condition_of_paired_core o) (analytic_finiteness_of_paired_core o)
+theorem analytic_polynomial_relation_of_core_2 (_o : PairedCoreHypotheses) : finite_scale_index.Z.global_valuation_condition_4 :=
+  finite_scale_index.Z.A.analytic_multivariate_polynomial
+theorem differential_field_module_of_core (_o : PairedCoreHypotheses) : finite_scale_index.polynomial_differentiation_condition_1.torus_action_on_weight_vectors :=
+  finite_scale_index.polynomial_differentiation_condition_1.M.field_modular_property
+theorem lattice_spanning_witness_of_core (o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.box_parametrization_principle.LatticeSpanningWitness :=
+  ⟨(siegel_condition_of_paired_core o), ⟨(siegel_condition_of_paired_core_1 o), ⟨(exists_symplectic_shift_of_paired_core o), ⟨(complex_norm_condition_of_paired_core o), ⟨(finite_field_condition_of_paired_core_2 o), ⟨(prime_level_of_paired_core o), ⟨(siegel_finiteness_of_paired_core o), ⟨(binary_polynomial_of_paired_core o), ⟨(valuation_reduction_of_paired_core o), ⟨(coefficient_norm_of_paired_core o), ⟨(nondegenerate_matrix_conditions_of_core o), ⟨(weighted_degree_scalar_extension o), ⟨(number_field_valuation_of_paired_core o), ⟨(constraint_indicator_of_paired_core o), ⟨(symplectic_analytic_matrix_condition o), ⟨(valuation_reduction_of_paired_core_1 o), ⟨(analytic_differentiability_of_paired_core_1 o), ⟨(differential_condition_of_paired_core o), ⟨(abs_value_condition_of_paired_core o), ⟨(valuation_condition_of_paired_core_1 o), ⟨(finite_field_condition_of_core_2 o), ⟨(local_approximation_of_core o), ⟨(finite_scale_of_paired_core o), ⟨(scale_condition_of_paired_core o), ⟨(canonical_heights_of_paired_core_1 o), ⟨(lie_trace_nondegenerate_of_core o), ⟨(polynomial_continuity_of_paired_core_1 o), ⟨(lie_normalizer_reduction_of_paired_core o), ⟨(module_condition_of_paired_core_1 o), ⟨(continuous_polynomial_condition_of_paired_core o), ⟨(card_common_zeros_le o), ⟨(integral_condition_of_paired o), ⟨(polynomial_of_paired_core o), ⟨(polynomial_condition_of_paired_core o), ⟨(paired_core_implies_field_condition o), ⟨(polynomial_specialization_of_paired_core o), ⟨(lie_norm_of_paired_core o), ⟨(lie_data_of_core o), ⟨(analytic_matrix_condition_of_paired_core_2 o), ⟨(finite_scale_index_property o), ⟨(number_field_of_paired_core_1 o), ⟨(analytic_ball_condition_of_paired_core o), ⟨(analytic_matrix_condition_of_paired_core_1 o), ⟨(analytic_estimate_of_paired_core_1 o), ⟨(residue_continuity_of_core o), ⟨(finite_ball_of_paired_core o), ⟨(finite_extension_differential_of_paired_core o), ⟨(finite_extension_condition_of_paired_core o), ⟨(extension_condition_of_paired_core o), ⟨(box_approximation_of_paired o), ⟨(approximation_of_paired_core o), ⟨(box_metric_of_paired_core o), ⟨(continuity_of_paired_core_1 o), ⟨(core_analytic_differential_condition o), ⟨(fiber_condition_of_paired_core_1 o), ⟨(integer_exponents_of_paired_core o), ⟨(fiber_index_of_paired_core o), ⟨(analytic_polynomial_hypothesis_of_paired_core o), ⟨(exists_box_divisor_of_paired_core o), ⟨(fiber_differentiability_of_paired_core o), ⟨(finite_fiber_of_paired_core o), ⟨(joint_filtration_of_paired o), ⟨(fiber_analytic_bound_of_core_1 o), ⟨(fiber_condition_of_paired_core o), ⟨(stabilizer_compatibility_of_core o), ⟨(series_evaluation_algebra_of_paired_core o), ⟨(analytic_continuity_of_paired_core_5 o), ⟨(fiber_norm_of_paired_core o), ⟨(fiber_analytic_relation_of_paired_core o), ⟨(adjoint_eigenvalue_of_paired_core o), ⟨(fiber_polynomial_condition_2 o), ⟨(polynomial_analyticity_of_paired_core o), ⟨(analytic_condition_of_paired_core o), ⟨(fiber_index_condition_1 o), ⟨(analytic_polynomial_condition_of_paired_core_2 o), ⟨(growth_subalgebra_integral_bound o), ⟨(finite_exponential_bound_of_core o), ⟨(siegel_chart_polynomial_relation o), ⟨(polynomial_identity_of_core_1 o), ⟨(algebraic_dependence_of_paired_core o), ⟨(analytic_polynomial_relation_of_core_2 o), ⟨(valuation_hypothesis_of_paired_core o), ⟨(valued_extension_of_paired_core o), ⟨(intermediate_field_integrality_of_paired_core o), ⟨(finite_count_of_paired_core o), ⟨(finite_differentiation_of_paired_core o), ⟨(paired_core_finite_fiber_closure o), ⟨(differentiation_intermediate_field o), ⟨(core_valuation_extension o), (differential_field_module_of_core o)⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+theorem theta_row_prime_condition (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.indexed_polynomial_row.number_field_valuation_condition_65 S :=
+  ((finite_scale_index.indexed_polynomial_row.box_parametrization_principle.all (S := S) (lattice_spanning_witness_of_core o) (even_theta_size o S) (polynomial_row_ext_of_paired_core o S)).2).1
+theorem row_valuation_condition_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.indexed_polynomial_row.number_field_valuation_of_ext S :=
+  finite_scale_index.indexed_polynomial_row.R.theta_valuation_of_matrix_condition (S := S) (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (lie_normalizer_reduction_of_paired_core o) (continuous_polynomial_condition_of_paired_core o) (symplectic_analytic_matrix_condition o)
+theorem core_polynomial_row_valuation (o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.linearized_chart_valuation_condition :=
+  Nonempty.elim (valuative_matrix_of_paired_core o) fun S => row_valuation_condition_of_core o S (polynomial_row_ext_of_paired_core o S)
+theorem row_polynomial_derivative_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.indexed_polynomial_row.polynomial_differential_hypothesis S :=
+  finite_scale_index.indexed_polynomial_row.AlgebraicFunctions.polynomial_derivative_of_theta_relations (S := S) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (module_condition_of_paired_core_1 o) (valuation_reduction_of_paired_core_1 o) (differential_condition_of_paired_core o) (stabilizer_compatibility_of_core o) (approximation_of_paired_core o)
+theorem row_polynomial_differential_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.indexed_polynomial_row.differential_polynomial_condition_1 S :=
+  finite_scale_index.indexed_polynomial_row.AlgebraicFunctions.theta_differential_of_height (S := S) (analytic_ball_condition_of_paired_core o) (analytic_matrix_condition_of_paired_core_1 o) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (module_condition_of_paired_core_1 o) (valuation_reduction_of_paired_core_1 o) (differential_condition_of_paired_core o)
+theorem finite_row_index_condition (o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.dedekind_domain_condition_22 :=
+  finite_scale_index.indexed_polynomial_row.PolynomialExtension.add (exists_symplectic_shift_of_paired_core o) (siegel_finiteness_of_paired_core o)
+theorem row_height_bound_of_core (_o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.height_bound_condition_3 :=
+  finite_scale_index.indexed_polynomial_row.weierstrass_series_ideal.finrank_adjoin_le_card_of_galois_labels
+theorem row_differentiability_of_core (o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.analytic_differentiability_condition_3 :=
+  finite_scale_index.indexed_polynomial_row.differential_independence_3.algebraic_independence_of_dense_image (abs_value_condition_of_paired_core o) (finite_field_condition_of_core_2 o) (complex_norm_condition_of_paired_core o) (finite_field_condition_of_paired_core_2 o) (siegel_finiteness_of_paired_core o) (lie_trace_nondegenerate_of_core o)
+theorem finite_row_of_core (o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.scaling_hypothesis :=
+  finite_scale_index.indexed_polynomial_row.differential_independence_3.prime_level_binary_polynomial_condition (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (row_finiteness_of_core o) (finite_row_index_condition o) (row_height_bound_of_core o) (row_differentiability_of_core o) (abs_value_condition_of_paired_core o) (finite_field_condition_of_core_2 o) (lie_trace_nondegenerate_of_core o) (prime_level_of_paired_core o) (binary_polynomial_of_paired_core o)
+theorem analytic_row_polynomial_of_core (o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.hypersurface_action_compatibility :=
+  finite_scale_index.indexed_polynomial_row.differential_independence_3.height_bound_of_valuation_bounds (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (finite_extension_condition_of_paired_core o) (analytic_estimate_of_paired_core_1 o) (residue_continuity_of_core o) (finite_ball_of_paired_core o) (valuation_reduction_of_paired_core_1 o) (abs_value_condition_of_paired_core o) (finite_field_condition_of_core_2 o) (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (lie_normalizer_reduction_of_paired_core o) (card_common_zeros_le o) (polynomial_condition_of_paired_core o) (paired_core_implies_field_condition o) (polynomial_specialization_of_paired_core o) (fiber_norm_of_paired_core o) (finite_field_condition_of_paired_core_2 o) (algebraic_dependence_of_paired_core o) (analytic_polynomial_relation_of_core_2 o) (valuation_hypothesis_of_paired_core o) (row_height_bound_of_core o) (row_differentiability_of_core o)
+theorem row_finite_matrix_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.reduction_finite_matrix_condition :=
+  Nonempty.elim (valuative_matrix_of_paired_core o) fun S => row_polynomial_differential_of_core o S (even_theta_size_of_relations o S) (row_finite_matrix_of_core o) (core_hypersurface_size o) (finite_row_of_core o) (analytic_row_polynomial_of_core o)
+theorem row_polynomial_valuation_of_core (o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.polynomial_valuation_condition_13 :=
+  finite_scale_index.indexed_polynomial_row.AlgebraicFunctions.exists_polynomial_split_frame (analytic_matrix_condition_of_paired_core_2 o) (finite_scale_index_property o) (number_field_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (continuity_of_paired_core_1 o) (finite_extension_condition_of_paired_core o)
+theorem row_polynomial_identity_of_core (_o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.polynomial_identity_condition_5 :=
+  finite_scale_index.indexed_polynomial_row.EventuallyRingHom.low
+theorem row_subfield_integrality_of_core (_o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.common_denominator_and_conjugate_bounds :=
+  finite_scale_index.indexed_polynomial_row.EventuallyRingHom.lie_weight_generator
+theorem row_finite_matrix_condition_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.indexed_polynomial_row.finite_matrix_bound_1 S :=
+  finite_scale_index.indexed_polynomial_row.AlgebraicFunctions.even_theta_matrix_condition_1 (S := S) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (lie_normalizer_reduction_of_paired_core o) (module_condition_of_paired_core_1 o) (card_common_zeros_le o) (integer_exponents_of_paired_core o) (exists_box_divisor_of_paired_core o) (fiber_differentiability_of_paired_core o) (polynomial_analyticity_of_paired_core o) (valuation_reduction_of_paired_core_1 o) (differential_condition_of_paired_core o) (fiber_condition_of_paired_core o) (stabilizer_compatibility_of_core o) (series_evaluation_algebra_of_paired_core o) (analytic_polynomial_hypothesis_of_paired_core o) (joint_filtration_of_paired o) (analytic_continuity_of_paired_core_5 o) (fiber_polynomial_condition_2 o)
+theorem row_mod_of_theta_relations (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.indexed_polynomial_row.global_valuation_condition_1 S :=
+  row_polynomial_derivative_of_core o S (row_finite_matrix_of_core_1 o) (core_hypersurface_size o) (theta_absolute_value_bound o S) (row_polynomial_valuation_of_core o) (row_polynomial_identity_of_core o) (row_subfield_integrality_of_core o) (row_finite_matrix_condition_of_core o S)
+theorem row_analytic_polynomial_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.indexed_polynomial_row.polynomial_hypothesis_of_group_and_derivative S :=
+  finite_scale_index.indexed_polynomial_row.analytic_polynomial_of_valuation_algebra (S := S) (siegel_condition_of_paired_core_1 o) (continuous_polynomial_condition_of_paired_core o) (integral_condition_of_paired o) (valuation_reduction_of_paired_core_1 o) (series_evaluation_algebra_of_paired_core o)
+theorem row_number_field_polynomial_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.indexed_polynomial_row.square_corner_polynomial_hypothesis S :=
+  row_analytic_polynomial_of_core o S (row_mod_of_theta_relations o S)
+theorem row_number_field_prime_of_core (o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.graded_vanishing_filtration_bound_2 :=
+  finite_scale_index.indexed_polynomial_row.differential_independence_3.canonical_height_reduction (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (box_approximation_of_paired o) (abs_value_condition_of_paired_core o)
+theorem finite_row_set_of_core (o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.polynomial_differentiation_condition :=
+  finite_scale_index.indexed_polynomial_row.differential_independence_3.field_product_uniform_bound (row_number_field_prime_of_core o) (row_height_bound_of_core o) (row_differentiability_of_core o) (abs_value_condition_of_paired_core o) (finite_field_condition_of_core_2 o) (lie_trace_nondegenerate_of_core o) (polynomial_specialization_of_paired_core o)
+theorem row_bounded_hypersurface_of_core (o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.bounded_hypersurface_condition_2 :=
+  Nonempty.elim (valuative_matrix_of_paired_core o) fun S => finite_scale_index.indexed_polynomial_row.box_parametrization_principle.exists_quartic_duplication_matrix (S := S) (siegel_condition_of_paired_core o) (analytic_ball_condition_of_paired_core o) (lie_normalizer_reduction_of_paired_core o) (analytic_polynomial_bound_of_paired_core_1 o) (core_polynomial_row_valuation o) (core_hypersurface_size o) (finite_row_of_core o) (finite_row_set_of_core o) (row_index_condition_of_core o) (finite_prime_integral_polynomial_of_core o) (even_theta_size_of_relations o S)
+theorem extension_analytic_matrix_of_core (_o : PairedCoreHypotheses) : finite_scale_index.E.analytic_matrix_condition_5 :=
+  finite_scale_index.E.LocalIdealExpansions.period_matrix_positive_and_eigen
+theorem component_analytic_prime_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.idempotent_component_hom.parametric_polynomial_prime_condition :=
+  finite_scale_index.idempotent_component_hom.Q.finite_condition_of_fiber_closure (analytic_ball_condition_of_paired_core o) (finite_differentiation_of_paired_core o) (finite_extension_differential_of_paired_core o) (paired_core_finite_fiber_closure o) (differentiation_intermediate_field o) (core_valuation_extension o)
+theorem extension_polynomial_relation_of_core (_o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.IntegralFieldExtensions_4.valuation_of_interpolation_and_differentiation S :=
+  finite_scale_index.idempotent_component_hom.Q.integral_extension_polynomial_relation (S := S)
+theorem extension_polynomial_interpolation_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.IntegralFieldExtensions_4.bounded_integral_lie_matrix_realization S :=
+  finite_scale_index.idempotent_component_hom.Q.integral_extension_interpolation (S := S) (finite_extension_differential_of_paired_core o) (idempotent_component_finite_type o) (even_theta_size o S)
+theorem component_prime_analyticity_of_core (_o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.idempotent_component_hom.analytic_prime_condition_3 S :=
+  finite_scale_index.idempotent_component_hom.Q.analytic_condition_of_even_theta_relations (S := S)
+theorem idempotent_component_substitution (o : PairedCoreHypotheses) : finite_scale_index.idempotent_component_hom.indexed_substitution_condition :=
+  finite_scale_index.idempotent_component_hom.Q.bounded_comparison_of_total_degree (siegel_condition_of_paired_core o)
+theorem uniform_projective_component (o : PairedCoreHypotheses) : finite_scale_index.idempotent_component_hom.uniform_projective_property :=
+  finite_scale_index.idempotent_component_hom.Q.submodule_estimate_of_analytic_bounds (lie_norm_of_paired_core o) (lie_data_of_core o) (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (finite_extension_condition_of_paired_core o) (extension_condition_of_paired_core o) (fiber_index_condition_1 o) (analytic_polynomial_condition_of_paired_core_2 o)
+theorem analytic_prime_component (o : PairedCoreHypotheses) : finite_scale_index.idempotent_component_hom.conjugate_theta_scaling_condition :=
+  finite_scale_index.idempotent_component_hom.Q.continuous_projection_det (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o)
+theorem component_polynomial_conversion (o : PairedCoreHypotheses) : finite_scale_index.idempotent_component_hom.polynomial_specialization_condition_7 :=
+  finite_scale_index.idempotent_component_hom.Q.coordinate_dependence (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (analytic_matrix_condition_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o)
+theorem component_polynomial_method_of_core (_o : PairedCoreHypotheses) : finite_scale_index.idempotent_component_hom.polynomial_method_condition :=
+  finite_scale_index.idempotent_component_hom.Q.exists_multiple_of_eigenvalue_mem
+theorem component_field_matrix_condition (o : PairedCoreHypotheses) : finite_scale_index.idempotent_component_hom.intermediate_field_matrix_condition_2 :=
+  finite_scale_index.idempotent_component_hom.Q.eventually_analytic_orbit_relation (joint_filtration_of_paired o) (fiber_analytic_bound_of_core_1 o)
+theorem component_finite_module_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.idempotent_component_hom.exists_vanishing_component_of_large_order S :=
+  component_prime_analyticity_of_core o S (idempotent_component_substitution o) (uniform_projective_component o) (analytic_prime_component o) (component_polynomial_conversion o) (component_polynomial_method_of_core o) (component_field_matrix_condition o) (row_log_of_theta_relations o S)
+theorem row_finite_set_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.indexed_polynomial_row.number_field_valuation_condition_101 S :=
+  (finite_scale_index.IntegralFieldExtensions_4.box_parametrization_principle.minimal_engel_le_of_mem (S := S) (siegel_condition_of_paired_core o) (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (box_metric_of_paired_core o) (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (extension_analytic_matrix_of_core o) (component_analytic_prime_condition_of_core o) (extension_polynomial_relation_of_core o S) (extension_polynomial_interpolation_of_core o S) (component_analytic_continuation o) (component_finite_module_of_core o S)).1
+theorem row_valuation_property_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.indexed_polynomial_row.number_field_local_bound_4 S :=
+  finite_scale_index.indexed_polynomial_row.R.theta_valuation_of_approximation (S := S) (constraint_indicator_of_paired_core o) (canonical_heights_of_paired_core_1 o) (polynomial_continuity_of_paired_core_1 o) (lie_normalizer_reduction_of_paired_core o) (card_common_zeros_le o) (integer_exponents_of_paired_core o) (fiber_polynomial_condition_2 o) (scale_condition_of_paired_core o) (polynomial_analyticity_of_paired_core o) (analytic_condition_of_paired_core o)
+theorem row_valuation_relation_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.indexed_polynomial_row.arithmetic_valuation_of_modular_divisibility S :=
+  finite_scale_index.indexed_polynomial_row.R.matrix_reduction_of_height_bounds (S := S) (valuation_reduction_of_paired_core_1 o) (differential_condition_of_paired_core o) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (lie_normalizer_reduction_of_paired_core o) (module_condition_of_paired_core_1 o) (polynomial_of_paired_core o) (fiber_condition_of_paired_core_1 o) (integer_exponents_of_paired_core o) (fiber_index_of_paired_core o) (fiber_differentiability_of_paired_core o) (finite_fiber_of_paired_core o) (joint_filtration_of_paired o) (fiber_condition_of_paired_core o) (stabilizer_compatibility_of_core o) (fiber_analytic_relation_of_paired_core o) (adjoint_eigenvalue_of_paired_core o) (fiber_polynomial_condition_2 o) (symplectic_analytic_matrix_condition o)
+theorem integral_polynomial_valuation_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.integral_polynomial_hypothesis.valuation_condition_of_ext S :=
+  finite_scale_index.integral_polynomial_hypothesis.B.valuation_condition_of_degree_bounds (S := S) (fun _ => (core_absolute_value_bound o)) (integral_polynomial_valuation_of_core_1 o) (integral_polynomial_of_core o) (core_row_field_condition o) (number_field_prime_of_paired_core o) (indexed_row_relation_of_core o) (valuation_condition_of_core_2 o)
+theorem row_matrix_norm_of_core (_o : PairedCoreHypotheses) : finite_scale_index.indexed_polynomial_row.intermediate_field_condition_10 :=
+  finite_scale_index.indexed_polynomial_row.EventuallyRingHom.matrix_norm_property
+theorem core_integral_polynomial_comparison (o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.algebraic_ratio_approximation :=
+  finite_scale_index.integral_polynomial_hypothesis.analytic_polynomial_of_lie_reduction (lie_normalizer_reduction_of_paired_core o)
+theorem integral_polynomial_minpoly_of_core (o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.bounded_product_of_adjoint_comparison :=
+  finite_scale_index.integral_polynomial_hypothesis.vector_submodule_of_matrix.minpoly_bound_of_valuation (lie_normalizer_reduction_of_paired_core o) (valuation_condition_of_core_2 o)
+theorem integral_polynomial_prime_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.integral_polynomial_hypothesis.number_field_valuation_bound_9 S :=
+  finite_scale_index.integral_polynomial_hypothesis.B.prime_condition_of_extension_1 (S := S) (fun _ => (core_absolute_value_bound o)) (integral_polynomial_valuation_of_core_1 o) (integral_polynomial_of_core o) (core_row_field_condition o) (number_field_prime_of_paired_core o) (indexed_row_relation_of_core o) (valuation_condition_of_core_2 o) (number_field_valuation_of_paired_core_3 o) (polynomial_row_ext_of_paired_core o S)
+theorem integral_polynomial_valuation_condition_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.integral_polynomial_hypothesis.place_condition_of_ext_and_valuation S :=
+  finite_scale_index.integral_polynomial_hypothesis.B.valuation_condition_of_local_tests (S := S) (lie_normalizer_reduction_of_paired_core o) (row_matrix_norm_of_core o) (number_field_prime_of_paired_core o) (indexed_row_relation_of_core o) (valuation_condition_of_core_2 o) (number_field_valuation_of_paired_core_3 o) (integral_minpoly_condition o) (core_integral_polynomial_comparison o) (integral_polynomial_minpoly_of_core o) (fun _ => (integral_polynomial_prime_of_core o S))
+theorem product_locus_dimension_le_1 (o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.product_locus_dimension_bound_1 :=
+  finite_scale_index.integral_polynomial_hypothesis.product_dimension_of_stabilizer_lift_1 (lie_trace_nondegenerate_of_core o) (lie_normalizer_reduction_of_paired_core o) (stabilizer_compatibility_of_core o)
+theorem integral_number_field_valuation_of_core (o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.adjoint_centralizer_inclusions :=
+  finite_scale_index.integral_polynomial_hypothesis.vector_submodule_of_matrix.valuation_of_lie_reduction (lie_normalizer_reduction_of_paired_core o)
+theorem integral_polynomial_prime_condition_of_core (_o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.local_number_field_bound_1 :=
+  finite_scale_index.integral_polynomial_hypothesis.prime_arithmetic_bound_2
+theorem prime_valuation_of_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.finitary_prime_condition.kernel_generator_valuation_condition_1 :=
+  finite_scale_index.finitary_prime_condition.EventuallyRingHom.valuation_condition_of_degree_bounds
+theorem integral_polynomial_relation_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.integral_polynomial_hypothesis.valuation_and_frame_transfer S :=
+  finite_scale_index.integral_polynomial_hypothesis.coordinate_norm_bound_1.level_correspondence_compatibility_1 (S := S) (product_locus_dimension_le_1 o) (integral_number_field_valuation_of_core o) (integral_polynomial_prime_condition_of_core o) (indexed_row_relation_of_core o) (integral_polynomial_valuation_of_core_1 o) (core_integral_polynomial_comparison o) (prime_valuation_of_core_1 o)
+theorem root_coroot_compatibility_2 (o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.root_coroot_compatibility_3 :=
+  finite_scale_index.integral_polynomial_hypothesis.IntegralLinearAlgebra.uniform_points_of_uniform_bounds (valuation_reduction_of_paired_core_1 o) (differential_condition_of_paired_core o)
+theorem period_lattice_pairing_of_core (_o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.period_lattice_pairing_1 :=
+  finite_scale_index.integral_polynomial_hypothesis.period_pairing_exists
+theorem integral_valuation_property_of_core (_o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.exists_nonzero_bracket_with_nilpotent_ad :=
+  finite_scale_index.integral_polynomial_hypothesis.A.number_field_valuation_condition_holds_15
+theorem integral_valuation_condition_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.bounded_padic_conjugation_separation :=
+  finite_scale_index.integral_polynomial_hypothesis.fin_orthonormal_basis.valuation_comparison_of_local_bound (prime_valuation_of_core_1 o) (integral_valuation_property_of_core o)
+theorem integral_measure_continuity_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.integral_polynomial_hypothesis.continuous_measure_condition_2 S :=
+  finite_scale_index.integral_polynomial_hypothesis.fin_orthonormal_basis.mem_of_iterate_smul_relation (S := S) (root_coroot_compatibility_2 o) (period_lattice_pairing_of_core o) (integral_valuation_condition_of_core_1 o) (number_field_valuation_of_paired_core_3 o) (product_locus_dimension_le_1 o) (core_integral_polynomial_comparison o)
+theorem admissible_height_parameters (_o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.AdmissibleHeightParameters :=
+  finite_scale_index.integral_polynomial_hypothesis.admissible_height_parameters_1
+theorem integral_polynomial_prime_of_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.local_valuation_condition_12 :=
+  finite_scale_index.integral_polynomial_hypothesis.B.derivative_in_chart
+theorem integral_prime_property_of_core (o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.finite_place_valuation_condition :=
+  finite_scale_index.integral_polynomial_hypothesis.CompatibleLevelOperators.prime_bound_of_valuation (admissible_height_parameters o) (core_absolute_value_bound o) (integral_polynomial_valuation_of_core_1 o) (integral_polynomial_prime_of_core_1 o)
+theorem integral_polynomial_coefficient_of_core (_o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.polynomial_coefficient_condition_5 :=
+  finite_scale_index.integral_polynomial_hypothesis.A.level_presentation_criterion
+theorem integral_valuation_relation_of_core (_o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.number_field_valuation_condition_11 :=
+  finite_scale_index.integral_polynomial_hypothesis.A.polynomial_number_field_valuation
+theorem integral_polynomial_valuation_of_core_2 (o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.theta_uniformization_of_tensor_stabilizers :=
+  finite_scale_index.integral_polynomial_hypothesis.level_subgroup.valuation_bound_of_admissible_height (admissible_height_parameters o)
+theorem integral_polynomial_intermediate_field (o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.tagged_matrix_inverse_separation_condition :=
+  finite_scale_index.integral_polynomial_hypothesis.vector_submodule_of_matrix.weighted_monomial_mem (lie_normalizer_reduction_of_paired_core o)
+theorem integral_valuation_criterion_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.integral_polynomial_hypothesis.subgroup_polynomial_list_bounds_of_valuations S :=
+  finite_scale_index.integral_polynomial_hypothesis.level_subgroup.even_theta_relation_estimate (S := S) (fun _ => (integral_prime_property_of_core o)) (integral_polynomial_coefficient_of_core o) (integral_valuation_relation_of_core o) (number_field_prime_of_paired_core o) (integral_polynomial_valuation_of_core_2 o) (admissible_height_parameters o) (number_field_valuation_of_paired_core_3 o) (product_locus_dimension_le_1 o) (core_integral_polynomial_comparison o) (root_coroot_compatibility_2 o) (integral_polynomial_intermediate_field o)
+theorem integral_finite_derivative_of_core (_o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.differential_estimate_1 :=
+  finite_scale_index.integral_polynomial_hypothesis.finite_differentiation
+theorem integral_valuation_estimate_of_core (_o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.padic_matrix_image_of_inf_condition :=
+  finite_scale_index.integral_polynomial_hypothesis.A.valuation_property_of_number_field
+theorem integral_valuation_comparison_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.integral_polynomial_hypothesis.scalar_extension_of_polynomial_complexity S :=
+  finite_scale_index.integral_polynomial_hypothesis.level_subgroup.van_200 (S := S) (fun _ => (core_absolute_value_bound o)) (integral_polynomial_valuation_of_core_1 o) (integral_polynomial_prime_of_core_1 o) (number_field_prime_of_paired_core o) (integral_polynomial_valuation_of_core_2 o) (admissible_height_parameters o) (number_field_valuation_of_paired_core_3 o) (product_locus_dimension_le_1 o) (core_integral_polynomial_comparison o) (root_coroot_compatibility_2 o) (integral_finite_derivative_of_core o) (integral_polynomial_intermediate_field o) (integral_valuation_estimate_of_core o) (finite_prime_scalar_extension_of_core o)
+theorem integral_finite_continuity_of_core (_o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.continuous_measure_bound_1 :=
+  finite_scale_index.integral_polynomial_hypothesis.vector_submodule_of_matrix.determinant_equations_of_frame
+theorem prime_field_principle_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.prime_field_principle :=
+  finite_scale_index.integral_polynomial_hypothesis.prime_field_principle_of_valuation (prime_valuation_of_core_1 o)
+theorem integral_valuation_hypothesis_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.integral_polynomial_hypothesis.number_field_valuation_compatibility_2 S :=
+  finite_scale_index.integral_polynomial_hypothesis.coordinate_norm_bound_1.differential_elimination_bound (S := S) (canonical_heights_of_paired_core_1 o) (lie_normalizer_reduction_of_paired_core o) (integral_finite_continuity_of_core o) (prime_field_principle_of_core_1 o) (number_field_valuation_of_paired_core_3 o) (indexed_row_relation_of_core o) (admissible_height_parameters o) (root_coroot_compatibility_2 o) (integral_polynomial_intermediate_field o) (core_integral_polynomial_comparison o) (product_locus_dimension_le_1 o) (prime_valuation_of_core_1 o)
+theorem modular_matrix_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.integral_polynomial_hypothesis.modular_matrix_condition_3 :=
+  finite_scale_index.integral_polynomial_hypothesis.vector_submodule_of_matrix.proj_comp_smul_add (lie_normalizer_reduction_of_paired_core o)
+theorem integral_polynomial_identity_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.integral_polynomial_hypothesis.finite_variable_polynomial_coefficient_condition S :=
+  finite_scale_index.integral_polynomial_hypothesis.coordinate_norm_bound_1.intertwine_and_conjugate_hom (S := S) (even_theta_log_bound o S) (integral_polynomial_valuation_of_core_1 o) (integral_valuation_of_core o) (prime_valuation_of_core_1 o) (modular_matrix_of_core_1 o) (core_integral_polynomial_comparison o) (indexed_row_relation_of_core o) (lie_trace_nondegenerate_of_core o)
+theorem intermediate_field_bound_of_core (_o : PairedCoreHypotheses) : finite_scale_index.E.intermediate_field_boundedness :=
+  finite_scale_index.E.bounded_generated_family_transfer
+theorem integral_valuation_bound_of_core_1 (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.integral_polynomial_hypothesis.integral_differential_of_valuation_hypotheses S :=
+  finite_scale_index.integral_polynomial_hypothesis.coordinate_norm_bound_1.canonical_theta_relation (S := S) (even_theta_log_bound o S) (integral_polynomial_valuation_of_core_1 o) (integral_valuation_of_core o) (prime_valuation_of_core_1 o) (intermediate_field_bound_of_core o)
+theorem theta_intermediate_number_field_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.E.polynomial_bound_in_finrank_and_height S :=
+  finite_scale_index.indexed_polynomial_row.polynomial_estimate_of_valuation_data (S := S) (polynomial_row_ext_of_paired_core o S) (core_polynomial_row_valuation o) (row_mod_of_theta_relations o S) (row_number_field_polynomial_of_core o S) (theta_row_prime_condition o S) (row_bounded_hypersurface_of_core o) (row_finite_set_of_core o S) (row_valuation_property_of_core o S) (row_valuation_relation_of_core o S) (integral_polynomial_valuation_of_core o S) (integral_polynomial_valuation_condition_of_core o S) (integral_polynomial_relation_of_core o S) (integral_measure_continuity_of_core o S) (integral_valuation_criterion_of_core o S) (integral_valuation_comparison_of_core o S) (integral_valuation_hypothesis_of_core o S) (integral_polynomial_identity_of_core o S) (integral_valuation_bound_of_core_1 o S)
+theorem theta_subfield_absolute_value_of_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.Top.even_theta_relation_condition_3 S :=
+  finite_scale_index.BinaryPolynomial_1.box_parametrization_principle.all (S := S) (siegel_condition_of_paired_core_1 o) (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o) (exponential_coordinates_of_paired_core o) (lie_trace_nondegeneracy_of_paired_core o) (polynomial_continuity_of_core_1 o) (lie_normalizer_of_paired_core o) (mv_polynomial_matrix_of_core o) (group_condition_of_paired o) (valuation_condition_of_paired_core o) (valuation_reduction_of_paired_core o) (siegel_abs_val_of_core o) (type_a_root_relations_of_paired_core o) (binary_relation_polynomials_of_paired_core o) (siegel_field_property_of_paired_core o) (siegel_bound_of_paired_core o) (unlikely_intersection_height_bound_of_paired_core o) (height_bound_of_core_1 o) (theta_field_of_paired_core_1 o) (finite_place_integral_extension o) (core_differential_extension o) (constraint_indicator_of_paired_core o) (finite_lie_matrix_condition o) (lie_matrix_condition_of_core o) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (lie_normalizer_reduction_of_paired_core o) (continuous_polynomial_condition_of_paired_core o) (card_common_zeros_le o) (vanishing_of_many_curve_points_3 o) (real_bound_of_core_1 o) (intersection_height_of_paired_core o) (finite_scale_of_paired_core o) (scale_condition_of_paired_core o) (polynomial_analyticity_of_paired_core o) (fiber_analytic_bound_of_core o) (fiber_condition_of_paired_core_1 o) (integer_exponents_of_paired_core o) (fiber_index_of_paired_core o) (fiber_differentiability_of_paired_core o) (finite_fiber_of_paired_core o) (joint_filtration_of_paired o) (fiber_polynomial_condition_2 o) (fiber_condition_of_paired_core o) (fiber_analytic_bound_of_core_1 o) (closed_projective_embedding_of_core o) (fiber_valuation_extension_of_core o) (absolute_value_extension_of_paired_core o) (core_integral_valuation_polynomials o) (differential_condition_of_core o) (minpoly_condition_of_paired_core o) (complex_family_of_core o) (analytic_number_field_of_core_2 o) (even_theta_of_relations o S) (integral_polynomial_of_core o) (core_row_field_condition o) (number_field_prime_of_paired_core o) (fun _ => (core_absolute_value_bound o)) (integral_polynomial_valuation_of_core_1 o) (number_field_valuation_of_paired_core_3 o) (indexed_row_relation_of_core o) (valuation_condition_of_core_2 o) (integral_minpoly_condition o) (integral_valuation_of_core o) (polynomial_row_ext_of_paired_core o S) (theta_row_prime_condition o S) (theta_intermediate_number_field_of_core o S)
+theorem theta_admissible_of_paired_core (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.is_admissible_theta_system S :=
+  analytic_polynomial_of_paired_core_7 o (absolute_value_extension_of_paired_core o) (absolute_value_extension_of_core o) (subfield_absolute_value_of_core o) S (theta_subfield_absolute_value_of_core o S)
+theorem field_valuation_bound_of_core (_o : PairedCoreHypotheses) : finite_scale_index.H.weighted_degree_of_theta_and_valuation_data :=
+  finite_scale_index.lie_matrix_subgroup.Int_100.ht
+theorem analytic_index_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.G.compatible_threshold_extension_criterion :=
+  finite_scale_index.GroupActions.invariant_forms_comparison (lie_trace_nondegenerate_of_core o) (analytic_matrix_condition_of_paired_core_2 o) (finite_scale_index_property o) (number_field_of_paired_core_1 o)
+theorem metric_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.G.analytic_polynomial_hypothesis :=
+  finite_scale_index.GroupActions.metric_condition_of_weighted_projectors (siegel_polynomial_elimination_of_paired_core o) (analytic_matrix_condition_of_paired_core_2 o) (finite_scale_index_property o)
+theorem tensor_lattice_of_paired_core (o : PairedCoreHypotheses) : is_admissible_matrix.galois_equivariant_correspondence_growth.integral_differential_tensor_lattice :=
+  is_admissible_matrix.galois_equivariant_correspondence_growth.lie_residual_commutes (theta_field_of_core o)
+theorem rational_adjoin_element (_o : PairedCoreHypotheses) : is_admissible_matrix.galois_equivariant_correspondence_growth.K.rat_adjoin_element :=
+  is_admissible_matrix.galois_equivariant_correspondence_growth.K.rational_adjoin_criterion
+theorem correspondence_valuation_bound (o : PairedCoreHypotheses) : is_admissible_matrix.galois_equivariant_correspondence_growth.polynomial_atlas_arithmetic_condition :=
+  is_admissible_matrix.galois_equivariant_correspondence_growth.K.absolute_value_bound_of_adjoin (tensor_lattice_of_paired_core o) (rational_adjoin_element o)
+theorem valuation_extension_of_paired_core_4 (o : PairedCoreHypotheses) : is_admissible_matrix.paired_orbit_test_and_nontriviality :=
+  is_admissible_matrix.scalar_extension_property.valuation_extension_of_special_height (zilber_pink_height_bound_of_paired_core o) (siegel_field_condition_of_core o)
+theorem theta_valuation_of_even_relations (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.H.even_theta_relations_valuation_condition S :=
+  finite_scale_index.Z.box_parametrization_principle.hom_100 (S := S) (analytic_ball_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (analytic_estimate_of_paired_core_1 o) (finite_matrix_condition_of_core_1 o) (finite_extension_condition_of_paired_core o) (extension_condition_of_paired_core o) (analytic_matrix_condition_of_paired_core_1 o) (analytic_index_condition_of_core o) (metric_condition_of_paired_core o) (admissible_forms_of_paired_core_1 o) (fiber_analytic_bound_of_core_1 o) (joint_filtration_of_paired o) (correspondence_valuation_bound o) (tensor_lattice_of_paired_core o) (valuation_extension_of_paired_core_4 o) (admissible_form_derivative_criterion o) (scaled_corrections_of_paired_core o) (siegel_condition_of_paired_core_1 o) (siegel_polynomial_elimination_of_paired_core o) (analytic_finiteness_of_paired_core o) (valuation_extension_condition_of_paired_core_1 o) (number_field_valuation_of_paired_core o) (weighted_degree_scalar_extension o) (constraint_indicator_of_paired_core o) (binary_cubic_value o)
+theorem field_valuation_extension_of_core (_o : PairedCoreHypotheses) : finite_scale_index.H.theta_valuation_of_admissible_system :=
+  finite_scale_index.H.U.number_field_valuation_estimate_5
+theorem field_valuation_estimate_of_core (_o : PairedCoreHypotheses) : finite_scale_index.H.number_field_valuation_condition_20 :=
+  finite_scale_index.H.U.arithmetic_reduction_of_trace_nondegeneracy
+theorem intermediate_field_of_paired_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.H.local_number_field_condition_1 :=
+  finite_scale_index.H.polynomial_ideal_degree_condition.finite_intermediate_field_criterion
+theorem valuation_extension_of_paired_core_2 (_o : PairedCoreHypotheses) : finite_scale_index.H.valuation_extension_condition_9 :=
+  finite_scale_index.H.IntermediateFieldMatrix_2.uniform_points_of_local_bounds_2
+theorem modular_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.H.number_field_valuation_hypothesis_7 :=
+  finite_scale_index.H.U.module_condition_of_valuation_and_aut (valuation_extension_of_paired_core_2 o) (siegel_condition_of_paired_core o)
+theorem field_valuation_control_of_core (_o : PairedCoreHypotheses) : finite_scale_index.H.number_field_valuation_condition_169 :=
+  finite_scale_index.H.E.valuation_polynomial_estimate_of_field_hypotheses
+theorem subgroup_analytic_polynomial_bound (_o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.local_analytic_polynomial_condition :=
+  finite_scale_index.lie_matrix_subgroup.Int_100.exists_cone_parameters
+theorem differential_extension_of_paired_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.differential_extension_condition_2 :=
+  finite_scale_index.holds_after_finite_extension.differential_extension_2
+theorem local_valuation_condition_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.H.local_valuation_condition_5 :=
+  finite_scale_index.lie_matrix_subgroup.Int_100.differential_of_graded_generators
+theorem subgroup_polynomial_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.bounded_orbit_chart_condition :=
+  finite_scale_index.lie_matrix_subgroup.Int_100.polynomial_identity_holds_1
+theorem minor_function_space_of_paired_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.minor_function_space :=
+  finite_scale_index.lie_matrix_subgroup.Int_100.exists_integral_commutator_expansion
+theorem analytic_differential_of_paired_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.analytic_differential_hypothesis_2 :=
+  finite_scale_index.lie_matrix_subgroup.Int_100.valuation_aeval_eq_one_map
+theorem subgroup_analytic_derivative_bound (_o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.paired_representation_derivative_condition :=
+  finite_scale_index.lie_matrix_subgroup.Int_100.constant_prod_pow_pred_eq_one
+theorem finite_lie_matrix_condition_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.siegel_family_polynomial_condition :=
+  finite_scale_index.lie_matrix_subgroup.Int_100.finite_matrix_of_differential_bound
+theorem analytic_subgroup_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.analytic_derivative_hypothesis_2 :=
+  subgroup_analytic_derivative_bound o (canonical_heights_of_paired_core_1 o) (finite_extension_differential_of_paired_core o) (local_valuation_condition_of_paired_core o) (analytic_differential_of_paired_core_1 o) (finite_lie_matrix_condition_of_paired_core o)
+theorem subgroup_differential_regularity (o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.even_theta_of_differential_hypotheses :=
+  finite_scale_index.lie_matrix_subgroup.AnalyticMatrixPullback.pro_100 (dedekind_valuation_of_paired_core o) (siegel_valuation_ideal_of_core o) (analytic_continuity_of_paired_core o)
+theorem polynomial_relation_of_core_3 (o : PairedCoreHypotheses) : finite_scale_index.H.auxiliary_polynomial_valuation_comparison :=
+  finite_scale_index.H.polynomial_ideal_degree_condition.polynomial_criterion_of_specialization (canonical_heights_of_paired_core_1 o) (lie_normalizer_reduction_of_paired_core o) (finite_extension_differential_of_paired_core o) (analytic_continuity_condition_of_paired_core o) (analytic_continuity_of_paired_core o)
+theorem even_theta_of_core (o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.even_theta_parameter_criterion :=
+  subgroup_differential_regularity o (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (lie_normalizer_reduction_of_paired_core o) (module_condition_of_paired_core_1 o) (card_common_zeros_le o) (finite_extension_differential_of_paired_core o) (analytic_ball_of_paired_core o) (polynomial_specialization_of_core_1 o) (polynomial_relation_of_core_3 o)
+theorem prime_power_residue_of_paired_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.prime_power_residue_ring :=
+  finite_scale_index.lie_matrix_subgroup.Int_100.exists_generic_point_of_prime
+theorem polynomial_relation_of_core_2 (_o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.polynomial_relation_condition_16 :=
+  finite_scale_index.lie_matrix_subgroup.Int_100.frobenius_semilinear_generation
+theorem modular_matrix_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.modular_matrix_condition_3 :=
+  finite_scale_index.lie_matrix_subgroup.Ab.proj_comp_smul_add (canonical_heights_of_paired_core_1 o)
+theorem subgroup_analytic_polynomial_estimate (_o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.analytic_local_constraints_of_degree_bounds :=
+  finite_scale_index.lie_matrix_subgroup.Ab.prime_condition_of_height_bounds
+theorem subgroup_linear_independence (_o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.finite_variable_polynomial_degree_condition :=
+  finite_scale_index.lie_matrix_subgroup.Ab.absolute_value_polynomial_bound_1
+theorem subgroup_local_constraints (o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.analytic_local_constraints :=
+  subgroup_analytic_polynomial_estimate o (canonical_heights_of_paired_core_1 o) (analytic_differential_of_paired_core_1 o) (finite_lie_matrix_condition_of_paired_core o) (polynomial_relation_of_core_2 o) (subgroup_linear_independence o)
+theorem subgroup_polynomial_relation (_o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.polynomial_height_from_coefficient_norm :=
+  finite_scale_index.lie_matrix_subgroup.Ab.local_valuation_transfer_of_bounds
+theorem field_valuation_of_paired_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.H.minimal_prime_count_and_generator_bounds :=
+  finite_scale_index.H.CoefficientSpace.eval_eq_zero_of_mapped_theta_vanishing
+theorem subgroup_polynomial_height_bound (o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.number_field_polynomial_height_condition_6 :=
+  subgroup_polynomial_relation o (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (polynomial_continuity_of_paired_core_1 o) (lie_normalizer_reduction_of_paired_core o) (polynomial_matrix_property_of_paired_core o) (modular_matrix_condition_of_paired_core o) (field_valuation_of_paired_core_1 o)
+theorem subgroup_analytic_differentiability (_o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.analytic_matrix_of_differential_hypotheses :=
+  finite_scale_index.lie_matrix_subgroup.Int_100.exi_103
+theorem analytic_matrix_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.analytic_matrix_condition_17 :=
+  subgroup_analytic_differentiability o (local_valuation_condition_of_paired_core o) (analytic_differential_of_paired_core_1 o)
+theorem subgroup_polynomial_derivative_bound (_o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.differential_relation_condition_2 :=
+  finite_scale_index.lie_matrix_subgroup.Ab.adjoin_image_eq_top_of_base_change
+theorem subgroup_differentiability (o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.differentiability_condition_2 :=
+  finite_scale_index.lie_matrix_subgroup.Ab.exists_support_pairing (finite_extension_differential_of_paired_core o) (analytic_matrix_condition_of_paired_core_2 o) (finite_scale_index_property o)
+theorem subgroup_polynomial_differentiation (_o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.polynomial_derivative_condition :=
+  finite_scale_index.lie_matrix_subgroup.Ab.mv_polynomial_differential_property
+theorem subgroup_group_law_of_core (o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.differential_reduction_polynomial_criterion :=
+  subgroup_polynomial_differentiation o (canonical_heights_of_paired_core_1 o) (weighted_independence_of_paired_core o) (polynomial_relation_of_core_2 o)
+theorem uniform_transform_bound_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.lie_matrix_subgroup.uniform_transform_bound_3 :=
+  subgroup_polynomial_derivative_bound o (lie_trace_nondegenerate_of_core o) (weighted_differentiability_of_core o) (analytic_differential_of_paired_core_1 o) (analytic_matrix_condition_of_paired_core o) (modular_matrix_condition_of_paired_core o) (subgroup_differentiability o) (subgroup_group_law_of_core o)
+theorem subfield_polynomial_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.H.intermediate_field_polynomial_condition_15 :=
+  subgroup_analytic_polynomial_bound o (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (module_condition_of_paired_core_1 o) (differential_extension_of_paired_core_1 o) (analytic_derivative_of_paired_core_2 o) (differentiability_of_paired_core_1 o) (local_valuation_condition_of_paired_core o) (subgroup_polynomial_of_paired_core o) (minor_function_space_of_paired_core_1 o) (analytic_differential_of_paired_core_1 o) (analytic_subgroup_of_paired_core o) (even_theta_of_core o) (prime_power_residue_of_paired_core_1 o) (polynomial_relation_of_core_2 o) (modular_matrix_condition_of_paired_core o) (subgroup_local_constraints o) (subgroup_polynomial_height_bound o) (analytic_matrix_condition_of_paired_core o) (uniform_transform_bound_of_paired_core o)
+theorem weierstrass_arithmetic_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.weierstrass_arithmetic_condition_12 :=
+  finite_scale_index.holds_after_finite_extension.weierstrass_arithmetic
+theorem differential_extension_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.holds_after_finite_extension.automorphic_period_and_dual_lattice_laws :=
+  finite_scale_index.holds_after_finite_extension.differential_extension
+theorem polynomial_condition_of_paired_core_2 (o : PairedCoreHypotheses) : finite_scale_index.H.finite_equations_for_tangent_minor_image :=
+  finite_scale_index.H.U.alg_hom_eq_of_separable_pow (valuation_extension_condition_of_paired_core_1 o)
+theorem matrix_growth_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.H.matrix_growth_condition_1 :=
+  finite_scale_index.H.E.local_orbit_comparison (finite_extension_differential_of_paired_core o) (uniform_extension_bounds_of_core o) (admissible_forms_of_paired_core o) (weierstrass_arithmetic_of_paired_core o) (differential_extension_of_paired_core o) (scaled_corrections_mem_of_paired_core o) (scalar_extension_matrix_of_core o) (polynomial_condition_of_paired_core_2 o) (weighted_valuation_of_core o) (weighted_degree_polynomial_relation o) (intermediate_valuation_bound_of_paired_core o)
+theorem polynomial_family_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.H.signed_level_action_growth_bounds :=
+  finite_scale_index.H.IntermediateFieldMatrix_2.scaled_det_eq_of_mem_span (finite_exponential_bound_of_core o)
+theorem radius_degree_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.H.radius_degree_condition :=
+  finite_scale_index.H.E.exists_uniform_integral_span_bound (scaled_corrections_mem_of_paired_core o) (scalar_extension_arithmetic_condition o) (joint_observable_filtration_of_paired_core o) (polynomial_family_condition_of_paired_core o)
+theorem valuative_field_of_core (o : PairedCoreHypotheses) : finite_scale_index.H.valuative_field_condition_2 :=
+  finite_scale_index.H.E.exists_nonzero_specialization_factor (analytic_extension_of_core_1 o) (approximation_of_paired_core o) (scalar_extension_matrix_of_core o) (siegel_differential_condition_of_core o) (scaled_corrections_of_paired_core o)
+theorem scale_valuation_extension_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.H.subst_hom_valuation_extension :=
+  finite_scale_index.H.PrimeReduction.exists_injective_aeval_in_adjoin
+theorem valuation_comparison_of_core (o : PairedCoreHypotheses) : finite_scale_index.H.continuous_measure_of_matrix_descent :=
+  finite_scale_index.H.PolynomialValuations.exists_embedding_transcendental_image (scale_valuation_extension_of_paired_core o)
+theorem polynomial_condition_of_paired_core_3 (o : PairedCoreHypotheses) : finite_scale_index.H.valuation_approximation_condition_2 :=
+  finite_scale_index.H.PolynomialSubfields.polynomial_specialization_compatibility_1 (siegel_condition_of_paired_core_1 o) (analytic_matrix_condition_of_paired_core_1 o)
+theorem subfield_continuity_of_core (_o : PairedCoreHypotheses) : finite_scale_index.H.eval_zero_set_volume_zero :=
+  finite_scale_index.H.IntermediateFieldIntegrals.number_field_evaluation_estimate
+theorem continuous_measure_of_core_1 (o : PairedCoreHypotheses) : finite_scale_index.H.continuous_measure_condition :=
+  valuation_comparison_of_core o (polynomial_condition_of_paired_core_2 o) (polynomial_condition_of_paired_core_3 o) (subfield_continuity_of_core o)
+theorem polynomial_property_of_core (o : PairedCoreHypotheses) : finite_scale_index.H.subfield_valuation_hypothesis :=
+  finite_scale_index.H.U.minpoly_separable_of_split_annihilator (valuation_extension_of_paired_core_2 o) (siegel_condition_of_paired_core o) (continuous_measure_of_core_1 o)
+theorem valuation_extension_of_core_2 (o : PairedCoreHypotheses) : finite_scale_index.H.paired_orbit_test_and_nontriviality :=
+  finite_scale_index.H.E.uniform_bound_of_projective_generators (approximation_of_paired_core o) (polynomial_family_condition_of_paired_core o) (weighted_degree_of_paired_core_2 o)
+theorem prime_field_of_core (o : PairedCoreHypotheses) : finite_scale_index.H.intermediate_valuation_hypothesis_4 :=
+  finite_scale_index.H.E.prime_field_condition_of_nondegenerate (approximation_of_paired_core o) (weighted_degree_of_paired_core_2 o)
+theorem canonical_heights_of_core (o : PairedCoreHypotheses) : finite_scale_index.H.CanonicalHeights_1 :=
+  field_valuation_control_of_core o (subfield_polynomial_condition_of_core o) (matrix_growth_of_paired_core o) (radius_degree_of_paired_core o) (modular_condition_of_paired_core o) (valuative_field_of_core o) (polynomial_property_of_core o) (valuation_extension_of_core_2 o) (prime_field_of_core o) (valuation_extension_hypothesis_of_paired_core o) (weighted_degree_of_paired_core_2 o) (valuation_polynomial_of_paired_core o) (norm_group_of_paired_core o) (finite_condition_of_paired_core o) (differential_extension_of_paired_core_1 o)
+theorem polynomial_method_of_core_2 (o : PairedCoreHypotheses) : finite_scale_index.H.polynomial_method_condition :=
+  field_valuation_estimate_of_core o (polynomial_scalar_extension_of_core o) (valuation_scalar_extension_of_core o) (scalar_extension_field_of_core o) (weighted_valuation_of_core o) (valuation_compatibility_of_paired_core o) (prime_field_of_paired_core_1 o) (weighted_degree_arithmetic_valuation o) (intermediate_field_of_paired_core_1 o) (modular_condition_of_paired_core o) (canonical_heights_of_core o)
+theorem valuation_estimate_of_core (_o : PairedCoreHypotheses) : finite_scale_index.H.coordinate_neighborhood_of_height_and_valuation :=
+  finite_scale_index.H.U.coordinate_neighborhood_of_valuation
+theorem positive_coordinate_neighborhood (o : PairedCoreHypotheses) : finite_scale_index.H.coordinate_neighborhood true :=
+  valuation_estimate_of_core o (valuation_extension_of_paired_core_2 o) (continuous_measure_of_core_1 o) (arithmetic_valuation_of_paired_core_1 o) (theta_field_of_core o)
+theorem analytic_polynomial_bound_of_core (_o : PairedCoreHypotheses) : finite_scale_index.H.analytic_system_condition :=
+  finite_scale_index.H.U.span_mul_mono
+theorem finite_field_condition_of_paired_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.H.finite_enlargement_for_weighted_tuples :=
+  finite_scale_index.H.polynomial_ideal_degree_condition.bivariate_monomial_eq
+theorem valuation_constraint_of_core (_o : PairedCoreHypotheses) : finite_scale_index.H.valuation_growth_of_extension_conditions :=
+  finite_scale_index.H.PolynomialValuation_9.stable_field_bound
+theorem valuative_polynomial_of_core (_o : PairedCoreHypotheses) : finite_scale_index.H.valuative_polynomial_condition :=
+  finite_scale_index.H.PrimeReduction.inertia_action_of_finite_order
+theorem valuation_mv_polynomial_of_core (_o : PairedCoreHypotheses) : finite_scale_index.H.arithmetic_valuation_condition_7 :=
+  finite_scale_index.H.polynomial_ideal_degree_condition.split_frame_of_ring_lift
+theorem algebra_valuation_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.N.valuation_extension_condition_16 :=
+  finite_scale_index.H.polynomial_ideal_degree_condition.valuation_small_coordinate_estimate
+theorem valuation_growth_condition_of_core (o : PairedCoreHypotheses) : finite_scale_index.H.tagged_matrix_uniform_bound :=
+  valuation_constraint_of_core o (valuation_extension_of_paired_core_2 o) (polynomial_condition_of_paired_core_3 o) (continuous_measure_of_core_1 o) (intermediate_field_of_paired_core_1 o) (valuative_polynomial_of_core o) (valuation_mv_polynomial_of_core o) (algebra_valuation_of_paired_core o)
+theorem negative_coordinate_neighborhood (o : PairedCoreHypotheses) : finite_scale_index.H.coordinate_neighborhood false :=
+  analytic_polynomial_bound_of_core o (scale_valuation_extension_of_paired_core o) (polynomial_condition_of_paired_core_2 o) (finite_field_condition_of_paired_core_1 o) (valuation_growth_condition_of_core o) (weighted_degree_polynomial_bound o) (theta_field_of_core o)
+theorem valuation_bound_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.H.graded_family_valuation_of_even_theta_relations :=
+  finite_scale_index.H.RestrictedPairing.operator_relations_of_anticommutation
+theorem weight_field_valuation_bound (_o : PairedCoreHypotheses) : finite_scale_index.weight_submonoid.stabilizer_lift_compatibility_of_local_data :=
+  finite_scale_index.weight_submonoid.root_pairing_trichotomy_2.analytic_bound_of_valuation_estimates
+theorem arithmetic_polynomial_of_core (o : PairedCoreHypotheses) : finite_scale_index.H.arithmetic_polynomial_hypothesis_2 :=
+  finite_scale_index.H.ArithmeticRepresentations.exists_quartic_duplication_matrix (siegel_condition_of_paired_core o) (canonical_heights_of_paired_core_1 o) (abs_value_condition_of_paired_core o)
+theorem paired_field_polynomial_relation (o : PairedCoreHypotheses) : finite_scale_index.H.polynomial_vanishing_transfer_1 :=
+  finite_scale_index.H.SiegelPolynomialCharts.polynomial_criterion_of_projectors (analytic_matrix_condition_of_paired_core_2 o) (polynomial_continuity_of_paired_core_1 o) (finite_field_condition_of_core_2 o) (paired_core_implies_field_condition o) (siegel_chart_polynomial_relation o)
+theorem bounded_hypersurface_of_core (o : PairedCoreHypotheses) : finite_scale_index.H.bounded_hypersurface_condition_2 :=
+  arithmetic_polynomial_of_core o (lie_norm_of_paired_core o) (lie_data_of_core o) (analytic_matrix_condition_of_paired_core_2 o) (finite_scale_index_property o) (paired_field_polynomial_relation o)
+theorem local_valuation_of_paired_core_1 (_o : PairedCoreHypotheses) : finite_scale_index.H.large_prime_divisor_of_bounded_eval :=
+  finite_scale_index.H.PrimeReduction.linear_dependence_of_minpoly_degree_bound
+theorem weight_analytic_derivative (o : PairedCoreHypotheses) : finite_scale_index.weight_submonoid.complexity_derivative_condition :=
+  finite_scale_index.weight_submonoid.ValuationIntegrality_5.scale_dominates_trace_sum_mul (arithmetic_geometry_of_paired o) (local_valuation_of_paired_core_1 o)
+theorem weight_submodule_condition_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.weight_submonoid.analytic_parameter_condition_3 :=
+  finite_scale_index.weight_submonoid.E.factorial_cardinality_bound (fiber_condition_of_paired_core o) (card_common_zeros_le o)
+theorem weight_valuation_of_paired (_o : PairedCoreHypotheses) : finite_scale_index.weight_submonoid.multivariate_polynomial_valuation_condition :=
+  finite_scale_index.weight_submonoid.E.level_correspondence_compatibility_1
+theorem coefficient_valuation_of_paired_core (_o : PairedCoreHypotheses) : finite_scale_index.weight_submonoid.coefficient_valuation_condition_3 :=
+  finite_scale_index.weight_submonoid.E.scaled_pair_sum
+theorem weight_matrix_family_of_paired_core (o : PairedCoreHypotheses) : finite_scale_index.weight_submonoid.entries_mem_product_coordinate_model :=
+  finite_scale_index.weight_submonoid.P.bounded_rename_monomial_mul_var (lie_norm_of_paired_core o) (lie_data_of_core o) (analytic_ball_condition_of_paired_core o) (canonical_heights_of_paired_core_1 o) (extension_condition_of_paired_core o) (paired_core_special_linear o)
+theorem weight_differential_of_paired (o : PairedCoreHypotheses) : finite_scale_index.weight_submonoid.integer_polynomial_root_and_separation_bounds :=
+  finite_scale_index.weight_submonoid.Q.minpoly_separable_of_commute (analytic_ball_condition_of_paired_core o) (fiber_index_condition_1 o) (fiber_condition_of_paired_core o)
+theorem weight_polynomial_valuation_1 (_o : PairedCoreHypotheses) : finite_scale_index.weight_submonoid.valuation_polynomial_condition :=
+  finite_scale_index.weight_submonoid.E.analytic_bound_of_arithmetic_data
+theorem weight_polynomial_relation (_o : PairedCoreHypotheses) : finite_scale_index.weight_submonoid.homogeneous_vanishing_of_flatness :=
+  finite_scale_index.weight_submonoid.PolynomialDescent.polynomial_valuation_condition_holds_2
+theorem weight_polynomial_valuation_bound (_o : PairedCoreHypotheses) : finite_scale_index.weight_submonoid.bounded_integral_flat_relation :=
+  finite_scale_index.weight_submonoid.Int_100.prime_ideal_criterion_of_residue_generator
+theorem weight_matrix_ring_of_paired (o : PairedCoreHypotheses) : finite_scale_index.weight_submonoid.evaluation_valuation_condition :=
+  finite_scale_index.weight_submonoid.Q.matrix_ring_of_uniform_valuation (analytic_ball_condition_of_paired_core o) (finite_extension_condition_of_paired_core o)
+theorem weight_group_valuation (o : PairedCoreHypotheses) : finite_scale_index.weight_submonoid.valued_polynomial_hypothesis :=
+  finite_scale_index.weight_submonoid.ValuationIntegrality_5.valuation_group_of_minpoly_bound (arithmetic_geometry_of_paired o) (local_valuation_of_paired_core_1 o)
+theorem weight_prime_ideal_condition (_o : PairedCoreHypotheses) : finite_scale_index.weight_submonoid.prime_ideal_condition_9 :=
+  finite_scale_index.weight_submonoid.Int_100.isolate_weight_component
+theorem weight_polynomial_estimate (_o : PairedCoreHypotheses) : finite_scale_index.weight_submonoid.polynomial_valuation_condition_23 :=
+  finite_scale_index.weight_submonoid.PolynomialDescent.polynomial_degree_property_1
+theorem weight_algebra_condition (_o : PairedCoreHypotheses) : finite_scale_index.weight_submonoid.coefficient_valuation_condition :=
+  finite_scale_index.weight_submonoid.PolynomialDescent.algebra_compatibility_2
+theorem weight_multivariate_valuation (o : PairedCoreHypotheses) : finite_scale_index.weight_submonoid.mv_polynomial_valuation_condition :=
+  finite_scale_index.weight_submonoid.P.automorphy_factor_norm_bounds (siegel_condition_of_paired_core_1 o) (lie_norm_of_paired_core o) (lie_data_of_core o) (analytic_ball_condition_of_paired_core o) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (continuous_polynomial_condition_of_paired_core o) (integral_condition_of_paired o) (extension_condition_of_paired_core o) (fiber_index_condition_1 o) (analytic_polynomial_condition_of_paired_core_2 o) (paired_core_special_linear o) (joint_filtration_of_paired o) (fiber_analytic_bound_of_core_1 o) (weight_matrix_ring_of_paired o) (weight_group_valuation o) (weight_prime_ideal_condition o) (weight_polynomial_estimate o) (weight_algebra_condition o)
+theorem weight_absolute_value_bound (o : PairedCoreHypotheses) : finite_scale_index.weight_submonoid.number_field_absolute_value_condition_17 :=
+  weight_polynomial_valuation_1 o (analytic_matrix_condition_of_paired_core_2 o) (canonical_heights_of_paired_core_1 o) (lie_trace_nondegenerate_of_core o) (linear_independence_of_paired_core o) (analytic_matrix_condition_of_paired_core_1 o) (analytic_ball_condition_of_paired_core o) (weight_polynomial_relation o) (weight_polynomial_valuation_bound o) (weight_submodule_condition_of_paired_core o) (weight_valuation_condition_of_core o) (weight_matrix_family_of_paired_core o) (weight_multivariate_valuation o)
+theorem submodule_condition_of_theta_relations (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.H.even_theta_root_of_unity_witnesses S :=
+  weight_field_valuation_bound o (canonical_heights_of_paired_core_1 o) (continuous_polynomial_condition_of_paired_core o) (finite_extension_differential_of_paired_core o) (analytic_ball_condition_of_paired_core o) (integer_exponents_of_paired_core o) (joint_filtration_of_paired o) (fiber_analytic_bound_of_core_1 o) (bounded_hypersurface_of_core o) (weight_analytic_derivative o) (weight_submodule_condition_of_paired_core o) (weight_valuation_of_paired o) (coefficient_valuation_of_paired_core o) (weight_polynomial_bound_of_paired o) (weight_matrix_family_of_paired_core o) (weight_differential_of_paired o) (weight_absolute_value_bound o) S
+theorem weighted_degree_of_even_theta (o : PairedCoreHypotheses) (S : finite_scale_index.DerivationEmbeddingInvariance) : finite_scale_index.weighted_degree_sequence_condition S :=
+  finite_scale_index.lie_matrix_subgroup.analytic_estimate_of_local_bounds (S := S) (field_valuation_bound_of_core o) (fun S => (theta_valuation_of_even_relations o S)) (field_valuation_extension_of_core o) (lie_trace_nondegenerate_of_core o) (number_field_valuation_of_paired_core o) (polynomial_method_of_core_2 o) (positive_coordinate_neighborhood o) (negative_coordinate_neighborhood o) (valuation_bound_of_paired_core o) (intersection_height_of_paired_core o) (scale_condition_of_paired_core o) (fun S => (submodule_condition_of_theta_relations o S)) (theta_admissible_of_paired_core o S)
+theorem tensor_valuation_set_of_core (o : PairedCoreHypotheses) : PolynomialMethods_1.tensor_valuation_set :=
+  Nonempty.elim (valuative_matrix_of_paired_core o) fun S => PolynomialMethods_1.exists_int_of_linear_tests (S := S) (valuation_growth_of_core o) (theta_admissible_of_paired_core o S) (weighted_degree_of_even_theta o S)
+
+theorem matrix_submodule_bound_combined : ArithmeticDifferential.FiniteScaleHypotheses → finite_scale_index.matrix_differential_hypothesis_1 := fun h => tensor_valuation_set_of_core ⟨h.valuation_subring_coordinate_criterion, h.ch⟩ ()
+end CoreConstructions

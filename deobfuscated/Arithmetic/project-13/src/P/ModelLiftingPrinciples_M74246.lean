@@ -1,0 +1,31 @@
+import P.FieldRangeLeOfRatiosGenerate_M39727
+import P.EvalAppendRenameRight_M89267
+import P.WittCoordinateLift_M64596
+import P.ResidueMeasureCondition_M94441
+import P.MemSupMultiplesIff_M70776
+import P.HeightTransfer_M79558
+import P.SharpMordellBound_M56630
+import P.RationalMatrixConditionOfEtaleSolution_M56936
+import P.PlaceAbovePrimeCondition_M85672
+import P.SmoothTransitionChainRule_M87777
+import P.FiniteListCondition_M08194
+
+open scoped NNReal BigOperators
+noncomputable section
+namespace w_arith.E.RationalUltrascale
+open Ari_102 Ari_102.number_field_zeta_condition MetricCone w_arith.E.SubmoduleLimitModel w_arith.E.BlockNormalForm
+open w_arith.G (FilteredNilpotentGenerators NormalizedWeightCoordinates)
+
+structure SubmoduleLimitHypotheses : Prop where
+  var : residue_measure_condition_3
+  exists_uniform_growth_constants : prime_residue_condition_7
+  rep : SubmoduleLimitModel.prime_residue_class_condition_1
+  prime_residue_condition_holds_13 : SubmoduleLimitModel.derivative_support_and_expansion
+  fib : ResidueIndices.prime_residue_property
+  modular_generating_condition_holds : ResidueIndices.modular_generating_condition
+  steps : ArithmeticHypotheses.core_comparison_condition
+  eventually_transfer_to_alg_closed_fields : IntegralZeroSetBounds.prime_congruence_condition_19
+  exact : BlockNormalForm.LatticeSpanningWitness
+  differential_membership_iff : PrimeListAlgorithms.list_selection_condition_1
+
+end w_arith.E.RationalUltrascale

@@ -1,0 +1,51 @@
+import P.HeightPairOfRegular_M66502
+import P.ValuationGrowthOfAuxiliaryBounds_M54961
+import P.PeriodSeriesRelation_M28685
+import P.ExistsBranchedFibersAndPullback_M17878
+import P.IsTranscendenceBasisOfIndependent_M48435
+import P.MvPolynomialMulBoundedAdd_M88329
+import P.AddTwoLeMajorant_M10390
+import P.RingConditionHolds_M65833
+import P.ValuationBoundLiftHolds_M78724
+import P.IsAlgebraicAdjoinOfAlgOfSize_M34489
+import P.MvPolynomialMulBoundedAdd_M01343
+import P.BoundedRenameOfLe_M74119
+import P.DegreeCoeffBoundVariable_M38751
+import P.IntegralSubmoduleLift_M13045
+import P.PlaceNormPow_M67617
+import P.PlaceValZero_M31273
+import P.AevalScaledAlgebraMapOfHomogeneous_M88596
+import P.PrimePowerWindowAuxBounds_M58506
+import P.DegreeCostLeIterate_M75946
+import P.RationalEvalOfProjectiveValuation_M58169
+import P.IntegralSubmoduleNumberFieldValuation_M06937
+import P.HeightBoundOfMulLe_M70960
+import P.AlgOfSizeOne_M47019
+import P.MvPolynomialMulBoundedAdd_M73239
+import P.ExistsProjectiveDataAtBlowupStage_M53366
+import P.TwoPowSuccLeOfScaleSeparation_M18573
+import P.IterateLeSizeAddMul_M13088
+import P.PeriodSeriesRelation_M07463
+import P.Value_M61662
+import P.EffectiveFormBoundMono_M55765
+import P.HeightBoundOfLogEstimate_M57689
+import P.HeightPairLogBound_M26941
+
+namespace w_arith.LogarithmicHeights_1
+open w_arith.V
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples :=
+  ⟨global_valuation_condition_23, integral_at_valuation, integral_matrix_condition_holds_4, polynomial_height_condition_holds, integral_derivation_condition_holds, ring_condition_holds_1,
+    valuation_bound_lift_holds, valuation_extension_reduction, logarithmic_height_valuation_bound, integral_closure_condition_2, valuation_ring_condition_9,
+    integral_submodule_lift, valuation_equivalence_condition, place_number_field_valuation_condition, logarithmic_valuation_property, logarithmic_height_valuation_condition,
+    valuation_restriction_condition_58, submodule_group_condition_5, integral_submodule_number_field_valuation, logarithmic_valuation_bound, valuation_comparison_7, arithmetic_polynomial_condition_86,
+    polynomial_height_bound_15, height_polynomial_condition, logarithmic_height_polynomial_relation, finite_log_bound_11, bounded_degree,
+    coefficient_height_bound, field_tower_condition_13, prime_field_condition_4⟩
+
+theorem number_field_intermediate_field_tests : genus_degree_height_condition := (sharp_abc_reduction valuation_growth_of_auxiliary_bounds model_lifting_principles_1 degree_growth_estimate).1
+
+theorem number_field_intermediate_condition_4 : number_field_tower_condition_1 := (sharp_abc_reduction valuation_growth_of_auxiliary_bounds model_lifting_principles_1 degree_growth_estimate).2.1
+
+theorem intermediate_field_condition_123 : intermediate_field_condition_3 := (sharp_abc_reduction valuation_growth_of_auxiliary_bounds model_lifting_principles_1 degree_growth_estimate).2.2
+
+end w_arith.LogarithmicHeights_1

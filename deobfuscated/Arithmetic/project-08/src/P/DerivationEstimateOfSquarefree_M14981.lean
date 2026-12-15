@@ -1,0 +1,95 @@
+module
+public import P.IntegralConditionOfPolynomialBounds_M57159
+public import P.CurveIntegralityCorollary_M96337
+public import P.CurveAbsoluteValueCompatibility_M82080
+public import P.AdjoinInvEqAdjoin_M35897
+public import P.DerivationsOfTranscendenceBasis_M12838
+public import P.RationalPairDegreeEqTwo_M40815
+public import P.FiniteValuationNeOne_M43666
+public import P.MultivariatePolynomialCriterion_M63868
+public import P.PrincipalIdealRingAdjoinTranscendental_M39693
+public import P.ComplexPolynomialEstimate_M82169
+public import P.MultivariateExtensionBound_M43290
+public import P.QuadraticLocusCollinearOrCospherical_M93980
+public import P.ValuationMapEqOneOfEqOne_M19010
+public import P.ValuationMapEqOneOfEqOne_M91505
+public import P.IsIntegralScaledRoot_M82475
+public import P.FieldSubmoduleBound_M57203
+public import P.NumberFieldCondition_M72338
+public import P.IntermediateFieldLinearIndependence_M02130
+public import P.DedekindFieldEstimate_M55178
+public import P.EncardLeMulOfFibers_M42936
+public import P.MapAevalSimpleGenerator_M22085
+public import P.MapEvalSectionAtPoint_M46400
+public import P.MultivariateIntermediateFieldProperty_M58187
+public import P.PolynomialDegreeEstimate_M68436
+public import P.NatDegreeResultantLe_M23443
+public import P.SubmoduleAlgebraCondition_M26521
+public import P.NumberFieldIdealEstimate_M02686
+public import P.FiniteDedekindEstimate_M24153
+public import P.FiniteIndexExtensionBound_M75016
+public import P.DerivationNeZeroOfTranscendental_M54130
+public import P.FieldPolynomialCondition_M56740
+public import P.AbsIntCastLe_M01279
+public import P.LinearIndependentOneAntiInvariant_M24088
+public import P.ValuationIntegralAlgebraProperty_M35753
+public import P.FiniteValuationNeOne_M99494
+public import P.NumberFieldComplexPolynomialBound_M50676
+public import P.ComplexExtensionCriterion_M85864
+public import P.ComplexSetConditionNormalize_M61900
+public import P.AlgebraMapMemAdjoinOfGenerators_M21779
+public import P.LinearScaleEstimate_M21474
+public import P.PolynomialValuationCriterion_M31743
+public import P.AdjoinIrrationalEqTop_M56948
+public import P.QuadraticAdjoinRootRepresentation_M27613
+public import P.IntegralDedekindBound_M94888
+public import P.IntegralOfClearedCoefficients_M69077
+public import P.EqZeroOfTracesEqZero_M30831
+public import P.FiniteSupportPositiveLog_M30662
+public import P.NumberFieldIntegralityHolds_M61227
+public import P.CoeffShiftTotalDegree_M73264
+public import P.ValuationAdjoinBound_M97643
+public import P.FiniteSetBound_M63248
+public import P.ArchimedeanDedekindEstimate_M76187
+
+public section
+
+namespace Corollaries_1.ArithmeticHeights_1
+
+open Corollaries_1.Curves_1 Corollaries_1.DedekindExtensions_1
+
+theorem absolute_valuation_condition_14 : reduced_period_basis_and_differential_laws := tower_pairing_reduction_holds IntegralIntermediateField_2.curve_integrality_corollary
+
+theorem derivation_estimate_of_squarefree : boundary_weight_condition :=
+  integral_extension_valuation_criterion (absolute_value_valuation_compatible_1 IntegralIntermediateField_2.curve_absolute_value_compatibility IntegralIntermediateField_2.curve_integrality_corollary) absolute_valuation_condition_14
+    height_one_adjoin_criterion dedekind_integrality_criterion_2
+
+theorem field_algebra_criterion_8 : square_root_extension_cubic_bound :=
+  simple_extension_valuation_property field_submodule_bound integral_polynomial_bound_2
+    (intermediate_field_valuation_criterion IntegralIntermediateField_2.curve_integrality_corollary submodule_algebra_condition)
+
+theorem algebraic_closure_transfer : AlgebraicClosureTransfer where
+  eventually_transfer_to_alg_closed_fields := finite_dedekind_estimate
+    (dedekind_integral_extension_property number_field_integrality_holds number_field_polynomial_estimate_64)
+    dedekind_polynomial_criterion_4 dedekind_field_estimate_7 (dedekind_intermediate_field_property_1 number_field_integrality_holds)
+  arithmetic_polynomial_bound_19 := multivariate_extension_criterion intermediate_field_linear_independence_2 number_field_condition_34
+    (integral_dedekind_bound number_field_integrality_holds)
+  of_cubic_parameter_bound n d U h := finite_polynomial_extension_criterion matrix_local_valuation_condition n d U
+    (number_field_valuation_bound_17 exists_integral_model (valuation_adjoin_criterion_1 field_polynomial_condition_2)
+      (valuation_adjoin_bound field_polynomial_condition_2) valuation_integral_algebra_property field_submodule_bound
+      (intermediate_field_absolute_value_bound_4 field_submodule_bound polynomial_valuation_criterion_10 derivation_estimate_of_squarefree) field_algebra_criterion_8
+      n d U h)
+  cluster := multivariate_extension_bound number_field_condition_34 finite_set_bound_2 multivariate_polynomial_criterion_15
+    (polynomial_degree_estimate_9 finite_set_bound_2)
+  exists_solution_of_finitely_satisfiable B h := complex_polynomial_estimate (B + 1)
+    (complex_polynomial_bound B (finite_polynomial_bound_6 B h))
+  energy_gap_le_perturbed_norm_sq B N h h' := complex_extension_criterion _
+    (number_field_complex_polynomial_bound archimedean_dedekind_estimate complex_number_field_polynomial_criterion
+      linear_independence_field_bound real_complex_ring_property B N h h')
+  projective_valuation_criterion := finite_index_extension_bound
+
+theorem dedekind_integer_ring_condition : DedekindExtensions_1.integer_ring_condition :=
+  algebraic_closure_transfer.integer_ring_of_bounds number_field_ideal_estimate_6
+    (multivariate_intermediate_field_property dedekind_field_criterion_13 dedekind_field_bound_2)
+
+end Corollaries_1.ArithmeticHeights_1

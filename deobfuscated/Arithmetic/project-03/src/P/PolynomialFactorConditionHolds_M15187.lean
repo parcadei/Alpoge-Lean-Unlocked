@@ -1,0 +1,16 @@
+module
+public import P.ThetaPhaseTransformation_M03777
+public import P.MatrixGroupConditionHolds_M48801
+public import P.ThetaLatticeSummandTransformationLaw_M41367
+public import P.DifferentialSubmoduleCriterion_M08474
+public import P.ContinuousMatrixSpec_M50149
+
+@[expose] public section
+
+namespace w_arith.AbelianHeights_1
+
+theorem polynomial_factor_condition_holds_1 : polynomial_factor_condition_6 :=
+  matrix_polynomial_theorem matrix_group_condition_holds theta_lattice_summand_transformation_law
+    differential_submodule_criterion continuous_matrix_spec
+
+end w_arith.AbelianHeights_1

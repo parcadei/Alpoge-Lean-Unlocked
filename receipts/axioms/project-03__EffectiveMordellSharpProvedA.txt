@@ -1,0 +1,9 @@
+'EffectiveMordellSharpProofA.absolute_log_height_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveMordellSharpProofA.logarithmic_radical_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveMordellSharpProofA.all_fields_at_eq_2' does not depend on any axioms
+'EffectiveMordellSharpProofA.slope_two_with_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveMordellSharpProofA.abc_slope_one_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveMordellSharpProofA.mordell_field_term_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveMordellSharpProofA.mordell_all_degrees_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveMordellSharpProofA.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveMordellSharpProofA.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]

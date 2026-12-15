@@ -1,0 +1,15 @@
+import P.ModularPrimeConditionHolds_M78325
+import P.SixteenMulPowLe_M15264
+import P.PrimeModularRelation_M28769
+import P.FiniteResidueCriterion_M33051
+import P.PrimeResidueClassTheorem_M68042
+import P.PrimeModularRelation_M29501
+import P.PrimeResidueConditionHolds_M00409
+
+open Filter Topology
+open scoped NNReal BigOperators
+noncomputable section
+namespace w_arith.E.PrimeSums
+open Ari_102 Ari_102.number_field_zeta_condition Ari_102.number_field_zeta_condition.scale_lift_block_sum_laws MetricCone
+
+end w_arith.E.PrimeSums

@@ -1,0 +1,83 @@
+import P.ModelLiftingPrinciples_M94525
+import P.ValuationGrowthOfAuxiliaryBounds_M16748
+import P.SchemeMorphismCriterion_M18439
+import P.GeometricFieldPrinciple_M80570
+import P.ExistsContinuousLinearEquivUniformizat_M11045
+import P.FinitePrefixPermutation_M09193
+import P.GeometricNaturalNumberPrinciple_M58595
+import P.NumberFieldExtensionPrinciple_M29363
+import P.SchemeGeometryPrinciple_M87217
+import P.HolomorphicBoundOfPolynomialMul_M98766
+import P.HolomorphicBoundOfPolynomialMul_M15919
+import P.SchemeSubmoduleTests_M21386
+import P.PowMulMemOfSpanMulLe_M78550
+import P.ValuationComapLtOneIffMapLtOne_M26340
+import P.IntermediateFieldGeometryTests_M45070
+import P.ReductionHypothesisHolds_M46775
+import P.ArithmeticGeometryPrinciple_M44561
+import P.NumberFieldGeometryTests_M19105
+import P.NumberFieldValuationPrinciple_M63240
+import P.ValueNeZeroIffIsUnitAt_M26485
+import P.LogDivLeSumPosLog_M93438
+import P.ThetaEqBaseMulEval_M52262
+import P.ValuationComapLtOneIffMapLtOne_M10159
+import P.SmallRangeSpecialization_M54901
+import P.ExistsSurjectiveResidueMap_M33466
+import P.GeometricIntegralPrinciple_M32483
+import P.ThetaEqBaseMulEval_M74856
+import P.ExistsUniformTraceBound_M81896
+import P.NumberFieldGeometryPrinciple_M46598
+import P.PrimeSpecializationOfUniformizer_M43668
+import P.ScaledBallMeanLeIntegral_M30621
+import P.SchemeLocalProperty_M05879
+import P.ValuationFieldCondition_M01760
+import P.ValuationComapLtOneIffMapLtOne_M93946
+import P.ExistsBoundedLocalIdealExpansion_M85764
+import P.HypersurfaceOfFiniteTrdeg_M14236
+
+namespace w_arith.SmoothCurve_1
+namespace CyclicInvariantDivisor
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  arithmetic_geometry_eq := arithmetic_geometry_criterion
+  scheme_ring_eq := arithmetic_geometry_principle
+  scheme_over_field_eq := number_field_geometry_tests
+  scheme_ring_compatibility := scheme_submodule_tests
+  prime_result_eq := intermediate_field_geometry_tests
+  algebra_result_eq := number_field_valuation_principle
+  valuation_extension_eq_1 := valuation_extension_criterion_3
+  intermediate_valuation_compatibility_4 := reduction_hypothesis_holds_1
+  intermediate_valuation_data_eq := field_relation_of_valuation
+  integral_weight_coordinates := finite_prefix_permutation
+  valuation_restriction_eq := intermediate_field_valuation_principle_2
+  multivariate_polynomial_eq_1 := geometric_field_principle
+  polynomial_comparison_eq_1 := intermediate_field_geometric_bound
+  valuation_extension_compatibility_3 := valuation_field_condition_13
+  algebra_compatibility := valuation_extension_principle_11
+  number_field_extension_eq := number_field_extension_principle_1
+  scheme_result_eq := scheme_geometry_principle
+  finite_index_eq_2 := geometric_integral_principle
+  algebra_theorem_eq := polynomial_condition_of_valuation_extension
+  scheme_data_eq := scheme_theoretic_result
+  scheme_structure_eq := global_estimate_hypothesis_holds
+  scheme_relation_eq := scheme_local_property
+  geometric_scheme_eq := scheme_chart_criterion
+  scheme_identity_eq := scheme_morphism_criterion
+  intermediate_field_measure_eq := field_measure_principle
+  finite_set_eq := arithmetic_absolute_value_principle
+  absolute_value_result_eq := number_field_norm_principle
+  scheme_theorem_eq := scheme_structure_principle
+  natural_number_eq := geometric_number_field_principle
+  natural_number_identity := geometric_natural_number_principle
+  number_field_geometry_eq := arithmetic_scheme_principle
+  arithmetic_geometry_compatibility := number_field_geometry_principle
+
+end CyclicInvariantDivisor
+
+theorem dedekind_number_field_condition_25 : sharp_height_bound_1 := CyclicInvariantDivisor.model_lifting_principles_1.top (CyclicInvariantDivisor.bound_index witt_homogeneous_certificate.model_lifting_principles_1 core_data_of_valuation_growth)
+
+theorem sharp_mordell_conjecture_2 : sharp_mordell_bound_of_conjecture := CyclicInvariantDivisor.sharp_mordell_of_model_lifting core_data_of_valuation_growth witt_homogeneous_certificate.model_lifting_principles_1
+
+theorem finite_field_index_condition_1 : marked_curve_family_with_prescribed_values := CyclicInvariantDivisor.field_tests_of_model_lifting core_data_of_valuation_growth witt_homogeneous_certificate.model_lifting_principles_1
+
+end w_arith.SmoothCurve_1

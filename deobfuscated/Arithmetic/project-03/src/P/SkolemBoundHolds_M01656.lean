@@ -1,0 +1,54 @@
+module
+public import P.LaurentMonomialAdd_M26850
+public import P.ExpNatLeThreePow_M99021
+public import P.TwoLeSkolemPositivityBound_M55268
+public import P.FinitePlaceLeOneOfIsIntegral_M50788
+public import P.ComputableNatMul_M11277
+public import P.LaurentMinimumCriticalPointConditionHo_M65905
+public import P.PrimrecIntNatAbs_M51826
+public import P.ExistsBoundedCounterexampleCondition_M63798
+public import P.SumPowersGroupByBase_M18669
+public import P.LogHeightLeSumLogHeight_M19804
+public import P.LogProductFormulaOfMulSupportSubset_M55181
+public import P.FinitePlaceIntCastLeOne_M07896
+public import P.NormLaurentMonomialEqOne_M08495
+public import P.PolynomialMatrixBound_M50046
+public import P.PolynomialHeightPropertyHolds_M45119
+public import P.ContinuousIntermediateFieldProperty_M76888
+public import P.NumberFieldEndomorphismBijective_M79110
+public import P.ComplexExtensionBound_M53196
+public import P.ExtensionDegreeBoundConditionHolds_M42735
+public import P.FiniteNumberFieldBound_M33419
+public import P.ExpNatLeThreePow_M48616
+public import P.CyclotomicFieldProperty_M67970
+public import P.NumberFieldPolynomialBoundHolds_M00965
+public import P.FiniteMetricBound_M60438
+public import P.ExistsNumberFieldRecurrenceModel_M76481
+public import P.RecurrencePositivityOfListComputabilit_M27427
+
+public section
+
+noncomputable section
+namespace w_arith.Roth_1.Subspace_1
+
+theorem intermediate_extension_condition_9 : intermediate_extension_condition_5 :=
+  finite_set_bound_of_intermediate_field number_field_intermediate_extension cyclotomic_field_property extension_degree_bound_condition_holds
+    polynomial_height_property_holds field_polynomial_bound_condition_holds num_103 number_field_polynomial_bound_holds_4
+    number_field_polynomial_condition_holds_14 continuous_intermediate_field_property laurent_minimum_critical_point_condition_holds number_field_polynomial_condition_136
+    polynomial_matrix_bound extension_dimension_condition_holds field_degree_condition_holds
+
+theorem skolem_bound_holds_1 (A : ℕ → ℕ → ℕ → ℕ → ℕ) (C : ℕ → ℕ → ℕ) : skolem_bound_condition A C :=
+  combine_number_field_bounds A C intermediate_field_height_condition_holds cyclotomic_field_property finite_number_field_bound
+    finite_complex_configuration polynomial_bound_condition_holds num_103 field_element_bound
+    polynomial_intermediate_field_bound_1 finite_metric_bound complex_extension_bound intermediate_extension_condition_9
+
+theorem skolem_condition_holds : skolem_condition :=
+  finite_set_bound_of_extension intermediate_field_height_condition_holds cyclotomic_field_property finite_number_field_bound
+    finite_complex_configuration polynomial_bound_condition_holds num_103 field_element_bound
+    polynomial_intermediate_field_bound_1 finite_metric_bound complex_extension_bound intermediate_extension_condition_9
+    finite_set_computability
+
+theorem simple_recurrence_positivity_computable : computable_positivity_of_simple_recurrence :=
+  recurrence_positivity_of_list_computability skolem_condition_holds integer_list_computability
+
+end w_arith.Roth_1.Subspace_1

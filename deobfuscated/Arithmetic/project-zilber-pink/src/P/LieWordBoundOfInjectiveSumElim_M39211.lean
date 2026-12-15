@@ -1,0 +1,11 @@
+import P.ExistsAnalyticInverseAdd_M88610
+import P.CountableOfCommutingCubicRelation_M53981
+
+set_option autoImplicit false
+
+namespace differentiable_function_integral_estimate.J
+open SiegelGeometry BasicData
+
+theorem lie_102 : period_matrix_condition := C.countable_of_commuting_cubic_relation core_polynomial_condition_1
+
+end differentiable_function_integral_estimate.J

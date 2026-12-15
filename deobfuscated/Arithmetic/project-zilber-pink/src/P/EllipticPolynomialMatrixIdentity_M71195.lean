@@ -1,0 +1,15 @@
+import Mathlib
+import P.DetDenNeZero_M11879
+import P.FiniteTypeOfOpenFiberPoint_M90807
+import P.ArithmeticScaleBounds_M27417
+import P.DerivEqSubBaseValue_M40863
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace EllipticFunctionArithmetic.J
+
+theorem elliptic_polynomial_matrix_identity : EllipticFunctionArithmetic.J.polynomial_matrix_condition_28 :=
+  ⟨EllipticFunctionArithmetic.J.elliptic_complex_sequence_estimate, EllipticFunctionArithmetic.J.mutual_dependence_and_separation, EllipticFunctionArithmetic.J.elliptic_derivative_bound_1, EllipticFunctionArithmetic.J.analytic_differential_condition_41, EllipticFunctionArithmetic.J.polynomial_matrix_condition_holds_2⟩
+
+end EllipticFunctionArithmetic.J

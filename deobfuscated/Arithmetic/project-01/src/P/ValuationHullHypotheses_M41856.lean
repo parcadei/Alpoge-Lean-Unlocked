@@ -1,0 +1,52 @@
+import P.ValuationFieldCondition_M49808
+import P.LieWeightReductionOfValuation_M58477
+import P.ExistsColumnChoiceForDetProduct_M04023
+import P.SmoothHypersurfaceFieldCondition_M50715
+import P.ExistsRingModelOfGaloisRatFunc_M47519
+import P.FieldGroupCondition_M17242
+import P.LiftUniqueOfJacobian_M69117
+import P.FieldConditionOfEquivariantPlane_M33174
+import P.ValuationConditionOfGroupField_M60683
+import P.NaturalGroupCondition_M71615
+import P.ExistsIndexOfDistinctCoordinates_M60935
+import P.AbsoluteValueCompatibilityOfHeightCond_M74962
+import P.IntermediateFieldIntegerCondition_M79163
+import P.RationalConditionOfGeometricReduction_M45176
+import P.ContDiffClmApplyOfContDiff_M49525
+import P.MaxEntryValuationLtInverseBound_M63865
+import P.PolynomialConditionOfWeightedOrder_M34651
+import P.ValuationBoundOfWeightedOrder_M05063
+import P.PrimeSpecializationOfUniformizer_M37886
+import P.TendstoOfFlatValuationTransfer_M96518
+import P.IntegralOfHeightOne_M66952
+
+namespace SmoothHypersurfaces_1
+
+theorem valuation_hull_hypotheses : ValuationHullHypotheses where
+  structural_compatibility := valuation_field_condition_12
+  hull := lie_weight_reduction_of_valuation
+  rational_ring_identity := valuation_transfer_of_lie_reduction
+  algebra_compatibility_3 := smooth_hypersurface_field_condition
+  energy_gap_le_perturbed_norm_sq := galois_equivariant_plane_data
+  finite_type_identity_1 := field_group_condition
+  differential_continuity_2 := group_field_reduction
+  monodromy := field_condition_of_equivariant_plane
+  generation := valuation_condition_of_group_field
+  natural_group_identity := natural_group_condition
+  pointwise_stabilizer_1 := geometric_reduction_of_szpiro
+  constants := absolute_value_compatibility_of_height_condition
+  irrational := intermediate_field_integer_condition_5
+  rational_algebra_identity := rational_condition_of_geometric_reduction
+  smooth_hypersurface_condition := integer_condition_of_rational_condition
+  height_bound_of_log_estimate := weighted_order_of_valuation_extension
+  polynomial_result := polynomial_condition_of_weighted_order
+  valuation_eq := valuation_bound_of_weighted_order
+  generated := weighted_order_of_shafarevich
+
+theorem period_valuation_condition_holds : period_valuation_condition :=
+  have h := valuation_hull_hypotheses.hull valuation_hull_hypotheses.structural_compatibility
+  valuation_hull_hypotheses.smooth_hypersurface_condition (valuation_hull_hypotheses.rational_ring_identity (integral_of_height_one smooth_hypersurface_local_condition) h) valuation_hull_hypotheses.algebra_compatibility_3 (valuation_hull_hypotheses.rational_algebra_identity h
+    (valuation_hull_hypotheses.pointwise_stabilizer_1 h (valuation_hull_hypotheses.generation (valuation_hull_hypotheses.monodromy valuation_hull_hypotheses.energy_gap_le_perturbed_norm_sq (valuation_hull_hypotheses.differential_continuity_2 valuation_hull_hypotheses.finite_type_identity_1)))
+      valuation_hull_hypotheses.natural_group_identity) (valuation_hull_hypotheses.constants valuation_hull_hypotheses.structural_compatibility) valuation_hull_hypotheses.irrational)
+
+end SmoothHypersurfaces_1

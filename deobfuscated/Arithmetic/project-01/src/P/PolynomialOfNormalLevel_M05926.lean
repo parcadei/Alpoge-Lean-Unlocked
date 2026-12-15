@@ -1,0 +1,8 @@
+import P.BracketQuadraticFormLe_M91966
+set_option autoImplicit false
+namespace SmoothHypersurfaces_1.EffectiveForm_1
+open estimate_le_of_index_le.ConvexCoordinateChart
+
+theorem polynomial_of_normal_level : NormalLevelSubgroup → laurent_arithmetic_geometry_condition → substitution_and_coefficient_derivation_laws → parametric_polynomial_definability → definable_bounded_parameter_condition → definable_polynomial_specialization_bound := fun k _ _ _ f => PolynomialSpecialization_22.definable_determinant_product_equations k f
+
+end SmoothHypersurfaces_1.EffectiveForm_1

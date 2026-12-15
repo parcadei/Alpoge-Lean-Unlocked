@@ -1,0 +1,7 @@
+import P.Core_M36721
+import P.ProjectiveGeneratorsTrdegBound_M83077
+
+set_option autoImplicit false
+
+theorem PolynomialMatrix_4.polynomial_matrix_differentiability : PolynomialMatrix_4.aeval_congruence_differentiability_condition :=
+  PolynomialMatrix_4.differentiability_of_polynomial_conditions PolynomialMatrix_4.analytic_function_continuity_condition.all.1 PolynomialMatrix_4.analytic_function_continuity_condition.all.2.1 PolynomialMatrix_4.analytic_function_continuity_condition.all.2.2.1 PolynomialMatrix_4.analytic_function_continuity_condition.all.2.2.2.1 PolynomialMatrix_4.analytic_function_continuity_condition.all.2.2.2.2

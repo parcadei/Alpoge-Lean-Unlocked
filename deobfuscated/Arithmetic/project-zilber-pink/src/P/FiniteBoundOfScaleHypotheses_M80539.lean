@@ -1,0 +1,14 @@
+import P.FiniteScaleTransferElim_M69385
+import P.PolynomialCriterionOfLevelBounds_M44773
+import P.FgAdjoinAndIsTranscendenceBasis_M00601
+import P.PrimeDegreeBoundsMapCastIntMatrix_M71015
+import P.EvalTwoRelationOfAlgebraicCoefficients_M94746
+
+set_option autoImplicit false
+namespace BasicConstructions_4
+open PolynomialMethods PolynomialMethods.J PolynomialMethods.PolynomialSpan_4 CoreConstructions
+theorem finite_bound_of_scale_hypotheses_1 (h : ArithmeticDifferentials.FiniteScaleHypotheses) (p : analytic_differential_bound) : bounded_form_zilber_pink_height_bound :=
+  have o := padic_complex_valuation_partial_deriv h
+  AnalyticPolynomial_2.fin PolynomialIndex.mat_100 (finite_scale_transfer_elim h (p (PolynomialSpan_4.box_parametrization_principle.polynomial_bound_of_height_bound o) (PolynomialSpan_4.box_parametrization_principle.finite_bound_of_canonical_heights o) (PolynomialSpan_4.box_parametrization_principle.succ_mul_choose o) (PolynomialFamilyEvaluation.weierstrass_invariants_and_torsion_mem (canonical_heights_of_paired_core_1 o) (box_approximation_of_paired_core o) (finite_fiber_closure_of_paired o) polynomial_map_differential_condition.aev_100)
+    (PolynomialMatrixFamilies_1.derivation_frame_base_change (analytic_ball_condition_of_paired_core o) (analytic_matrix_condition_of_paired_core_1 o) (canonical_heights_of_paired_core_1 o) FiniteSpan.sym polynomial_map_differential_condition.aev_100) (PolynomialSpan_4.box_parametrization_principle.finite_bound_of_arithmetic_valuation o))) (finite_scale_estimate h)
+end BasicConstructions_4

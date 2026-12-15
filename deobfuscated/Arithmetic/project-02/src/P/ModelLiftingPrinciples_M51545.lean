@@ -1,0 +1,68 @@
+import P.NonvanishingOfIndependentGerms_M50853
+import P.AnalyticDifferentialIdentity_M31639
+import P.PullDifferentiableGermIff_M08172
+import P.MeasureSubmoduleIdentity_M02730
+import P.TsumDisjointedIndicatorEq_M52131
+import P.DifferentiableGermFiberSum_M13662
+import P.BoundaryControlOfCuspUnit_M12129
+import P.FinsuppMeasureAnalyticCondition_M71538
+import P.ExtendedMeasureDerivativeProperty_M53649
+import P.FiniteMeasureDerivativeCondition_M82104
+import P.SeparatedBoundaryPoints_M62655
+import P.CoordinateSpaceSubsetShiftedSpan_M01874
+import P.DifferentiableDualApply_M22183
+import P.RadicalCertificateLe_M16786
+import P.MeasureDifferentiationCondition_M79983
+import P.EventuallySiegelAlongLine_M27634
+import P.ContinuousAtSumNormSq_M28254
+import P.ContinuousMeasureComparison_M87811
+import P.ImageSpanEqPowerSpan_M75797
+import P.ExtendedMeasureAnalyticCondition_M90587
+import P.ExistsPolynomialFamilyInterpolation_M56044
+import P.ExistsCommonHomogeneousDenominator_M03401
+import P.AbsLogSizeSubLeOne_M14864
+import P.ContinuousMeasureDerivativeProperty_M61771
+import P.ExtendedMeasureProperty_M65104
+import P.CompatibleReductionLift_M98398
+import P.LocalIntegrabilityOfFrequentBound_M12823
+import P.IndepCoordinateRest_M82683
+import P.IntermediateValuationOfAtlas_M59642
+import P.ValuationExtensionOfLocalHypothesis_M83807
+import P.AnalyticDifferentiabilityLaw_M43276
+
+namespace w_arith.PolynomialLinearAlgebra_1.GeneratedSubspace
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  field_tower_derivation_property_of_uniformity := bounded_specialization
+  analytic_continuity_8 := finite_exception_analytic_bound
+  continuous_measure_estimate_1 := analytic_derivative_condition_52
+  geometric_polynomial_criterion := analytic_differentiability_law
+  differentiability_condition_13 := analytic_differentiability_condition_6
+  polynomial_property_of_reduction := intermediate_valuation_of_atlas
+  intermediate_field_condition_86 := meromorphic_differential
+  dual_polynomial_continuity_condition := differentiation_measure_principle
+  liouville := continuous_measure_comparison_1
+  polynomial_specialization_1 := polynomial_measure_derivative_property
+  measure_comparison := analytic_differentiability_estimate
+  extended_measure_bound := extended_measure_analytic_condition
+  polynomial_valuation_condition_7 := valuation_extension_of_local_hypothesis
+  meromorphic_height_condition := analytic_differential_estimate_2
+  bernstein := analytic_differential_identity_2
+  oscillation := analytic_differentiation_condition_5
+  pointwise := extended_measure_property
+  finite_index_condition_5 := measure_differentiation_condition
+  module_condition := analytic_differentiability_condition_17
+  is_algebraic_of_is_integral_adjoin := absolute_value_valuation_condition_4
+  constant_field_coordinate_derivation := continuous_measure_derivative_property
+  continuity_estimate_3 := analytic_differentiability_16
+  measure_continuity := continuous_measure_analytic_condition
+  submodule_eq_2 := measure_submodule_identity
+  finite_index_condition_30 := polynomial_measure_analytic_bound
+  homogeneous_ideal_dependence := analytic_measure_condition_10
+  polynomial_expansion_2 := polynomial_measure_differentiation
+  finite_measure_bound_6 := finite_measure_derivative_condition
+  finite_support_bound := finsupp_measure_analytic_condition
+  meromorphic_differential_condition_2 := extended_measure_derivative_property
+  polynomial_representation := analytic_differential_estimate_1
+
+end w_arith.PolynomialLinearAlgebra_1.GeneratedSubspace

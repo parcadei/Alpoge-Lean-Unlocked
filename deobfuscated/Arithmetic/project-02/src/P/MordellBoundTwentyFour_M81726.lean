@@ -1,0 +1,9 @@
+import P.MordellBoundSpec_M82784
+import P.NumberFieldPolynomialStatement_M86019
+
+namespace w_arith.SmoothCurve_1
+open PolynomialLinearAlgebra_1
+
+theorem mordell_bound_twenty_four : sharp_mordell_bound_for_function (mordell_bound_1 24) := sharp_mordell_bound_of_scaled_estimate exists_field_model_of_saturation sharp_mordell_conjecture_holds_2 sharp_mordell_bound_at_twenty_four
+
+end w_arith.SmoothCurve_1

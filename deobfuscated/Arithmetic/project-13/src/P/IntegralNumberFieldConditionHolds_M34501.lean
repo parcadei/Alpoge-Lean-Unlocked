@@ -1,0 +1,27 @@
+import P.IdealConditionOfNotMemRegion_M37887
+import P.RankExtUnit_M06613
+import P.IntegerRingProperty_M26126
+import P.ExistsJointModularModel_M30167
+import P.ExistsArithmeticThreshold_M75867
+import P.ExistsCountableCompatibleExtension_M00347
+import P.BasisCardPos_M31520
+import P.RestrictScalarsScalarMatrix_M02612
+import P.ScalarExtensionSubspaceComparison_M39597
+import P.PrimeConditionOfIntegralFamily_M08717
+import P.MatrixIndexNeTop_M17923
+import P.IdealEstimateLinearIndependence_M77753
+import P.WittCoeffZeroNeOfUnit_M60283
+
+namespace w_arith.AllDegreesForm_1
+
+theorem integral_number_field_condition_holds : integral_basis_for_product_of_integers :=
+  integer_ring_property_1 exists_joint_fractional_ideal_approximation
+    (ring_of_integers_estimate linear_independence_norm_bound_2 submodule_independence_bound linear_independence_norm_bound integer_matrix_estimate)
+
+theorem integer_ring_condition_holds : contracting_local_model_degree_condition :=
+  prime_derivative_relations integral_number_field_condition_holds finite_matrix_theorem finite_submodule_theorem finite_field_matrix_theorem number_field_matrix_theorem
+      ring_of_integers_field_theorem number_field_prime_condition_holds_3
+    prime_matrix_theorem prime_distribution_condition_holds_1 prime_integrality_theorem number_field_prime_theorem arithmetic_prime_theorem prime_linear_independence_theorem integers_prime_property
+        local_matrix_contraction_of_integral_basis exists_integral_basis_data
+
+end w_arith.AllDegreesForm_1

@@ -1,0 +1,48 @@
+import P.ModelLiftingPrinciples_M66158
+import P.DifferentialContinuityOfContraction_M68599
+import P.IsQuotientCoveringMapOfFibers_M17861
+import P.MeromorphicGrowthPrinciple_M14592
+import P.MeasureComparisonOfEqualProjections_M74092
+import P.ContinuityCondition_M83372
+import P.ContinuityEstimate_M87667
+import P.BoundaryChartCoordinate_M00440
+import P.MeromorphicUnitAtCuspOfRegular_M50393
+import P.MeromorphicUnitAtCuspOfRegular_M71639
+import P.BoundaryChartCoordinate_M33445
+import P.ComplexGroupContinuity_M29824
+import P.ExistsCommonNumberField_M97419
+import P.IntegerContinuityProperty_M17026
+import P.MemSupportOfLocalRestriction_M06865
+import P.AnalyticContinuationBound_M12113
+import P.CoreCompatibilityTheorem_M31857
+import P.ExistsDifferentiableFactor_M90714
+import P.GrowthExponentUnique_M97722
+import P.DifferentiableMvPolynomialEval_M28881
+
+namespace w_arith.PolynomialLinearAlgebra_1.FiltrationBreakpoints
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  discriminant_and_growth_bounds := dedekind_norm_condition_25
+  meromorphic_condition := meromorphic_growth_principle
+  continuous_integrable_eq := continuous_integrability_property
+  filter_eq_1 := continuity_condition_8
+  continuous_measure_eq := continuity_estimate_1
+  meromorphic_continuity_eq := meromorphic_covering_criterion
+  submodule_continuity_eq := continuous_submodule_property
+  continuous_map_eq := differentiability_continuity_property_1
+  continuous_function_eq := core_existence_1
+  complex_continuity_eq := complex_group_continuity
+  topological_group_condition_1 := complex_lifting_property
+  continuity_condition := integer_continuity_property
+  differential_continuity_law := differentiable_continuation_condition
+  analytic_continuity_eq_2 := analytic_continuation_bound_2
+  meromorphic_analytic_eq := core_compatibility_theorem
+  metric_eq := analytic_differentiation_principle_2
+  finite_index_eq := continuity_for_finite_sets
+  ennreal_nnreal_eq := analytic_compatibility_criterion
+
+theorem polynomial_and_valuation_bounds (exists_bihomogeneous_coordinates : EquivariantRadialContraction) : MeromorphicLevelBounds :=
+  meromorphic_level_bounds_of_lifting exists_bihomogeneous_coordinates Order.model_lifting_principles_1 (DenseRationalPlaceSystem.differentiability_continuity_1 exists_bihomogeneous_coordinates) (DenseRationalPlaceSystem.differentiability_estimate_1 exists_bihomogeneous_coordinates
+    (DenseRationalPlaceSystem.complex_differentiability_condition_holds exists_bihomogeneous_coordinates.bound_index.analytic_ball_subalgebra exists_bihomogeneous_coordinates.differentiability_condition_13 DenseRationalPlaceSystem.continuous_differentiability_condition_holds)) model_lifting_principles_1
+
+end w_arith.PolynomialLinearAlgebra_1.FiltrationBreakpoints

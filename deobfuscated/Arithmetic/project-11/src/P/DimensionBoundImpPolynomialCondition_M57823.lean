@@ -1,0 +1,45 @@
+import P.DimensionBoundLowerEstimates_M02176
+import P.LogMulLeOfFactorialBound_M85093
+import P.PolynomialSpecializationCondition_M36574
+import P.WittProdCoeffZero_M47548
+import P.WeightSingleRelation_M22246
+import P.PolynomialDegreeEstimate_M61144
+import P.ExistsBoundedLocalIdealExpansion_M74519
+import P.PolynomialAuxiliaryCondition_M87120
+import P.WittCoordinateConstantCoeff_M22415
+import P.LogFormSizeNonneg_M10971
+import P.WeightEqSumCoordinates_M09670
+import P.KappaSquareBound_M33124
+import P.PolynomialModelProperty_M07083
+import P.TorsionActionNonneg_M11173
+import P.ComputableSub_M45235
+import P.PolynomialEliminationConditionHolds_M16800
+import P.PrimitiveRecursiveBoundSpec_M68965
+
+namespace ExplicitBounds_1.PolynomialGrowthBounds
+open w_arith w_arith.Roth_1
+
+theorem dimension_bound_imp_polynomial_condition : admissible_growth_condition dimension_bound degree_growth_condition_with_real_parameter :=
+  polynomial_condition_of_auxiliary_bounds polynomial_degree_condition_52 weighted_index_estimate
+      polynomial_degree_estimate_7 polynomial_absolute_value_condition_9
+    polynomial_specialization_condition_77 prime_coordinate_condition_2 prime_moment_estimate polynomial_degree_estimate_15
+    polynomial_parameter_condition_12 polynomial_auxiliary_condition polynomial_moment_estimate
+
+theorem polynomial_condition_of_bound {B : ℕ → ℕ} (hB : polynomial_bound_condition B) : binary_bound_condition (scaled_degree_growth_bound (tower_degree_bound_1
+    B)) :=
+  polynomial_bound_of_reduction hB dimension_bound_imp_polynomial_condition polynomial_model_property polynomial_complexity_condition_holds_1
+    polynomial_elimination_condition_holds_11
+
+theorem computable_of_bound_condition {B : ℕ → ℕ} (hB : polynomial_bound_condition B) (coordinate_transform : Computable B) : ridout_approximation_condition :=
+  computable_bound_of_polynomial_estimates hB coordinate_transform computable_parameter_bound dimension_bound_imp_polynomial_condition polynomial_model_property
+    polynomial_complexity_condition_holds_1 polynomial_elimination_condition_holds_11
+
+theorem polynomial_condition_primitive_recursive : binary_bound_condition (scaled_degree_growth_bound (tower_degree_bound_1 natural_parameter_bound_1)) :=
+  polynomial_condition_of_bound primitive_recursive_bound_spec
+
+theorem computable_auxiliary_bound : ridout_approximation_condition :=
+  computable_of_bound_condition primitive_recursive_bound_spec primrec_nat_bound.to_comp
+
+theorem auxiliary_polynomial_condition_4 : effective_ridout_bound_1 := polynomial_bound_of_uniform_bound polynomial_condition_primitive_recursive
+
+end ExplicitBounds_1.PolynomialGrowthBounds

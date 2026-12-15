@@ -1,0 +1,8 @@
+module
+
+public import P.Core_M34333
+public import P.ProjectivePairBound_M35418
+public import P.ScaledSumEqIntervalIntegral_M79838
+public import P.NormalizedMomentBounds_M89833
+public import P.SiegelFamilyUniformBound_M38226
+public import P.ExistsNeZeroNeOne_M40200

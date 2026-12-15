@@ -1,0 +1,7 @@
+import P.ValuationPowDegreeLeOfTotalDegreeLe_M91619
+
+namespace ProjectiveVarieties_1.F
+
+theorem fixed_degree_of_ideal_conditions : ProperReductionHypotheses → exists_ideal_generation_bound_of_hom → number_field_valuation_condition_189 → FixedDegree_1 := HomogeneousPresentation.fixed_degree_of_valuation_conditions
+
+end ProjectiveVarieties_1.F

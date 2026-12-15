@@ -1,0 +1,6 @@
+import P.ExistsIntegralAdjointSeparator_M59745
+import P.WeightPairingOfTwistedConjugacy_M52665
+
+namespace finite_scale_index.polynomial_differentiation_condition_1.J
+theorem exists_bounded_rational_witness (h : Z.valuative_matrix_condition_2) : valuative_matrix_condition_2 := h
+end finite_scale_index.polynomial_differentiation_condition_1.J

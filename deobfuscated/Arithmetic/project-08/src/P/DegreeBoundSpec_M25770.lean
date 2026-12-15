@@ -1,0 +1,11 @@
+import P.ExistsBoundedIntegralVectors_M46015
+import P.DifferentialMembershipIff_M38697
+
+namespace w_arith.SmoothCurve_1
+open CurveBounds_1
+
+theorem degree_bound_spec : uniform_mordell_count_bound degreeBound_1 := mordell_bound_of_growth differential_membership_iff ackermann_growth_condition
+
+theorem strong_bound_spec : uniform_mordell_bound_2 strongBound_1 := uniform_mordell_bound_of_cm_and_growth differential_membership_iff intermediate_field_growth_strong_bound
+
+end w_arith.SmoothCurve_1

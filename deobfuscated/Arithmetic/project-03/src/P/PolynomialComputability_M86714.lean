@@ -1,0 +1,39 @@
+import P.ComputablePolynomialProperty_M24323
+import P.RidoutBoundNonneg_M02091
+import P.RidoutBoundTwo_M11013
+import P.PolynomialSystemConditionHolds_M24449
+import P.PolynomialConditionOfPrimeBound_M95229
+import P.WeightEqHeadAddSum_M35427
+import P.VolumeCoordinateBox_M38481
+import P.FiniteMeasureCondition_M89663
+import P.RidoutBoundEqEval_M48624
+
+namespace w_arith.Roth_1
+
+theorem polynomial_computability_1 : polynomial_bound_condition_1 :=
+  polynomial_estimate_of_prime_ideal multivariate_polynomial_criterion_29 ridout_polynomial_estimate computable_real_bound real_finset_estimate_1
+    (polynomial_condition_of_prime_bound_1 (prime_estimate_of_volume_bounds weighted_simplex_volume_bound finite_measure_condition_34)) multivariate_polynomial_reduction_1 absolute_value_polynomial_estimate_2 multivariate_polynomial_bound_18 finite_prime_polynomial_bound_2 prime_polynomial_criterion_5
+    polynomial_rank_estimate multivariate_polynomial_criterion_43 polynomial_specialization_condition_holds_5 polynomial_estimate_holds_1 multivariate_estimate (polynomial_condition_of_prime polynomial_specialization_condition_holds_5) multivariate_polynomial_identity_13
+
+theorem polynomial_conditions_jointly : ridout_approximation_condition_1 ∧ ridout_height_condition ∧ ridout_exponent_condition ∧ effective_ridout_condition_2 ∧ ridout_bound_condition :=
+  joint_polynomial_estimates arithmetic_polynomial_holds ConstantTuple_1.finite_list_size_bound polynomial_computability_1 computable_polynomial_property binary_form_size_of_approximation polynomial_log_bound_2 admissible_polynomial_bound_of_admissible_bound polynomial_height_property_1
+    (polynomial_condition_of_ridout_cubic ridout_form_cubic) polynomial_system_condition_holds_3
+
+theorem ridout_bounds_of_polynomial_bound {B : ℕ → ℕ} (hB : polynomial_bound_condition B) :
+    ridout_binary_size_spec (iterated_degree_bound_of_growth_function B) ∧ effective_ridout_bound (iterated_degree_bound_of_growth_function B) ∧ ridout_constant_spec (iterated_degree_bound_of_growth_function B) ∧ RidoutWith_1 (derived_uniform_bound (iterated_degree_bound_of_growth_function B)) ∧
+      ridout_bound_at_reciprocal_successors (iterated_degree_bound_3 (iterated_degree_bound_of_growth_function B)) :=
+  iterated_degree_bound_spec hB polynomial_computability_1 computable_polynomial_property binary_form_size_of_approximation polynomial_log_bound_2 admissible_polynomial_bound_of_admissible_bound polynomial_height_property_1
+    (polynomial_condition_of_ridout_cubic ridout_form_cubic) polynomial_system_condition_holds_3
+
+theorem computable_bound_conjunction {B : ℕ → ℕ} (hB : polynomial_bound_condition B) (coordinate_transform : Computable B) : ridout_local_condition ∧ ridout_bound_spec ∧ effective_ridout_conjecture :=
+  joint_effective_estimates hB coordinate_transform computability_criterion_6 polynomial_computability_1 computable_polynomial_property binary_form_size_of_approximation polynomial_log_bound_2 admissible_polynomial_bound_of_admissible_bound polynomial_height_property_1
+    (polynomial_condition_of_ridout_cubic ridout_form_cubic) polynomial_system_condition_holds_3
+
+theorem iterated_degree_bound_properties :
+    ridout_binary_size_spec (iterated_degree_bound_of_growth_function E.constantZero_1) ∧ effective_ridout_bound (iterated_degree_bound_of_growth_function E.constantZero_1) ∧ ridout_constant_spec (iterated_degree_bound_of_growth_function E.constantZero_1) ∧ RidoutWith_1 (derived_uniform_bound (iterated_degree_bound_of_growth_function E.constantZero_1)) ∧
+      ridout_bound_at_reciprocal_successors (iterated_degree_bound_3 (iterated_degree_bound_of_growth_function E.constantZero_1)) :=
+  ridout_bounds_of_polynomial_bound zero_family_admissible
+
+theorem computability_conditions_jointly : ridout_local_condition ∧ ridout_bound_spec ∧ effective_ridout_conjecture := computable_bound_conjunction zero_family_admissible computable_zero
+
+end w_arith.Roth_1

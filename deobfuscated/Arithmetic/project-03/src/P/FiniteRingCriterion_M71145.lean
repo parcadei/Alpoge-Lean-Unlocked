@@ -1,0 +1,83 @@
+module
+public import P.ComplexConditionAboveCard_M60617
+public import P.ProjectivePolynomialConditionHolds_M02264
+public import P.CoboundaryPreservesTwistAndRaisesDegre_M17331
+public import P.FinitePolynomialFamilyCriterion_M58668
+public import P.FiniteRingFamilyCriterion_M27269
+public import P.FiniteComplexCriterion_M53074
+public import P.FinsuppFinsetCondition_M93698
+public import P.FiniteFamilyCondition_M95045
+public import P.PolynomialRingHomPreservesHomogeneity_M48266
+public import P.ExponentToIntInjective_M95704
+public import P.FiniteProjectivePolynomialCondition_M10146
+public import P.GradedComplexLifting_M52464
+public import P.FgAdjoinAndIsTranscendenceBasis_M00379
+public import P.FiniteRingProperty_M34127
+public import P.ProjectiveFlatnessCriterionHolds_M73762
+public import P.FiniteRingPolynomialCriterion_M83772
+public import P.FlatSubmoduleOfFlatQuotient_M09974
+public import P.HomogeneousComponentMulLeft_M91196
+public import P.ProjectivePolynomialCriterion_M04930
+public import P.FiniteIdealCriterion_M57021
+public import P.HomogeneousComponentMulLeft_M58121
+public import P.ProjectivePolynomialCondition_M40105
+public import P.CoeffHomogeneousComponent_M38341
+public import P.IntegerWeightPair_M85020
+public import P.GroupRingConditionHolds_M19484
+public import P.IdealMembershipOfRenameSpan_M48230
+public import P.ExponentToIntInjective_M39529
+public import P.ExistsFiniteHomogeneousGenerators_M39765
+public import P.PolynomialTensorMapConditionHolds_M83338
+public import P.ExponentToIntInjective_M31362
+public import P.ValuationPowApplyEq_M41879
+public import P.HomogeneousVanishing_M65113
+
+@[expose] public section
+
+universe u
+
+namespace w_arith.AbelianHeights_1.curve_open_pair_data
+
+theorem finite_family_condition_holds : finite_family_condition_4.{u} :=
+  finite_family_condition_29 finite_complex_criterion finsupp_finset_condition
+
+theorem finite_ring_condition_2 : projective_relation_condition.{u} :=
+  finite_face_sum_identity projective_polynomial_condition_holds coboundary_preserves_twist_and_raises_degree
+    finite_polynomial_family_criterion_1 finite_ring_family_criterion
+    (finite_projective_polynomial_condition finite_family_result)
+    (projective_polynomial_criterion finite_polynomial_condition_1 finite_family_result) finite_family_condition_holds
+
+theorem finite_ring_criterion_3 : projective_noetherian_condition.{u} :=
+  finite_ring_condition_of_difference_bounds finite_ring_condition_2 finite_family_condition_holds coboundary_preserves_twist_and_raises_degree
+
+theorem finite_ring_relation : projective_polynomial_hypothesis.{u} := finite_ring_condition_of_joint_bound finite_ring_criterion_3
+
+theorem finite_ring_bound : eventual_base_change_cochain_criterion.{u} := finite_ring_estimate_of_joint_bound finite_ring_criterion_3
+
+theorem finite_ring_property_1 : projective_polynomial_estimate.{u} :=
+  projective_polynomial_condition_14 finite_ring_property projective_flatness_criterion_holds finite_ring_polynomial_criterion
+    group_ring_submodule_condition
+
+theorem finite_ring_criterion : projective_coordinate_bound_2.{u} :=
+  projective_polynomial_criterion_4 projective_flatness_criterion_holds finite_ring_polynomial_criterion
+
+theorem finite_ideal_criterion_3 : projective_homogeneity_condition.{u} := finite_ideal_criterion_1
+
+theorem ring_algebra_criterion : projective_vanishing_condition.{u} :=
+  projective_polynomial_criterion_2 projective_flatness_criterion_holds finite_ring_polynomial_criterion
+
+theorem finite_projective_criterion : projective_elimination_condition.{u} := projective_polynomial_condition_4 finite_ring_property
+
+theorem polynomial_relation_condition_4 : exists_twisted_complex_extension.{u} :=
+  projective_polynomial_bound_4 graded_polynomial_decomposition
+
+theorem polynomial_bound_condition_2 : polynomial_atlas_condition_12.{u} :=
+  polynomial_bound_of_chain_preimage finite_ring_relation laurent_polynomial_result
+    (graded_polynomial_property_2 group_ring_condition_holds)
+
+theorem polynomial_identity_property : polynomial_tensor_condition_1 :=
+  polynomial_condition_of_empty_case finite_ring_bound polynomial_bound_condition_2
+    (homogeneous_ideal_presentation polynomial_relation_condition_4) finite_ring_property_1 polynomial_tensor_map_condition_holds
+    homogeneous_polynomial_principle polynomial_structure_theorem homogeneous_vanishing
+
+end w_arith.AbelianHeights_1.curve_open_pair_data

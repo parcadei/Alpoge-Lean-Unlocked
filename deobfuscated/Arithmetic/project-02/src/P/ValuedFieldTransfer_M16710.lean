@@ -1,0 +1,8 @@
+import P.ProjectiveLinearCombinationNeZero_M52355
+import P.ModelLiftingPrinciples_M58971
+
+namespace w_arith.respects_degree_bound
+
+theorem valued_field_transfer : padic_complex_valuation_condition := ValuationRestriction_15.interfield_of_valuation uniform_bombieri_lang.valuation_ideal_condition_holds
+
+end w_arith.respects_degree_bound

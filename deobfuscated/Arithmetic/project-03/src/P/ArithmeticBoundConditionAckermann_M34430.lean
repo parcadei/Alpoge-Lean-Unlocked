@@ -1,0 +1,39 @@
+import P.IndicatorPairDecomposition_M71979
+import P.ProjectiveWeierstrassPolynomialPrime_M92348
+import P.WeightedHomogeneousNegCoordinate_M57189
+import P.ExistsCurveDerivationBound_M21213
+import P.NonsingularOfDiscriminantNeZero_M58582
+import P.EvalSmulOfHomogeneousTernary_M14877
+import P.AffineModelOfProperFlat_M86639
+import P.WittFiltrationFinsetProd_M87862
+import P.GermPullbackConstant_M87413
+import P.CurveDiscriminantEqOne_M02628
+import P.LinearIndependentScalarTower_M51309
+
+namespace w_arith.NatBounds.NaturalBounds
+open w_arith.AbelianHeights_1 w_arith.AbelianHeights_1.Neron_1 w_arith.AbelianHeights_1.Dual w_arith.NatBounds.ArithmeticEstimates
+
+theorem arithmetic_bound_condition_ackermann : ternary_arithmetic_bound_condition fun g n d => ack 28 (g + n + d + 5) :=
+  core_condition_gimel_holds dual_valued_subspace_axioms dual_additive_lattice_condition dual_integral_subgroup_condition dual_extends_number_field_embedding dual_polynomial_continuity_condition log_height_embedding_le dual_has_class_group_bound dual_ideal_norm_bound exists_uniform_affine_relation_bound small _ _ _ _ _ _
+    dedekind_uniform_bounds_ackermann (fun g n => ⟨trace_constant_pos g n, (((by decide : Even 8).mul_right _).mul_right _), dvd_mul_left _ _⟩)
+    uniform_threshold_bounds_log_square lang_silverman_bound_ackermann fun g n d => ⟨matrix_bound_add_level_bound_succ_le_ack g n d, le_rfl⟩
+
+theorem dedekind_field_condition_holds_5 : equivariant_family_dedekind_field_condition :=
+  number_ring_condition_holds_1 number_ring_factorization_holds number_field_ideal_estimate_holds height_condition_dedekind
+
+theorem uniform_degree_condition_ackermann : uniform_degree_condition_3 fun g n d => ack 28 (g + n + d + 5) :=
+  (core_condition_daleth_holds exists_scalar_transform_of_homogeneous dedekind_field_condition_holds_5 _ arithmetic_bound_condition_ackermann).1
+
+theorem height_bound_condition_ackermann : uniform_height_bound_condition_1 fun g n d => ack 28 (g + n + d + 5) :=
+  (core_condition_daleth_holds exists_scalar_transform_of_homogeneous dedekind_field_condition_holds_5 _ arithmetic_bound_condition_ackermann).2
+
+theorem height_bound_conjecture_holds : height_bound_conjecture := abstract_core_condition_holds dual_additive_lattice_condition dual_regular_model_uniqueness exists_uniform_affine_relation_bound small _ _ dedekind_uniform_bounds_ackermann
+
+theorem field_descent : number_field_descent_condition_1 :=
+  auxiliary_bound_condition_holds_1 dual_additive_lattice_condition dual_integral_subgroup_condition dual_polynomial_continuity_condition exists_uniform_affine_relation_bound small (arithmetic_specialization_condition_holds dual_intermediate_valuation_restriction dual_valued_subfield_condition dual_additive_lattice_condition dual_extends_number_field_embedding discriminant_and_growth_bounds)
+    dedekind_field_condition_holds_5 _ _ _ dedekind_uniform_bounds_ackermann height_bound_condition_ackermann
+
+theorem intermediate_number_field_condition_holds_1 : intermediate_number_field_condition_7 :=
+  weierstrass_point_property projective_point_condition_holds projective_weierstrass_point_condition_holds has_projective_point_holds projective_point_condition_holds_1 projective_weierstrass_criterion_holds smooth_weierstrass_chart_holds unit_discriminant_of_bounded_representation
+
+end w_arith.NatBounds.NaturalBounds

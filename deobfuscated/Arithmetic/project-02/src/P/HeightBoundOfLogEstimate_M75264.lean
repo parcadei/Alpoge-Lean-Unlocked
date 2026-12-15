@@ -1,0 +1,10 @@
+import P.ModelLiftingPrinciples_M76995
+import P.FinitePolynomialStatement_M53667
+import P.AbsoluteValueCondition_M11845
+
+namespace w_arith.PolynomialLinearAlgebra_1
+
+theorem height_bound_of_log_estimate : exceptional_place_bound ∧ bounded_bad_places_discriminant ∧ odd_degree_large_discriminant_root_gap ∧ odd_degree_root_approximation :=
+  weighted_order_bound.model_lifting_principles_1.top DenseRationalPlaceSystem.finite_polynomial_statement DenseRationalPlaceSystem.absolute_value_condition_6
+
+end w_arith.PolynomialLinearAlgebra_1

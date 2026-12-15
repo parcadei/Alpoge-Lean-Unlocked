@@ -1,0 +1,15 @@
+import Mathlib
+import P.ExistsQuarticDuplicationMatrix_M49064
+import P.DetDenNeZero_M11879
+import P.RationalBoxApproximationHolds_M29849
+import P.PrimeSpecializationOfUniformizer_M81713
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace EllipticFunctionArithmetic.E
+
+theorem elliptic_finite_index_bound : EllipticFunctionArithmetic.E.pair_constraint_subpower_count :=
+  EllipticFunctionArithmetic.E.elliptic_polynomial_relation_1 EllipticFunctionArithmetic.P.exists_embedding_of_discriminant_dvd EllipticFunctionArithmetic.J.polynomial_matrix_criterion_1 EllipticFunctionArithmetic.J.modular_polynomial_transform EllipticFunctionArithmetic.J.modular_matrix_polynomial_relation EllipticFunctionArithmetic.H.polynomial_derivative_estimate
+
+end EllipticFunctionArithmetic.E

@@ -1,0 +1,17 @@
+module
+public import P.WeightedBasisChangeBound_M68620
+public import P.DedekindBoundOfNumberRingCondition_M76820
+public import P.MapPowAndAevalOfMapMulRight_M33518
+
+@[expose] public section
+
+namespace w_arith.scalar_extension_condition_1
+
+theorem frame_pole_hypotheses_hold : FramePoleHypotheses :=
+  ⟨FramePoleData.prime_polynomial_family, FramePoleData.prime_field_polynomial_family, FramePoleData.finite_polynomial_absolute_value, FramePoleData.polynomial_absolute_value_estimate, FramePoleData.polynomial_family_log_bound, FramePoleData.number_field_polynomial_family,
+    FramePoleData.polynomial_family_absolute_value⟩
+
+theorem dedekind_of_polynomial_bound_1 (h : padic_number_field_polynomial_condition) : effective_shafarevich_condition :=
+  dedekind_bound_of_number_ring_condition (number_ring_of_frame_poles h frame_pole_hypotheses_hold)
+
+end w_arith.scalar_extension_condition_1

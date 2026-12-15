@@ -1,0 +1,14 @@
+import P.VanishingOfOppositeLinearForms_M23309
+import P.ArithmeticPolynomialHolds_M18306
+import P.FiniteListSizeBound_M95937
+import P.BlockSizeSpec_M62478
+import P.IdealComplexityFieldBound_M09342
+import P.FieldTowerDerivationPropertyOfUniformi_M59609
+import P.PrimeMatrixConditionOfAux_M83757
+
+namespace w_arith
+
+theorem exists_uniform_eventual_bound : AbcStatement_1.Uniform_1 :=
+  valuation_descent_of_reduction arithmetic_polynomial_holds ConstantTuple_1.finite_list_size_bound block_size_spec F.ideal_complexity_field_bound A.prime_matrix_condition_of_aux translated_modular_norm.flat_bound_of_surjective_tests
+
+end w_arith

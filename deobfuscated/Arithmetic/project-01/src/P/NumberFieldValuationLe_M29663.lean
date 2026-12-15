@@ -1,0 +1,15 @@
+module
+public import P.ExceptionalMono_M87786
+public import P.EffectiveFormBoundMono_M96067
+public import P.CoeffZeroAeval_M95954
+public import P.PolynomialSystemProperty_M40440
+public import P.NumberFieldFintypeProperty_M51653
+
+@[expose] public section
+
+namespace w_arith.AbelianHeights_1.GradedOperatorExpansion
+
+public theorem number_field_valuation_le : bound_on_number_field_valuations :=
+  bound_on_number_field_valuations.directional_valuation_bound_of_top projective_polynomial_condition_17 homogeneous_form_condition polynomial_system_property_8 number_field_fintype_property
+
+end w_arith.AbelianHeights_1.GradedOperatorExpansion

@@ -1,0 +1,17 @@
+module
+public import P.AbsoluteValueBoundOfDegreeBounds_M84765
+public import P.ResidueCongrMul_M44116
+public import P.CoefficientHeightRename_M18275
+public import P.ExistsNormalizedGenericPoint_M32782
+public import P.AevalOptionEqEval_M40535
+public import P.LogSizeLeOfNatAbsLe_M42232
+public import P.ThreeMulLeTwoPow_M45092
+
+@[expose] public section
+
+namespace w_arith.V.number_field_polynomial_2
+
+theorem specialization_condition_holds : specialization_condition_2 :=
+  absolute_value_bound_of_degree_bounds support_cardinality_bound coordinate_projection_bound_holds coefficient_bound_2 exists_bounded_vanishing_polynomial_1 total_degree_estimate logarithmic_growth_bound_4
+
+end w_arith.V.number_field_polynomial_2

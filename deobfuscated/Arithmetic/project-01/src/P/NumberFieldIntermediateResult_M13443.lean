@@ -1,0 +1,21 @@
+module
+public import P.SpecializationOfDegreeAndDerivation_M80243
+public import P.WeightedSumOnCountFibre_M71340
+public import P.AevalSubstitution_M44090
+public import P.SizeAddTwo_M96325
+public import P.PolynomialSizeBoundsMono_M16591
+public import P.GenusBoundAddThreeLe_M13160
+public import P.TwiceGenusBoundAddThreeLe_M96266
+public import P.IterateUpperBoundMono_M25541
+public import P.ContDiffClmApplyOfContDiff_M82207
+public import P.NegligibleHeightRename_M04144
+
+@[expose] public section
+
+namespace w_arith.V.number_field_polynomial_2
+open exponential_integrability_inequality
+
+theorem number_field_intermediate_result : section_frame_number_field_adjoin_condition :=
+  specialization_of_degree_and_derivation degree_preservation polynomial_identity_8 adapted_specialization iterate_weight_profile_1 unimodular_lift_bound_2 genus_power_estimate log_coefficient_bound polynomial_specialization block_evaluation_bound
+
+end w_arith.V.number_field_polynomial_2

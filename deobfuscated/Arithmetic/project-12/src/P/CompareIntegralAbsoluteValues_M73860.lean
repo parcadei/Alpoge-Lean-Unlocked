@@ -1,0 +1,2 @@
+module
+public import P.CompareIntegralAbsoluteValues_M57636

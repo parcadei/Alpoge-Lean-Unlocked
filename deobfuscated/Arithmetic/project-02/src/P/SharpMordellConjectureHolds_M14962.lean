@@ -1,0 +1,38 @@
+import P.ModelLiftingPrinciples_M13235
+import P.IntermediateIntegrality_M08930
+import P.DistSqIntegralNonnegKernel_M42503
+import P.RadicalCriteriaImplyBinaryCondition_M85166
+import P.DerivationBoundOfRegular_M72678
+import P.FiniteFamilyEstimateOfFiniteFibers_M26820
+import P.FiniteDifferentialFieldCondition_M50800
+import P.ExistsTorsionScalarTranslate_M42001
+import P.FieldAlgebraCondition_M07955
+import P.RationalShadowEstimate_M96187
+import P.CoeffMapAddHom_M79935
+import P.BoundedFiltrationSingleOne_M25034
+import P.PlaceApproximationOfNonzero_M34160
+import P.TranscendenceOfValuationChain_M96455
+import P.AdjoinTopOfBaseExtension_M56057
+import P.ContDiffClmApplyOfContDiff_M30987
+
+namespace w_arith.SmoothCurve_1
+open PolynomialLinearAlgebra_1 SublatticeShiftAndTailConditions
+
+theorem sharp_mordell_conjecture_holds_2 : pair_height_sharp_mordell_conjecture :=
+  have b := CyclicInvariantDivisor.bound_index witt_homogeneous_certificate.model_lifting_principles_1 core_data_of_valuation_growth
+  have specializes_to_endomorphism_polynomial := intermediate_field_bound_holds b (number_field_restriction_condition b) adjoin_generators_order_bounds field_algebra_condition_22 intermediate_integrality_5
+    (differential_field_condition_6 (finite_differential_field_condition radical_criteria_imply_binary_condition))
+  have exists_bihomogeneous_coordinates := CyclicInvariantDivisor.model_lifting_principles_1.scheme_data_eq b
+  sharp_mordell_of_valuation_bounds
+    (field_extension_of_arithmetic_bounds b (dedekind_valuation_bound_1 valuation_growth_of_auxiliary_bounds (base_change_auxiliary_hypothesis valuation_growth_of_auxiliary_bounds))
+      (prime_block_hypotheses.absolute_value_of_chain valuation_growth_of_auxiliary_bounds b.powers b.chain)
+      (prime_block_hypotheses.finite_valuation_of_prime valuation_growth_of_auxiliary_bounds b.powers b.chain b.valuation_condition_8
+        (prime_block_hypotheses.prime_ideal_of_chain valuation_growth_of_auxiliary_bounds b.powers b.chain b.valuation_condition_8))
+      (dedekind_arithmetic_principle b (DifferentialExactness.projective_matrix_criterion Genus_1.OppositeUnipotentFactorization.eli_100) DifferentialExactness.laurent_series_evaluation_holds valuation_operator_compatibility.LocalGermData.model_lifting_principles_1.clear specializes_to_endomorphism_polynomial))
+    (field_condition_of_witt_homogeneity b (arithmetic_intermediate_field_condition b DifferentialExactness.laurent_series_evaluation_holds specializes_to_endomorphism_polynomial)) (derivation_bound_of_regular b)
+    (field_condition_of_global_valuation_bound b exists_bihomogeneous_coordinates (CyclicInvariantDivisor.model_lifting_principles_1.scheme_relation_eq b exists_bihomogeneous_coordinates
+      (CyclicInvariantDivisor.model_lifting_principles_1.scheme_structure_eq b (CyclicInvariantDivisor.model_lifting_principles_1.algebra_theorem_eq b) exists_bihomogeneous_coordinates)) (CyclicInvariantDivisor.model_lifting_principles_1.scheme_theorem_eq b))
+
+theorem mordell_bound_hypothesis_holds : mordell_bound_hypothesis := dedekind_condition_of_model_lifting core_data_of_valuation_growth witt_homogeneous_certificate.model_lifting_principles_1 swap_compatibility_equiv
+
+end w_arith.SmoothCurve_1

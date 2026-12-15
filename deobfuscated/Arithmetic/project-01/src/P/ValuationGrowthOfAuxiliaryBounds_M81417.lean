@@ -1,0 +1,18 @@
+import P.RadicalProperties_M77293
+import P.ValuationReductionOfLocalConditions_M44265
+import P.AnalyticConditionOfHyperbolic_M61795
+import P.HypersurfaceOfDominatingBasis_M30409
+import P.ValuationBoundOfEquivariance_M32526
+import P.PrimeIdealOfGrowthBound_M29047
+import P.RadicalProperties_M40653
+
+namespace ProjectiveVarieties_1
+
+theorem atlas_reduction : AtlasReductionPrinciple := ⟨analytic_condition_of_hyperbolic, hypersurface_of_dominating_basis, prime_ideal_of_growth_bound, valuation_bound_of_equivariance⟩
+
+theorem valuation_growth_of_auxiliary_bounds {a b : ℕ} (ha : 0 < a) (hm : rational_matrix_bound a b) : (shafarevich_finiteness_3 a b ∧ Szpiro_1 a b) ∧ valuation_growth_condition_1 a b :=
+  valuation_reduction_of_local_conditions ha hm SmoothHypersurfaces_1.radical_properties SmoothHypersurfaces_1.atlas_reduction SmoothHypersurfaces_1.explicit_bounds
+    (w_arith.Hyperbolic_1.model_lifting_principles_1.polynomial_differential_data SmoothHypersurfaces_1.explicit_bounds.analytic_measure_law SmoothHypersurfaces_1.explicit_bounds.local_trivialization_of_constant_fibers)
+    (SmoothHypersurfaces_1.centralizes_rational_vector.continuity_of_analytic_condition SmoothHypersurfaces_1.centralizes_rational_vector.analytic_derivative_closure_properties) radical_ideal_criterion radical_properties radical_derivation_hypotheses atlas_reduction
+
+end ProjectiveVarieties_1

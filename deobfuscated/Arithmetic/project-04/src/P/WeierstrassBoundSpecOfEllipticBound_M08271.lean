@@ -1,0 +1,21 @@
+import P.PrimeResidueProperty_M71246
+import P.PrimeWeierstrassCondition_M33520
+import P.ArithmeticWeierstrassBound_M00114
+import P.NumberFieldIdealCondition_M31355
+import P.PrimeMatrixCondition_M53784
+import P.UniformArithmeticEstimateHolds_M33304
+import P.HeightOnePlaceCondition_M66010
+import P.LocalWeierstrassCondition_M54167
+import P.DedekindCurveCondition_M17718
+import P.WeierstrassRealBound_M16904
+
+namespace w_arith.siegel_family_valued_extension_condition.matrix_subgroup_condition
+
+open Corollaries_1.SubspaceDegree
+
+theorem weierstrass_bound_spec_of_elliptic_bound (B : ℕ → ℕ) (hB : elliptic_bound_condition B) : weierstrass_bound_spec (degreeBound_1 B) :=
+  degree_bound_of_period_condition prime_weierstrass_condition number_field_ideal_condition_8 weierstrass_real_bound_2
+    arithmetic_weierstrass_bound prime_matrix_condition_6 uniform_arithmetic_estimate_holds local_weierstrass_condition_2 height_one_place_condition_2
+    dedekind_curve_condition_2 B hB
+
+end w_arith.siegel_family_valued_extension_condition.matrix_subgroup_condition

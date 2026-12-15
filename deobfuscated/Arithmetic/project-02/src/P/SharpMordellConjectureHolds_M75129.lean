@@ -1,0 +1,55 @@
+import P.DifferentialCoordinateSystem_M44096
+import P.PointProjectionEquiv_M77025
+import P.PrimeSpecializationOfUniformizer_M82213
+import P.PrimeSpecializationOfUniformizer_M22868
+import P.FinitenessConditionHolds_M54355
+import P.ExistsHomOfPeriodMap_M08581
+import P.PrimeSpecializationOfUniformizer_M05152
+import P.PrimeSpecializationOfUniformizer_M64906
+import P.ExistsWittCoefficientsOfSupportBound_M68052
+import P.ExistsCountableCompatibleExtension_M25262
+import P.AnalyticFamilySpecialization_M47535
+import P.NumberFieldOfValuationGrowth_M57283
+import P.LaurentPresentationOfRegularFractions_M23897
+import P.RegularAtPointIffOrderPosOrZero_M38679
+import P.RegularAwayFromPoleCriterion_M46163
+import P.BijectiveSmulBasisDefault_M22205
+import P.SchemeCoreProperty_M62503
+import P.LaurentDerivativeCoeff_M47672
+import P.PrimeSpecializationOfUniformizer_M86727
+import P.ExistsChartForParameterFiber_M06752
+import P.SpecializationAtMarkedPoint_M09022
+
+namespace w_arith.SmoothCurve_1
+
+theorem prime_block_hypotheses : ModularIndependenceHypotheses where
+  modular_linear_independence_2 := modular_generator_bound_holds
+  box_space_of_identity := box_probability_space
+  absolute_value_of_box_space := integral_bound_of_continuity
+  number_field_of_growth_1 := core_reduction_condition
+  ring_of_integers_condition_6 := ring_of_integers_group_criterion
+  kobayashi_chain_of_growth := auxiliary_hypothesis_holds_1
+  valuation_growth := number_field_specialization
+  absolute_value_of_chain := local_bound_condition_holds
+  valuation_of_powers := field_closure_of_valuation
+  prime_ideal_of_chain := submodule_closure_of_tuple
+  finite_valuation_of_prime := height_comparison_condition_holds
+  field_of_growth := scheme_core_property_1
+  structural_bound := base_change_auxiliary_hypothesis
+  core_condition_21 := dedekind_valuation_bound_1
+  intermediate_integrality_of_growth := intermediate_field_geometric_condition
+  curve_condition := scheme_core_property
+  local_growth := uniformity_hypothesis_holds
+  global_growth := finiteness_condition_holds_1
+  curve_data_condition := valuation_property_2
+  growth_comparison_2 := dedekind_field_principle
+
+theorem number_field_extension_hypotheses_holds : NumberFieldExtensionHypotheses := prime_block_hypotheses.top (integral_matrix_field_laws.valuation_growth_of_auxiliary_bounds (model_lifting_principles_1.before unipotent_cell_hypotheses))
+
+theorem sharp_mordell_conjecture_holds_1 : sharp_mordell_conjecture_4 := number_field_extension_hypotheses_holds.sharp_mordell_conjecture_holds_1
+
+theorem sharp_mordell_conjecture_holds_3 : curve_base_change_condition := number_field_extension_hypotheses_holds.sharp_mordell_conjecture_holds_3
+
+theorem sharp_mordell_conjecture_holds : sharp_mordell_conjecture_6 := number_field_extension_hypotheses_holds.sharp_mordell_conjecture_holds
+
+end w_arith.SmoothCurve_1

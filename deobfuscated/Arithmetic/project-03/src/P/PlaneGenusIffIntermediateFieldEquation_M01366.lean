@@ -1,0 +1,13 @@
+import P.GenusEqIffExistsDifferentialBasis_M59770
+import P.DifferentialMembershipIff_M38697
+
+namespace w_arith.SmoothCurve_1
+open NatBounds.NumberFieldFinset_2
+
+theorem effective_growth_ack_add_five : effective_growth_condition fun b => ack 28 (b + 5) := effective_growth_of_pointwise_shafarevich_bound independence_bounds_of_model_lifting_jump fun _ d two => effective_shafarevich_bound_ackermann two d
+
+theorem uniform_mordell_bound_holds : uniform_mordell_bound_statement := uniform_mordell_bound_of_integral_lattice independence_bounds_of_model_lifting_jump scalar_extension_integral_lattice_condition
+
+theorem plane_genus_iff_intermediate_field_equation : intermediate_field_equation_condition := intermediate_field_equation_of_geometric_hyps independence_bounds_of_model_lifting_jump
+
+end w_arith.SmoothCurve_1

@@ -1,0 +1,50 @@
+import P.ValuationCriterionOfPolynomialBounds_M03307
+import P.FinsuppBoundOfSpecialization_M31079
+import P.MemWeightFiltrationMono_M47698
+import P.MulMemMulWeightFiltration_M14226
+import P.CartierImageCondition_M76262
+import P.EvalMonomialMemWeightFiltration_M48956
+import P.MemBoundedLatticePointsIff_M99496
+import P.MatrixDeterminantCondition_M85327
+import P.WeightFiltrationMulLeAddIndex_M01429
+import P.ExistsBoundedCounterexampleCondition_M58526
+import P.ExistsBoundedLocalIdealExpansion_M41491
+import P.WittVanishingMono_M52316
+import P.GradedFiltrationMem_M44856
+import P.TotalDegreePderivLeOfLeSucc_M49633
+import P.WeightIntCast_M78545
+import P.PowMemWittEvaluationSubmodule_M34452
+import P.PolynomialFiltrationMonotone_M00631
+import P.MonomialWeightSumBound_M76566
+import P.WeightedIntegralsEqDiagonal_M08237
+import P.WeightEqSumCoordinates_M23744
+import P.FiniteWeightLe_M87112
+import P.FiniteSubmoduleConditionOfField_M34690
+import P.WittAuxiliaryAlgebraCondition_M25500
+import P.ExistsCurveDerivationBound_M13545
+import P.WittShiftEqSubPow_M82675
+import P.MonomialRelationConditionHolds_M72893
+import P.ConstantDepthWeightFiltrationMono_M97778
+import P.OneMemWeightFiltration_M31799
+import P.PolynomialSubstitutionConditionHolds_M16052
+import P.MultiIndexWeightLe_M96324
+
+namespace w_arith.V
+
+open w_arith.exists_symplectic_action_with_shift.IndicatorDecomposition in
+theorem growth_duality : w_arith.exists_symplectic_action_with_shift.cartier_image_condition.GrowthDualityHypotheses :=
+  valuation_criterion_of_polynomial_bounds_1 (polynomial_relation_in_prime_char prime_ring_indicator monomial_relation_condition_holds polynomial_size_majorant prime_field_polynomial_property_2 polynomial_substitution_condition_holds_1
+    polynomial_indicator witt_polynomial_condition_holds_2 witt_coordinate_condition_holds polynomial_elimination_property_holds polynomial_reduction_bound) integral_witt_polynomial_model cartier_image_property
+    cartier_image_condition_1 clear
+
+open w_arith.exists_symplectic_action_with_shift.submodule_fg_of_finite_dimensional_containment in
+theorem symplectic_matrix_criterion : w_arith.exists_symplectic_action_with_shift.Core.matrix_determinant_condition := matrix_determinant_condition_2 finite_symplectic_action_condition
+
+open w_arith.exists_symplectic_action_with_shift.WittAuxiliaryPolynomial in
+theorem weighted_polynomial_condition_of_prime_char : ∀ (p : ℕ) [Fact p.Prime] (K : Type) [Field K] [CharP K p], witt_lift_polynomial_condition p K :=
+  fun p _ K _ _ => prime_field_specialization_3 p K (witt_auxiliary_polynomial_law p) polynomial_substitution_condition_holds_3 (witt_auxiliary_polynomial p) (coordinate_ring_filtration p K)
+    (polynomial_relation_of_char p K) (witt_auxiliary_polynomial_condition p K) (witt_auxiliary_polynomial_property p K) (variable_substitution p K) (witt_extended_weight_bound p)
+    (witt_auxiliary_weight_bound p) (auxiliary_specialization_condition p) (witt_polynomial_bound p) (finite_submodule_condition_of_field K) (witt_auxiliary_algebra_condition p K)
+    (prime_characteristic_polynomial_criterion p K)
+
+end w_arith.V

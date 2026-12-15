@@ -1,0 +1,39 @@
+import P.ArithmeticConditionOfSymplecticShift_M17433
+import P.PolynomialDimensionBoundPos_M05114
+import P.DedekindOfArithmeticPolynomial_M03195
+import P.AuxiliaryPropertyHolds_M73841
+import P.DedekindConditionOfLangSilverman_M54035
+import P.LogRootDiscriminantOfGalois_M99537
+import P.GaloisExtensionProperty_M79074
+import P.NumberFieldExtensionCriterion_M59188
+import P.GeometricDifferentialConditionHolds_M73892
+import P.RamificationIndexOfFixedField_M91717
+import P.DedekindFieldProperty_M51481
+
+namespace w_arith.AbelianHeights_1
+
+theorem number_field_extension_theorem : intermediate_field_condition_98 :=
+  NumberFieldEmbeddings_1.number_field_intermediate_property_1
+
+theorem polynomial_bound_of_arithmetic_condition (hP : polynomial_condition_over_number_field_1) : level_log_height_bound :=
+  polynomial_estimate_of_arithmetic_condition hP auxiliary_property_holds
+
+theorem lang_bound_of_arithmetic (hC : w_arith.exists_symplectic_action_with_shift.Core.finite_family_finiteness_condition) (hP : polynomial_condition_over_number_field_1) :
+    lang_silverman_constant_discr_bound :=
+  lang_silverman_of_polynomial_bound (arithmetic_condition_of_symplectic_shift hC) (polynomial_bound_of_arithmetic_condition hP)
+
+theorem number_field_condition_of_arithmetic_polynomial (hC : w_arith.exists_symplectic_action_with_shift.Core.finite_family_finiteness_condition)
+    (hP : polynomial_condition_over_number_field_1) : number_field_polynomial_condition_130 :=
+  polynomial_condition_of_lang_silverman (lang_bound_of_arithmetic hC hP)
+
+theorem dedekind_field_of_arithmetic_polynomial (hC : w_arith.exists_symplectic_action_with_shift.Core.finite_family_finiteness_condition) (hP : polynomial_condition_over_number_field_1) :
+    lang_silverman_bound_by_bad_primes :=
+  dedekind_field_of_matrix_condition (lang_bound_of_arithmetic hC hP) NumberFieldEmbeddings_1.number_field_height_one_theorem
+    NumberFieldEmbeddings_1.number_field_extension_criterion number_field_extension_theorem
+    NumberFieldEmbeddings_1.geometric_differential_condition_holds
+
+theorem dedekind_arithmetic_of_finite_action (hC : w_arith.exists_symplectic_action_with_shift.Core.finite_family_finiteness_condition) : theta_height_bound_by_prime_set_height :=
+  dedekind_arithmetic_of_galois_extension (arithmetic_condition_of_symplectic_shift hC) NumberFieldEmbeddings_1.dedekind_field_property_10
+    galois_extension_property
+
+end w_arith.AbelianHeights_1

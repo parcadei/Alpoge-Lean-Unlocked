@@ -1,0 +1,11 @@
+import P.ValuedDerivationEstimate_M33287
+import P.GenericFiberRelationsPerm_M75336
+import P.QuadrupleNormPerm_M59951
+import P.ExistsQuarticDuplicationMatrix_M25561
+
+namespace w_arith.LevelSeven_1
+
+theorem valuation_polynomial_estimate_1 : local_polynomial_estimate := valuation_field_property_holds (valuation_condition_imp_extension valued_derivation_condition_holds) valuation_field_condition_holds_2 valuation_field_criterion_2 valued_derivation_condition_holds
+theorem polynomial_valuation_bound_4 : global_polynomial_estimate := polynomial_criterion_of_field_criterion valued_derivation_condition_holds
+
+end w_arith.LevelSeven_1

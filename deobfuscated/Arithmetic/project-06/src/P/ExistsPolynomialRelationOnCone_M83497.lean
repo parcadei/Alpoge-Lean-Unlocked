@@ -1,0 +1,10 @@
+import P.MordellTheorem_M48073
+import P.ArithmeticParameterEstimate_M49836
+import P.IntermediateNumberFieldCriterion_M21486
+import P.WeightedPolynomialHom_M63698
+
+namespace w_arith.IntegralPoints_1.AllDegrees_1
+
+theorem exi_130 : Siegel_1 := siegel_of_weighted_submodule uniform_coordinate_bound_holds intermediate_number_field_criterion weighted_polynomial_hom
+
+end w_arith.IntegralPoints_1.AllDegrees_1

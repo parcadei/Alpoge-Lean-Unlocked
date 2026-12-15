@@ -1,0 +1,30 @@
+module
+
+public import P.PrimePolynomialSystemEstimate_M74529
+public import P.PrimeCongruence_M02886
+public import P.LiftedBasisScaleColumn_M01981
+public import P.PrimeModularSystemProperty_M11859
+public import P.PrimePowerCriterion_M43140
+public import P.ReindexMul_M97769
+public import P.FinitePolynomialSystemEstimate_M70838
+public import P.ConeSumCompatibility_M90457
+public import P.SmulGluedCoordinate_M68123
+public import P.EvalSingleBasis_M63133
+public import P.ReindexMul_M87098
+public import P.ExistsSurjectiveResidueMap_M92922
+public import P.WeightedMatrixConditionFinsetSum_M05622
+public import P.IndexedWeightNeZero_M56196
+public import P.WittLiftLinearizedChart_M21830
+public import P.IndexedWeightNeZero_M61966
+
+@[expose] public section
+
+noncomputable section
+namespace ExtendedRiemannHypothesis_1.PrimeReduction_3.ExactFibreBounds
+open ExtendedRiemannHypothesis_1.PrimeReduction_3
+
+theorem prime_modular_property : local_index_witness_of_congruence_lines :=
+  prime_polynomial_system_estimate prime_modular_system_property prime_power_criterion modular_residue_property_1 finite_modular_property modular_matrix_estimate_1 residue_matrix_condition_holds_6 prime_residue_condition_holds_8 residue_matrix_estimate prime_congruence_property
+    prime_residue_bound_holds_2 prime_congruence_estimate modular_prime_property congruence_at_prime prime_congruence prime_matrix_residue_theorem
+
+end ExtendedRiemannHypothesis_1.PrimeReduction_3.ExactFibreBounds

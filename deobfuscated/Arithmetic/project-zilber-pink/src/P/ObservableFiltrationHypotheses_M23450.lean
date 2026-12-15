@@ -1,0 +1,245 @@
+import Mathlib
+import P.AnalyticContinuityConditionHolds_M43954
+import P.CoeffNoneEqEval_M40251
+import P.AnalyticContinuation_M35201
+set_option autoImplicit false
+set_option linter.deprecated false
+noncomputable section
+namespace is_admissible_matrix.holds_for_admissible_forms
+open Matrix Complex Filter Topology Metric SiegelGeometry SiegelGeometry.holds_for_admissible_forms
+attribute [local instance] LieRing.ofAssociativeRing LieAlgebra.ofAssociativeAlgebra
+
+structure ObservableFiltrationHypotheses : Prop where
+  analytic_derivative_condition_47 : differential_of_continuity_and_extension
+  analytic_differentiability : derivative_hypothesis_of_differential_conditions
+  analytic_derivative_condition_11 : theta_valuation_of_analytic_differential
+  matrix_differential_condition_7 : analytic_differentiation_of_theta_valuation
+  matrix_differential_condition_2 : real_part_growth_reduction
+  analytic_differential_condition_20 : analytic_translation_condition
+  analytic_differentiability_3 : trace_sqrt_derivative_criterion
+  analytic_polynomial_condition_94 : analytic_polynomial_condition_113
+  hHT : weighted_degree_of_theta_and_valuation_data
+  matrix_polynomial_condition_4 : analytic_evaluation_condition_8
+  analytic_continuity_21 : analytic_continuity_of_differential_subfield
+  analytic_condition_12 : relation_witness_locus_of_continuation
+  analytic_polynomial_condition_89 : analytic_coefficient_condition
+  coordinate_polynomial_condition_9 : analytic_substitution_condition
+  analytic_polynomial_condition_121 : analytic_system_condition
+  torsion_points : TorsionPoints_1
+  entry_polynomial_compatibility : analytic_polynomial_of_torsion_points
+  analytic_polynomial_relation_6 : analytic_relation_condition_6
+  matrix_submodule_condition_23 : valuation_bound_apply_pair
+  matrix_polynomial_condition_8 : tensor_representation_condition
+  polynomial_coordinate_condition : tensor_subspace_condition_1
+  polynomial_relation_condition_91 : tensor_invariance_condition
+  submodule_group_condition_4 : polynomial_comparison_conclusion
+  hD0 : tensor_orbit_condition
+  multivariate_polynomial_relation_5 : tensor_span_condition
+  polynomial_condition_6 : multivariate_elimination_hypothesis
+  polynomial_compatibility : tensor_decomposition_condition
+  multivariate_polynomial_condition_84 : tensor_degree_condition
+  polynomial_compatibility_6 : tensor_uniform_bound
+  finite_index_condition_56 : height_bound_of_valuation_bound
+  intermediate_field_valuation_5 : intermediate_valuation_of_extension_and_descent
+  analytic_continuity_12 : analytic_continuation_condition_27
+  analytic_continuity_23 : continuity_bound_condition
+  continuous_parameter_dependence : analytic_extension_condition_23
+  analytic_continuity : continuous_orbit_condition
+  continuous_matrix_action : lie_extension_condition
+  analytic_continuity_17 : period_domain_condition
+  continuous_analytic_extension : polynomial_filtration_of_analytic_hypotheses
+  analytic_continuity_bound_6 : orbit_closure_condition
+  continuous_evaluation : continuous_lift_condition
+  continuous_composition : lie_action_condition
+  analytic_differentiability_6 : analytic_variation_condition
+  continuous_restriction : analytic_section_condition
+  continuous_analytic_family_1 : upper_half_plane_lift_condition
+  measure_continuity_1 : polynomial_filtration_of_measure_continuity
+  polynomial_derivative_condition_2 : continuous_differential_condition
+  finite_analytic_condition_1 : special_linear_derivative_condition
+  multivariate_polynomial_condition_20 : analytic_differential_condition_12
+  analytic_differentiability_14 : analytic_extension_condition_24
+  analytic_differentiability_13 : analytic_derivative_condition_45
+  analytic_differential_compatibility : analytic_composition_condition_4
+  analytic_regular_condition_2 : analytic_inverse_condition
+  analytic_differential_relation_2 : analytic_local_bound
+  analytic_derivative_compatibility : analytic_continuation_condition_19
+  differentiability_condition_29 : differential_rank_condition_2
+  analytic_condition_9 : analytic_coordinate_condition_11
+  finite_analytic_family_1 : differential_family_condition_1
+  differentiable_analytic_map : analytic_derivative_criterion
+  analytic_differential_condition_95 : analytic_family_condition_2
+  differential_compat : analytic_uniform_bound
+  polynomial_identity_3 : analytic_continuation_condition
+  absolute_value_condition_46 : absolute_value_condition_2
+  analytic_extension_condition_14 : analytic_continuity_condition_29
+  finite_algebra_condition_7 : continuous_analytic_hypothesis
+  analytic_extension_condition_81 : analytic_continuation_condition_34
+  continuous_analytic_family : analytic_family_condition_3
+  analytic_map_condition_8 : analytic_growth_of_continuity
+  analytic_compatibility_1 : witt_subring_of_continuity
+  measure_continuity_2 : continuous_measure_condition_8
+  analytic_continuation_condition_41 : local_analytic_condition_3
+  submodule_linear_independence_3 : eval_conjugate_eq_zero_of_eval_eq_zero
+  analytic_coordinate_condition_14 : local_analytic_condition_2
+structure Ext : Prop where
+  analyticity : analytic_coordinate_action_laws
+  analytic_polynomial_condition_51 : analytic_extension_condition_41
+  analytic_continuity_24 : differential_extension_condition_2
+  residue_submodule_spec_1 : differential_subfield_condition
+  hK2 : projective_image_homogenization_principle
+  coordinate_polynomial_condition_10 : analytic_differential_hypothesis
+  ring_differential_condition : analytic_differential_hypothesis_6
+  hJ1 : complex_sequence_estimate
+  hJ2 : mutual_dependence_and_separation_1
+  complex_real_data : continuous_derivative_bound_3
+  dedekind_valuation : dedekind_valuation_condition_1
+  differential_compatibility_5 : orthogonal_projection_differential_condition
+  double_le_scaled_pow : matrix_inv_and_det_derivative_formulas
+  norm_continuity : differentiability_condition_46
+  polynomial_extension : intermediate_field_analyticity_2
+  analytic_differential : analytic_regularity_hypothesis
+  finite_differential_1 : differential_independence_condition_5
+  analytic_map_continuity_3 : lie_commutator_closure_condition
+  complex_derivative_eq : SiegelGeometry.holds_for_admissible_forms.root_pairing_trichotomy_2
+  polynomial_condition_2 : siegel_analytic_condition
+  scalar_field_condition : block_coordinate_linearity_and_recovery
+  group_field_condition : matrix_translation_half_bound
+  hL2 : nondegenerate_matrix_conditions
+  continuous_group_condition : exists_action_period_matrix_bound
+  group_module_condition_3 : continuous_polynomial_condition_36
+  analytic_matrix_condition_20 : upper_half_plane_action_laws
+  analytic_matrix_condition_3 : analytic_continuity_condition_11
+  analytic_continuity_19 : analytic_continuation_condition_5
+  finite_type_condition_10 : lattice_pair_integral_polynomial_condition
+  period_coordinates_2 : period_coordinate_list
+  polynomial_continuity_10 : polynomial_continuity_condition_17
+  common_zeros_bound : SiegelGeometry.card_common_zeros_le_of_not_dvd
+  lie_103 : is_compatible_lie_extension
+  trace_nondegenerate : lie_trace_nondegeneracy
+  coefficient_norm_4 : coefficientNorm_1
+  matrix_vector_submodule : is_admissible_matrix.vector_submodule_of_matrix
+  module_condition_1 : analytic_continuity_condition_1
+  adm_100 : admissible_weight
+  intermediate_field_matrix_2 : intermediate_field_matrix_condition_8
+  binary_map_property_2 : SiegelGeometry.binary_lie_comparison_property
+  finite_index_condition_14 : analytic_comparison_property
+  multivariate_polynomial_condition_85 : symplectic_action_continuity_condition
+  finite_analytic_condition_5 : analytic_local_inverse_criterion
+  box_dimension_divisibility : SiegelGeometry.holds_for_admissible_forms.exists_dvd_of_box_dimension
+  dimension_eq : constraint_indicator_product
+  dimension_eq_1 : joint_observable_filtration
+  polynomial_data_16 : binary_cubic_value_1
+  integral_polynomial_condition_33 : analytic_continuation_hypothesis_1
+  analytic_matrix_condition_8 : equivariant_analytic_independence_condition
+  coordinate_independence : analytic_independence_hypothesis
+  family_independence_1 : lifted_coordinate_equivariance_up_to_scalar
+  analytic_family_independence_2 : analytic_independence_condition_11
+  polynomial_differential_condition_4 : zilber_pink_height_bound_1
+  analytic_number_field_condition : analytic_number_field_condition_1
+  analytic_family_independence : analytic_independence_condition_2
+  admissible_form_matrix_condition : SiegelGeometry.holds_for_admissible_forms.automorphic_period_and_dual_lattice_laws
+  submodule_independence : differential_field_condition_11
+  adjoint_neg_eigenvalue : SiegelGeometry.holds_for_admissible_forms.adjoint_mem_and_neg_eigenvalue
+  hN1 : exists_symplectic_action_with_shift
+  polynomial_valuation_data : exists_local_siegel_curve_relations
+  finite_type_condition_1 : local_period_chart_of_vacuum_relations
+  finite_type_compatibility : analytic_section_of_local_period_chart
+  finite_type_bound_2 : analytic_growth_condition_3
+  polynomial_data_11 : local_section_continuity_condition
+  matrix_vector_submodule_2 : SiegelGeometry.holds_for_admissible_forms.vector_submodule_of_matrix
+  finite_index_condition_13 : restricted_power_series_error_bound
+  finite_index_condition_46 : analytic_polynomial_hypothesis_7
+  analytic_continuity_2 : annihilator_analytic_extension_condition
+  submodule_norm_bounds : dedekind_weierstrass_of_integrality
+  finite_type_condition_12 : section_derivative_polynomial_condition
+  admissible_form_data : SiegelGeometry.holds_for_admissible_forms.uniformized_torsion_subgroup
+  polynomial_relations : dedekind_model_condition_3
+  finite_analytic_condition_6 : annihilator_continuity_condition
+  polynomial_compatibility_11 : dedekind_ideal_property
+
+theorem filtration_analytic_bounds (r : ObservableFiltrationHypotheses) (e : Ext) : (analytic_zero_locus_closedness ∧ submodule_matrix_condition_1 ∧ matrix_submodule_condition_1 ∧ finite_analytic_coordinate_cover) ∧ theta_level_analytic_continuity_condition ∧ complex_analytic_condition ∧ height_bound_condition_3 :=
+  have differentiable_analytic_map : analytic_derivative_criterion := r.differentiable_analytic_map
+  have multivariate_polynomial_condition_20 : analytic_differential_condition_12 := r.multivariate_polynomial_condition_20
+  have analytic_differentiability_14 : coordinate_lift_compatibility := r.analytic_differentiability_14 e.complex_real_data e.matrix_vector_submodule
+  have finite_analytic_condition_1 : special_linear_derivative_condition := r.finite_analytic_condition_1
+  have analytic_differentiability_13 : siegel_domain_cover_and_ideal_condition := r.analytic_differentiability_13 e.hL2 e.group_field_condition e.continuous_group_condition e.analytic_matrix_condition_20 e.module_condition_1 e.analyticity e.adm_100 e.intermediate_field_matrix_2 finite_analytic_condition_1 multivariate_polynomial_condition_20 analytic_differentiability_14
+  have polynomial_derivative_condition_2 : continuous_differential_condition := r.polynomial_derivative_condition_2
+  have analytic_derivative_condition_47 : rational_coefficient_differential_condition := r.analytic_derivative_condition_47 e.analyticity e.analytic_polynomial_condition_51
+  have analytic_derivative_condition_11 : theta_valuation_condition := r.analytic_derivative_condition_11 e.coordinate_polynomial_condition_10
+  have matrix_differential_condition_7 : analytic_differentiation_hypothesis := r.matrix_differential_condition_7 e.analyticity e.coordinate_polynomial_condition_10 analytic_derivative_condition_47 analytic_derivative_condition_11
+  have analytic_differential_relation_2 : analytic_extension_condition_21 := r.analytic_differential_relation_2 e.finite_index_condition_14 e.multivariate_polynomial_condition_85 e.finite_analytic_condition_5 e.box_dimension_divisibility e.dimension_eq e.dimension_eq_1 e.polynomial_data_16 polynomial_derivative_condition_2 matrix_differential_condition_7
+  have finite_analytic_family_1 : differential_family_condition_1 := r.finite_analytic_family_1
+  have differential_compat : analytic_derivative_condition_77 := r.differential_compat e.polynomial_differential_condition_4 e.finite_analytic_condition_5 e.dimension_eq_1
+  have matrix_differential_condition_16 : analytic_zero_locus_closedness := analytic_continuation_condition_holds_3 e.adm_100 e.lie_103 differentiable_analytic_map multivariate_polynomial_condition_20 analytic_differentiability_14 analytic_differentiability_13 analytic_differential_relation_2 finite_analytic_family_1 differential_compat
+  have analytic_continuity_12 : analytic_continuity_condition_3 := r.analytic_continuity_12 e.dedekind_valuation e.double_le_scaled_pow
+  have continuous_matrix_action : analytic_continuity_condition_56 := r.continuous_matrix_action e.complex_real_data e.residue_submodule_spec_1 e.analytic_matrix_condition_20 analytic_continuity_12
+  have analytic_differential_compatibility : analytic_differential_condition_19 := r.analytic_differential_compatibility e.binary_map_property_2 e.hJ2 e.analyticity
+  have analytic_differential_condition_20 : analytic_differential_condition_52 := r.analytic_differential_condition_20 e.hJ1 e.hJ2 e.complex_real_data e.ring_differential_condition
+  have analytic_regular_condition_2 : number_field_prime_condition_58 := r.analytic_regular_condition_2 e.continuous_group_condition analytic_differential_condition_20
+  have analytic_derivative_compatibility : analytic_family_condition_8 := r.analytic_derivative_compatibility e.matrix_vector_submodule finite_analytic_condition_1 analytic_differentiability_14 analytic_differential_compatibility analytic_regular_condition_2 analytic_differential_relation_2
+  have differentiability_condition_29 : lifted_coordinate_det_and_transformation := r.differentiability_condition_29 e.integral_polynomial_condition_33 e.analytic_matrix_condition_8 e.coordinate_independence e.family_independence_1
+  have analytic_condition_9 : analytic_differentiability_hypothesis_1 := r.analytic_condition_9 e.hL2 e.group_field_condition e.continuous_group_condition e.analyticity e.analytic_family_independence_2 e.matrix_vector_submodule e.adm_100 analytic_differentiability_14 differentiability_condition_29
+  have h_loc_2687 : invariant_form_derivative_condition := analytic_polynomial_differentiation e.analyticity e.analytic_family_independence_2 e.lie_103
+  have analytic_differential_condition_95 : analytic_growth_condition_19 := r.analytic_differential_condition_95 e.lie_103 finite_analytic_family_1
+  have h_loc_17326 : analytic_derivative_condition_12 := analytic_derivative_condition_43 e.analytic_number_field_condition e.matrix_vector_submodule e.adm_100 e.analytic_family_independence analytic_differentiability_14 analytic_differentiability_13 analytic_derivative_compatibility differentiability_condition_29 analytic_condition_9 h_loc_2687 analytic_differential_condition_95 differential_compat
+  have polynomial_identity_3 : analytic_continuation_condition := r.polynomial_identity_3
+  have analytic_polynomial_condition_94 : arithmetic_valuation_hypothesis_3 := r.analytic_polynomial_condition_94 e.dedekind_valuation e.hJ1 e.complex_real_data e.differential_compatibility_5
+  have hHT : weighted_degree_sequence_condition := r.hHT e.complex_real_data
+  have coordinate_polynomial_condition_9 : analytic_polynomial_criterion_8 := r.coordinate_polynomial_condition_9 analytic_polynomial_condition_94 hHT e.polynomial_extension
+  have analytic_polynomial_condition_121 : intermediate_field_span_condition_1 := r.analytic_polynomial_condition_121 e.analytic_differential analytic_polynomial_condition_94 hHT e.finite_differential_1 coordinate_polynomial_condition_9
+  have analytic_polynomial_relation_6 : analytic_evaluation_condition_6 := r.analytic_polynomial_relation_6 e.hJ1 e.complex_real_data e.analytic_map_continuity_3 e.complex_derivative_eq e.polynomial_condition_2
+  have analytic_continuity_23 : continuity_bound_condition := r.analytic_continuity_23
+  have continuous_parameter_dependence : analytic_continuation_condition_29 := r.continuous_parameter_dependence e.hL2 e.group_field_condition e.continuous_group_condition e.analyticity analytic_differential_condition_20 analytic_continuity_12 analytic_continuity_23
+  have matrix_polynomial_condition_4 : mv_polynomial_relation_condition := r.matrix_polynomial_condition_4 analytic_polynomial_condition_94 hHT
+  have analytic_continuity_21 : differential_and_entire_of_lift := r.analytic_continuity_21 e.residue_submodule_spec_1
+  have analytic_condition_12 : rel_101 := r.analytic_condition_12 e.dedekind_valuation e.double_le_scaled_pow e.complex_real_data e.norm_continuity e.polynomial_extension analytic_continuity_21
+  have analytic_polynomial_condition_89 : place_averaging_of_connected_invariant_open := r.analytic_polynomial_condition_89 hHT matrix_polynomial_condition_4 analytic_condition_12
+  have matrix_submodule_condition_23 : valuation_bound_apply_pair := r.matrix_submodule_condition_23
+  have submodule_group_condition_4 : polynomial_comparison_conclusion := r.submodule_group_condition_4
+  have matrix_polynomial_condition_8 : polynomial_comparison_hypothesis_1 := r.matrix_polynomial_condition_8 e.hJ1 analytic_differential_condition_20
+  have analytic_differentiability : analytic_derivative_hypothesis_1 := r.analytic_differentiability e.analytic_continuity_24 e.residue_submodule_spec_1 e.hK2 analytic_derivative_condition_47
+  have analytic_differentiability_3 : rational_coefficient_bound := r.analytic_differentiability_3 e.dedekind_valuation
+  have polynomial_coordinate_condition : equivariant_tensor_projection := r.polynomial_coordinate_condition analytic_polynomial_condition_94 hHT analytic_condition_12
+  have polynomial_relation_condition_91 : fixed_tensor_mod_stable_subspace := r.polynomial_relation_condition_91 e.dedekind_valuation e.hJ1 e.complex_real_data e.differential_compatibility_5 analytic_differentiability analytic_differentiability_3 analytic_continuity_21 polynomial_coordinate_condition
+  have torsion_points : TorsionPoints_1 := r.torsion_points
+  have hD0 : padic_field_derivation := r.hD0 torsion_points analytic_polynomial_condition_89 submodule_group_condition_4 matrix_polynomial_condition_8 polynomial_relation_condition_91
+  have multivariate_polynomial_relation_5 : difference_span_invariance := r.multivariate_polynomial_relation_5 analytic_continuity_21 analytic_polynomial_condition_121
+  have polynomial_condition_6 : singleton_height_bound_iff := r.polynomial_condition_6 analytic_polynomial_condition_89 matrix_submodule_condition_23 submodule_group_condition_4 matrix_polynomial_condition_8 polynomial_relation_condition_91 hD0 multivariate_polynomial_relation_5
+  have matrix_differential_condition_2 : abs_re_weight_of_im_growth := r.matrix_differential_condition_2 e.ring_differential_condition
+  have polynomial_compatibility : invariant_linear_form_sq_le_pairing := r.polynomial_compatibility e.hJ1 analytic_polynomial_condition_121 polynomial_coordinate_condition
+  have multivariate_polynomial_condition_84 : continuous_action_condition := r.multivariate_polynomial_condition_84 e.dedekind_valuation e.hJ1 e.complex_real_data analytic_differential_condition_20 analytic_differentiability matrix_differential_condition_2 analytic_continuity_21 analytic_polynomial_condition_121 polynomial_compatibility
+  have polynomial_compatibility_6 : polynomial_differentiation_condition_1 := r.polynomial_compatibility_6 analytic_polynomial_condition_89 analytic_polynomial_condition_121 matrix_submodule_condition_23 matrix_polynomial_condition_8 multivariate_polynomial_condition_84
+  have entry_polynomial_compatibility : analytic_polynomial_condition_37 := r.entry_polynomial_compatibility torsion_points
+  have finite_index_condition_56 : height_bound_condition_3 := r.finite_index_condition_56 torsion_points entry_polynomial_compatibility
+  have intermediate_field_valuation_5 : number_field_valuation_criterion := r.intermediate_field_valuation_5 e.scalar_field_condition e.group_field_condition torsion_points finite_index_condition_56
+  have h_loc_11161 : theta_level_analytic_continuity_condition := polynomial_analytic_continuity e.hL2 e.group_module_condition_3 e.scalar_field_condition e.group_field_condition e.continuous_group_condition e.analytic_matrix_condition_20 e.analytic_matrix_condition_3 e.analytic_continuity_19 e.analyticity e.finite_type_condition_10 e.polynomial_condition_2 analytic_polynomial_condition_121 analytic_polynomial_relation_6 continuous_parameter_dependence polynomial_condition_6 polynomial_compatibility_6 intermediate_field_valuation_5
+  have continuous_analytic_extension : valuation_extension_hypothesis_5 := r.continuous_analytic_extension e.hL2 e.polynomial_continuity_10 e.group_module_condition_3 e.common_zeros_bound e.group_field_condition e.continuous_group_condition
+  have analytic_continuity_bound_6 : subgroup_condition_on_adjugate_det_image := r.analytic_continuity_bound_6 e.dedekind_valuation e.lie_103 e.residue_submodule_spec_1 matrix_differential_condition_7
+  have continuous_evaluation : upper_half_plane_of_theta_level := r.continuous_evaluation e.period_coordinates_2 e.trace_nondegenerate e.group_field_condition
+  have continuous_composition : padic_subfield_on_span_of_upper_half_plane := r.continuous_composition e.dedekind_valuation e.double_le_scaled_pow e.scalar_field_condition
+  have analytic_differentiability_6 : tagged_matrix_inverse_separation_condition := r.analytic_differentiability_6 e.coefficient_norm_4 e.trace_nondegenerate
+  have continuous_restriction : commutant_and_common_kernel_condition := r.continuous_restriction e.period_coordinates_2 e.trace_nondegenerate
+  have continuous_analytic_family_1 : continuous_extension_condition_15 := r.continuous_analytic_family_1 e.scalar_field_condition e.analytic_matrix_condition_20 e.analytic_continuity_19 analytic_differentiability_6 continuous_restriction
+  have measure_continuity_1 : polynomial_filtration_condition_2 := r.measure_continuity_1 e.scalar_field_condition e.group_field_condition e.analytic_matrix_condition_20 e.analytic_matrix_condition_3 continuous_analytic_family_1
+  have h_loc_24862 : number_field_polynomial_height_condition_6 := polynomial_relation_condition_holds_4 e.dedekind_valuation e.box_dimension_divisibility e.admissible_form_matrix_condition e.submodule_independence e.adjoint_neg_eigenvalue polynomial_identity_3 polynomial_derivative_condition_2 h_loc_11161 continuous_analytic_extension analytic_continuity_bound_6 continuous_evaluation continuous_composition measure_continuity_1
+  have admissible_metric_condition : submodule_matrix_condition_1 := analytic_continuation_estimate e.hN1 e.polynomial_valuation_data e.finite_type_condition_1 e.finite_type_compatibility e.finite_type_bound_2 e.polynomial_data_11 e.matrix_vector_submodule_2 e.finite_index_condition_13 e.finite_index_condition_46 e.analytic_continuity_2 continuous_matrix_action h_loc_17326 h_loc_24862
+  have h_loc_19038 : analytic_continuity_condition_12 := analytic_continuity_condition_holds_8 e.finite_index_condition_14 e.multivariate_polynomial_condition_85 e.box_dimension_divisibility e.admissible_form_matrix_condition e.residue_submodule_spec_1 e.dimension_eq e.polynomial_data_16 e.submodule_norm_bounds
+  have analytic_continuity : complex_analytic_condition := r.analytic_continuity e.hL2 e.period_coordinates_2 e.group_module_condition_3 e.scalar_field_condition e.group_field_condition e.analytic_matrix_condition_20 e.analytic_matrix_condition_3 e.analytic_continuity_19
+  have admissible_dimension_condition : matrix_submodule_condition_1 := analytic_continuation_bound_1 e.analytic_number_field_condition e.module_condition_1 e.adm_100 e.intermediate_field_matrix_2 e.analyticity multivariate_polynomial_condition_20 analytic_differentiability_13 polynomial_derivative_condition_2 h_loc_19038 h_loc_11161 analytic_continuity
+  have analytic_continuity_17 : dedekind_arithmetic_condition_68 := r.analytic_continuity_17 e.complex_real_data e.analytic_matrix_condition_20 analytic_continuity_12
+  have absolute_value_condition_46 : absolute_value_condition_2 := r.absolute_value_condition_46
+  have analytic_extension_condition_14 : analytic_continuity_condition_10 := r.analytic_extension_condition_14 absolute_value_condition_46
+  have finite_algebra_condition_7 : continuous_analytic_hypothesis := r.finite_algebra_condition_7
+  have analytic_extension_condition_81 : algebraic_value_of_local_polynomial_relation := r.analytic_extension_condition_81 e.finite_analytic_condition_5
+  have analytic_map_condition_8 : regular_function_field_of_defined_over := r.analytic_map_condition_8 analytic_extension_condition_14
+  have analytic_compatibility_1 : witt_subring := r.analytic_compatibility_1 analytic_extension_condition_14
+  have measure_continuity_2 : analytic_continuity_criterion := r.measure_continuity_2 e.dedekind_valuation analytic_extension_condition_14 analytic_compatibility_1
+  have analytic_continuation_condition_41 : has_sum_coeff_and_polyradius_norm_le := r.analytic_continuation_condition_41 e.dedekind_valuation e.double_le_scaled_pow e.lie_103 e.finite_type_condition_12
+  have submodule_linear_independence_3 : eval_conjugate_eq_zero_of_eval_eq_zero := r.submodule_linear_independence_3
+  have continuous_analytic_family : analytic_local_inverse_of_injective_fderiv := r.continuous_analytic_family e.analyticity e.finite_analytic_condition_5
+  have analytic_coordinate_condition_14 : analytic_regularity_hypothesis_1 := r.analytic_coordinate_condition_14 e.dedekind_valuation e.double_le_scaled_pow e.admissible_form_data e.polynomial_relations e.finite_index_condition_13 absolute_value_condition_46 analytic_extension_condition_14 continuous_analytic_family
+  have admissible_analytic_derivative : finite_analytic_coordinate_cover := analytic_continuation_3 e.hL2 e.group_module_condition_3 e.group_field_condition e.module_condition_1 e.analytic_matrix_condition_3 e.analytic_continuity_2 e.finite_analytic_condition_6 e.polynomial_compatibility_11 e.analytic_number_field_condition e.adm_100 e.lie_103 continuous_matrix_action analytic_continuity_17 analytic_continuity h_loc_17326 h_loc_24862 analytic_extension_condition_14 finite_algebra_condition_7 analytic_extension_condition_81 analytic_map_condition_8 measure_continuity_2 analytic_continuation_condition_41 submodule_linear_independence_3 analytic_coordinate_condition_14
+  ⟨⟨matrix_differential_condition_16, admissible_metric_condition, admissible_dimension_condition, admissible_analytic_derivative⟩, h_loc_11161, analytic_continuity, finite_index_condition_56⟩
+
+end is_admissible_matrix.holds_for_admissible_forms

@@ -1,0 +1,14 @@
+import Mathlib
+import P.ValuationNatEqPrimeZpow_M92771
+import P.WeierstrassGlobalBoundHolds_M65659
+import P.IsTermConditionalProd_M93007
+import P.EventuallySiegelFamilyEstimate_M70311
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace residue_matrix_condition_6.V
+
+theorem logarithmic_number_field_bound_1 : residue_matrix_condition_6.V.affine_height_recursive_weight_bound := residue_matrix_condition_6.V.WeierstrassModel.number_field_log_estimate_19 residue_matrix_condition_6.C.valuation_group_criterion residue_matrix_condition_6.C.weierstrass_global_bound_holds residue_matrix_condition_6.C.field_structure_theorem
+
+end residue_matrix_condition_6.V

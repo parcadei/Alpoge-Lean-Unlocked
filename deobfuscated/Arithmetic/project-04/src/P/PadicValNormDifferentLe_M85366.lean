@@ -1,0 +1,54 @@
+module
+public import P.PrimePowerNondivisibilityOfLocalDegree_M29198
+public import P.PrimeIdealExactDivisibility_M18608
+public import Mathlib.NumberTheory.Padics.PadicVal.Basic
+
+@[expose] public section
+
+namespace Corollaries_1.SubspaceDegree
+
+open NumberField Module
+
+theorem padic_val_norm_different_le {F : Type*} [Field F] [NumberField F] {l : ℕ}
+    (hl : l.Prime) :
+    padicValNat l (Ideal.absNorm (differentIdeal ℤ (𝓞 F))) ≤
+      finrank ℚ F * (1 + padicValNat l (finrank ℚ F).factorial) := by
+  classical
+  have := Fact.mk hl
+  refine prime_ideal_exact_divisibility hl differentIdeal_ne_bot ?_
+  intro P hP h_loc_11775 e he he1
+  obtain ⟨Q, hQ⟩ := he
+  have h_loc_19092 : P ∣ Ideal.span {(l : 𝓞 F)} :=
+    Ideal.dvd_iff_le.mpr ((Ideal.span_singleton_le_iff_mem _).mpr h_loc_11775)
+  have hQP : ¬ Q ≤ P := by
+    intro h
+    apply he1
+    rw [hQ, pow_succ]
+    exact mul_dvd_mul_left _ (Ideal.dvd_iff_le.mpr h)
+  have hlo_136 : Ideal.absNorm (Ideal.span {(l : 𝓞 F)}) = l ^ finrank ℚ F := by
+    rw [Ideal.absNorm_span_natCast, RingOfIntegers.rank]
+  have hPe : Ideal.absNorm (P ^ e) ∣ l ^ finrank ℚ F := by
+    rw [← hlo_136, hQ]
+    exact map_dvd _ (dvd_mul_right _ _)
+  have hP1 : Ideal.absNorm P ∣ l ^ finrank ℚ F := by
+    rw [← hlo_136]
+    exact map_dvd _ h_loc_19092
+  obtain ⟨f, -, hf⟩ := (Nat.dvd_prime_pow hl).mp hP1
+  have hef : e * f ≤ finrank ℚ F := by
+    rw [map_pow, hf, ← pow_mul, mul_comm f e] at hPe
+    exact (Nat.pow_dvd_pow_iff_le_right hl.one_lt).mp hPe
+  have he0 : e ≠ 0 := by
+    rintro rfl
+    apply he1
+    rwa [zero_add, pow_one]
+  have eq_zero_of_rat_mul_integral : f ≠ 0 := by
+    rintro rfl
+    exact hP.ne_top (Ideal.absNorm_eq_one_iff.mp (by simpa using hf))
+  have hn : ¬ l ^ (1 + padicValNat l (finrank ℚ F).factorial) ∣ e * f := by
+    intro h
+    have h2 := h.trans (Nat.dvd_factorial (Nat.pos_of_ne_zero (mul_ne_zero he0 eq_zero_of_rat_mul_integral)) hef)
+    rw [padicValNat_dvd_iff_le (Nat.factorial_ne_zero _)] at h2
+    omega
+  exact prime_power_nondivisibility_of_local_degree hl hQ.symm hQP hf hn
+
+end Corollaries_1.SubspaceDegree

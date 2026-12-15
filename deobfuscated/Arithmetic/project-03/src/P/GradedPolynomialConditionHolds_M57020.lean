@@ -1,0 +1,11 @@
+module
+public import P.JacobianSystem_M69832
+public import P.IdealConditionOfRankOne_M97965
+
+@[expose] public section
+
+namespace w_arith.AbelianHeights_1.PolynomialRelations_11
+
+theorem graded_polynomial_condition_holds : specialization_of_theta_locus_and_growth := ExplicitInequalities_1.ideal_condition_of_valuation_parametrization
+
+end w_arith.AbelianHeights_1.PolynomialRelations_11

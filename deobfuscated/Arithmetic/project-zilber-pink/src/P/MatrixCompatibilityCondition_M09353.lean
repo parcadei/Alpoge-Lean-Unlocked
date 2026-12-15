@@ -1,0 +1,16 @@
+import P.PadicComplexRealization_M34963
+import P.ExistsBoundedAnnihilatorOfAeval_M86607
+import P.ValuedPolynomialHypothesis_M93128
+set_option synthInstance.maxSize 9999
+set_option exponentiation.threshold 999
+set_option linter.all false
+variable [PolynomialMethods.ArithmeticPolynomial_4.LocalScaleSystem]
+set_option autoImplicit false
+noncomputable section
+namespace finite_scale_index.period_coordinate_list.MatrixModules
+open Matrix finite_scale_index.L finite_scale_index.growth_subalgebra finite_scale_index.LT.A RankedValueSpace
+open multivariate_polynomial_analytic_hypothesis (WeightedLieBasis)
+open binary_lie_comparison_property (exi_103 exists_uniform_fixed_space_bounds)
+open integral_matrix_polynomial_bound (intermediate_field_of_polynomial_hypotheses trdeg_of_independent_coordinate_polynomials)
+def matrix_compatibility_condition : Prop := automorphic_norm_condition_1 → local_subgroup_differential_span_certificate → matrix_descent_1 → split_frame_basepoint_stabilizer_condition
+end finite_scale_index.period_coordinate_list.MatrixModules

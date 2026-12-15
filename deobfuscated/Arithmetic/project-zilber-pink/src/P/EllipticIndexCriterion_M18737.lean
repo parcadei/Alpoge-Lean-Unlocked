@@ -1,0 +1,12 @@
+import Mathlib
+import P.CoprimeTripleSequence_M12645
+import P.FiniteOfMapAndKer_M49110
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace EllipticFunctionArithmetic.I
+
+theorem elliptic_index_criterion : EllipticFunctionArithmetic.I.projective_modification_condition := MatrixDifferential_1.elliptic_condition_of_differential_bound matrix_differential_criterion
+
+end EllipticFunctionArithmetic.I

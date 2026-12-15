@@ -1,0 +1,4 @@
+import P.IndependenceBoundsOfModelLiftingJump_M32754
+import P.TorsionCardLeDegreePow_M56235
+
+theorem ProjectiveVarieties_1.ShafarevichVarieties_2.torsion_card_le_degree_pow : ProjectiveVarieties_1.ShafarevichVarieties_2.Torsion_1 := ProjectiveVarieties_1.W.independence_bounds_of_model_lifting_jump.1 ProjectiveVarieties_1.EffectiveCase_1.torsion_card_le_degree_pow

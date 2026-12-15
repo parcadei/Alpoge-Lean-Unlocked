@@ -1,0 +1,78 @@
+import P.ExistsRationalShiftDiagonal_M46461
+
+namespace w_arith.IntermediateFieldIndependence_2.indexed_field_extension_principle.FieldPolynomials
+
+open Polynomial IntermediateField
+
+variable {Ω F K Ω' : Type} [Field Ω] [Field F] [Algebra Ω F] [Field K] [Field Ω'] [Algebra Ω' K]
+
+theorem map_mem_of_adjoin_eq_top (T : Set F) (hT : adjoin Ω T = ⊤) (h : F →+* K)
+    (M : IntermediateField Ω' K) (hc : ∀ c : Ω, h (algebraMap Ω F c) ∈ M)
+    (hs : ∀ t ∈ T, h t ∈ M) (f : F) : h f ∈ M := by
+  let N : IntermediateField Ω F := (M.toSubfield.comap h).toIntermediateField hc
+  have hN : adjoin Ω T ≤ N := adjoin_le_iff.mpr hs
+  rw [hT] at hN
+  exact hN (mem_top (x := f))
+
+omit [Algebra Ω' K] in
+theorem sum_mul_coe_filter {ι : Type} [Fintype ι] (a b : ι → ℕ → F) :
+    ((fun n => ∑ k, a k n * b k n : ℕ → F) : polynomial_filter_index F) = ∑ k, (a k : polynomial_filter_index F) * (b k : polynomial_filter_index F) := by
+  have e : (fun n => ∑ k, a k n * b k n : ℕ → F) = ∑ k, a k * b k := by
+    funext n
+    simp [Finset.sum_apply]
+  rw [e]
+  exact (map_sum (Filter.Germ.coeRingHom ((Filter.hyperfilter ℕ : Ultrafilter ℕ) : Filter ℕ))
+    (fun k => a k * b k) Finset.univ).trans (Finset.sum_congr rfl fun k _ => map_mul _ _ _)
+
+theorem polynomial_filter_embedding_condition {ι : Type} [Fintype ι] (b : ι → F) (φ : ℕ → F →+* F) (ψ : ℕ → Ω →+* Ω)
+    (hφ : ∀ n c, φ n (algebraMap Ω F c) = algebraMap Ω F (ψ n c)) (G : polynomial_filter_index F →+* K)
+    (κ : polynomial_filter_index Ω →+* Ω') (hG : ∀ w, G (map_polynomial_filter (fun _ => algebraMap Ω F) w) = algebraMap Ω' K (κ w))
+    (M : IntermediateField Ω' K) (hb : ∀ k, G ((fun n => φ n (b k) : ℕ → F) : polynomial_filter_index F) ∈ M)
+    (v : ℕ → F) (wed_100 : ∀ n, ∃ c : ι → Ω, v n = ∑ k, algebraMap Ω F (c k) * b k) :
+    G ((fun n => φ n (v n) : ℕ → F) : polynomial_filter_index F) ∈ M := by
+  choose c hc using wed_100
+  have h1 : (fun n => φ n (v n) : ℕ → F) =
+      fun n => ∑ k, algebraMap Ω F (ψ n (c n k)) * φ n (b k) := by
+    funext n
+    rw [hc n, map_sum]
+    simp only [map_mul, hφ]
+  rw [h1, sum_mul_coe_filter, map_sum]
+  refine M.sum_mem fun k _ => ?_
+  rw [map_mul]
+  refine M.mul_mem ?_ (hb k)
+  have h2 := hG ((fun n => ψ n (c n k) : ℕ → Ω) : polynomial_filter_index Ω)
+  rw [polynomial_filter_map_apply] at h2
+  rw [h2]
+  exact M.algebraMap_mem _
+
+theorem compositum_tower_compatibility (S : IntermediateField Ω' K) (h : F →+* S)
+    (hS : adjoin Ω' (Set.range fun f => (h f : K)) = S) : adjoin Ω' (Set.range h) = ⊤ := by
+  apply map_injective S.val
+  rw [adjoin_map, ← AlgHom.fieldRange_eq_map, fieldRange_val, ← Set.range_comp]
+  exact hS
+
+theorem transcendental_map (σ : Ω ≃+* Ω) (τ : F ≃+* F)
+    (hτ : ∀ c, τ (algebraMap Ω F c) = algebraMap Ω F (σ c)) {x : F} (hx : Transcendental Ω x) :
+    Transcendental Ω (τ x) := by
+  rw [transcendental_iff_injective, injective_iff_map_eq_zero] at hx ⊢
+  intro p hp
+  have hs : τ.symm.toRingHom.comp (algebraMap Ω F) = (algebraMap Ω F).comp σ.symm.toRingHom := by
+    ext c
+    apply τ.injective
+    simp [hτ]
+  have h1 : aeval x (p.map σ.symm.toRingHom) = τ.symm.toRingHom (aeval (τ x) p) := by
+    rw [aeval_def, aeval_def, eval₂_map, ← hs, hom_eval₂]
+    simp
+  rw [hp, map_zero] at h1
+  have h2 := hx _ h1
+  exact (Polynomial.map_eq_zero_iff σ.symm.injective).mp h2
+
+theorem transcendental_filter_image [Algebra (polynomial_filter_index Ω) K] (G : polynomial_filter_index F →+* K)
+    (hK : algebraMap (polynomial_filter_index Ω) K = G.comp (map_polynomial_filter fun _ => algebraMap Ω F)) (t : ℕ → F)
+    (ht : ∀ n, Transcendental Ω (t n)) : Transcendental (polynomial_filter_index Ω) (G (t : polynomial_filter_index F)) := by
+  rw [transcendental_iff_injective]
+  intro p q hpq
+  simp only [aeval_def, hK, ← hom_eval₂] at hpq
+  exact eval_filter_polynomial t ht (G.injective hpq)
+
+end w_arith.IntermediateFieldIndependence_2.indexed_field_extension_principle.FieldPolynomials

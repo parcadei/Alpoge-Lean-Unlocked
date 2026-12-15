@@ -1,0 +1,8 @@
+import P.AdmissibleScale_M56606
+import P.ConePolynomialSystem_M63603
+
+namespace w_arith.ValuedFieldExtensions_5.valued_extension_condition
+
+def reconstruction_hypothesis : Prop := AbsoluteValueExtensionLaws → arithmetic_polynomial_bound_4 → DifferentialExactnessHypotheses → Core → approximation_bound_of_polynomial_direction → polynomial_height_condition_9
+
+end w_arith.ValuedFieldExtensions_5.valued_extension_condition

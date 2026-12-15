@@ -1,0 +1,11 @@
+import P.MatrixPolynomialOfHeightHypotheses_M86742
+import P.FactorialCardinalityBound_M40233
+import P.RelationWitnessCompatible_M79764
+
+set_option autoImplicit false
+namespace ArithmeticAlgebra.analytic_polynomial_bound_3
+open ArithmeticMatrix
+theorem lie_height_of_embedding_weights (a : EmbeddingWeightHypotheses) (x : LieHeightHypotheses) (pt : Sym_100.etale_solution_specialization_lift) (block_diagonal_adjoint : is_admissible_matrix.period_block_projection.local_basis_condition) (g_of_lefschetz_and_symmetric_operators : differentiable_function_integral_estimate.square_corner_number_field_polynomial_condition) (local_valuation_bound_holds_2 : is_admissible_matrix.arithmetic_level_condition 9) (arithmetic_valuation_condition_holds : PolynomialMethods.K.arithmetic_valuation_condition) (maps_ball_of_dense_sphere : PolynomialMethods.B.bounded_iterate_growth_witness)
+    (eval_eq_zero_of_mapped_theta_vanishing : PolynomialMethods.B.minimal_prime_count_and_generator_bounds) (mul : PolynomialMethods.B.square_corner_polynomial_reduction_condition) (sp : PolynomialMethods.PolynomialGrowth.intermediate_field_matrix_condition_1) (F : ℕ → ℕ) (pol_113 : PolynomialMethods.GradedFractionGenerators F) : continuity_bound_condition (PolynomialMethods.mem_succ_of_bounded_iteration F) :=
+  matrix_polynomial_of_height_hypotheses a x pt block_diagonal_adjoint g_of_lefschetz_and_symmetric_operators arithmetic_valuation_condition_holds maps_ball_of_dense_sphere eval_eq_zero_of_mapped_theta_vanishing mul sp pol_113 (ModularPolynomial.field_condition_of_graded_generators a x arithmetic_valuation_condition_holds local_valuation_bound_holds_2 F pol_113)
+end ArithmeticAlgebra.analytic_polynomial_bound_3

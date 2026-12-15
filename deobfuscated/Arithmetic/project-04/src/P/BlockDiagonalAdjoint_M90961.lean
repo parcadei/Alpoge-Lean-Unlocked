@@ -1,0 +1,14 @@
+import P.Core_M92971
+import P.ExistsRingMapsWithNilpotentImages_M75166
+import P.ExistsDiscriminantLogBound_M75318
+import P.ExistsAevalCompatibleSpecialization_M60175
+import P.AuxiliaryPowerBounds_M20567
+import P.ErdosSzemerediConjecture_M99711
+set_option autoImplicit false
+
+namespace ArithmeticPolynomials_5
+open IntegralPolynomials.EffectiveForm_1
+theorem block_diagonal_adjoint : bombieri_lang_height_conjecture_1 := bombieri_lang_height_conjecture_holds_1
+open IntegralPolynomials.IntegralPolynomialCoordinates in
+theorem finrank_add_one_of_cyclic_ker : specialization_invariance := arithmetic_integrality_condition_2 (number_field_integrality_condition_holds_4 algebraic_integrality polynomial_size_majorant)
+end ArithmeticPolynomials_5

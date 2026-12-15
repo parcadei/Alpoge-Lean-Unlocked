@@ -1,0 +1,159 @@
+import P.CommuteOrBoundedCommonMultiple_M63723
+import P.AnalyticBoundOfMomentTests_M33145
+import P.ValuationBoundOfDifferentialTests_M71848
+import P.EmbeddingComparisonOfLocalBounds_M04015
+import P.AlgebraBoundOfIndependenceTests_M88023
+import P.AevalAevalMemSubring_M75595
+import P.GeneratedSubspaceOfZeroSetTransfer_M12183
+import P.FieldExtensionOfSubspaceBounds_M23606
+import P.FrameOfUniformClosure_M04005
+import P.AlgebraicIndependentOfFieldTower_M01960
+import P.ExistsAdjoinCoeffsOfValuationCover_M76160
+import P.IntegralValuationOfFieldDerivation_M24275
+import P.ValuationBoundOfIntegralTests_M91500
+import P.ValuationConditionOfUniformTests_M13462
+import P.ExistsLargePoleOutside_M32370
+import P.LocalIntegralityBound_M93966
+import P.ResidueFinrankBoundOfDegree_M40158
+import P.ExistsBoundedCounterexampleCondition_M87840
+import P.ExistsCompatibleLift_M91601
+import P.AffineLocalSchemeCriterion_M05963
+import P.ExistsBoundedHomogeneousReduction_M24881
+import P.ExistsRescaledParameterBounds_M89660
+import P.ExistsLocalUniformCrt_M38268
+import P.ValuedExtensionOfIntermediateValuation_M13108
+import P.ValuationAevalEqOneOfTranscendental_M77991
+import P.EquivariantPlaneOfPolynomialTests_M51429
+import P.ExistsWittCoefficientsOfSupportBound_M30489
+import P.IntegralPolynomialExtensionLemma_M50234
+import P.ContDiffClmApplyOfContDiff_M60636
+import P.PrimeCardinalityOfUniformGeneration_M17322
+import P.PowDvdOfMemSupSpan_M07041
+import P.OfLocalJacobianCriterion_M01829
+import P.IntegralityOfPowerRelations_M95174
+import P.ValuationConditionOfNumberFieldTests_M74423
+import P.ExistsCommonNumberField_M29126
+import P.ValuationColumnChoice_M16574
+import P.ExistsChartForParameterFiber_M28356
+import P.FieldBoundOfValuationTests_M24047
+import P.ValuationApproximationOfDedekind_M23002
+import P.ValuationBaseChangeOfOrderOne_M09477
+import P.TangentFinrankEqTrdegOfAdjoinEqTop_M25313
+import P.DerivationFrameBaseChange_M77781
+import P.ValuationChartOfTranscendental_M93932
+import P.ExistsGroupHomOfMulOnPoints_M56248
+import P.ExistsUniformSpecializationBounds_M99101
+import P.ExistsCommonClosedExtension_M05568
+import P.HolomorphicBoundOfPolynomialMul_M33371
+import P.SmoothCurveOfArithmeticDescent_M75335
+import P.ExistsCommonNumberFieldExtension_M51478
+
+namespace w_arith.UniformTestBounds
+
+theorem test_hypotheses : TestHypotheses := ⟨⟩
+
+theorem moment_test_bounds : MomentTestBounds := ⟨test_hypotheses, normalized_moments_of_tests test_hypotheses⟩
+
+theorem differential_test_bounds : DifferentialTestBounds := ⟨moment_test_bounds, analytic_bound_of_moment_tests moment_test_bounds⟩
+
+theorem finite_valuation_tests : FiniteValuationTests := ⟨differential_test_bounds, valuation_bound_of_differential_tests differential_test_bounds⟩
+
+theorem valuation_independence_tests : ValuationIndependenceTests := ⟨finite_valuation_tests, independence_of_finite_valuation_tests finite_valuation_tests⟩
+
+theorem finite_algebra_tests : FiniteAlgebraTests := ⟨valuation_independence_tests, algebra_bound_of_independence_tests valuation_independence_tests⟩
+
+theorem integral_zero_set_transfer : IntegralZeroSetTransfer := ⟨finite_algebra_tests, integral_zero_set_of_algebra_tests finite_algebra_tests⟩
+
+theorem generated_subspace_bounds : GeneratedSubspaceBounds := ⟨integral_zero_set_transfer, generated_subspace_of_zero_set_transfer integral_zero_set_transfer⟩
+
+theorem uniform_closure_hypotheses : UniformClosureHypotheses := ⟨generated_subspace_bounds, field_extension_of_subspace_bounds generated_subspace_bounds⟩
+
+theorem framed_test_data : FramedTestData := ⟨uniform_closure_hypotheses, frame_of_uniform_closure uniform_closure_hypotheses⟩
+
+theorem uniform_lattice_hypotheses : UniformLatticeHypotheses := ⟨framed_test_data, curve_derivation_estimate framed_test_data⟩
+
+theorem intermediate_field_derivation : IntermediateFieldDerivation := ⟨uniform_lattice_hypotheses, ideal_bound_of_theta_bound uniform_lattice_hypotheses⟩
+
+theorem integral_valuation_tests : IntegralValuationTests := ⟨intermediate_field_derivation, integral_valuation_of_field_derivation intermediate_field_derivation⟩
+
+theorem uniform_valuation_tests : UniformValuationTests := ⟨integral_valuation_tests, valuation_bound_of_integral_tests integral_valuation_tests⟩
+
+theorem valuation_locality : ValuationLocality := ⟨uniform_valuation_tests, valuation_condition_of_uniform_tests uniform_valuation_tests⟩
+
+theorem connected_polynomial_tests : ConnectedPolynomialTests := ⟨valuation_locality, presentation_parameters_of_locality valuation_locality⟩
+
+theorem prime_section_tests : PrimeSectionTests := ⟨connected_polynomial_tests, affine_chart_of_connected_tests connected_polynomial_tests⟩
+
+theorem dedekind_test_bounds : DedekindTestBounds := ⟨prime_section_tests, dedekind_bound_of_prime_sections prime_section_tests⟩
+
+theorem exact_block_tests : ExactBlockTests := ⟨dedekind_test_bounds, exists_theta_compatible_abelian_variety dedekind_test_bounds⟩
+
+theorem lifted_test_data : LiftedTestData := ⟨exact_block_tests, exists_compatible_lift exact_block_tests⟩
+
+theorem uniform_finiteness_hypotheses : UniformFinitenessHypotheses := ⟨lifted_test_data, affine_local_scheme_criterion lifted_test_data⟩
+
+theorem polynomial_encoding_hypotheses : PolynomialEncodingHypotheses := ⟨uniform_finiteness_hypotheses, matrix_row_of_uniform_finiteness uniform_finiteness_hypotheses⟩
+
+theorem valued_join_hypotheses : ValuedJoinHypotheses := ⟨polynomial_encoding_hypotheses, projection_family_of_valuation_transfer polynomial_encoding_hypotheses⟩
+
+theorem intermediate_valuation_hypotheses : IntermediateValuationHypotheses := ⟨valued_join_hypotheses, intermediate_valuation_of_valued_join valued_join_hypotheses⟩
+
+theorem intermediate_field_test_bounds : IntermediateFieldTestBounds := ⟨intermediate_valuation_hypotheses, valued_extension_of_intermediate_valuation intermediate_valuation_hypotheses⟩
+
+theorem uniform_polynomial_test_hypotheses : UniformPolynomialTestHypotheses := ⟨intermediate_field_test_bounds, bounded_frames_of_intermediate_tests intermediate_field_test_bounds⟩
+
+theorem equivariant_plane_tests : EquivariantPlaneTests := ⟨uniform_polynomial_test_hypotheses, equivariant_plane_of_polynomial_tests uniform_polynomial_test_hypotheses⟩
+
+theorem affine_ratio_cover_bounds : AffineRatioCoverBounds := ⟨equivariant_plane_tests, ratio_cover_of_plane_tests equivariant_plane_tests⟩
+
+theorem residue_separation : ResidueSeparation := ⟨affine_ratio_cover_bounds, uniform_field_property_of_ratio_cover affine_ratio_cover_bounds⟩
+
+theorem uniform_generation_hypotheses : UniformGenerationHypotheses := ⟨residue_separation, generation_of_residue_separation residue_separation⟩
+
+theorem finite_number_field_test_bounds : FiniteNumberFieldTestBounds := ⟨uniform_generation_hypotheses, prime_cardinality_of_uniform_generation uniform_generation_hypotheses⟩
+
+theorem canonical_matrix_tests : CanonicalMatrixTests := ⟨finite_number_field_test_bounds, finite_evaluation_consequence finite_number_field_test_bounds⟩
+
+theorem field_algebra_tests : FieldAlgebraTests := ⟨canonical_matrix_tests, algebra_condition_of_canonical_matrix_tests canonical_matrix_tests⟩
+
+theorem number_field_tests : NumberFieldTests := ⟨field_algebra_tests, valuation_of_field_algebra_tests field_algebra_tests⟩
+
+theorem projective_polynomial_tests : ProjectivePolynomialTests := ⟨number_field_tests, valuation_condition_of_number_field_tests number_field_tests⟩
+
+theorem finite_set_test_bounds : FiniteSetTestBounds := ⟨projective_polynomial_tests, chart_index_of_projective_tests projective_polynomial_tests⟩
+
+theorem finite_index_tests : FiniteIndexTests := ⟨finite_set_test_bounds, finite_index_bound_of_set_tests finite_set_test_bounds⟩
+
+theorem number_field_valuation_tests : NumberFieldValuationTests := ⟨finite_index_tests, number_field_valuation_of_index_tests finite_index_tests⟩
+
+theorem field_test_hypotheses : FieldTestHypotheses := ⟨number_field_valuation_tests, field_bound_of_valuation_tests number_field_valuation_tests⟩
+
+theorem ideal_sheaf_tests : IdealSheafTests := ⟨field_test_hypotheses, scheme_ideal_of_field_tests field_test_hypotheses⟩
+
+theorem finite_coordinate_tests : FiniteCoordinateTests := ⟨ideal_sheaf_tests, finite_condition_of_ideal_sheaf_tests ideal_sheaf_tests⟩
+
+theorem valued_extension_tests : ValuedExtensionTests := ⟨finite_coordinate_tests, valued_field_of_coordinate_tests finite_coordinate_tests⟩
+
+theorem uniform_endpoint_hypotheses : UniformEndpointHypotheses := ⟨valued_extension_tests, endpoint_order_of_extension_tests valued_extension_tests⟩
+
+theorem valuation_specialization_2 : ValuationSpecialization := ⟨uniform_endpoint_hypotheses, dedekind_local_of_endpoint_bounds uniform_endpoint_hypotheses⟩
+
+theorem galois_reduction_hypotheses : GaloisReductionHypotheses := ⟨valuation_specialization_2, integer_polynomial_pair_of_specialization valuation_specialization_2⟩
+
+theorem tangent_dimension_tests : TangentDimensionTests := ⟨galois_reduction_hypotheses, formally_smooth_lift galois_reduction_hypotheses⟩
+
+theorem arithmetic_descent_hypotheses : ArithmeticDescentHypotheses := ⟨tangent_dimension_tests, restricted_valuation_of_tangent_tests tangent_dimension_tests⟩
+
+end w_arith.UniformTestBounds
+
+namespace w_arith.SmoothCurve_1
+
+theorem exists_field_model_of_saturation : MonotoneChainCompleteness := UniformTestBounds.is_adic_complete_mv_power_series UniformTestBounds.arithmetic_descent_hypotheses
+
+theorem sharp_mordell_height_condition_holds : sharp_mordell_height_condition := UniformTestBounds.smooth_curve_of_arithmetic_descent UniformTestBounds.arithmetic_descent_hypotheses
+
+theorem number_field_extension_tests : monotone_chain_mordell_height_condition := number_field_bound_of_curve_splitting exists_field_model_of_saturation sharp_mordell_height_condition_holds swap_compatibility_equiv
+
+theorem number_field_base_tests : mordell_uniformity_condition := field_extension_bound_of_curve_splitting sharp_mordell_height_condition_holds swap_compatibility_equiv
+
+end w_arith.SmoothCurve_1

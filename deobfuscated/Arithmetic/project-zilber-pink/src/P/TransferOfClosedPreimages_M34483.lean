@@ -1,0 +1,7 @@
+import P.IsTermOrderedIsoMulInv_M08526
+import P.ExistsBoundedEliminantOfInvariantFamil_M74086
+
+set_option autoImplicit false
+namespace ArithmeticMatrix.matrix_analytic_at
+theorem transfer_of_closed_preimages (a : EmbeddingWeightHypotheses) : bounded_presentation_embedding → etale_solution_specialization_lift → even_theta_relations_condition_3 := PeriodUniformization.siegel_specialization_of_analytic_data a.G.f.coefficient_norm_1 a.l.scalar_field_condition a.l.group_field_condition a.l.continuous_group_condition a.l.analytic_matrix_condition_20 fun _ _ => S.exists_period_of_complex_structure
+end ArithmeticMatrix.matrix_analytic_at

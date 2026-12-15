@@ -1,0 +1,25 @@
+import P.ExistsEquivariantResidueModels_M26685
+import P.MatrixBoundsOfEntrywiseApprox_M33362
+import P.PrimeResidueMatrixCondition_M54815
+import P.SpecializationCoeffZero_M71241
+import P.ExistsIndepUniformSplit_M33169
+import P.LiftedFieldBasisOne_M54571
+import P.ModularPrimeConditionHolds_M91103
+import P.ResidueWeightEqSucc_M97404
+import P.Tower_M18427
+import P.PrimeModularEstimate_M10358
+
+noncomputable section
+namespace w_arith.AllDegreesForm_1.ExactFibreBounds
+open w_arith.AllDegreesForm_1
+
+theorem prime_property_holds : prime_residue_condition_119 :=
+  residue_transport_of_rule prime_residue_condition_valid prime_residue_matrix_condition prime_residue_condition_holds_11 auxiliary_ideal_hypothesis_holds prime_integer_condition_holds
+      prime_residue_condition_holds_9 prime_residue_condition_is_valid
+    residue_subgroup_condition_holds prime_modular_property prime_modular_condition_holds modular_compatibility_holds prime_residue_property_holds modular_prime_condition_holds prime_residue_independence
+        prime_residue_condition_holds_5 prime_modular_estimate
+    residue_class_condition_holds prime_open_set_estimate_holds
+
+theorem prime_field_condition_holds_2 : exists_equivariant_residue_models := modular_coefficient_condition_holds prime_property_holds
+
+end w_arith.AllDegreesForm_1.ExactFibreBounds

@@ -1,0 +1,11 @@
+import P.FiniteRelationWitnesses_M29381
+import P.PolynomialExpressionBoundMapOfMonomial_M30659
+import P.ContDiffAtSmulFderivApply_M26712
+import P.LocalCongruenceOfIntertwining_M16495
+import P.TendstoOfFlatValuationTransfer_M13468
+set_option autoImplicit false
+
+namespace ValuedPolynomialAlgebra.P
+theorem projection_eq_of_bracket_eq_zero (valued_matrix_criterion_1 : affine_relation_valuation_condition) (alg : alg_of_size_of_invariant_siegel_quot) (reg : independent_multiples_small_span_bound) (ker : field_integral_degree_bound_condition) (ht : weighted_degree_sequence_condition) : finite_place_chordal_distance_properties :=
+  symplectic_action_chordal_properties (inner_pow_adjoint valued_matrix_criterion_1 alg reg) (gen alg reg ker) product_unit_factor_mem (even_theta_relations_of_arithmetic_data ht)
+end ValuedPolynomialAlgebra.P

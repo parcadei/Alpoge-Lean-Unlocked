@@ -1,0 +1,9 @@
+import P.LePolynomialDegreeBound_M24416
+import P.DedekindPlaceConditionHolds_M61402
+import P.PolynomialComputability_M80678
+
+namespace w_arith.IntegralPoints_1.AllDegrees_1
+
+theorem weighted_polynomial_hom : weighted_submodule_criterion := weighted_submodule_of_projective_image dedekind_place_condition_holds_1 polynomial_computability
+
+end w_arith.IntegralPoints_1.AllDegrees_1

@@ -1,0 +1,2 @@
+module
+public import P.IntermediateFieldIntegralityCriterion_M22413

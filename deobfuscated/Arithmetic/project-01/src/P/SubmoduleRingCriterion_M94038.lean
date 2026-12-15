@@ -1,0 +1,5 @@
+import P.RadicalModuleHypotheses_M20782
+import P.MapAevalEqZeroOfKerLe_M84417
+namespace ProjectiveVarieties_1
+theorem submodule_ring_criterion : arithmetic_valuation_hypothesis := block_matrix_data.prime_specialization_of_uniformizer
+end ProjectiveVarieties_1

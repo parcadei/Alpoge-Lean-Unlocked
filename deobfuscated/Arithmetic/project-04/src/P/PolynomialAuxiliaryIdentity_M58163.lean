@@ -1,0 +1,12 @@
+import Mathlib
+import P.ContDiffAtComplexLinearApply_M25018
+import P.AevalAlongAffineLine_M52925
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace residue_matrix_condition_6.WeierstrassPolynomials_1
+
+theorem polynomial_auxiliary_identity : Z.weighted_order_ge_of_translated_series_ideal := polynomial_condition_of_ideal weierstrass_polynomial_specialization_condition
+
+end residue_matrix_condition_6.WeierstrassPolynomials_1

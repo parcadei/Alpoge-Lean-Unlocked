@@ -1,0 +1,4 @@
+import P.ModularOfMatrixCondition_M02396
+import P.PairingBoundOfGeometricDecay_M50220
+
+theorem ArithmeticMatrix.point_direction_relation.integral_base_of_positive_level : ArithmeticDifferential.FiniteScaleHypotheses → ArithmeticMatrix.matrix_differential_hypothesis_1 := fun h => ArithmeticMatrix.point_direction_relation.intermediate_field_of_atlas (CoreConstructions.pairing_bound_of_geometric_decay h)

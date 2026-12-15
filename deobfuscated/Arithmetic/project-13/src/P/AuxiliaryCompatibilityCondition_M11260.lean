@@ -1,0 +1,8 @@
+import P.NonnegativeHeightBound_M53901
+import P.NumberFieldMeasureHypothesis_M21912
+
+namespace w_arith.AllDegreesForm_1.EquivariantRadialContraction.Box
+
+def auxiliary_compatibility_condition_1 : Prop := ArithmeticPrimeBounds.number_field_measure_degree_condition ∧ ArithmeticPrimeBounds.number_field_measure_hypothesis ∧ nonnegative_height_bound
+
+end w_arith.AllDegreesForm_1.EquivariantRadialContraction.Box

@@ -1,0 +1,14 @@
+import P.ExistsQuarticDuplicationMatrix_M12116
+import P.HomogeneousGluingBaseChange_M21160
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace AlgebraicCoordinates_1.padic_differential_family
+open MvPolynomial ValuedFieldExtensions_6 E291425 AlgebraicCoordinates_1.admissible_local_sections
+open Filter hiding map map_map map_id map_one map_mul map_add map_zero map_injective map_neg map_inv map_div map_smul
+noncomputable section
+
+theorem number_field_polynomial_bound_27 : polynomial_degree_bound_condition_4 := fun hV homogeneous_descent_of_ratio_generation => prime_family_of_eventual_core fun _ _ _ hp hm => exists_quartic_duplication_matrix hV homogeneous_descent_of_ratio_generation hp hm
+
+end
+end AlgebraicCoordinates_1.padic_differential_family

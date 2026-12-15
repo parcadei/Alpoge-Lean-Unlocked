@@ -1,0 +1,10 @@
+import P.ExistsWeightedWittLift_M18118
+import P.IdealMorphismTransport_M92421
+
+section
+
+namespace ExplicitBounds_1.PolynomialGrowthBounds
+
+theorem polynomial_auxiliary_condition : homogeneous_witt_approximation_condition := witt_substitution_of_weight_condition polynomial_transform_condition_holds
+
+end ExplicitBounds_1.PolynomialGrowthBounds

@@ -1,0 +1,27 @@
+module
+public import P.ExistsConeDegreeBound_M08976
+public import P.IntermediatePolynomialConditionHolds_M07952
+public import P.ExistsCyclotomicCone_M33936
+public import P.AevalThetaConstantHomogeneous_M08224
+public import P.FieldRingProperty_M39492
+public import P.AbelianHeightBoundOfPolynomialBound_M55241
+public import P.FiniteRingCriterion_M71145
+public import P.PolynomialCertificateConditionHolds_M52619
+public import P.ConeDimensionInduction_M35687
+
+@[expose] public section
+
+namespace w_arith.AbelianHeights_1
+
+theorem polynomial_family_estimate_4 : nonempty_framed_cone_data_for_large_levels :=
+  polynomial_family_of_matrix_conditions dedekind_fiber.exists_integrally_closed_polynomial_quotient dedekind_fiber.dedekind_fiber_ideal_condition dedekind_fiber.two_le_height_of_prime_over_mapped_ideal
+    dedekind_fiber.ideal_field_estimate complex_matrix_bound_3 intermediate_polynomial_condition_holds_5
+
+theorem number_field_matrix_property_4 : arithmetic_matrix_condition_6 := abelian_height_bound_of_polynomial_bound intermediate_polynomial_condition_holds_5
+
+theorem theta_polynomial_condition_4 : exists_theta_cone_with_affine_chart :=
+  cone_dimension_induction Cone.cone_degree_condition
+    (exists_bounded_theta_cone polynomial_family_estimate_4 intermediate_polynomial_condition_holds_5 PolynomialAlgebra_1.regular_reconstruction curve_open_pair_data.polynomial_identity_property)
+    valuation_level_condition.polynomial_relation_criterion_1
+
+end w_arith.AbelianHeights_1

@@ -1,0 +1,38 @@
+import P.GrowthDualityHypothesesOfSizeBounds_M59587
+import P.PolynomialRelationHypotheses_M99872
+import P.EvalTwoOptionEquivLeftEqAeval_M25757
+import P.EvalNestedClearDenominators_M19368
+import P.EffectiveFormBoundMono_M44482
+import P.DerivationEvalNestedPolynomial_M72028
+import P.FiniteFieldCondition_M69181
+import P.ExistsIteratedExponentialBound_M10326
+import P.ExpPowLeExpQuartic_M83399
+import P.EvaluationEqSumSingle_M26674
+import P.MapAevalInt_M56498
+import P.OneLeProdMaxAbs_M70492
+import P.ScaledMinorFormula_M12301
+import P.ExistsChartForParameterFiber_M58227
+import P.EffectiveFormBoundMono_M76166
+
+namespace w_arith.V.number_field_polynomial_2
+open w_arith.V.CoprimeSumHypotheses w_arith.V.EffectiveForm_1 w_arith.Variants_1.PrimeFamilyCompatibility
+
+theorem iterated_power_growth_bound_1 (a : ℕ) : sequence_growth_condition a (power_growth_bound a)^[9 ^ 5] :=
+  have rank := IntegralPolynomialCoordinates.arithmetic_integrality_condition_2
+    (IntegralPolynomialCoordinates.number_field_integrality_condition_holds_4 IntegralPolynomialCoordinates.algebraic_integrality IntegralPolynomialCoordinates.polynomial_size_majorant)
+  have bounded_forms := number_field_integral_property a _ _ (siegel_generator_step_of_iterate_gap (i := 0) (j := 4) core_criterion_2)
+  integral_extension_condition_30 core_criterion_2 (IntegralPolynomialCoordinates.polynomial_core_property rank) (RelatedMatrixImages.IntegralPolynomialCoordinates.integral_polynomial_coordinate_condition rank) a _ _
+    (siegel_generator_step_of_iterate_gap (i := 4) (j := 5) core_criterion_2)
+    (number_field_integral_estimate_2 (FieldExtensionData.absolute_value_valuation_condition_holds_1 FieldExtensionData.valuation_compatibility_holds_1 FieldExtensionData.integral_valuation_condition_holds FieldExtensionData.integral_extension_condition_iterate_jump
+      FieldExtensionData.absolute_value_valuation_condition_holds_3) FieldExtensionData.valuation_compatibility_holds_1 FieldExtensionData.integral_extension_principle a _ _ (siegel_generator_step_of_iterate_gap (i := 1) core_criterion_2)
+      (integral_element_condition_holds_1 IntegralPolynomialCoordinates.algebraic_integrality Pol_100.exists_monic_relation_with_degree_bounds_1 a _ _ (siegel_generator_step_of_iterate_gap (i := 0) core_criterion_2)))
+    bounded_forms.1 bounded_forms.2
+
+theorem number_field_polynomial_condition : vanishing_relation_or_matrix_point_bound :=
+  have parameters := integral_basis_condition growth_duality_hypotheses_of_size_bounds.reg
+  integrality_reduction_holds core_criterion_2 growth_duality_hypotheses_of_size_bounds.reg (integral_generator_exists growth_duality_hypotheses_of_size_bounds.reg growth_duality_hypotheses_of_size_bounds.extension growth_duality_hypotheses_of_size_bounds.above)
+    (integral_closure_condition_holds core_criterion_2 (valuation_extension_bound_three (DifferentialMatrixModel.bihomogeneous_height_bounds core_criterion_2)) growth_duality_hypotheses_of_size_bounds.reg growth_duality_hypotheses_of_size_bounds.dependent parameters)
+    (exists_integral_basis RelatedMatrixImages.polynomial_descent_1 growth_duality_hypotheses_of_size_bounds.reg growth_duality_hypotheses_of_size_bounds.linear parameters) finite_field_condition iterated_power_growth_bound_1
+    (integral_over_integers integral_generator_property integral_basis_property matrix_level_bound) monic_system_integrality
+
+end w_arith.V.number_field_polynomial_2

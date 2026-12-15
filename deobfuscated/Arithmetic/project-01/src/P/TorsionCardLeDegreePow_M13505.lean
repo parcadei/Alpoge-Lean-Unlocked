@@ -1,0 +1,93 @@
+import P.PolynomialBoundOfIntermediateField_M86882
+import P.PolynomialPropertyOfBihomogeneousAtlas_M04025
+import P.PolynomialConditionOfBihomogeneousAtla_M00187
+import P.AtlasPolynomialTransfer_M45178
+import P.AtlasValuationIdeal_M70650
+import P.PrimeOfAtlasValuation_M59822
+import P.AtlasSystemLabel_M64049
+import P.FieldSubmoduleOfSystemLabel_M97735
+import P.AtlasIdealFiniteness_M76619
+import P.FiniteIndicesOfAtlasValuation_M72051
+import P.FiniteIndicesOfAtlasIdeal_M29337
+import P.ValuationIdealOfFiniteIndices_M47617
+import P.AtlasPolynomialReduction_M80401
+import P.AtlasPolynomialCondition_M13795
+import P.ExistsCurveDerivationBound_M02962
+import P.PolynomialBoundOfHomogeneousAtlas_M05723
+import P.ExistsCommonExceptionalInteger_M74908
+import P.AtlasFiniteFieldData_M61425
+import P.AtlasMatrixValuation_M27640
+import P.FiniteValuationConditionOfAtlas_M07208
+import P.FiniteFieldSetOfValuation_M50701
+import P.PolynomialJetCompatibilityOfPos_M35130
+import P.MatrixBoundOfMarkedFamily_M82415
+import P.AbsoluteValueConditionOfMatrixBound_M56357
+import P.NumberFieldFinsetOfIntermediateField_M55176
+import P.NumberFieldExtensionOfDyadicConditions_M09242
+import P.EquivariantRadialContractionOfReductio_M94449
+import P.PolynomialConditionOfReduction_M67709
+import P.SearchApproximationOfEffectiveForm_M94124
+import P.IdealLinearIndependenceOfArithmetic_M04675
+import P.GradedWittActionOfReduction_M82926
+import P.ExistsQuarticDuplicationMatrix_M15680
+import P.EffectiveHeightTransfer_M40145
+import P.FiniteRingOfReductionAtlas_M67311
+import P.MarkedSubalgebraFamilyOfReduction_M59253
+import P.DedekindNumberFieldConditionHolds_M77023
+import P.TorsionCardLeDegreePow_M89992
+import P.ValuationHullHypotheses_M41856
+
+open w_arith
+
+namespace ProjectiveVarieties_1.D
+
+theorem polynomial_reduction_laws : PolynomialReductionLaws where
+  algebra_identity := polynomial_bound_of_intermediate_field
+  structural_identity := polynomial_property_of_bihomogeneous_atlas
+  field_identity := polynomial_condition_of_bihomogeneous_atlas
+  finset_identity := atlas_polynomial_transfer
+  summand := atlas_valuation_ideal
+  content := prime_of_atlas_valuation
+  proper := atlas_system_label
+  finite_field_identity := field_submodule_of_system_label
+  base_identity_eq := atlas_ideal_finiteness
+  ideal_identity_eq := finite_indices_of_atlas_valuation
+  polynomial_identity_eq := finite_indices_of_atlas_ideal
+  nat_identity_eq := valuation_ideal_of_finite_indices
+  exists_rational_matrix_polynomials := atlas_polynomial_reduction
+  finite_algebra_eq := atlas_polynomial_condition
+  intermediate_valuation_lt_eq := polynomial_bound_of_rational_matrix_bound
+  polynomial_lt_eq := polynomial_bound_of_homogeneous_atlas
+  algebra_identity_eq := finite_intermediate_field_of_polynomial
+  auxiliary_result_eq := atlas_finite_field_data
+  conclusion_eq := atlas_matrix_valuation
+  finite_index_eq_1 := finite_valuation_condition_of_atlas
+  finite_index_aux_eq := finite_field_set_of_valuation
+  linear := polynomial_jet_compatibility_of_pos
+
+theorem bihomogeneous_atlas_hypotheses : BihomogeneousAtlasHypotheses :=
+  have o := padic_complex_valuation_partial_deriv
+  have e := E.effective_height_transfer.primitive_recursive
+  ⟨o, finite_ring_of_reduction_atlas o, SmoothHypersurfaces_1.period_valuation_condition_holds, W.equivariant_radial_contraction_of_reduction o e, W.finite_field_condition_of_reduction o e (W.equivariant_radial_contraction_of_reduction o e)
+    (W.polynomial_condition_of_reduction o e) (W.search_approximation_of_effective_form o e) (W.ideal_linear_independence_of_arithmetic o e (E.conductor_level_reduction.ideal_field_condition_2 o E.effective_height_transfer))
+    (W.graded_witt_action_of_reduction o e)⟩
+
+theorem number_field_absolute_value_condition_holds_3 : finite_enlargement_eval_height_bound := number_field_finset_of_intermediate_field dyadic_derivation_condition.specialized_generator_log_height_bound
+
+theorem normalized_coordinates_of_degree_bound : finite_of_specialization_height_bounds := number_field_extension_of_dyadic_conditions padic_complex_valuation_partial_deriv dyadic_derivation_condition.arithmetic_valuation_condition_is_satisfied dyadic_derivation_condition.finite_rational_functions_of_eval_height_bound
+
+theorem exists_taylor_dominance : ∀ a b, 0 < a → valuation_index_relation a b → IntermediateFieldValuations_4.polynomial_jet_compatibility a b := polynomial_jet_compatibility_add bihomogeneous_atlas_hypotheses polynomial_reduction_laws number_field_absolute_value_condition_holds_3 normalized_coordinates_of_degree_bound
+
+end ProjectiveVarieties_1.D
+
+namespace ProjectiveVarieties_1.IntermediateFieldValuations_4
+
+theorem torsion_card_le_degree_pow : Torsion_1 := fun a ha =>
+  have z := SmoothHypersurfaces_1.explicit_bounds
+  D.exists_taylor_dominance a 0 ha (D.polynomial_reduction_laws.intermediate_valuation_lt_eq D.bihomogeneous_atlas_hypotheses rational_matrix_bound_zero (analytic_differential_of_ideal_conditions SmoothHypersurfaces_1.radical_properties (atlas_reduction.prime_ideal_of_polynomial_conditions z.continuous_polynomial_condition_33
+    (Hyperbolic_1.model_lifting_principles_1.polynomial_differential_data z.analytic_measure_law z.local_trivialization_of_constant_fibers)) radical_ideal_criterion radical_properties)
+    (point_subgroup_of_valuation_conditions SmoothHypersurfaces_1.radical_properties ProjectiveVarieties_1.valuation_axioms_hold.1 (SmoothHypersurfaces_1.centralizes_rational_vector.continuity_of_analytic_condition SmoothHypersurfaces_1.centralizes_rational_vector.analytic_derivative_closure_properties) ProjectiveVarieties_1.valuation_axioms_hold.2 radical_ideal_criterion radical_properties)
+    (D.absolute_value_condition_of_matrix_bound padic_complex_valuation_partial_deriv dyadic_derivation_condition.frames_exist B.dedekind_number_field_condition_holds_6
+      (D.matrix_bound_of_marked_family padic_complex_valuation_partial_deriv z.compactness dyadic_derivation_condition.global_valuation_condition_holds (marked_subalgebra_family_of_reduction padic_complex_valuation_partial_deriv))) a ha)
+
+end ProjectiveVarieties_1.IntermediateFieldValuations_4

@@ -1,0 +1,9 @@
+import P.DistLeOfRareResidueError_M68516
+import P.AdNeg_M57276
+
+set_option autoImplicit false
+namespace finite_scale_index.BinaryPolynomial_1.OrthogonalIdempotentDecomposition
+theorem submodule_condition_of_height_bound_1 (a2 : SiegelGeometry.F.complex_automorphism_orbit_laws) : span_of_bounded_integral_adjoint_realizations := conjugate_matrix_action_bound a2
+theorem linear_independence_matrix_condition_1 : linear_representation_condition := ex
+theorem pol_100 (a2 : SiegelGeometry.F.complex_automorphism_orbit_laws) : analytic_matrix_condition_2 := analytic_matrix_of_independence (conjugate_matrix_action_bound a2) ex matrix_independence_criterion_4
+end finite_scale_index.BinaryPolynomial_1.OrthogonalIdempotentDecomposition

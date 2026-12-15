@@ -1,0 +1,33 @@
+import P.UniformDifferentialCardinalityBound_M80533
+import P.LogBoundOfDedekindConditions_M58664
+import P.WittCoefficientConditionOfVariables_M06835
+import P.FiniteLogConditionHolds_M57735
+import P.EvalSingleWittCoordinate_M67847
+import P.MultivariatePolynomialConditionHolds_M13117
+import P.FiniteLogBoundHolds_M22244
+import P.PolynomialEliminationConditionHolds_M09154
+import P.FiniteLogarithmicConditionHolds_M54064
+import P.ProjectiveWeight_M21659
+import P.EvalWittLiftEqFrobeniusEval_M61166
+import P.PolynomialRelationConditionHolds_M11490
+import P.PoleDegreeLeOfMem_M66485
+import P.MulMemMulWeightFiltration_M12751
+import P.PolynomialDegreeConditionHolds_M42666
+import P.SumLogBlockBoundsLe_M27662
+import P.DerivationProdLeTwice_M70476
+import P.HeightMarginInequality_M63021
+
+namespace w_arith
+open weighted_order_bound
+
+theorem weighted_order_bound.height_error_bound (j : ℕ) (hj : 2 ≤ j) : place_polynomial_bound_condition j (height_error_term prime_residue_bound_of_binary_bound j) :=
+  finite_logarithmic_condition_holds finite_log_bound_holds_3 projective_weight (polynomial_elimination_condition_holds_7 witt_lift_polynomial_condition.weighted_polynomial_condition_of_prime_char MultivariatePolynomialCoefficients.elim)
+    (polynomial_extension_comparison_holds polynomial_coefficient_condition_holds_7 (polynomial_extension_reduction_holds multivariate_polynomial_condition_holds_2)
+      (polynomial_extension_bound_holds polynomial_degree_condition_holds_8 (polynomial_vanishing_condition_holds polynomial_degree_condition_holds_8 (polynomial_extension_hypothesis_holds polynomial_relation_condition_holds_5 polynomial_gluing_condition_holds))))
+    _ uniform_differential_cardinality_bound j hj
+
+theorem abc_log_estimate_1 : AbcStatement_1.real_log_estimate_condition := (abc_consequences height_error_bound theta_table_size log_bound_of_dedekind_conditions finite_log_condition_holds).1
+
+theorem abc_log_estimate : AbcStatement_1.log_growth_condition_1 := (abc_consequences height_error_bound theta_table_size log_bound_of_dedekind_conditions finite_log_condition_holds).2
+
+end w_arith

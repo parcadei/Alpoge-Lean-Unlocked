@@ -1,0 +1,14 @@
+import P.LiftedBasisMatrixAction_M69446
+import P.PairedResidueBoundEqMul_M29035
+import P.DistTranslatedSumNonpos_M76711
+import P.RowTransformPreservesBasis_M59810
+import P.DistInterpolantLeSum_M91549
+import P.RowTransformPreservesBasis_M36033
+
+namespace w_arith.AllDegreesForm_1
+
+theorem residue_class_condition_holds : prime_reduction_property :=
+  ExactFibreBounds.FixedPairDecomposition.prime_residue_reduction_2 ExactFibreBounds.FixedPairDecomposition.binary_sum_of_unit_difference_1 ExactFibreBounds.FixedPairDecomposition.prime_residue_bound_holds ExactFibreBounds.FixedPairDecomposition.residue_distance_bound_1
+    ExactFibreBounds.FixedPairDecomposition.modular_combination_estimate_holds ExactFibreBounds.FixedPairDecomposition.dist_perfect_field_interpolant_le_tail_sum
+
+end w_arith.AllDegreesForm_1

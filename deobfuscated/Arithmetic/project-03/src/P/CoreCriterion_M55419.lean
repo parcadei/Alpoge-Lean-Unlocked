@@ -1,0 +1,70 @@
+module
+public import P.MatrixMeasureMulLe_M22002
+public import P.PowTwoMulMonomialWeightBound_M56804
+public import P.MonomialWeightSumDecomposition_M99665
+public import P.AlgebraMapPre_M95473
+public import P.PolynomialEvaluationConditionHolds_M51606
+public import P.ExistsFieldExtensionOfIntegral_M96591
+public import P.EvalWeightedHomogeneousScale_M96257
+public import P.SupportPolynomialTopCoeff_M32738
+public import P.AuxiliaryPolyProperty_M67610
+public import P.ExistsIndependentTestColumns_M73024
+public import P.MapWittPolynomialEval_M46986
+public import P.ExponentLeSumExponentOfInjective_M39352
+public import P.WittCoefficientConditionOfVariables_M07722
+public import P.PolynomialStepProperty_M55630
+public import P.FinsuppBoundOfSpecialization_M31079
+public import P.MonomialWeightSumBound_M76566
+public import P.WeightedIntegralsEqDiagonal_M08237
+public import P.WeightEqSumCoordinates_M23744
+public import P.PolynomialFiltrationMonotone_M00631
+public import P.CoeffEqIffTruncateEq_M89633
+public import P.DifferentialExactness_M49865
+public import P.DifferentialExactnessCriterion_M33854
+public import P.ShiftedDifferentialExactness_M19478
+public import P.PowCoeffZero_M23004
+
+@[expose] public section
+
+namespace w_arith.V.CoprimeSumHypotheses
+
+theorem core_criterion_2 : siegel_generator_iteration_bounds := core_hypothesis_holds_1
+
+theorem prime_finsupp_property : polynomial_atlas_condition_2 := prime_finsupp_property_alt
+
+theorem coordinate_height_1 : number_field_differential_condition_4 :=
+  prime_arithmetic_property
+    (fun p _ => w_arith.exists_symplectic_action_with_shift.WittAuxiliaryPolynomial.finsupp_bound_of_specialization p (w_arith.exists_symplectic_action_with_shift.WittAuxiliaryPolynomial.witt_extended_weight_bound p)
+      (w_arith.exists_symplectic_action_with_shift.WittAuxiliaryPolynomial.witt_auxiliary_weight_bound p) (w_arith.exists_symplectic_action_with_shift.WittAuxiliaryPolynomial.auxiliary_specialization_condition p))
+    prime_finsupp_property
+
+theorem period_index_condition_holds : period_index_condition := multivariate_poly_property
+
+theorem multivariate_condition_of_prime_field_data : fraction_generator_mv_polynomial_condition :=
+  polynomial_evaluation_condition_holds_3
+    (fun p _ K _ _ => ⟨w_arith.exists_symplectic_action_with_shift.WittAuxiliaryPolynomial.variable_substitution p K,
+      w_arith.exists_symplectic_action_with_shift.DifferentialExactness.differential_exactness_criterion p K w_arith.exists_symplectic_action_with_shift.DifferentialExactness.differential_exactness,
+      w_arith.exists_symplectic_action_with_shift.DifferentialExactness.shifted_differential_exactness p K (w_arith.exists_symplectic_action_with_shift.DifferentialExactness.ideal_norm_character p) w_arith.exists_symplectic_action_with_shift.DifferentialExactness.differential_exactness,
+      w_arith.exists_symplectic_action_with_shift.DifferentialExactness.differential_exactness_condition p K (w_arith.exists_symplectic_action_with_shift.DifferentialExactness.ideal_norm_character p) w_arith.exists_symplectic_action_with_shift.DifferentialExactness.differential_exactness⟩)
+    coordinate_height_1 period_index_condition_holds
+
+theorem polynomial_relation_condition_holds_8 : polynomial_relation_condition_13 := polynomial_relation_condition_holds_10
+
+theorem polynomial_family_valid : polynomial_family_hypothesis_2 := polynomial_family_hypothesis_holds_1
+
+theorem polynomial_frame_condition_holds : polynomial_frame_condition := polynomial_frame_condition_of_family_hypothesis polynomial_family_valid
+
+theorem polynomial_substitution_of_auxiliary_bound : polynomial_substitution_condition_2 := auxiliary_poly_property polynomial_frame_condition_holds
+
+theorem intermediate_field_valuation_spec : fraction_generator_specialization_condition := ring_property polynomial_family_valid polynomial_relation_condition_holds_8
+
+theorem polynomial_base_property : witt_support_weight_lower_bound := witt_polynomial_condition_holds polynomial_family_valid polynomial_relation_condition_holds_8 polynomial_frame_condition_holds
+
+theorem matrix_entry_poly : derivation_finset_family_compatibility := derivation_family_condition_holds
+
+theorem polynomial_lifting : mv_polynomial_relation_lifting_condition := polynomial_substitution_condition_holds_5 polynomial_family_valid polynomial_relation_condition_holds_8
+
+theorem multivariate_criterion_of_polynomial_lifting : mv_polynomial_criterion_2 :=
+  polynomial_step_property intermediate_field_valuation_spec polynomial_base_property matrix_entry_poly polynomial_lifting
+
+end w_arith.V.CoprimeSumHypotheses

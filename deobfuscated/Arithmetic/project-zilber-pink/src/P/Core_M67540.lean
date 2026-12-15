@@ -1,0 +1,12 @@
+import P.BoundedProductRing_M98623
+import P.PhaseCongruenceAction_M25698
+import P.VanishingOfBaseFieldVanishing_M92859
+
+set_option autoImplicit false
+
+namespace SiegelGeometry.ArithmeticMatrixTheory
+open SiegelGeometry.weighted_degree_sequence_condition
+theorem all : (valuative_matrix_condition_2 → theta_congruence_up_to_sign) ∧ (F.zilber_pink_height_bound_13 → polynomial_arithmetic_valuation_condition) ∧ (F.zilber_pink_height_bound_13 → number_field_valuation_property) ∧ eventual_linear_change_height_criterion ∧ (F.zilber_pink_height_bound_13 → number_field_valuation_hypothesis_10) ∧ (scalar_extension_condition_1.binary_cubic_covariant → scalar_extension_condition_1.scaled_corrections_mem_valuation_subring → prime_field_principle) ∧
+    (scalar_extension_condition_1.valuation_power_relation_over_basis → tripotent_valuation_extension_condition) ∧ (bounded_intermediate_field_generators → height_bound_condition_3 → scalar_extension_condition_1.valuation_power_relation_over_basis → valuative_matrix_condition_2 → valuation_comparison_of_small_coordinate) ∧ scalar_extension_hypothesis :=
+  ⟨homogeneous_relation_of_graded_vanishing, affine_relation_arithmetic_action, exists_integral_tuple_nonvanishing, exi_138, valuation_condition_of_height_bound, val_of_cross_mul, valuation_extension_of_scalar_extension, valuation_of_coordinate_field, van_200⟩
+end SiegelGeometry.ArithmeticMatrixTheory

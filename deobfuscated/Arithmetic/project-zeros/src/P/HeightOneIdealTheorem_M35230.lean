@@ -1,0 +1,9 @@
+import P.ArtinHolomorphyOfPlaceAndMeasure_M13623
+import P.HeightOneConditionOfArtinHolomorphy_M94670
+
+namespace ExtendedRiemannHypothesis_1.AuxiliaryResults
+
+theorem height_one_ideal_theorem : dedekind_prime_condition_16 :=
+  DedekindArithmetic_9.height_one_condition_of_artin_holomorphy ExtendedRiemannHypothesis_1.Closed_1.artin_holomorphy_of_place_and_measure
+
+end ExtendedRiemannHypothesis_1.AuxiliaryResults

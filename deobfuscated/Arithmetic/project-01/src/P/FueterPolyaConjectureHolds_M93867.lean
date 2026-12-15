@@ -1,0 +1,27 @@
+import P.ComputableOfPrimitiveRecursion_M12169
+import P.LogBoundOfDedekindConditions_M35813
+import P.ComputabilityResult_M29895
+import P.NumberFieldLogarithmicCondition_M45947
+import P.OneLeNaturalRadical_M52549
+import P.SpanAbsNormEqMap_M72631
+import P.DedekindFieldResult_M93411
+import P.ComputableLevelBound_M11137
+
+namespace w_arith.E.MultiplicativeMajorantFamily
+open w_arith w_arith.E w_arith.translated_modular_norm
+
+theorem effective_computability : fueter_polya_condition_3 := computable_of_primitive_recursion primitive_recursive_condition_holds primitive_recursion_condition_holds computability_condition_12 computability_bound_1
+
+theorem multivariate_polynomial_property_13 : packing_polynomial_condition_1 := polynomial_estimate_of_arithmetic_bounds_1 primitive_recursive_condition_holds logarithmic_height_estimate_2 height_one_ideal_criterion_2 height_one_ideal_comparison dedekind_field_result dedekind_height_estimate_1
+
+theorem natural_abc_inequality_of_auxiliary_bounds : natural_inequality_of_tower_bound := log_bound_of_dedekind_conditions logarithmic_height_estimate_2 height_one_ideal_criterion_2 height_one_ideal_comparison dedekind_field_result dedekind_height_estimate_1
+
+theorem fueter_polya_conjecture_holds_2 : computable_auxiliary_and_derivative_constants := computability_result
+
+theorem abc_computability_of_substitution (hD : weighted_residue_sum_error_bound ConstantFamily_1.comparisonConstantDiagonal_1) (hP : packing_function_condition_1 auxiliaryConstant_1) (h₁ : constant_m_growth_of_packing) (h₂ : packing_polynomial_conjecture) (h₃ : finsupp_integer_weight_compatibility)
+    (hO : block_size_condition blockSize_1) (hF : is_field_bound F.ideal_complexity_bound) (hA : number_field_polynomial_condition_17) (hc : computability_hypothesis) (witt_polynomial_substitution : trace_condition) :
+    AbcStatement_1.rational_abc_inequality_4 ∧ AbcStatement_1.computable_natural_inequality_threshold ∧ AbcStatement_1.exists_computable_etale_solution_bound :=
+  computable_coordinate_reduction hD hP h₁ h₂ h₃ hO hF hA hc witt_polynomial_substitution computability_result ValuationOperatorBounds.computable_level_bound ValuationOperatorBounds.computable_natural_bound
+    logarithmic_height_estimate_2 height_one_ideal_criterion_2 height_one_ideal_comparison dedekind_field_result dedekind_height_estimate_1
+
+end w_arith.E.MultiplicativeMajorantFamily

@@ -1,0 +1,13 @@
+import P.AevalSubstitution_M10236
+import P.AbsIntCastLe_M37009
+import P.TangentFinrankEqTrdeg_M21935
+import P.ArithmeticConditionOfTangentRank_M55538
+
+section
+
+namespace ExplicitBounds_1.NumberFieldPolynomials_7.DifferentialMatrixModel
+
+theorem stable_lift_of_trace_congruence : NumberFieldPolynomials_7.FiltrationBreakpoints.arithmetic_polynomial_of_siegel_step :=
+  NumberFieldPolynomials_7.FiltrationBreakpoints.arithmetic_condition_of_tangent_rank number_field_polynomial_condition_holds_12 arithmetic_polynomial_condition_proved tangent_finrank_eq_trdeg
+
+end ExplicitBounds_1.NumberFieldPolynomials_7.DifferentialMatrixModel

@@ -1,0 +1,817 @@
+import P.ReducedPeriodMatrixMonotone_M23513
+import P.AnalyticityConditionHolds_M26196
+import P.AnalyticMatrixGermRelation_M48577
+import P.AnalyticMapProperty_M78324
+import P.ExistsBoundedStabilizerLift_M34019
+import P.ArithmeticAction_M19642
+import P.UniformizedTorsionSubgroup_M20405
+import P.IsConnectedComplexPolynomialNonzeroLoc_M53707
+import P.AnalyticDifferentialHypothesisHolds_M96144
+import P.MapMemSpanRange_M93081
+import P.DifferentialIndependenceHolds_M72863
+import P.MatrixSubmoduleContinuity_M63874
+import P.AnalyticContinuityOfMatrixSubmodule_M97504
+import P.RootPairingCases_M15959
+import P.ContinuousSubmoduleOfMatrix_M73154
+import P.AnalyticSubmoduleContinuity_M18774
+import P.EllipticDifferentialIndependence_M14424
+import P.ConstantZeroProperty_M39285
+import P.AnalyticContinuityConditionHolds_M07338
+import P.LocalAnalyticProperty_M27976
+import P.FgAdjoinAndIsTranscendenceBasis_M69680
+import P.AnalyticDerivativeProperty_M48109
+import P.AnalyticRegularityProperty_M52147
+import P.AnalyticMapContinuous_M80083
+import P.AnalyticPolynomialHypothesisHolds_M41284
+import P.AnalyticContinuityPrinciple_M14608
+import P.AnalyticMapConditionHolds_M40986
+import P.AnalyticContinuityConditionHolds_M99211
+import P.AnalyticMapContinuous_M82221
+import P.TraceSpanOfPairedScalars_M94686
+import P.IntegralMatrixMemSymplecticGroup_M33981
+import P.FinitePolynomialCriterion_M97733
+import P.OfRealMatrixMul_M31731
+import P.MatrixMulActionEqCompApply_M35153
+import P.ExistsClearedNumerator_M37587
+import P.BlockMatrixDerivativeBoundHolds_M07547
+import P.DifferentialRegularityConditionHolds_M56294
+import P.FiniteIndexPropertyOfAnalyticity_M55450
+import P.AnalyticDifferentialCriterionHolds_M15215
+import P.AnalyticTangentConditionHolds_M45354
+import P.DoubleSumBound_M80957
+import P.NormContinuity_M82517
+import P.AnalyticAtMvPolynomialEval_M52020
+import P.AnalyticMatrixContinuity_M90506
+import P.InvariantFunctionOfNonvanishing_M36401
+import P.ContinuousAnalyticBoundHolds_M07323
+import P.AnalyticFamilyContinuity_M26282
+import P.ExistsSymplecticActionWithShiftHolds_M68591
+import P.PolynomialContinuityProperty_M43765
+import P.AnalyticEvalProperty_M94684
+import P.ExistsCountableCompatibleExtension_M65745
+import P.ExistsPolynomialCommonDenominator_M32216
+import P.HasDerivAtPolynomialEval_M40848
+import P.AnalyticContinuityBoundHolds_M86410
+import P.AnalyticContinuityHolds_M41292
+import P.ContinuityOfAnalyticity_M86013
+import P.ExistsUnimodularOfEvalIndependent_M05910
+import P.MatrixFunctionConditionMul_M26117
+import P.AnalyticRestrictionContinuous_M76286
+import P.AdjointTranslationFormula_M17818
+import P.IntegralMatrixConditionHolds_M26937
+import P.ContinuousEvaluationConditionHolds_M49987
+import P.ConstraintIndicatorProductIdentity_M47002
+import P.AnalyticParameterConditionHolds_M40455
+import P.EvalSmulOfHomogeneousTernary_M91558
+import P.EvalSmulOfHomogeneousTernary_M62590
+import P.SubmoduleFamilyIndependence_M52726
+import P.AnalyticNormEstimate_M26915
+import P.AnalyticDifferentialIndependence_M19937
+import P.AnalyticMatrixIndependence_M28590
+import P.FiniteAnalyticFamily_M88739
+import P.ExistsGeometricBoundOfGenerators_M98222
+import P.MatrixFamilyIndependence_M62865
+import P.AnalyticIndependenceOfMatrixData_M46728
+import P.ContinuousFamilyIndependence_M52417
+import P.AnalyticIndependenceOfContinuity_M83544
+import P.FiniteMatrixIndependence_M33595
+import P.AnalyticLinearIndependenceTheorem_M02496
+import P.SymmetricEvaluationOnWeightSubmonoid_M22984
+import P.ExistsSeparatingSubfamily_M81080
+import P.JointObservableFiltration_M06607
+import P.LieExtensionCompatible_M29284
+import P.Core_M67540
+import P.ExistsAdmissibleRepresentativeMod_M14982
+import P.ContinuousPolynomialEval_M92872
+import P.ThetaCoefficientReindex_M93997
+import P.NormalizedCoeffAutomorphism_M49642
+import P.ValuationEqOneOfMulEqOne_M53215
+import P.SiegelPolynomialIdentity_M00485
+import P.UnlikelyHeightBoundOfMatrixConditions_M16763
+import P.ExistsPolynomialRelationsOfIntegral_M44267
+import P.TransferOfAlgebraicIndependentImages_M55167
+import P.ExistsRingMapsWithNilpotentImages_M15512
+import P.EquivariantPrimeFamilyBound_M56088
+import P.IsTranscendenceBasisSumElim_M96093
+import P.ExistsAlgClosedValuationExtension_M90435
+import P.ExistsQuarticDuplicationMatrix_M36957
+import P.LinearDependenceOfMinpolyDegreeBound_M67102
+import P.ExistsBaseCoordinatesOfGaloisStableLin_M84665
+import P.PadicComplexValuation_M58583
+import P.EventuallyEqChartTransition_M76948
+import P.PairedFrameBoundOfDet_M11080
+import P.SiegelEstimateOfCoefficientNorm_M72200
+import P.MatrixMulActionEqCompApply_M18622
+import P.FiniteConjugatesOfIntegralTuple_M37943
+import P.FiniteFamilyOfValuationBound_M25201
+import P.MatrixMulActionEqCompApply_M91764
+import P.UniformBoundOfProjectiveGenerators_M07796
+import P.UniformLieComparisonHolds_M56286
+import P.ObjectConditionHolds_M35035
+import P.PeriodFunctionInvariance_M24188
+import P.MatrixMulActionEqCompApply_M65590
+import P.ToRealMul_M98459
+import P.IntegerEstimate_M97624
+import P.TracesZeroOfAnticommute_M69826
+import P.ExistsCenterOfProper_M59289
+import P.DifferentialRegularityConditionHolds_M06092
+import P.PolynomialConditionOfNondegenerate_M02816
+import P.IsHypersurfacePresentation_M66711
+import P.PrimeValuationOfUniformPoints_M38133
+import P.EvalSmulOfHomogeneousTernary_M03539
+import P.GermValueMul_M59156
+import P.SiegelDifferentialExtension_M18432
+import P.SiegelPolynomialBound_M35113
+import P.UniformValuationOfBinaryMap_M51167
+import P.MatrixMulActionEqCompApply_M47967
+import P.MatrixMulActionEqCompApply_M02430
+import P.EvalSmulOfHomogeneousTernary_M80772
+import P.ArithmeticActionMulAndMem_M78040
+import P.MatrixActionMemOfMapsLe_M71233
+import P.LocalAdjointRelationOfHeightBound_M70806
+import P.GermValueMul_M79821
+import P.AdjointEigenvalueOfGeometry_M22288
+import P.PolynomialConditionOfElimination_M96836
+import P.PolynomialEliminationOfDifferentiabili_M46934
+import P.EvalHomogeneousSmul_M29252
+import P.MulMemUnitBall_M26023
+import P.MatrixActionMemOfMapsLe_M22352
+import P.BoundedLieEquations_M51327
+import P.SiegelFiniteMatrixCondition_M38251
+import P.ArithmeticActionMulAndMem_M59494
+import P.SiegelZilberPinkHeightBound_M91952
+import P.HeightBoundReduction_M84747
+import P.ExistsPolynomialOverSubfield_M31530
+import P.FinCastInjective_M15430
+import P.EvalSmulOfHomogeneousTernary_M63596
+import P.EvalBinaryFormSmul_M76025
+import P.ExistsSiegelCombinationMatrix_M45261
+import P.ClosedSubsetCone_M43028
+import P.ComplexBinaryMatrixOfSymplecticShift_M41482
+import P.ScaledCorrectionsMemValuationSubringHo_M58798
+import P.EvalSmulOfHomogeneousTernary_M77357
+import P.EvalSmulOfHomogeneousTernary_M01497
+import P.EvalBinaryFormSmul_M89436
+import P.EliminationDataOfSumEqZero_M85810
+import P.AdmissibleTupleOfChordalProperties_M63079
+import P.MatrixActionMemOfMapsLe_M05067
+import P.SpecialLocusHeightBound_M36621
+import P.ExistsAlgebraicPolynomialLift_M18632
+import P.ClosedMonoCoefficients_M73168
+import P.PolarizationComparison_M74917
+import P.ToRealMul_M53340
+import P.AbsoluteValueValuationConditionHolds_M36025
+import P.ComplexMatrixReductionConsequences_M04322
+import P.BinaryCubicValueOfModularMatrix_M73394
+
+set_option autoImplicit false
+namespace PairedCoreConstructions
+
+structure PairedCoreHypotheses : Prop where
+
+theorem valuation_reduction_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.valuation_reduction_principle :=
+  SiegelGeometry.SchemeSetting_1.valuation_reduction_principle_holds_1
+theorem siegel_smoothness_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.exists_algebraically_independent_components :=
+  SiegelGeometry.differential_regularity_condition_holds_1
+theorem siegel_bound_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.absolute_value_hypothesis :=
+  SiegelGeometry.SchemeSetting_1.base_of_valuation_conditions
+theorem uniform_lie_comparison_of_paired_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.uniform_lie_comparison :=
+  SiegelGeometry.uniform_lie_comparison_holds
+theorem siegel_differentiability_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.smoothness_condition :=
+  siegel_smoothness_of_core o (siegel_bound_of_paired_core o) (valuation_reduction_of_paired_core o) (uniform_lie_comparison_of_paired_core_1 o)
+theorem coefficient_norm_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.coefficientNorm_1 :=
+  SiegelGeometry.coefficient_norm_estimate
+theorem nondegenerate_matrix_conditions_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.nondegenerate_matrix_conditions :=
+  SiegelGeometry.nondegenerate_matrix_conditions_hold
+theorem siegel_matrix_property_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.cyclotomic_action_on_cone_values :=
+  SiegelGeometry.SchemeSetting_1.finite_matrix_family_property_1
+theorem unlikely_intersection_height_bound_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.unlikely_intersection_height_bound_2 :=
+  SiegelGeometry.number_field_prime_condition_16.unlikely_height_bound_of_matrix_conditions (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o) (siegel_bound_of_paired_core o) (siegel_matrix_property_of_core o)
+theorem analytic_continuity_of_paired_core_4 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.admissible_forms_of_analytic_hypotheses :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_continuity_condition_holds_1
+theorem dependence_and_separation_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.mutual_dependence_and_separation_1 :=
+  SiegelGeometry.holds_for_admissible_forms.mutual_dependence_and_separation
+theorem siegel_continuity_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.lie_commutator_closure_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_continuity_of_matrix_submodule
+theorem integral_matrix_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.adjoint_generators_of_polynomial_atlas :=
+  SiegelGeometry.holds_for_admissible_forms.integral_matrix_condition_holds_2
+theorem siegel_sequence_estimate_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.complex_sequence_estimate :=
+  SiegelGeometry.holds_for_admissible_forms.elliptic_complex_sequence_estimate
+theorem continuous_matrix_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.derivative_bound_of_block_matrix :=
+  SiegelGeometry.holds_for_admissible_forms.block_matrix_derivative_bound_holds
+theorem dedekind_valuation_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.dedekind_valuation_condition_1 :=
+  SiegelGeometry.holds_for_admissible_forms.weierstrass_dedekind_valuation_condition
+theorem complex_real_of_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.continuous_derivative_bound_3 :=
+  continuous_matrix_of_paired_core o (dedekind_valuation_of_paired_core o) (siegel_sequence_estimate_of_paired_core o) (dependence_and_separation_of_paired_core o)
+theorem admissible_forms_of_paired_core_3 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.intersection_finrank_constant :=
+  SiegelGeometry.holds_for_admissible_forms.continuous_submodule_of_matrix
+theorem adjoint_triple_of_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.AdjointGeneratingTriple :=
+  integral_matrix_of_paired_core o (siegel_sequence_estimate_of_paired_core o) (complex_real_of_core o) (admissible_forms_of_paired_core_3 o)
+theorem siegel_ring_condition (o : PairedCoreHypotheses) : SiegelGeometry.height_condition :=
+  SiegelGeometry.number_field_prime_condition_16.ring_property_of_nondegenerate (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o)
+theorem binary_map_property_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.binary_lie_comparison_property :=
+  SiegelGeometry.binary_map_spec
+theorem differentiability_of_paired_core_3 (_o : PairedCoreHypotheses) : SiegelGeometry.local_section_differentiability_condition :=
+  SiegelGeometry.polynomial_differentiability
+theorem differential_continuity_of_paired_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.signed_level_compact_cover_criterion :=
+  SiegelGeometry.differential_continuity_condition_holds
+theorem analytic_derivative_of_paired_core_3 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_continuity_of_dedekind_valuation :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_differentiation_holds
+theorem analytic_condition_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_coordinate_action_laws :=
+  analytic_derivative_of_paired_core_3 o (dedekind_valuation_of_paired_core o)
+theorem admissible_form_differential_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.differential_independence_condition_5 :=
+  SiegelGeometry.holds_for_admissible_forms.finite_differential_criterion
+theorem admissible_differentials_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.prime_power_differential_independence_condition :=
+  SiegelGeometry.holds_for_admissible_forms.differential_independence_holds_1
+theorem admissible_form_continuity_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_continuity_of_sequence_estimate :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_submodule_continuity
+theorem real_submodule_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_continuity_hypothesis_2 :=
+  admissible_form_continuity_1 o (siegel_sequence_estimate_of_paired_core o)
+theorem admissible_lie_extension_compatible (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.is_compatible_lie_extension :=
+  SiegelGeometry.holds_for_admissible_forms.R.lie_extension_compatible_1
+theorem siegel_bound_of_paired_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_independence_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_norm_estimate
+theorem admissible_form_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_independence_condition_10 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_differential_independence
+theorem analytic_independence_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_family_independence_1 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_matrix_independence
+theorem admissible_form_finiteness (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_vanishing_of_rat_points :=
+  SiegelGeometry.holds_for_admissible_forms.finite_analytic_family_2
+theorem analytic_family_independence_3 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_span_condition_3 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_independence_of_differentiability
+theorem analytic_coordinate_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_relation_condition_1 :=
+  SiegelGeometry.holds_for_admissible_forms.matrix_family_independence
+theorem admissible_form_linear_bound (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_independence_hypothesis :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_independence_of_matrix_data
+theorem admissible_form_rank_condition (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_basis_condition :=
+  SiegelGeometry.holds_for_admissible_forms.continuous_family_independence
+theorem analytic_frame_independence_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_rank_condition_3 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_independence_of_continuity
+theorem analytic_basis_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_dependence_criterion :=
+  SiegelGeometry.holds_for_admissible_forms.finite_matrix_independence
+theorem analytic_section_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_independence_condition_12 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_linear_independence_theorem
+theorem analytic_function_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_linear_relation_condition :=
+  SiegelGeometry.holds_for_admissible_forms.derivative_family_independence
+theorem prime_weight_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.lie_word_functionals_of_exponents :=
+  SiegelGeometry.holds_for_admissible_forms.prime_nonneg_real_criterion
+theorem analytic_vector_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_independence_criterion :=
+  SiegelGeometry.holds_for_admissible_forms.submodule_family_independence
+theorem analytic_germ_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_index_list_of_independence :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_derivative_independence
+theorem analytic_map_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.valued_extension_of_analytic_independence :=
+  SiegelGeometry.holds_for_admissible_forms.differential_matrix_independence
+theorem analytic_linear_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_span_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_linear_independence_3
+theorem admissible_form_span_condition (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_independence_of_valuation_continuity :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_independence_property
+theorem analytic_system_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_rank_condition_1 :=
+  SiegelGeometry.holds_for_admissible_forms.polynomial_family_independence
+theorem analytic_component_independence (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_basis_condition_1 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_polynomial_independence
+theorem continuous_chart_condition_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.continuous_chart_condition_2 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_polynomial_continuity
+theorem analytic_continuation_of_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.cocharacter_continuation_condition :=
+  (SiegelGeometry.holds_for_admissible_forms.differential_reduction_of_height_and_smoothness (siegel_ring_condition o) (siegel_differentiability_of_paired_core o) (binary_map_property_of_paired_core o) (differentiability_of_paired_core_3 o) (differential_continuity_of_paired_core_1 o) (dedekind_valuation_of_paired_core o) (siegel_sequence_estimate_of_paired_core o) (dependence_and_separation_of_paired_core o) (analytic_condition_of_paired_core_1 o) (complex_real_of_core o) (admissible_form_differential_of_core o) (admissible_differentials_of_paired_core o) (real_submodule_of_paired_core o) (admissible_lie_extension_compatible o) (siegel_bound_of_paired_core_1 o) (admissible_form_independence o) (analytic_independence_of_paired_core o) (admissible_form_finiteness o) (analytic_family_independence_3 o) (analytic_coordinate_independence o) (admissible_form_linear_bound o) (admissible_form_rank_condition o) (analytic_frame_independence_1 o) (analytic_basis_independence o) (analytic_section_independence o) (analytic_function_independence o) (prime_weight_of_paired_core o) (analytic_vector_independence o) (analytic_germ_independence o) (analytic_map_independence o) (analytic_linear_independence o) (admissible_form_span_condition o) (analytic_system_independence o) (analytic_component_independence o) (continuous_chart_condition_of_paired_core o)).1
+theorem admissible_form_differentiability_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_differential_of_dedekind_valuation :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_differentiation_condition_holds_1
+theorem admissible_form_differentiability (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.differential_condition_of_derivative_bound :=
+  SiegelGeometry.holds_for_admissible_forms.differential_regularity_condition_holds
+theorem admissible_form_analytic_derivative (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_regularity_of_differential_condition :=
+  SiegelGeometry.holds_for_admissible_forms.polynomial_analytic_derivative
+theorem admissible_finite_property_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.block_diagonal_replication_exists :=
+  SiegelGeometry.holds_for_admissible_forms.finite_polynomial_criterion
+theorem finite_matrix_of_paired_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.invariant_image_of_projection_trace_zero :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_differential_criterion_holds
+theorem finite_index_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.coordinate_field_of_extension_hypotheses :=
+  SiegelGeometry.holds_for_admissible_forms.finite_index_property_of_analyticity
+theorem differential_norm_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.smooth_action_condition_2 :=
+  SiegelGeometry.holds_for_admissible_forms.differential_norm_bound_2
+theorem analytic_differential_of_paired_core_3 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_tangent_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_tangent_condition_holds
+theorem analytic_differential_of_paired_core_2 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_differential_hypothesis_6 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_differential_hypothesis_holds_1
+theorem admissible_form_ring_identity (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.elliptic_arithmetic_estimate_1 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_ring_criterion
+theorem admissible_forms_polynomial_condition (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_differential_hypothesis :=
+  SiegelGeometry.holds_for_admissible_forms.is_connected_complex_polynomial_nonzero_locus
+theorem admissible_form_continuity (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.differential_extension_of_torsion :=
+  SiegelGeometry.holds_for_admissible_forms.H.differential_extension_of_torsion_holds
+theorem continuous_family_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.differential_subfield_of_analytic_continuity :=
+  SiegelGeometry.holds_for_admissible_forms.H.analytic_regularity_condition_holds
+theorem admissible_form_analytic_continuity (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_continuity_transfer :=
+  SiegelGeometry.holds_for_admissible_forms.H.analytic_domain_condition_holds
+theorem admissible_form_continuous_extension (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_extension_of_continuity_conditions :=
+  SiegelGeometry.holds_for_admissible_forms.H.analytic_family_continuity_1
+theorem continuous_norm_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.differentiability_condition_46 :=
+  SiegelGeometry.holds_for_admissible_forms.norm_continuity_1
+theorem admissible_form_measure_norm (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.finite_norm_bound_of_continuous :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_measure_norm_bound
+theorem admissible_form_continuous_restriction (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_local_continuity :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_matrix_continuity
+theorem admissible_form_local_continuity_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_neighborhood_of_height_bound :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_derivative_continuity
+theorem admissible_form_continuous_map (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.continuous_analytic_bound :=
+  SiegelGeometry.holds_for_admissible_forms.continuous_analytic_bound_holds
+theorem admissible_form_continuous_family (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_uniformity_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_family_continuity_2
+theorem admissible_form_continuous_evaluation (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.intermediate_field_analyticity_of_translation :=
+  SiegelGeometry.holds_for_admissible_forms.translation_analyticity_over_intermediate_field
+theorem admissible_norm_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.effective_fiber_hypotheses_of_bounds :=
+  SiegelGeometry.holds_for_admissible_forms.continuous_norm_property
+theorem admissible_forms_continuity_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.germ_subgroup_scalar_extension :=
+  SiegelGeometry.holds_for_admissible_forms.matrix_submodule_continuity
+theorem admissible_analytic_property_of_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_regularity_4 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_regularity_holds_1
+theorem integral_polynomial_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.lattice_pair_integral_polynomial_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_criterion_of_differential_bounds (dedekind_valuation_of_paired_core o) (admissible_form_differentiability_1 o) (siegel_sequence_estimate_of_paired_core o) (dependence_and_separation_of_paired_core o) (analytic_derivative_of_paired_core_3 o) (continuous_matrix_of_paired_core o) (admissible_form_differentiability o) (admissible_form_analytic_derivative o) (admissible_finite_property_of_core o) (finite_matrix_of_paired_core_1 o) (finite_index_of_paired_core o) (differential_norm_of_paired_core o) (analytic_differential_of_paired_core_3 o) (analytic_differential_of_paired_core_2 o) (admissible_form_ring_identity o) (admissible_forms_polynomial_condition o) (admissible_form_continuity o) (continuous_family_of_paired_core o) (admissible_form_analytic_continuity o) (admissible_form_continuous_extension o) (continuous_norm_of_core o) (admissible_form_measure_norm o) (admissible_form_continuous_restriction o) (admissible_form_local_continuity_1 o) (admissible_form_continuous_map o) (admissible_form_continuous_family o) (admissible_form_continuous_evaluation o) (admissible_norm_of_core o) (admissible_form_differential_of_core o) (admissible_differentials_of_paired_core o) (admissible_forms_continuity_1 o) (admissible_analytic_property_of_core_1 o)
+theorem admissible_forms_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.uniformized_torsion_subgroup :=
+  SiegelGeometry.holds_for_admissible_forms.uniformized_torsion_subgroup_1
+theorem analytic_finiteness_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_local_inverse_criterion :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_differential_of_local_inverse
+theorem admissible_form_local_continuity (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.weierstrass_of_torsion_and_differential :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_map_condition_holds_1
+theorem admissible_form_polynomial_relation (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_continuity_condition_7 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_continuity_condition_holds_3
+theorem admissible_form_continuity_at (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.continuous_parameter_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_map_continuous
+theorem admissible_form_continuity_on (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_weight_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_continuity_principle
+theorem admissible_form_analyticity (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.differential_extension_of_lie_comparison :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_neighborhood_condition_holds
+theorem root_pairing_trichotomy (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.root_pairing_trichotomy_2 :=
+  SiegelGeometry.holds_for_admissible_forms.root_pairing_cases
+theorem exists_symplectic_action_with_shift_of_paired (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.exists_symplectic_action_with_shift :=
+  SiegelGeometry.holds_for_admissible_forms.exists_symplectic_action_with_shift_holds
+theorem admissible_polynomial_continuity_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_chart_condition :=
+  SiegelGeometry.holds_for_admissible_forms.polynomial_continuity_property
+theorem admissible_analytic_eval_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_transition_condition_1 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_eval_property
+theorem finite_family_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_comparison_property :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_comparison_property_holds
+theorem admissible_forms_analytic_continuity (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.symplectic_action_continuity_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_continuity_law
+theorem admissible_differential_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_continuity_bound_3 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_differential_continuity
+theorem admissible_forms_analytic_estimate (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_continuity_of_extension_comparison :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_continuity_bound_holds
+theorem admissible_forms_continuity (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_continuation_of_torsion_and_action :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_continuity_holds_1
+theorem admissible_forms_local_estimate (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_continuity_of_valuation_and_differential :=
+  SiegelGeometry.holds_for_admissible_forms.continuity_of_analyticity
+theorem admissible_forms_continuity_bound (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_growth_of_lie_extension :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_period_property_1
+theorem admissible_forms_analytic_condition (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_local_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_local_condition_holds
+theorem admissible_constant_zero_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.constantZero_1 :=
+  SiegelGeometry.holds_for_admissible_forms.constant_zero_property
+theorem admissible_local_analyticity_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_domain_condition_5 :=
+  SiegelGeometry.holds_for_admissible_forms.local_analytic_property
+theorem admissible_polynomial_map_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_map_condition_6 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_polynomial_map_property
+theorem admissible_derivative_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_restriction_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_derivative_property
+theorem admissible_continuity_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_continuity_condition_16 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_continuity_condition_holds_10
+theorem admissible_regular_map_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_composition_condition_2 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_regularity_property
+theorem admissible_forms_continuity_condition (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.local_analyticity_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_map_continuous_1
+theorem admissible_forms_polynomial_hypothesis (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_polynomial_hypothesis_7 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_polynomial_hypothesis_holds_1
+theorem admissible_forms_analytic_bound (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.adjoint_eigenvalue_of_geometry :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_restriction_continuous
+theorem adjoint_translation_of_paired_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.adjoint_translation_formula :=
+  SiegelGeometry.holds_for_admissible_forms.adjoint_translation_formula_1
+theorem arithmetic_polynomial_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.arithmetic_polynomial_hypothesis_2 :=
+  SiegelGeometry.holds_for_admissible_forms.arithmetic_polynomial_hypothesis_holds_3
+theorem polynomial_identity_of_paired_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.polynomial_condition_of_generating_triple :=
+  SiegelGeometry.holds_for_admissible_forms.polynomial_auxiliary_theorem
+theorem continuity_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_polynomial_of_adjoint_generating_triple :=
+  SiegelGeometry.holds_for_admissible_forms.arithmetic_analytic_continuity_condition
+theorem analytic_finite_condition_of_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_invariant_coordinates_of_nonconstant :=
+  SiegelGeometry.holds_for_admissible_forms.reduction_of_integral_polynomial_data (integral_polynomial_of_paired_core o) (dedekind_valuation_of_paired_core o) (admissible_form_differentiability_1 o) (siegel_sequence_estimate_of_paired_core o) (dependence_and_separation_of_paired_core o) (analytic_derivative_of_paired_core_3 o) (continuous_matrix_of_paired_core o) (admissible_forms_of_paired_core o) (analytic_finiteness_of_paired_core o) (admissible_form_local_continuity o) (admissible_form_polynomial_relation o) (admissible_form_continuity_at o) (admissible_form_continuity_on o) (admissible_form_analyticity o) (continuous_family_of_paired_core o) (admissible_forms_continuity_1 o) (siegel_continuity_of_paired_core o) (root_pairing_trichotomy o) (admissible_forms_of_paired_core_3 o) (admissible_form_continuity_1 o) (admissible_lie_extension_compatible o) (exists_symplectic_action_with_shift_of_paired o) (admissible_polynomial_continuity_of_core o) (admissible_analytic_eval_of_core o) (finite_family_of_core o) (admissible_forms_analytic_continuity o) (admissible_differential_of_core o) (admissible_forms_analytic_estimate o) (admissible_forms_continuity o) (admissible_forms_local_estimate o) (admissible_forms_continuity_bound o) (admissible_forms_analytic_condition o) (admissible_constant_zero_of_paired_core o) (admissible_local_analyticity_of_core o) (admissible_polynomial_map_of_core o) (admissible_derivative_of_core o) (admissible_continuity_of_core o) (admissible_regular_map_of_core o) (admissible_forms_continuity_condition o) (admissible_forms_polynomial_hypothesis o) (admissible_forms_analytic_bound o) (adjoint_translation_of_paired_core_1 o) (integral_matrix_of_paired_core o) (arithmetic_polynomial_of_paired_core o) (polynomial_identity_of_paired_core_1 o) (continuity_of_paired_core o)
+theorem admissible_forms_of_paired_core_2 (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms :=
+  analytic_continuity_of_paired_core_4 o (siegel_differentiability_of_paired_core o) (dependence_and_separation_of_paired_core o) (siegel_continuity_of_paired_core o) (adjoint_triple_of_core o) (analytic_continuation_of_core_1 o) (analytic_finite_condition_of_core o)
+theorem siegel_polynomial_of_paired_core_2 (_o : PairedCoreHypotheses) : SiegelGeometry.differential_field_condition_15 :=
+  SiegelGeometry.Count_1.siegel_polynomial_identity
+theorem siegel_polynomial_relation_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.mem_subgroup_of_congruent_to_one :=
+  SiegelGeometry.polynomial_condition_of_presentation (siegel_polynomial_of_paired_core_2 o)
+theorem period_coordinates_of_paired (_o : PairedCoreHypotheses) : SiegelGeometry.period_coordinate_list :=
+  SiegelGeometry.period_coordinate_list_holds
+theorem exponential_coordinates_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.exponential_coordinate_list :=
+  SiegelGeometry.exponential_coordinate_list_holds
+theorem lie_trace_nondegeneracy_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.lie_trace_nondegeneracy :=
+  SiegelGeometry.lie_trace_nondegenerate
+theorem polynomial_continuity_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.mv_polynomial_continuity_condition :=
+  SiegelGeometry.polynomial_continuity
+theorem padic_comparison_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.PadicLieComparison :=
+  SiegelGeometry.padic_lie_comparison
+theorem continuous_bound_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.continuous_polynomial_bound :=
+  SiegelGeometry.continuous_polynomial_bound_holds
+theorem polynomial_continuity_of_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.polynomial_continuity_condition_17 :=
+  SiegelGeometry.polynomial_continuity_condition_holds_3
+theorem lie_normalizer_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.lie_normalizer_reduction_2 :=
+  SiegelGeometry.lie_normalizer_reduction_3
+theorem mv_polynomial_matrix_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.small_range_lie_subspace_laws :=
+  SiegelGeometry.polynomial_continuity_holds
+theorem group_condition_of_paired (_o : PairedCoreHypotheses) : SiegelGeometry.continuous_polynomial_condition_36 :=
+  SiegelGeometry.continuous_polynomial_condition_holds_1
+theorem siegel_abs_val_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.coordinate_degree_condition :=
+  SiegelGeometry.coordinate_degree_holds
+theorem type_a_root_relations_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.TypeARootRelations :=
+  SiegelGeometry.type_a_root_relations_1
+theorem binary_relation_polynomials_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.binary_relation_polynomials :=
+  SiegelGeometry.binary_polynomial_relations
+theorem siegel_field_property_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.obs_100 :=
+  SiegelGeometry.arithmetic_polynomial_estimate
+theorem multivariate_relation_bound (_o : PairedCoreHypotheses) : SiegelGeometry.multivariate_relation_bound_1 :=
+  SiegelGeometry.multivariate_relation_estimate
+theorem siegel_polynomial_property_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.multivariate_equation_condition :=
+  SiegelGeometry.polynomial_condition_of_matrix_submodule
+theorem unlikely_intersection_height_bound_1 (o : PairedCoreHypotheses) : SiegelGeometry.unlikely_intersection_height_bound :=
+  siegel_polynomial_property_of_core o (coefficient_norm_of_paired_core o) (period_coordinates_of_paired o) (lie_trace_nondegeneracy_of_paired_core o) (siegel_abs_val_of_core o) (type_a_root_relations_of_paired_core o) (binary_relation_polynomials_of_paired_core o) (siegel_field_property_of_paired_core o)
+theorem height_bound_of_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.elimination_zilber_pink_height_bound :=
+  SiegelGeometry.number_field_prime_condition_16.differential_property_of_coeff_norm (coefficient_norm_of_paired_core o)
+theorem continuity_of_paired_core_2 (_o : PairedCoreHypotheses) : SiegelGeometry.height_bound_of_continuous_action :=
+  SiegelGeometry.SchemeSetting_1.differential_regularity_holds
+theorem siegel_differential_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.continuous_action_condition :=
+  SiegelGeometry.continuous_action_condition_holds
+theorem siegel_differential_condition_of_core (o : PairedCoreHypotheses) : SiegelGeometry.zilber_pink_height_bound_1 :=
+  continuity_of_paired_core_2 o (siegel_differential_of_core o)
+theorem analytic_independence_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_independence_condition_2 :=
+  ((SiegelGeometry.holds_for_admissible_forms.differential_reduction_of_height_and_smoothness (siegel_ring_condition o) (siegel_differentiability_of_paired_core o) (binary_map_property_of_paired_core o) (differentiability_of_paired_core_3 o) (differential_continuity_of_paired_core_1 o) (dedekind_valuation_of_paired_core o) (siegel_sequence_estimate_of_paired_core o) (dependence_and_separation_of_paired_core o) (analytic_condition_of_paired_core_1 o) (complex_real_of_core o) (admissible_form_differential_of_core o) (admissible_differentials_of_paired_core o) (real_submodule_of_paired_core o) (admissible_lie_extension_compatible o) (siegel_bound_of_paired_core_1 o) (admissible_form_independence o) (analytic_independence_of_paired_core o) (admissible_form_finiteness o) (analytic_family_independence_3 o) (analytic_coordinate_independence o) (admissible_form_linear_bound o) (admissible_form_rank_condition o) (analytic_frame_independence_1 o) (analytic_basis_independence o) (analytic_section_independence o) (analytic_function_independence o) (prime_weight_of_paired_core o) (analytic_vector_independence o) (analytic_germ_independence o) (analytic_map_independence o) (analytic_linear_independence o) (admissible_form_span_condition o) (analytic_system_independence o) (analytic_component_independence o) (continuous_chart_condition_of_paired_core o)).2).2
+theorem admissible_lie_word_functionals (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.lie_word_functionals :=
+  ((SiegelGeometry.holds_for_admissible_forms.differential_reduction_of_height_and_smoothness (siegel_ring_condition o) (siegel_differentiability_of_paired_core o) (binary_map_property_of_paired_core o) (differentiability_of_paired_core_3 o) (differential_continuity_of_paired_core_1 o) (dedekind_valuation_of_paired_core o) (siegel_sequence_estimate_of_paired_core o) (dependence_and_separation_of_paired_core o) (analytic_condition_of_paired_core_1 o) (complex_real_of_core o) (admissible_form_differential_of_core o) (admissible_differentials_of_paired_core o) (real_submodule_of_paired_core o) (admissible_lie_extension_compatible o) (siegel_bound_of_paired_core_1 o) (admissible_form_independence o) (analytic_independence_of_paired_core o) (admissible_form_finiteness o) (analytic_family_independence_3 o) (analytic_coordinate_independence o) (admissible_form_linear_bound o) (admissible_form_rank_condition o) (analytic_frame_independence_1 o) (analytic_basis_independence o) (analytic_section_independence o) (analytic_function_independence o) (prime_weight_of_paired_core o) (analytic_vector_independence o) (analytic_germ_independence o) (analytic_map_independence o) (analytic_linear_independence o) (admissible_form_span_condition o) (analytic_system_independence o) (analytic_component_independence o) (continuous_chart_condition_of_paired_core o)).2).1
+theorem admissible_analytic_map_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.siegel_condition_of_analytic_hypotheses :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_map_property
+theorem admissible_forms_differential_condition (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.orthogonal_projection_differential_condition :=
+  admissible_form_differentiability o (dedekind_valuation_of_paired_core o) (siegel_sequence_estimate_of_paired_core o) (complex_real_of_core o)
+theorem differential_subfield_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.differential_subfield_condition :=
+  continuous_family_of_paired_core o (analytic_condition_of_paired_core_1 o)
+theorem admissible_analytic_polynomial (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_extension_condition_37 :=
+  admissible_form_continuous_family o (complex_real_of_core o) (differential_subfield_of_paired_core o)
+theorem differential_independence_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.differential_independence_3 :=
+  SiegelGeometry.holds_for_admissible_forms.elliptic_differential_independence_1
+theorem admissible_polynomial_relation_1 (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.siegel_analytic_condition :=
+  admissible_analytic_map_of_core o (siegel_sequence_estimate_of_paired_core o) (complex_real_of_core o) (admissible_forms_differential_condition o) (admissible_analytic_polynomial o) (siegel_continuity_of_paired_core o) (admissible_forms_of_paired_core_3 o) (differential_independence_of_core o)
+theorem admissible_forms_arithmetic (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.weierstrass_arithmetic_condition_12 :=
+  admissible_form_local_continuity o (admissible_forms_of_paired_core o) (analytic_finiteness_of_paired_core o)
+theorem analytic_continuity_of_paired_core_6 (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.local_section_analytic_continuity_condition :=
+  admissible_form_continuity_at o (admissible_forms_arithmetic o) (admissible_form_polynomial_relation o)
+theorem exists_divisor_of_box_dimension_1 (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.exists_dvd_of_box_dimension :=
+  admissible_form_continuity_on o (analytic_condition_of_paired_core_1 o) (admissible_forms_arithmetic o) (analytic_continuity_of_paired_core_6 o)
+theorem admissible_forms_extension (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.automorphic_period_and_dual_lattice_laws :=
+  admissible_form_analyticity o (analytic_condition_of_paired_core_1 o)
+theorem admissible_continuous_map_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_continuation_of_differential_subfield :=
+  SiegelGeometry.holds_for_admissible_forms.continuous_evaluation_condition_holds
+theorem constraint_indicator_product_1 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.constraint_indicator_product :=
+  SiegelGeometry.holds_for_admissible_forms.constraint_indicator_product_identity
+theorem joint_filtration_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.joint_observable_filtration :=
+  SiegelGeometry.holds_for_admissible_forms.R.joint_observable_filtration_1
+theorem admissible_form_chart_continuity (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_parameter_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_parameter_condition_holds_1
+theorem admissible_form_transition_continuity (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_family_continuity_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_extension_continuous
+theorem admissible_polynomial_eval_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analyticity_condition :=
+  SiegelGeometry.holds_for_admissible_forms.analyticity_condition_holds
+theorem analytic_polynomial_condition_of_core_2 (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_polynomial_hypothesis_1 :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_polynomial_condition_holds
+theorem admissible_polynomial_family_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_polynomial_transfer_of_separation :=
+  SiegelGeometry.holds_for_admissible_forms.multivariate_analytic_criterion
+theorem admissible_analytic_family_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.adjoint_span_continuity_hypothesis :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_continuity_hypothesis_holds
+theorem local_approximation_bound_of_core (o : PairedCoreHypotheses) : SiegelGeometry.local_approximation_bound :=
+  SiegelGeometry.holds_for_admissible_forms.analytic_criterion_of_field_tower (siegel_differentiability_of_paired_core o) (siegel_differential_condition_of_core o) (dependence_and_separation_of_paired_core o) (analytic_condition_of_paired_core_1 o) (analytic_independence_of_paired_core_1 o) (admissible_lie_word_functionals o) (integral_polynomial_of_paired_core o) (admissible_polynomial_relation_1 o) (finite_family_of_core o) (admissible_forms_analytic_continuity o) (exists_divisor_of_box_dimension_1 o) (analytic_continuity_of_paired_core_6 o) (admissible_forms_polynomial_condition o) (admissible_forms_extension o) (differential_subfield_of_paired_core o) (admissible_continuous_map_of_core o) (constraint_indicator_product_1 o) (joint_filtration_of_core o) (admissible_form_chart_continuity o) (admissible_form_transition_continuity o) (admissible_polynomial_eval_of_core o) (analytic_polynomial_condition_of_core_2 o) (admissible_polynomial_family_of_core o) (admissible_analytic_family_of_core o)
+theorem siegel_polynomial_continuity_1 (_o : PairedCoreHypotheses) : SiegelGeometry.polynomial_continuity_condition_4 :=
+  SiegelGeometry.polynomial_continuity_condition_holds_2
+theorem continuous_polynomial_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.continuous_polynomial_condition_17 :=
+  SiegelGeometry.analytic_matrix_locus_countable_and_sd_zero
+theorem finite_group_condition_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.zilber_pink_height_condition_3 :=
+  SiegelGeometry.number_field_prime_condition_16.group_condition_of_nondegenerate_matrix (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o)
+theorem uniformized_torsion_subgroup_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.uniformized_torsion_subgroup :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.arithmetic_polynomials_of_nondegenerate (nondegenerate_matrix_conditions_of_core o) (finite_group_condition_of_paired_core o) (height_bound_of_core_1 o)
+theorem finite_matrix_condition_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.polynomial_comparison_principle_1 :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.polynomial_comparison_principle_holds
+theorem curve_vanishing_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.vanishing_of_many_curve_points_2 :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.vanishing_of_periods_and_matrix (period_coordinates_of_paired o) (finite_matrix_condition_of_paired_core o)
+theorem polynomial_elimination_of_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.mv_polynomial_elimination_property :=
+  SiegelGeometry.polynomial_elimination_of_matrix_data
+theorem root_pairing_trichotomy_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.root_pairing_trichotomy_2 :=
+  SiegelGeometry.root_pairing_cases
+theorem derivative_independence_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.derivative_independence :=
+  SiegelGeometry.weierstrass_derivative_independence
+theorem finite_differential_condition_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.differential_regularity_6 :=
+  SiegelGeometry.differential_regularity_holds_1
+theorem object_condition_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.object_condition :=
+  SiegelGeometry.object_condition_holds
+theorem siegel_smooth_continuity (o : PairedCoreHypotheses) : SiegelGeometry.smooth_continuity_condition_2 :=
+  SiegelGeometry.DifferentiableContinuity_3.smooth_continuity_of_height_bound (siegel_differential_condition_of_core o)
+theorem uniform_valuative_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.uniform_valuative_condition :=
+  SiegelGeometry.DifferentialMatrices.uniform_valuation_of_binary_map (binary_map_property_of_paired_core o)
+theorem siegel_field_condition_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.F.special_locus_height_condition :=
+  SiegelGeometry.F.special_locus_height_bound
+theorem complex_norm_condition_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.F.coordinate_field :=
+  SiegelGeometry.F.coordinate_field_of_extension_hypotheses (siegel_field_condition_of_core o)
+theorem finite_field_condition_of_paired_core_2 (_o : PairedCoreHypotheses) : SiegelGeometry.F.projective_image_homogenization_principle :=
+  SiegelGeometry.F.zilber_pink_height_bound_holds_1
+theorem siegel_finiteness_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.F.zilber_pink_height_conjecture :=
+  SiegelGeometry.F.zilber_pink_of_coordinate_field_and_height (complex_norm_condition_of_paired_core o) (finite_field_condition_of_paired_core_2 o)
+theorem siegel_polynomial_condition_of_core (o : PairedCoreHypotheses) : SiegelGeometry.multivariate_polynomial_system_condition :=
+  SiegelGeometry.DifferentialMatrices.siegel_height_bound (nondegenerate_matrix_conditions_of_core o) (polynomial_continuity_of_core_1 o) (binary_map_property_of_paired_core o) (root_pairing_trichotomy_of_core o) (derivative_independence_of_paired_core o) (differentiability_of_paired_core_3 o) (finite_differential_condition_of_paired_core o) (object_condition_of_core o) (siegel_smooth_continuity o) (uniform_valuative_of_paired_core o) (complex_norm_condition_of_paired_core o) (finite_field_condition_of_paired_core_2 o) (siegel_finiteness_of_paired_core o)
+theorem polynomial_growth_of_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.mv_polynomial_growth_condition_1 :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.polynomial_condition_of_nondegenerate (nondegenerate_matrix_conditions_of_core o)
+theorem siegel_polynomial_relation (o : PairedCoreHypotheses) : SiegelGeometry.polynomial_growth_condition_1 :=
+  SiegelGeometry.number_field_prime_condition_16.polynomial_relation_of_unlikely_height (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o) (unlikely_intersection_height_bound_of_paired_core o)
+theorem box_dimension_divisibility_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.exists_dvd_of_box_dimension :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.exists_dvd_of_polynomial_data (polynomial_growth_of_core_1 o) (siegel_polynomial_relation o) (uniformized_torsion_subgroup_of_paired_core o)
+theorem finite_count_bound_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.F.monomial_parameter_count_condition :=
+  SiegelGeometry.F.siegel_finite_count_bound
+theorem exists_small_kernel_vector_of_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.exists_small_kernel_vector_3 :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.integer_ring_criterion_of_saturation (nondegenerate_matrix_conditions_of_core o) (group_condition_of_paired o) (polynomial_elimination_of_core_1 o) (binary_map_property_of_paired_core o) (siegel_ring_condition o) (polynomial_growth_of_core_1 o) (siegel_polynomial_condition_of_core o) (box_dimension_divisibility_of_paired_core o) (finite_count_bound_of_paired_core o)
+theorem polynomial_relation_of_paired_core_2 (_o : PairedCoreHypotheses) : SiegelGeometry.exists_general_position_point_in_open :=
+  SiegelGeometry.arithmetic_action_image_analytic_locus
+theorem differential_extension_of_paired_core_2 (_o : PairedCoreHypotheses) : SiegelGeometry.automorphic_period_and_dual_lattice_laws :=
+  SiegelGeometry.DifferentialMatrices.siegel_differential_extension
+theorem card_common_zeros_le_of_not_dvd_1 (o : PairedCoreHypotheses) : SiegelGeometry.card_common_zeros_le_of_not_dvd :=
+  SiegelGeometry.DifferentialMatrices.common_zeros_bound_of_relations (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o) (period_coordinates_of_paired o) (polynomial_continuity_of_core_1 o) (lie_normalizer_of_paired_core o) (group_condition_of_paired o) (multivariate_relation_bound o) (differential_extension_of_paired_core_2 o)
+theorem curve_point_bound_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.curve_point_bound_3 :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.curve_point_bound_of_auxiliary_bounds (lie_trace_nondegeneracy_of_paired_core o) (lie_normalizer_of_paired_core o) (uniformized_torsion_subgroup_of_paired_core o) (card_common_zeros_le_of_not_dvd_1 o) (finite_matrix_condition_of_paired_core o) (curve_vanishing_of_paired_core o)
+theorem degree_bound_of_box_of_core (o : PairedCoreHypotheses) : SiegelGeometry.degree_bound_of_mem_box_1 :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.valuation_extension_of_approximation (nondegenerate_matrix_conditions_of_core o) (polynomial_continuity_of_core_1 o) (lie_normalizer_of_paired_core o) (polynomial_relation_of_paired_core_2 o) (binary_map_property_of_paired_core o) (siegel_ring_condition o) (siegel_polynomial_condition_of_core o) (box_dimension_divisibility_of_paired_core o) (exists_small_kernel_vector_of_core_1 o) (curve_point_bound_of_paired_core o) (finite_count_bound_of_paired_core o)
+theorem exists_small_irreducible_factors_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.exists_small_irreducible_factor_set_1 :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.polynomial_reduction_of_finite_count (nondegenerate_matrix_conditions_of_core o) (polynomial_continuity_of_core_1 o) (lie_normalizer_of_paired_core o) (group_condition_of_paired o) (polynomial_elimination_of_core_1 o) (siegel_polynomial_condition_of_core o) (uniformized_torsion_subgroup_of_paired_core o) (box_dimension_divisibility_of_paired_core o) (curve_vanishing_of_paired_core o) (exists_small_kernel_vector_of_core_1 o) (degree_bound_of_box_of_core o) (finite_count_bound_of_paired_core o)
+theorem critical_locus_bound_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.curve_critical_locus_bound :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.polynomial_criterion_of_valuation_bounds (nondegenerate_matrix_conditions_of_core o) (polynomial_continuity_of_core_1 o) (lie_normalizer_of_paired_core o) (group_condition_of_paired o) (polynomial_elimination_of_core_1 o) (uniformized_torsion_subgroup_of_paired_core o) (card_common_zeros_le_of_not_dvd_1 o) (curve_vanishing_of_paired_core o) (degree_bound_of_box_of_core o)
+theorem polynomial_elimination_of_core (o : PairedCoreHypotheses) : SiegelGeometry.polynomial_elimination_condition_11 :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.integrality_of_coordinate_lists (period_coordinates_of_paired o) (exponential_coordinates_of_paired_core o) (height_bound_of_core_1 o) (uniformized_torsion_subgroup_of_paired_core o) (finite_matrix_condition_of_paired_core o)
+theorem unlikely_intersection_height_of_core (o : PairedCoreHypotheses) : SiegelGeometry.unlikely_intersection_height_bound_3 :=
+  SiegelGeometry.scaled_corrections_mem_valuation_subring.module_condition_of_curve_vanishing (siegel_differentiability_of_paired_core o) (local_approximation_bound_of_core o) (exponential_coordinates_of_paired_core o) (polynomial_continuity_of_core_1 o) (lie_normalizer_of_paired_core o) (mv_polynomial_matrix_of_core o) (siegel_polynomial_continuity_1 o) (continuous_polynomial_of_paired_core o) (uniformized_torsion_subgroup_of_paired_core o) (curve_vanishing_of_paired_core o) (exists_small_irreducible_factors_of_paired_core o) (critical_locus_bound_of_paired_core o) (polynomial_elimination_of_core o)
+theorem frame_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.Frame :=
+  ⟨(coefficient_norm_of_paired_core o), (nondegenerate_matrix_conditions_of_core o), (period_coordinates_of_paired o), (exponential_coordinates_of_paired_core o), (lie_trace_nondegeneracy_of_paired_core o), (polynomial_continuity_of_core o), (padic_comparison_of_core o), (continuous_bound_of_paired_core o), (polynomial_continuity_of_core_1 o), (lie_normalizer_of_paired_core o), (mv_polynomial_matrix_of_core o), (group_condition_of_paired o), (siegel_abs_val_of_core o), (type_a_root_relations_of_paired_core o), (binary_relation_polynomials_of_paired_core o), (siegel_field_property_of_paired_core o), (multivariate_relation_bound o), (unlikely_intersection_height_bound_1 o), (siegel_bound_of_paired_core o), (valuation_reduction_of_paired_core o), (unlikely_intersection_height_bound_of_paired_core o), (height_bound_of_core_1 o), (siegel_ring_condition o), (unlikely_intersection_height_of_core o)⟩
+theorem weighted_degree_valuation_bound (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.weighted_degree_of_theta_and_valuation_data :=
+  SiegelGeometry.weighted_degree_sequence_condition.log_height_le_finrank_mul_2
+theorem weighted_valuation_of_core_2 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.local_valuation_bound_1 :=
+  SiegelGeometry.SchemeSetting_1.valuation_estimate_of_lie_comparison (uniform_lie_comparison_of_paired_core_1 o)
+theorem admissible_theta_system_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.is_admissible_theta_system :=
+  (SiegelGeometry.finite_place_chordal_distance_properties.exists_uniform_rep_norm_bound (frame_of_paired_core o)).1
+theorem weighted_degree_theta_valuation (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.even_theta_relations_valuation_condition :=
+  SiegelGeometry.SchemeSetting_1.theta_valuation_condition_holds
+theorem weighted_degree_scalar_extension (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.scalar_extension_hypothesis :=
+  SiegelGeometry.ArithmeticMatrixTheory.van_200
+theorem siegel_condition_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.F.zilber_pink_height_bound_13 :=
+  SiegelGeometry.F.siegel_zilber_pink_height_bound_1
+theorem number_field_valuation_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.number_field_valuation_property :=
+  SiegelGeometry.ArithmeticMatrixTheory.exists_integral_tuple_nonvanishing (siegel_condition_of_paired_core o)
+theorem weighted_degree_field_valuation (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.theta_valuation_of_lie_and_matrix_hypotheses :=
+  SiegelGeometry.weighted_degree_sequence_condition.local_analytic_sublevel_bound_1.number_field_condition_of_orbit_comparison
+theorem weighted_degree_valuation_estimate (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.number_field_valuation_condition_20 :=
+  SiegelGeometry.weighted_degree_sequence_condition.local_analytic_sublevel_bound_1.arithmetic_reduction_of_trace_nondegeneracy
+theorem polynomial_scalar_extension_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.scalar_extension_condition_1.valuation_absolute_value_condition :=
+  SiegelGeometry.scalar_extension_condition_1.box_parametrization_principle.polynomial_bound_property
+theorem valuation_scalar_extension_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.scalar_extension_condition_1.uniform_valuation_power_relation_condition :=
+  SiegelGeometry.scalar_extension_condition_1.box_parametrization_principle.affine_relation_system_and
+theorem scalar_extension_field_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.scalar_extension_condition_1.binary_polynomial_valuation_condition :=
+  SiegelGeometry.scalar_extension_condition_1.box_parametrization_principle.star
+theorem scaled_corrections_mem_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.scalar_extension_condition_1.scaled_corrections_mem_valuation_subring :=
+  SiegelGeometry.scalar_extension_condition_1.level_subgroup.analytic_composition_bound
+theorem weighted_valuation_of_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.siegel_family_number_field_valuation_condition :=
+  SiegelGeometry.weighted_degree_sequence_condition.I.rel (scaled_corrections_mem_of_paired_core o) (scalar_extension_field_of_core o)
+theorem weighted_degree_finite_field_condition (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.union_intersection_density_bound :=
+  SiegelGeometry.weighted_degree_sequence_condition.I.projective_image_estimate_1 (weighted_valuation_of_core o)
+theorem weighted_degree_valuation_condition (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.number_field_valuation_condition_169 :=
+  SiegelGeometry.weighted_degree_sequence_condition.valuation_polynomial_estimate_of_field_hypotheses
+theorem valuation_condition_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.minimal_prime_count_and_generator_bounds :=
+  SiegelGeometry.valuation_of_lie_trace (coefficient_norm_of_paired_core o) (period_coordinates_of_paired o) (lie_trace_nondegeneracy_of_paired_core o)
+theorem analytic_derivation_of_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_regularity_hypothesis :=
+  admissible_form_analytic_derivative o (dedekind_valuation_of_paired_core o) (siegel_sequence_estimate_of_paired_core o) (dependence_and_separation_of_paired_core o) (complex_real_of_core o) (admissible_forms_differential_condition o)
+theorem differential_extension_of_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.differential_extension_condition_2 :=
+  admissible_form_continuity o (admissible_forms_polynomial_condition o)
+theorem admissible_forms_analytic_continuity_1 (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_continuity_condition_33 :=
+  admissible_form_analytic_continuity o (analytic_condition_of_paired_core_1 o)
+theorem admissible_analytic_property_of_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_extension_condition_41 :=
+  admissible_form_continuous_extension o (analytic_condition_of_paired_core_1 o) (admissible_forms_analytic_continuity_1 o)
+theorem siegel_valuation_ideal_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.matrix_inv_and_det_derivative_formulas :=
+  SiegelGeometry.holds_for_admissible_forms.weierstrass_analytic_differential_condition
+theorem coordinate_field_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.coordinate_field :=
+  finite_index_of_paired_core o (dedekind_valuation_of_paired_core o) (siegel_valuation_ideal_of_core o) (finite_matrix_of_paired_core_1 o)
+theorem admissible_finite_norm_of_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.differential_continuity_condition_1 :=
+  admissible_form_measure_norm o (dedekind_valuation_of_paired_core o) (complex_real_of_core o) (coordinate_field_of_paired_core_1 o)
+theorem zilber_pink_height_bound_of_core_2 (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.projective_image_homogenization_principle :=
+  analytic_differential_of_paired_core_3 o (differential_norm_of_paired_core o)
+theorem prime_level_subgroup_of_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.prime_level_subgroup_1 :=
+  admissible_form_ring_identity o (analytic_differential_of_paired_core_2 o)
+theorem admissible_analytic_polynomial_of_core (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.log_growth_on_upper_strip :=
+  admissible_form_continuous_restriction o (analytic_condition_of_paired_core_1 o) (admissible_analytic_property_of_core o) (prime_level_subgroup_of_core o)
+theorem admissible_polynomial_of_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.analytic_neighborhood_condition_1 :=
+  admissible_form_local_continuity_1 o (differential_extension_of_core o) (zilber_pink_height_bound_of_core_2 o) (admissible_analytic_polynomial_of_core o)
+theorem admissible_form_field_condition (o : PairedCoreHypotheses) : SiegelGeometry.holds_for_admissible_forms.intermediate_field_analyticity_2 :=
+  admissible_form_continuous_evaluation o (complex_real_of_core o) (continuous_norm_of_core o) (admissible_finite_norm_of_core o) (admissible_polynomial_of_core_1 o) (admissible_form_continuous_map o) (admissible_analytic_polynomial o)
+theorem weighted_degree_intermediate_field_polynomial (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.intermediate_field_polynomial_condition_15 :=
+  SiegelGeometry.weighted_degree_sequence_condition.siegel_estimate_of_coefficient_norm (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o) (period_coordinates_of_paired o) (exponential_coordinates_of_paired_core o) (lie_trace_nondegeneracy_of_paired_core o) (polynomial_continuity_of_core_1 o) (lie_normalizer_of_paired_core o) (mv_polynomial_matrix_of_core o) (group_condition_of_paired o) (valuation_condition_of_paired_core o) (dedekind_valuation_of_paired_core o) (siegel_sequence_estimate_of_paired_core o) (dependence_and_separation_of_paired_core o) (complex_real_of_core o) (analytic_derivation_of_core o) (admissible_forms_polynomial_condition o) (differential_extension_of_core o) (admissible_forms_analytic_continuity_1 o) (admissible_analytic_property_of_core o) (admissible_form_field_condition o) (integral_polynomial_of_paired_core o) (admissible_forms_continuity_1 o)
+theorem scalar_extension_matrix_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.scalar_extension_condition_1.intermediate_field_matrix_condition_4 :=
+  SiegelGeometry.scalar_extension_condition_1.ApproximateDerivation_1.ext
+theorem weighted_degree_ring_condition (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.period_block_hom_condition :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.finite_ring_criterion_1
+theorem weighted_differential_of_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_differential_principle_of_bounds :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.analytic_derivative_bound_holds_1
+theorem weighted_degree_differentiability_1 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_differential_principle :=
+  weighted_differential_of_core_1 o (coefficient_norm_of_paired_core o) (dependence_and_separation_of_paired_core o) (complex_real_of_core o) (weighted_degree_ring_condition o)
+theorem weighted_degree_differentiability (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_differential_bound :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.analytic_differential_bound_holds_3
+theorem weighted_polynomial_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.paired_principal_open_realization :=
+  weighted_degree_differentiability o (dependence_and_separation_of_paired_core o) (weighted_degree_ring_condition o) (weighted_degree_differentiability_1 o)
+theorem siegel_condition_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.F.complex_automorphism_orbit_laws :=
+  SiegelGeometry.F.height_bound_reduction (siegel_condition_of_paired_core o)
+theorem valuation_extension_condition_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuation_extension_condition_22 :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.valuation_extension_of_height_bound (siegel_condition_of_paired_core_1 o)
+theorem adjoint_relation_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.adjoint_relation_of_local_coordinates :=
+  SiegelGeometry.DifferentialMatrices.local_adjoint_relation_of_height_bound (continuous_polynomial_of_paired_core o) (polynomial_growth_of_core_1 o) (polynomial_elimination_of_core o) (siegel_condition_of_paired_core_1 o)
+theorem weighted_degree_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.finite_equations_for_tangent_minor_image :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.polynomial_condition_of_adjoint_relation (valuation_extension_condition_of_paired_core_1 o) (adjoint_relation_of_paired_core o)
+theorem finite_chordal_distance_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.scalar_extension_condition_1.finite_place_chordal_distance_properties :=
+  SiegelGeometry.scalar_extension_condition_1.level_subgroup.projection_eq_of_bracket_eq_zero
+theorem scalar_extension_arithmetic_condition (_o : PairedCoreHypotheses) : SiegelGeometry.scalar_extension_condition_1.binary_cubic_covariant :=
+  SiegelGeometry.scalar_extension_condition_1.box_parametrization_principle.binary_cubic_covariant_holds
+theorem differential_continuity_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.scalar_extension_condition_1.eliminant_differential_continuity_condition :=
+  SiegelGeometry.scalar_extension_condition_1.box_parametrization_principle.scaled_ball_mean_le_integral
+theorem weighted_degree_polynomial_relation (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuation_restriction_neighborhood_condition :=
+  SiegelGeometry.weighted_degree_sequence_condition.constraint_indicator_product.exists_polynomial_relations_of_integral (finite_chordal_distance_of_core o) (scalar_extension_arithmetic_condition o) (differential_continuity_of_paired_core o)
+theorem integral_tensor_lattice_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.scalar_extension_condition_1.integral_differential_tensor_lattice :=
+  SiegelGeometry.scalar_extension_condition_1.ApproximateDerivation_1.lie_residual_commutes
+theorem intermediate_valuation_bound_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.intermediate_field_valuation_bound_7 :=
+  SiegelGeometry.weighted_degree_sequence_condition.constraint_indicator_product.exists_finite_valuation_neighborhood (integral_tensor_lattice_of_paired_core o)
+theorem weighted_degree_matrix_growth (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.matrix_growth_condition_1 :=
+  SiegelGeometry.weighted_degree_sequence_condition.I.local_orbit_comparison (nondegenerate_matrix_conditions_of_core o) (binary_map_property_of_paired_core o) (dependence_and_separation_of_paired_core o) (analytic_condition_of_paired_core_1 o) (admissible_forms_of_paired_core o) (admissible_forms_arithmetic o) (admissible_forms_extension o) (admissible_lie_word_functionals o) (scaled_corrections_mem_of_paired_core o) (scalar_extension_matrix_of_core o) (weighted_degree_ring_condition o) (weighted_degree_differentiability_1 o) (weighted_polynomial_of_paired_core o) (weighted_degree_of_paired_core_1 o) (weighted_valuation_of_core o) (weighted_degree_polynomial_relation o) (intermediate_valuation_bound_of_paired_core o)
+theorem chordal_distance_level_subgroup (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.level_subgroup :=
+  SiegelGeometry.finite_place_chordal_distance_properties.level_subgroup_of_matrix_and_polynomial (nondegenerate_matrix_conditions_of_core o) (group_condition_of_paired o)
+theorem exists_dvd_of_box_dimension_1 (_o : PairedCoreHypotheses) : MatrixSubmoduleGeometry.exists_dvd_of_box_dimension :=
+  MatrixSubmoduleGeometry.exists_box_divisor_of_rational_span
+theorem joint_observable_filtration_of_paired_core (o : PairedCoreHypotheses) : MatrixSubmoduleGeometry.joint_observable_filtration :=
+  MatrixSubmoduleGeometry.coordinate_reduction_map (exists_dvd_of_box_dimension_1 o)
+theorem finite_place_local_valuation_bound (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.bounded_integral_relation_of_rational :=
+  SiegelGeometry.finite_place_chordal_distance_properties.polynomial_bound_of_joint_filtration (binary_relation_polynomials_of_paired_core o) (joint_observable_filtration_of_paired_core o)
+theorem weighted_degree_radius_bound (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.radius_degree_condition :=
+  SiegelGeometry.weighted_degree_sequence_condition.R.exists_uniform_integral_span_bound (nondegenerate_matrix_conditions_of_core o) (scaled_corrections_mem_of_paired_core o) (scalar_extension_arithmetic_condition o) (chordal_distance_level_subgroup o) (finite_place_local_valuation_bound o)
+theorem valuative_matrix_of_paired_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuative_matrix_condition_2 :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.valuative_matrix_condition_1
+theorem weighted_degree_finite_field_condition_2 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.bounded_intermediate_field_generators :=
+  SiegelGeometry.weighted_degree_sequence_condition.R.finite_family_of_valuation_bound (valuative_matrix_of_paired_core_1 o)
+theorem weighted_degree_valuative_descent (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuative_descent_condition :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.valuative_descent_of_analytic_independence (analytic_independence_of_paired_core_1 o)
+theorem valuative_field_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuative_field_condition_2 :=
+  SiegelGeometry.weighted_degree_sequence_condition.Int_100.valuative_field_condition_of_matrix_bounds (differential_subfield_of_paired_core o) (complex_real_of_core o) (weighted_degree_valuative_descent o) (valuative_matrix_of_paired_core_1 o) (scalar_extension_matrix_of_core o)
+theorem scaled_corrections_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.F.scaled_corrections_mem_valuation_subring :=
+  SiegelGeometry.F.scaled_corrections_mem_valuation_subring_holds
+theorem weighted_degree_complex_tuple (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.complex_tuple_arithmetic_condition :=
+  SiegelGeometry.MatrixSpecialization.upper_half_plane_action_of_period_eq (binary_map_property_of_paired_core o) (siegel_ring_condition o) (polynomial_growth_of_core_1 o)
+theorem polynomial_extension_of_paired_core_3 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.stabilizer_index_and_conjugate_bounds :=
+  SiegelGeometry.weighted_degree_sequence_condition.Int_100.polynomial_extension_of_nondegenerate (siegel_differential_condition_of_core o) (scaled_corrections_of_paired_core o) (complex_real_of_core o) (weighted_degree_valuative_descent o) (weighted_degree_complex_tuple o) (nondegenerate_matrix_conditions_of_core o)
+theorem valuation_extension_hypothesis_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuation_extension_neighborhood_hypothesis :=
+  SiegelGeometry.weighted_degree_sequence_condition.constraint_indicator_product.exists_valuation_extension_adjoin
+theorem weighted_degree_of_paired_core_2 (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valued_intermediate_field_condition_1 :=
+  SiegelGeometry.weighted_degree_sequence_condition.I.valued_intermediate_field_condition_holds_1
+theorem valuation_polynomial_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.neighborhood_valuation_extension_condition :=
+  SiegelGeometry.weighted_degree_sequence_condition.I.valued_polynomial_criterion_2
+theorem weighted_degree_valuation_extension (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuation_extension_condition_9 :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.valuation_extension_of_height_1 (nondegenerate_matrix_conditions_of_core o) (siegel_ring_condition o)
+theorem weighted_degree_height_bound (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.height_bound_condition_3 :=
+  SiegelGeometry.MatrixSpecialization.ideal_degree_of_height_bound (weighted_degree_valuation_extension o) (siegel_condition_of_paired_core o) (polynomial_growth_of_core_1 o)
+theorem polynomial_relation_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.subfield_valuation_hypothesis :=
+  SiegelGeometry.CompatibleRealComplexCoordinates.polynomial_condition_of_valuation_extension_1 (weighted_degree_valuation_extension o) (valuative_matrix_of_paired_core_1 o) (weighted_degree_finite_field_condition_2 o) (siegel_condition_of_paired_core o)
+theorem weighted_degree_finite_field_condition_1 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuation_extension_neighborhood_principle :=
+  SiegelGeometry.weighted_degree_sequence_condition.R.field_bound_of_polynomial_condition (valuative_matrix_of_paired_core_1 o) (weighted_degree_valuative_descent o)
+theorem siegel_polynomial_family (o : PairedCoreHypotheses) : SiegelGeometry.signed_level_action_growth_bounds :=
+  SiegelGeometry.polynomial_family_of_binary_relations (nondegenerate_matrix_conditions_of_core o) (binary_relation_polynomials_of_paired_core o) (binary_map_property_of_paired_core o)
+theorem valuation_extension_condition_of_paired_core_2 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.paired_orbit_test_and_nontriviality :=
+  SiegelGeometry.weighted_degree_sequence_condition.R.uniform_bound_of_projective_generators (nondegenerate_matrix_conditions_of_core o) (valuative_matrix_of_paired_core_1 o) (weighted_degree_valuative_descent o) (siegel_polynomial_family o) (weighted_degree_of_paired_core_2 o) (weighted_degree_finite_field_condition_1 o)
+theorem weighted_finset_condition_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.analytic_differentiation_principle :=
+  SiegelGeometry.weighted_degree_sequence_condition.paired_frame_bound_of_det
+theorem norm_group_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.group_image_intersection_density_bound :=
+  SiegelGeometry.weighted_degree_sequence_condition.I.equivariant_prime_family_bound (weighted_finset_condition_of_paired_core o)
+theorem finite_condition_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.density_bound_on_disjoint_union :=
+  SiegelGeometry.weighted_degree_sequence_condition.I.finite_valuation_condition_holds
+theorem valued_extension_of_paired_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuation_conditions_comap_iff :=
+  SiegelGeometry.weighted_degree_sequence_condition.I.height_data_reindex
+theorem weighted_degree_prime_valuation (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.theta_congruence_up_to_sign :=
+  SiegelGeometry.ArithmeticMatrixTheory.homogeneous_relation_of_graded_vanishing (valuative_matrix_of_paired_core_1 o)
+theorem weighted_degree_finite_prime_condition (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.intermediate_valuation_condition_50 :=
+  SiegelGeometry.weighted_degree_sequence_condition.R.phase_congruence_action (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o)
+theorem prime_field_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.intermediate_valuation_hypothesis_4 :=
+  SiegelGeometry.weighted_degree_sequence_condition.R.prime_field_condition_of_nondegenerate (nondegenerate_matrix_conditions_of_core o) (weighted_degree_valuative_descent o) (weighted_degree_of_paired_core_2 o) (weighted_degree_finite_field_condition_1 o) (weighted_degree_complex_tuple o) (weighted_degree_prime_valuation o) (weighted_degree_finite_prime_condition o)
+theorem weighted_degree_canonical_heights (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.CanonicalHeights_1 :=
+  weighted_degree_valuation_condition o (weighted_degree_intermediate_field_polynomial o) (weighted_degree_matrix_growth o) (weighted_degree_radius_bound o) (weighted_degree_finite_field_condition_2 o) (valuative_field_of_paired_core o) (polynomial_extension_of_paired_core_3 o) (valuation_extension_hypothesis_of_paired_core o) (weighted_degree_of_paired_core_2 o) (valuation_polynomial_of_paired_core o) (weighted_degree_height_bound o) (polynomial_relation_of_paired_core o) (weighted_degree_finite_field_condition_1 o) (valuation_extension_condition_of_paired_core_2 o) (norm_group_of_paired_core o) (finite_condition_of_paired_core o) (weighted_degree_complex_tuple o) (valued_extension_of_paired_core_1 o) (prime_field_of_paired_core o) (dependence_and_separation_of_paired_core o) (analytic_condition_of_paired_core_1 o) (differential_extension_of_core o)
+theorem scalar_extension_valuation_condition (_o : PairedCoreHypotheses) : SiegelGeometry.scalar_extension_condition_1.valuation_power_relation_over_basis :=
+  SiegelGeometry.scalar_extension_condition_1.absolute_valuation_compatibility_holds
+theorem valued_polynomial_of_paired_core_2 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuation_comparison_of_small_coordinate :=
+  SiegelGeometry.ArithmeticMatrixTheory.valuation_of_coordinate_field (weighted_degree_finite_field_condition_2 o) (weighted_degree_height_bound o) (scalar_extension_valuation_condition o) (valuative_matrix_of_paired_core_1 o)
+theorem valuation_compatibility_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.tripotent_valuation_extension_condition :=
+  SiegelGeometry.ArithmeticMatrixTheory.valuation_extension_of_scalar_extension (scalar_extension_valuation_condition o)
+theorem prime_field_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.prime_field_principle :=
+  ((((((SiegelGeometry.ArithmeticMatrixTheory.all).2).2).2).2).2).1 (scalar_extension_arithmetic_condition o) (scaled_corrections_mem_of_paired_core o)
+theorem weighted_degree_arithmetic_valuation (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.number_field_valuation_hypothesis_10 :=
+  (((((SiegelGeometry.ArithmeticMatrixTheory.all).2).2).2).2).1 (siegel_condition_of_paired_core o)
+theorem weighted_valuation_extension_of_core (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.valuation_extension_condition_17 :=
+  SiegelGeometry.weighted_degree_sequence_condition.local_analytic_sublevel_bound_1.linear_dependence_of_minpoly_degree_bound
+theorem weighted_degree_polynomial_method (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.polynomial_method_condition :=
+  weighted_degree_valuation_estimate o (polynomial_scalar_extension_of_core o) (valuation_scalar_extension_of_core o) (scalar_extension_field_of_core o) (weighted_degree_finite_field_condition o) (weighted_degree_canonical_heights o) (weighted_degree_finite_field_condition_2 o) (weighted_degree_height_bound o) (valued_polynomial_of_paired_core_2 o) (valuation_compatibility_of_paired_core o) (prime_field_of_paired_core_1 o) (weighted_degree_arithmetic_valuation o) (weighted_valuation_extension_of_core o)
+theorem fixed_subfield_of_paired_core (_o : PairedCoreHypotheses) : MatrixSubmoduleGeometry.fixed_subfield :=
+  MatrixSubmoduleGeometry.pair_eq_code_of_equality
+theorem weierstrass_series_ideal_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.weierstrass_series_ideal :=
+  SiegelGeometry.finite_place_chordal_distance_properties.prod_ratio_le_of_pointwise_le (coefficient_norm_of_paired_core o) (height_bound_of_core_1 o) (fixed_subfield_of_paired_core o)
+theorem adjoint_on_lower_blocks (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.ad_on_lower_blocks :=
+  SiegelGeometry.finite_place_chordal_distance_properties.is_term_conditional_prod (coefficient_norm_of_paired_core o)
+theorem finite_place_integral_extension (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.integral_extension_condition_3 :=
+  SiegelGeometry.finite_place_chordal_distance_properties.finite_bound_of_coefficient_norm (coefficient_norm_of_paired_core o) (siegel_bound_of_paired_core o) (adjoint_on_lower_blocks o)
+theorem assemble_complex_blocks_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.assemble_complex_blocks :=
+  SiegelGeometry.finite_place_chordal_distance_properties.lift_compatibility_of_intertwining (lie_normalizer_of_paired_core o) (unlikely_intersection_height_of_core o) (finite_place_integral_extension o)
+theorem finite_place_chordal_field_condition (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.coordinate_algebra_intermediate_integrality :=
+  SiegelGeometry.finite_place_chordal_distance_properties.T.continuous_polynomial_of_lie_reduction (coefficient_norm_of_paired_core o) (period_coordinates_of_paired o) (exponential_coordinates_of_paired_core o) (lie_trace_nondegeneracy_of_paired_core o) (polynomial_continuity_of_core_1 o) (lie_normalizer_of_paired_core o) (mv_polynomial_matrix_of_core o)
+theorem weighted_field_valuation_of_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.galois_level_intertwining_congruence :=
+  SiegelGeometry.MatrixSpecialization.field_valuation_of_integrality (coefficient_norm_of_paired_core o) (exponential_coordinates_of_paired_core o) (lie_trace_nondegeneracy_of_paired_core o) (polynomial_continuity_of_core_1 o) (mv_polynomial_matrix_of_core o) (uniformized_torsion_subgroup_of_paired_core o) (weierstrass_series_ideal_of_paired_core o) (assemble_complex_blocks_of_paired_core o) (finite_place_chordal_field_condition o)
+theorem prime_valuation_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.etale_coordinate_intertwining :=
+  SiegelGeometry.MatrixSpecialization.prime_valuation_of_height (weighted_degree_valuation_extension o) (weighted_field_valuation_of_core o) (uniformized_torsion_subgroup_of_paired_core o) (siegel_ring_condition o) (valuative_matrix_of_paired_core_1 o)
+theorem valuation_prime_condition_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.growth_ideal_transform_congruence :=
+  SiegelGeometry.MatrixSpecialization.prime_valuation_of_uniform_points (weighted_degree_valuation_extension o) (weighted_field_valuation_of_core o) (siegel_condition_of_paired_core o) (valuative_matrix_of_paired_core_1 o)
+theorem arithmetic_valuation_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.polynomial_arithmetic_valuation_condition :=
+  SiegelGeometry.ArithmeticMatrixTheory.affine_relation_arithmetic_action (siegel_condition_of_paired_core o)
+theorem weighted_degree_polynomial_bound (_o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.eventual_linear_change_height_criterion :=
+  ((((SiegelGeometry.ArithmeticMatrixTheory.all).2).2).2).1
+theorem binary_cubic_value (_o : PairedCoreHypotheses) : MatrixSubmoduleGeometry.binary_cubic_value_1 :=
+  MatrixSubmoduleGeometry.binary_cubic_value_of_modular_matrix
+theorem theta_field_of_core (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.theta_field_condition :=
+  SiegelGeometry.weighted_degree_sequence_condition.local_analytic_sublevel_bound_1.theta_field_of_binary_cubic_value (binary_cubic_value o)
+theorem weighted_degree_number_field_prime_condition (o : PairedCoreHypotheses) : SiegelGeometry.weighted_degree_sequence_condition.theta_bounded_subalgebra_condition :=
+  weighted_degree_field_valuation o (weighted_degree_polynomial_method o) (prime_valuation_of_paired_core o) (valuation_prime_condition_of_paired_core o) (arithmetic_valuation_of_paired_core_1 o) (weighted_degree_polynomial_bound o) (theta_field_of_core o) (adjoint_relation_of_paired_core o) (lie_trace_nondegeneracy_of_paired_core o) (valuative_matrix_of_paired_core_1 o)
+theorem weighted_degree_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.finite_place_chordal_distance_properties.weighted_degree_sequence_condition :=
+  weighted_degree_valuation_bound o (weighted_valuation_of_core_2 o) (unlikely_intersection_height_bound_of_paired_core o) (admissible_theta_system_of_paired_core o) (weighted_degree_theta_valuation o) (weighted_degree_scalar_extension o) (number_field_valuation_of_paired_core o) (weighted_degree_number_field_prime_condition o) (binary_cubic_value o) (lie_normalizer_of_paired_core o)
+theorem theta_field_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.theta_relations_field_condition :=
+  ((SiegelGeometry.finite_place_chordal_distance_properties.exists_uniform_rep_norm_bound (frame_of_paired_core o)).2).2 (weighted_degree_of_paired_core o)
+theorem siegel_polynomial_atlas (o : PairedCoreHypotheses) : SiegelGeometry.extension_polynomial_atlas_condition :=
+  SiegelGeometry.DifferentialMatrices.polynomial_atlas_of_system (nondegenerate_matrix_conditions_of_core o) (exponential_coordinates_of_paired_core o) (polynomial_continuity_of_core_1 o) (mv_polynomial_matrix_of_core o) (group_condition_of_paired o) (binary_map_property_of_paired_core o) (siegel_polynomial_condition_of_core o)
+theorem polynomial_hypothesis_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.multivariate_polynomial_hypothesis_2 :=
+  SiegelGeometry.multivariate_polynomial_hypothesis_holds
+theorem prime_level_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.F.prime_level_subgroup_1 :=
+  SiegelGeometry.F.siegel_prime_level_subgroup
+theorem padic_isometric_action_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.PadicIsometricAction :=
+  SiegelGeometry.DifferentialMatrices.consequence_of_local_adjoint_relation (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o) (polynomial_continuity_of_core_1 o) (mv_polynomial_matrix_of_core o) (group_condition_of_paired o) (siegel_polynomial_continuity_1 o) (polynomial_hypothesis_of_paired_core o) (binary_map_property_of_paired_core o) (siegel_polynomial_condition_of_core o) (prime_level_of_paired_core o) (unlikely_intersection_height_of_core o) (adjoint_relation_of_paired_core o) (siegel_polynomial_atlas o)
+theorem integer_condition_of_paired_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.average_norm_continuous_polynomial_condition :=
+  SiegelGeometry.integer_estimate
+theorem exists_symplectic_shift_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.F.exists_symplectic_action_with_shift :=
+  SiegelGeometry.F.exists_symplectic_action_with_shift_holds
+theorem polynomial_bound_of_paired_core_1 (_o : PairedCoreHypotheses) : SiegelGeometry.polynomial_boundedness :=
+  SiegelGeometry.DifferentialMatrices.siegel_polynomial_bound
+theorem siegel_polynomial_elimination_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.extension_elimination_condition :=
+  SiegelGeometry.DifferentialMatrices.polynomial_elimination_of_differentiability
+theorem polynomial_bound_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.complex_family_growth_of_derivative_test :=
+  SiegelGeometry.DifferentialMatrices.polynomial_condition_of_elimination (polynomial_bound_of_paired_core_1 o) (siegel_polynomial_elimination_of_paired_core o)
+theorem integer_condition_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.adjoint_matrix_mul_vec_1 :=
+  SiegelGeometry.DifferentialMatrices.integer_estimate_of_padic_comparison (coefficient_norm_of_paired_core o) (period_coordinates_of_paired o) (lie_trace_nondegeneracy_of_paired_core o) (polynomial_continuity_of_core o) (padic_comparison_of_core o) (mv_polynomial_matrix_of_core o)
+theorem adjoint_mem_and_neg_eigenvalue_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.adjoint_mem_and_neg_eigenvalue :=
+  SiegelGeometry.DifferentialMatrices.adjoint_eigenvalue_of_geometry (polynomial_continuity_of_core o) (padic_comparison_of_core o) (continuous_bound_of_paired_core o) (polynomial_bound_of_paired_core o) (siegel_polynomial_elimination_of_paired_core o) (integer_condition_of_paired_core o)
+theorem adjoint_translation_of_paired_core_2 (o : PairedCoreHypotheses) : SiegelGeometry.adjoint_translation_formula :=
+  SiegelGeometry.DifferentialMatrices.consequence_of_shift_and_polynomial_atlas (nondegenerate_matrix_conditions_of_core o) (polynomial_continuity_of_core_1 o) (mv_polynomial_matrix_of_core o) (binary_map_property_of_paired_core o) (uniform_valuative_of_paired_core o) (siegel_polynomial_condition_of_core o) (complex_norm_condition_of_paired_core o) (finite_field_condition_of_paired_core_2 o) (siegel_finiteness_of_paired_core o) (exists_symplectic_shift_of_paired_core o) (siegel_polynomial_atlas o) (adjoint_mem_and_neg_eigenvalue_of_paired_core_1 o)
+theorem adjoint_generating_triple_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.AdjointGeneratingTriple :=
+  SiegelGeometry.DifferentialMatrices.adjoint_generators_of_polynomial_atlas (nondegenerate_matrix_conditions_of_core o) (group_condition_of_paired o) (binary_map_property_of_paired_core o) (finite_count_bound_of_paired_core o) (siegel_polynomial_atlas o)
+theorem multivariate_condition_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.multivariate_polynomial_condition_29 :=
+  SiegelGeometry.DifferentialMatrices.polynomial_condition_of_generating_triple (nondegenerate_matrix_conditions_of_core o) (polynomial_continuity_of_core_1 o) (mv_polynomial_matrix_of_core o) (group_condition_of_paired o) (integer_condition_of_paired_core_1 o) (unlikely_intersection_height_bound_1 o) (binary_map_property_of_paired_core o) (siegel_polynomial_atlas o) (adjoint_translation_of_paired_core_2 o) (adjoint_generating_triple_of_paired_core_1 o)
+theorem zilber_pink_height_bound_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.F.frame_zilber_pink_height_bound :=
+  SiegelGeometry.F.zilber_pink_height_bound_reduction (siegel_condition_of_paired_core o)
+theorem binary_polynomial_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.F.BinaryPolynomial_1 :=
+  SiegelGeometry.F.binary_polynomial_of_height_bound (complex_norm_condition_of_paired_core o) (finite_field_condition_of_paired_core_2 o) (siegel_finiteness_of_paired_core o) (scaled_corrections_of_paired_core o) (zilber_pink_height_bound_of_paired_core o)
+theorem chordal_distance_properties_of_core (o : PairedCoreHypotheses) : SiegelGeometry.F.finite_place_chordal_distance_properties :=
+  SiegelGeometry.F.chordal_properties_of_symplectic_action (exists_symplectic_shift_of_paired_core o) (finite_count_bound_of_paired_core o) (siegel_finiteness_of_paired_core o) (prime_level_of_paired_core o) (binary_polynomial_of_paired_core o)
+theorem siegel_zilber_pink_height_bound_of_core (o : PairedCoreHypotheses) : SiegelGeometry.F.zilber_pink_height_bound :=
+  SiegelGeometry.F.polynomial_property_of_special_height (siegel_field_condition_of_core o)
+theorem zilber_pink_height_bound_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.F.height_condition_finitely_generated_subfield :=
+  SiegelGeometry.F.height_bound_of_chordal_distance (siegel_zilber_pink_height_bound_of_core o) (finite_field_condition_of_paired_core_2 o) (prime_level_of_paired_core o) (scaled_corrections_of_paired_core o) (binary_polynomial_of_paired_core o) (chordal_distance_properties_of_core o)
+theorem embedding_of_discriminant_divisibility_1 (o : PairedCoreHypotheses) : SiegelGeometry.F.exists_embedding_of_dvd_discr :=
+  SiegelGeometry.F.exists_embedding_of_height_and_distance (siegel_condition_of_paired_core_1 o) (chordal_distance_properties_of_core o)
+theorem admissible_complex_tuple_of_core (o : PairedCoreHypotheses) : SiegelGeometry.F.is_admissible_complex_tuple :=
+  SiegelGeometry.F.admissible_tuple_of_chordal_properties (exists_symplectic_shift_of_paired_core o) (complex_norm_condition_of_paired_core o) (finite_field_condition_of_paired_core_2 o) (siegel_finiteness_of_paired_core o) (binary_polynomial_of_paired_core o) (chordal_distance_properties_of_core o)
+theorem finite_type_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.F.zilber_pink_height_condition :=
+  SiegelGeometry.F.exists_embedding_of_height_bounds (siegel_condition_of_paired_core o) (siegel_condition_of_paired_core_1 o) (exists_symplectic_shift_of_paired_core o) (complex_norm_condition_of_paired_core o) (finite_field_condition_of_paired_core_2 o) (siegel_finiteness_of_paired_core o) (prime_level_of_paired_core o) (binary_polynomial_of_paired_core o) (chordal_distance_properties_of_core o) (zilber_pink_height_bound_of_paired_core_1 o) (embedding_of_discriminant_divisibility_1 o) (admissible_complex_tuple_of_core o)
+theorem complex_matrix_of_core (o : PairedCoreHypotheses) : SiegelGeometry.F.complex_binary_matrix :=
+  SiegelGeometry.F.complex_binary_matrix_of_symplectic_shift (exists_symplectic_shift_of_paired_core o)
+theorem siegel_zilber_pink_height_bound (o : PairedCoreHypotheses) : SiegelGeometry.F.zilber_pink_height_bound_8 :=
+  SiegelGeometry.F.zilber_pink_bound_of_symplectic_shift (exists_symplectic_shift_of_paired_core o)
+theorem lie_comparison_of_paired_core (_o : PairedCoreHypotheses) : SiegelGeometry.LieComparisonWitness :=
+  SiegelGeometry.lie_comparison_witness
+theorem siegel_matrix_condition_1 (_o : PairedCoreHypotheses) : SiegelGeometry.extension_polynomial_relation_hypothesis :=
+  SiegelGeometry.DifferentialMatrices.siegel_finite_matrix_condition
+theorem polynomial_relation_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.polynomial_degree_condition_73 :=
+  SiegelGeometry.DifferentialMatrices.polynomial_bound_of_nondegenerate (nondegenerate_matrix_conditions_of_core o) (lie_comparison_of_paired_core o) (binary_map_property_of_paired_core o) (siegel_matrix_condition_1 o)
+theorem siegel_polynomial_degree_bound (o : PairedCoreHypotheses) : SiegelGeometry.extension_multivariate_degree_condition :=
+  SiegelGeometry.DifferentialMatrices.polynomial_condition_of_smooth_continuity (coefficient_norm_of_paired_core o) (mv_polynomial_matrix_of_core o) (binary_map_property_of_paired_core o) (siegel_smooth_continuity o)
+theorem siegel_polynomial_elimination (o : PairedCoreHypotheses) : SiegelGeometry.uniform_polynomial_bound_2 :=
+  SiegelGeometry.DifferentialMatrices.polynomial_property_of_regularity (nondegenerate_matrix_conditions_of_core o)
+theorem polynomial_condition_of_paired_core_1 (o : PairedCoreHypotheses) : SiegelGeometry.filtered_matrix_differential_conditions :=
+  SiegelGeometry.DifferentialMatrices.siegel_polynomial_reduction (nondegenerate_matrix_conditions_of_core o) (binary_map_property_of_paired_core o) (prime_level_of_paired_core o) (polynomial_relation_of_paired_core_1 o) (siegel_polynomial_degree_bound o) (siegel_polynomial_elimination o)
+theorem siegel_polynomial_condition_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.polynomial_expansion_hypothesis :=
+  SiegelGeometry.DifferentialMatrices.siegel_reduction_of_polynomial_atlas (coefficient_norm_of_paired_core o) (nondegenerate_matrix_conditions_of_core o) (mv_polynomial_matrix_of_core o) (binary_map_property_of_paired_core o) (uniform_valuative_of_paired_core o) (siegel_polynomial_condition_of_core o) (siegel_finiteness_of_paired_core o) (exists_symplectic_shift_of_paired_core o) (complex_matrix_of_core o) (siegel_zilber_pink_height_bound o) (siegel_polynomial_atlas o) (polynomial_condition_of_paired_core_1 o)
+theorem matrix_differential_of_paired_core (o : PairedCoreHypotheses) : SiegelGeometry.matrix_differential_hypothesis_1 :=
+  SiegelGeometry.polynomial_reduction_of_local_bounds (valuation_reduction_of_paired_core o) (siegel_differentiability_of_paired_core o) (unlikely_intersection_height_bound_of_paired_core o) (admissible_forms_of_paired_core_2 o) (siegel_polynomial_relation_of_paired_core o) (theta_field_of_paired_core_1 o) (uniform_valuative_of_paired_core o) (siegel_polynomial_atlas o) (padic_isometric_action_of_paired_core o) (multivariate_condition_of_paired_core o) (chordal_distance_properties_of_core o) (finite_type_of_paired_core o) (siegel_polynomial_condition_of_paired_core o)
+
+theorem admissible_matrix_height_bound_and_comparison : SiegelGeometry.matrix_differential_hypothesis_1 := matrix_differential_of_paired_core ⟨⟩
+
+end PairedCoreConstructions

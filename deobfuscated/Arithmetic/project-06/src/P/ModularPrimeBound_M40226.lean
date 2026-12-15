@@ -1,0 +1,13 @@
+import P.PrimeResidueOfCongruence_M16548
+import P.MatrixOfFractionEqMul_M04279
+import P.InfValSubLe_M08118
+import P.LatticeHomMapEval_M95158
+import P.ExistsCommonPowerBound_M15524
+import P.EvalLatticePairMap_M00639
+
+namespace w_arith.AllDegreesForm_1.CMFieldProperties_1
+
+theorem modular_prime_bound : polynomial_family_condition_18 :=
+  prime_residue_of_congruence (prime_congruence_of_residue permuted_coordinate_matrix (prime_residue_of_modular_condition prime_residue_condition_117)) (prime_modular_of_residue_field permuted_coordinate_matrix)
+
+end w_arith.AllDegreesForm_1.CMFieldProperties_1

@@ -1,0 +1,146 @@
+import P.ValuationParametrizationOfReduction_M10260
+import P.IntegralBoundOfReductionAtlas_M10881
+import P.ValuationIntegralOfReduction_M29424
+import P.FiniteFieldConditionOfReductionAtlas_M13562
+import P.FieldRingOfReduction_M67178
+import P.FiniteSpanOfReduction_M44848
+import P.FiniteMatrixOfReduction_M53317
+import P.FiniteRingOfReductionAtlas_M67311
+import P.FiniteRingReduction_M02801
+import P.ExistsMonicDivisionDegreeBound_M80491
+import P.ExistsValuationComparisonFamily_M42168
+import P.ExistsColumnChoiceForDetProduct_M22360
+import P.MarkedSubalgebraFamilyOfReduction_M59253
+import P.RankOneValuationOfReductionAtlas_M82848
+import P.OperatorCompatibilityOfReduction_M73560
+import P.PolynomialConditionOfMarkedFamily_M24802
+import P.ValuationCompatibilityOfOperator_M04728
+import P.ValuationBoundOfAbsoluteCompatibility_M28908
+import P.PolynomialExpressionBoundMapOfMonomial_M12770
+import P.ValuationPolynomialOfDehomogenization_M82185
+import P.ValuationExtensionOfDehomogenization_M50604
+import P.ScaledFromColsWeightLe_M59374
+import P.ModularBoundOfUniformDehomogenization_M23690
+import P.IntegralConditionOfModularCondition_M44904
+import P.DifferentiablePointGermOfIntegral_M98429
+import P.IntegralOfDifferentiablePointGerm_M95878
+import P.ExistsValuationComparisonFamily_M15359
+import P.GenericPointEquations_M71095
+import P.SemilinearNormOfDehomogenization_M53433
+import P.FieldAlgebraOfDehomogenization_M79084
+import P.FieldAlgebraOfSemilinearNorm_M46321
+import P.IntermediateValuationOfDehomogenizatio_M93869
+import P.PolynomialConditionOfAtlasAndValuation_M07740
+import P.LocalPeriodChartOfReduction_M61216
+import P.CoordinateDerivativeOfSimpleRoot_M08091
+import P.NumberFieldExtensionOfReduction_M89666
+import P.AevalPderivPolynomialAeval_M53152
+import P.IntermediateValuationOfReduction_M94572
+import P.GeneratedIdealBaseChange_M15049
+import P.EvalWeightedHomogeneousScale_M85943
+import P.TrdegOfIndependentCoordinatePolynomial_M28494
+import P.PresentationParametersOfFixedDegree_M92767
+import P.BoundedOfReductionAndAtlas_M07938
+import P.IntermediateValuationOfAnalyticConditi_M48195
+import P.DiscriminantErrorOfAnalyticConditions_M23628
+import P.FiniteRingOfReductionAndAtlas_M00334
+import P.ScaledIntegralLiftOfArithmeticScheme_M31891
+import P.ExponentialBoundOfFiniteIndex_M92542
+import P.FieldRangeLeOfRatiosGenerate_M67326
+import P.ExistsResidueSpecialization_M77096
+import P.ExistsGeometricBoundOfGenerators_M78871
+import P.ValuationConditionOfReductionAtlas_M63470
+import P.IntermediateValuationOfMatrixBound_M90529
+import P.AlgebraicIndependentOfAdjoinEqTop_M58534
+import P.PrimeSpecializationOfUniformizer_M75476
+import P.FieldValuationOfReduction_M63125
+import P.PrimeSpecializationOfUniformizer_M26507
+import P.ValuationTransferOfReductionAndAtlas_M05222
+import P.DifferentialGeneratingSystem_M22220
+import P.FieldReductionOfAtlas_M61933
+import P.SumSqNormInnerMatrixMulVecEq_M90616
+import P.MatrixBoundsOfEntrywiseApprox_M73717
+import P.MaxEntryValuationLtInverseBound_M18278
+import P.ExistsQuarticDuplicationMatrix_M68957
+import P.AbsoluteValueOfIdealAndValuation_M44562
+import P.NumberFieldIdealOfReduction_M59890
+import P.NumberFieldConditionOfIdeal_M29579
+import P.NumberFieldValuationBoundOfReduction_M59164
+import P.IntegerPolynomialPairOfFieldValuation_M89497
+import P.IdealParameterBoundOfPolynomialPair_M77817
+
+namespace ProjectiveVarieties_1
+
+theorem level_displacement : LevelDisplacementHypotheses where
+  rings := valuation_parametrization_of_reduction
+  integral_of_reduction := integral_bound_of_reduction_atlas
+  mem_range_of_mem_all_dvr := valuation_integral_of_reduction
+  finite_field_of_reduction := finite_field_condition_of_reduction_atlas
+  ring_condition_of_reduction := field_ring_of_reduction
+  frobenius_lift_approximation := finite_span_of_reduction
+  witt_coordinate_lift_with_extra_var := finite_matrix_of_reduction_1
+  finite_ring_of_reduction := finite_ring_of_reduction_atlas
+  patches := finite_ring_reduction
+  abs_val_of_reduction := absolute_valuation_of_witt_growth
+  valuation_of_reduction := witt_growth_valuation_bound
+  abs_val_valuation_of_reduction := valuation_bound_of_witt_growth
+  exists_finsupp_finite_place_exponents := marked_subalgebra_family_of_reduction
+  exists_injective_partition_area_formula := rank_one_valuation_of_reduction_atlas
+  null := operator_compatibility_of_reduction
+  polynomial_of_marked_subalgebras := polynomial_condition_of_marked_family
+  intermediate_field_of_compatibility := valuation_compatibility_of_operator
+  abs_val_of_intermediate_field := valuation_bound_of_absolute_compatibility
+  irred := irreducible_of_dehomogenization_bounds
+  polynomial_valuation_condition_holds_4 := valuation_polynomial_of_dehomogenization
+  intermediate_valuation_of_integral_data := valuation_extension_of_dehomogenization
+  polynomial_valuation_condition_63 := valuation_of_finite_matrix_and_ring
+  projective_module_condition := modular_bound_of_uniform_dehomogenization
+  projective_integrality := integral_condition_of_modular_condition
+  integral_of_derivation_valuation_bounds := differentiable_point_germ_of_integral
+  integral := integral_of_differentiable_point_germ
+  intermediate_valuation_of_integrality := valuation_condition_of_integral
+  eq_of_coefficient_map_eq := valuation_of_reduction_and_atlas
+  curve_field_twist_criterion := semilinear_norm_of_dehomogenization
+  field_algebra_of_integral_data := field_algebra_of_dehomogenization
+  polynomial_algebra_1 := field_algebra_of_semilinear_norm
+  bound_in_genus := intermediate_valuation_of_dehomogenization
+  product := polynomial_condition_of_atlas_and_valuation
+  root := local_period_chart_of_reduction
+  local_exponent_sum_sub_correction := rational_matrix_bound_of_local_period_chart
+  finset_of_reduction := number_field_extension_of_reduction
+  polynomial_property_of_reduction := intermediate_valuation_of_atlas
+  valuation_of_reduction_atlas := intermediate_valuation_of_reduction
+  subset_chains := arithmetic_scheme_of_reduction_atlas
+  finite_indices_of_geometry := finite_index_of_arithmetic_and_valuation
+  matrix_condition_of_geometry := finite_matrix_of_arithmetic_scheme
+  connected := presentation_parameters_of_fixed_degree
+  bounded := bounded_of_reduction_and_atlas
+  locally_constant_of_closed_fibers := intermediate_valuation_of_analytic_condition
+  line := discriminant_error_of_analytic_conditions
+  finite_ring_of_geometry := finite_ring_of_reduction_and_atlas
+  matrix_condition_of_polynomial_data := scaled_integral_lift_of_arithmetic_scheme
+  base_property_1 := exponential_bound_of_finite_index
+  finite_matrix_of_reduction := matrix_condition_of_reduction
+  finite_algebra_of_bounded_reduction := finite_algebra_of_boundedness
+  valuation_of_discriminant_bound := intermediate_valuation_of_ring_and_matrix
+  complexify_polynomial := valuation_condition_of_reduction_atlas
+  valuation_condition_of_matrix_1 := intermediate_valuation_of_matrix_bound
+  reduction_of_even_theta_relations := matrix_valuation_of_exponential_bound
+  matrix_valuation_of_reduction := matrix_valuation_of_matrix_estimate
+  valuation_field_of_reduction := field_valuation_of_reduction_1
+  intermediate_valuation_of_matrix := intermediate_valuation_of_matrix_and_field
+  saturation_and_local_expansion_control := valuation_transfer_of_reduction_and_atlas
+  abs_val_finset_of_dedekind_field := absolute_value_bound_of_marked_family
+  present := field_reduction_of_atlas
+  number_field_valuation_of_intermediate := number_field_valuation_of_intermediate_bound
+  field_valuation_of_reduction := field_valuation_bound_of_reduction
+  valued_extension_condition_holds_2 := ideal_valuation_of_reduction_atlas
+  number_field_valuation_of_reduction := number_field_valuation_of_reduction_1
+  local_derivation_defect := absolute_value_of_ideal_and_valuation
+  ideal_of_reduction := number_field_ideal_of_reduction
+  field_of_ideal := number_field_condition_of_ideal
+  aux_valuation_of_reduction := number_field_valuation_bound_of_reduction
+  reduce := integer_polynomial_pair_of_field_valuation
+  cartier_image_polynomial := ideal_parameter_bound_of_polynomial_pair
+
+end ProjectiveVarieties_1

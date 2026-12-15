@@ -1,0 +1,7 @@
+import P.ScaleDominates_M61470
+import P.ExistsIntermediateFieldWithIndepGenera_M06180
+set_option autoImplicit false
+
+namespace UniformPoints_1.IntegralFieldExtension.C
+theorem uniform_points_of_dehomogenization (exists_homogeneous_of_bounded_polynomial : UniformBounds_1.dehomogenization_coeff_spec_1) : UniformPoints_1.C.integer_relation_log_derivatives := uniform_local_cover_of_orbit_sum exists_homogeneous_of_bounded_polynomial
+end UniformPoints_1.IntegralFieldExtension.C

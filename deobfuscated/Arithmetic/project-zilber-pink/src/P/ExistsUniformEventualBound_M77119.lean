@@ -1,0 +1,10 @@
+import P.FgAdjoinAndIsTranscendenceBasis_M38906
+import P.ProjectionSumSmulEqSelf_M82450
+
+set_option autoImplicit false
+namespace PolynomialMatrix_4.Y
+
+theorem exists_uniform_eventual_bound : Uniform_1 := valuation_descent_of_reduction projection_sum_smul_eq_self PairedCoreConstructions.admissible_matrix_height_bound_and_comparison (PairedCoreConstructions.unlikely_intersection_height_bound_of_paired_core ⟨⟩) PolynomialMatrix_4.exists_uniform_eventual_bound
+theorem polynomial_and_dedekind_conditions_of_lifting (good : analytic_number_field_condition_1) (e : PolynomialMatrix_4.residue_model_polynomial_vector_condition) : residue_model_polynomial_vector_condition := polynomial_system_of_valuation_bounds projection_sum_smul_eq_self PairedCoreConstructions.admissible_matrix_height_bound_and_comparison good e
+
+end PolynomialMatrix_4.Y

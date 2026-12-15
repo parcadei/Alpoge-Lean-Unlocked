@@ -1,0 +1,79 @@
+import P.ModelLiftingPrinciples_M09580
+import P.AbsoluteValueBoundHolds_M60484
+import P.AbsoluteValueCondition_M11845
+import P.MapComp_M07919
+import P.EvalSmulOfHomogeneousTernary_M92368
+import P.DiscriminantEstimate_M72693
+import P.DiscriminantComparison_M29013
+import P.SumMultiindexAddOne_M21521
+import P.EvalHomogeneousMul_M05522
+import P.ExistsAdjoinLift_M03335
+import P.EvalSmulOfHomogeneousTernary_M96111
+import P.LaurentEvalMul_M09999
+import P.FinSuccEquivRenameSucc_M00678
+import P.ExistsCommonNumberField_M05705
+import P.DiscriminantProperty_M11878
+import P.AffineModelOfProperFlat_M26206
+import P.MemOfIntegralFraction_M93469
+import P.DiscriminantReduction_M40862
+import P.LaurentConditionOfOrderLeadingCoeff_M08016
+import P.ExistsNonzeroMultihomogeneousEval_M45771
+import P.MatrixIdealCriterion_M05795
+import P.SingularValueMemIdealSq_M65808
+import P.PeriodDegreeBoundOfIntegral_M67038
+import P.ValuationExtensionOfPositiveBound_M95110
+
+namespace w_arith.PolynomialLinearAlgebra_1.PolynomialHeights_1
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  exists_syzygy_factor := number_field_absolute_value_theorem
+  ideal_matrix_property := matrix_ideal_criterion
+  discriminant := determinant_congruence_holds
+  scale_reduction_of_atlas := singular_value_mem_ideal_sq
+  polynomial_discriminant_eq := number_field_polynomial_bound_35
+  nodal := discriminant_of_integral_extension
+  ring_identity_eq := discriminant_reduction
+  exists_injective_partition_area_formula := rank_one_valuation_of_reduction_atlas
+  polynomial_differential_eq := discriminant_principle
+  discriminant_identity_1 := discriminant_estimate
+  position := ideal_linear_independence_of_arithmetic
+  kernel := integral_growth_bound_1
+  cech := discriminant_comparison
+  discriminant_index_eq := polynomial_discriminant_criterion_1
+  discriminant_identity := discriminant_theorem
+  finite_index_bound_5 := discriminant_property_1
+  iterated_derivative_bound_of_abelian_condition := number_field_discriminant_bound_1
+  number_field_ideal_finset := discriminant_of_number_field_integrality
+  pointed := discriminant_of_polynomial_data
+  discriminant_ring_identity := discriminant_reduction_1
+  independence_bounds_of_model_lifting_jump := valuation_extension_of_positive_bound
+
+theorem polynomial_and_valuation_bounds : number_ring_ideal_factorization_condition ∧ CyclicInvariantDivisor ∧ absolute_value_growth_condition_2 ∧ GeometricAuxiliaryHypotheses ∧ iterated_derivative_bounds_outside_finite_set := by
+  have exists_syzygy_factor : number_field_absolute_value_condition_33 := number_field_absolute_value_theorem
+  have ideal_matrix_property : determinant_mod_image_ideal_condition := matrix_ideal_criterion
+  have discriminant : number_ring_ideal_factorization_condition := determinant_congruence_holds exists_syzygy_factor ideal_matrix_property
+  have scale_reduction_of_atlas : intermediate_field_valuation_extension_condition := singular_value_mem_ideal_sq
+  have polynomial_discriminant_eq : homogeneous_relation_or_gradient_height_bound := number_field_polynomial_bound_35 scale_reduction_of_atlas
+  have nodal : TranscendentalPlaceData := discriminant_of_integral_extension scale_reduction_of_atlas
+  have ring_identity_eq : absolute_value_comparison_4 := discriminant_reduction scale_reduction_of_atlas
+  have exists_injective_partition_area_formula : rank_one_valuation_condition := rank_one_valuation_of_reduction_atlas exists_syzygy_factor
+  have polynomial_differential_eq : archimedean_height_hypothesis := discriminant_principle exists_syzygy_factor exists_injective_partition_area_formula
+  have discriminant_identity_1 : number_field_absolute_value_comparison_2 := discriminant_estimate Genus_1.OppositeUnipotentFactorization.eli_100
+  have position : valued_extension_bound := ideal_linear_independence_of_arithmetic discriminant_identity_1
+  have kernel : integral_field_extension_condition_2 := integral_growth_bound_1 exists_syzygy_factor
+  have cech : curve_open_pair_data := discriminant_comparison discriminant_identity_1 kernel
+  have discriminant_index_eq : PlaneModel_1 := polynomial_discriminant_criterion_1 Genus_1.OppositeUnipotentFactorization.eli_100 cech
+  have discriminant_identity : absolute_value_product_condition_1 := discriminant_theorem
+    Genus_1.OppositeUnipotentFactorization.eli_100 discriminant_identity_1 kernel discriminant_index_eq
+  have finite_index_bound_5 : global_abs_value_bound := discriminant_property_1 Genus_1.OppositeUnipotentFactorization.eli_100
+  have iterated_derivative_bound_of_abelian_condition : finite_place_subring_valuation_extension := number_field_discriminant_bound_1 Genus_1.OppositeUnipotentFactorization.eli_100 finite_index_bound_5
+  have number_field_ideal_finset : iterated_derivative_bounds_outside_finite_set := discriminant_of_number_field_integrality Genus_1.OppositeUnipotentFactorization.eli_100 iterated_derivative_bound_of_abelian_condition
+  have pointed : CyclicInvariantDivisor := discriminant_of_polynomial_data
+    Genus_1.OppositeUnipotentFactorization.eli_100 discriminant_identity_1 position discriminant_index_eq discriminant_identity finite_index_bound_5 iterated_derivative_bound_of_abelian_condition
+  have discriminant_ring_identity : absolute_value_growth_condition_2 := discriminant_reduction_1
+    DenseRationalPlaceSystem.absolute_value_bound_holds_3 DenseRationalPlaceSystem.absolute_value_condition_6 discriminant polynomial_discriminant_eq nodal ring_identity_eq polynomial_differential_eq
+    pointed
+  have independence_bounds_of_model_lifting_jump : GeometricAuxiliaryHypotheses := valuation_extension_of_positive_bound discriminant_ring_identity
+  exact ⟨discriminant, pointed, discriminant_ring_identity, independence_bounds_of_model_lifting_jump, number_field_ideal_finset⟩
+
+end w_arith.PolynomialLinearAlgebra_1.PolynomialHeights_1

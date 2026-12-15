@@ -1,0 +1,16 @@
+import P.WeightedFiltrationMonotone_M01296
+import P.MemWeightFiltrationOfWitt_M49624
+import P.WittConditionUniversalPolynomial_M32843
+import P.BinaryRelationSubstitution_M38228
+import P.BinaryAdjointProjectionApply_M57195
+import P.GhostComponentSupportIdentity_M67024
+import P.HeightBoundOfDegreewiseEstimate_M26213
+
+namespace w_arith.Roth_1.Subspace_1
+
+theorem polynomial_rank_bound : polynomial_system_condition_5 := fun S N₁ =>
+  ⟨w_arith.E.ValuationOperatorBounds.core_size_bound S N₁, w_arith.E.finite_set_log_bound.core_size_succ_le_pow S N₁, w_arith.E.ValuationOperatorBounds.InseparableResidueComparison.polynomial_action_condition_holds S N₁⟩
+
+theorem prime_submodule_property : column_minor_weight_filtration_condition := prime_submodule_of_polynomial_condition polynomial_rank_bound multivariate_polynomial_estimate_26 prime_finset_estimate_2 multivariate_polynomial_criterion_45 prime_field_criterion
+
+end w_arith.Roth_1.Subspace_1

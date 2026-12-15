@@ -1,0 +1,12 @@
+import Mathlib
+import P.StableUnderFiberExtension_M15053
+import P.ContDiffClmApplyOfContDiff_M21854
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace residue_matrix_condition_6.E
+
+theorem elliptic_block_identity : residue_matrix_condition_6.E.double_block_equiv := residue_matrix_condition_6.E.double_block_equiv_of_polynomial_conditions residue_matrix_condition_6.E.complex_basic_locus_finite_and_descends residue_matrix_condition_6.E.polynomial_conversion_property_2
+
+end residue_matrix_condition_6.E

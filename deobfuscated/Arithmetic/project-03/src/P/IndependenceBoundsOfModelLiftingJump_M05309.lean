@@ -1,0 +1,28 @@
+import P.DedekindGrowthTowerFive_M11123
+import P.GroupBoundExp_M10633
+import P.IntegralZeroSetBounds_M65296
+import P.LogQuadraticGrowthBound_M19668
+import P.ValuationExponentMul_M44150
+import P.ExistsIndependentSubfamilySpanEq_M81953
+import P.ScaledPowerLeTwoPow_M37201
+import P.EmbeddingNormLeMulHeight_M93612
+import P.PolynomialParameterBoundOfPowLe_M81358
+import P.BoundedDegreeRamificationEstimate_M02774
+import P.ExceptionalAlgebraMap_M90448
+import P.PrimeMultiplicityEstimate_M23267
+import P.SumsMono_M41827
+import P.TowerMonotone_M38159
+
+namespace Corollaries_1.SumProduct_1.ExplicitConstantsForm_1
+
+theorem valuation_comparison_of_transcendental : ScaleSeparationBounds fun g => AbcStatement_1.tower_1 5 (10 ^ 8 * (g + 1) ^ 3) := dedekind_prime_condition_holds dedekind_integral_model_condition_holds _ dedekind_growth_tower_five
+
+theorem independence_bounds_of_model_lifting_jump : ThreeSets_1 ∧ ManyTerms_1 :=
+  arithmetic_growth_of_auxiliary_bounds (number_field_absolute_value_laws_hold_1 dedekind_reduction_condition_holds integral_zero_set_bounds scale_hierarchy_holds dedekind_field_estimate_holds_2 dedekind_bound_condition_holds) prime_family_compatibility_holds
+    valued_intermediate_field_condition_holds_2 (dedekind_field_condition_holds_15 arithmetic_growth_condition_holds effective_dedekind_condition_holds _ valuation_comparison_of_transcendental)
+
+theorem three_sets : ThreeSets_1 := independence_bounds_of_model_lifting_jump.1
+
+theorem many_terms : ManyTerms_1 := independence_bounds_of_model_lifting_jump.2
+
+end Corollaries_1.SumProduct_1.ExplicitConstantsForm_1

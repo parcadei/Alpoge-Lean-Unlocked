@@ -1,0 +1,16 @@
+import Mathlib
+import P.MobiusMemOfMem_M18285
+import P.DerivEqSubBaseValue_M40863
+import P.RationalBoxApproximationHolds_M29849
+import P.MatrixActionMemOfMapsLe_M93610
+import P.TwoMulImaginaryUnitNeZero_M59421
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace EllipticFunctionArithmetic.I
+
+theorem elliptic_arithmetic_bound : EllipticFunctionArithmetic.I.derivative_condition :=
+  EllipticFunctionArithmetic.I.elliptic_integral_estimate EllipticFunctionArithmetic.J.elliptic_complex_sequence_estimate EllipticFunctionArithmetic.P.rational_box_approximation_2 EllipticFunctionArithmetic.I.countable_exceptional_set_of_locus_lifts EllipticFunctionArithmetic.I.two_mul_imaginary_unit_ne_zero
+
+end EllipticFunctionArithmetic.I

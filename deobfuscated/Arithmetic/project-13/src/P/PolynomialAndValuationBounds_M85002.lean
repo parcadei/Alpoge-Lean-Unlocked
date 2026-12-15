@@ -1,0 +1,30 @@
+import P.InvariantSpanOfBoundedGenerators_M20280
+import P.ExistsBoundedCounterexampleCondition_M31342
+import P.WeightedDegreeConstant_M79590
+import P.TendstoOfFlatValuationTransfer_M78287
+import P.CoeffSlice_M90617
+import P.WeightMapDomain_M81542
+import P.WeightMapDomain_M71548
+import P.TranslatedMonomialTriangular_M26972
+import P.FinCoordinateInjective_M36259
+import P.CoeffMapAddHom_M58460
+
+noncomputable section
+namespace w_arith.MultivariatePolynomialCoefficients
+
+theorem polynomial_and_valuation_bounds : bounded_period_expansion four_parameter_polynomial_complexity_bound ∧ IntegralPolynomialTests ∧ polynomial_generator_condition_2 ∧
+    finite_family_growth_condition_1 E.ValuationOperatorBounds.dependent_of_analytic_membership E.ValuationOperatorBounds.level_bound polynomial_complexity_bound_9 ∧
+    ∀ d, polynomial_condition_at_degree d :=
+  polynomial_criterion_of_dependence
+    polynomial_compatibility_condition_holds integral_extension_condition_iterate_jump polynomial_substitution_condition_holds weighted_polynomial_property polynomial_representation_condition_holds
+        polynomial_power_condition_holds weighted_polynomial_statement polynomial_lifting_statement base_property polynomial_atlas_criterion_2
+    prime_field_polynomial_criterion_1 exists_triangular_substitution_of_reduction polynomial_degree_condition_verified polynomial_relation_condition_holds_14 polynomial_degree_condition_holds_3 polynomial_reduction_condition_holds polynomial_evaluation_condition_holds_4
+        polynomial_coefficient_condition_proof polynomial_relation_bound_holds specialize_to_univariate_1
+    prime_field_polynomial_estimate prime_finsupp_condition_holds polynomial_evaluation_condition_holds_6 polynomial_extension_condition_holds_1 multivariate_polynomial_condition_holds_8 polynomial_dimension_condition_holds polynomial_action_condition_holds multivariate_degree_property
+        polynomial_specialization_theorem_1
+
+theorem elim : IntegralPolynomialTests := polynomial_and_valuation_bounds.2.1
+
+theorem eq_zero_of_witt_weight_filtration_tests (d : ℕ) : polynomial_condition_at_degree d := polynomial_and_valuation_bounds.2.2.2.2 d
+
+end w_arith.MultivariatePolynomialCoefficients

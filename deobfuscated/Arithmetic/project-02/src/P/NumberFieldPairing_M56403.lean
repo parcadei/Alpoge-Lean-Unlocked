@@ -1,0 +1,11 @@
+import P.PrimePowerWindowIterateJump_M56780
+import P.IterateJumpLeAck_M14106
+import P.SubmoduleDescent_M26322
+
+namespace w_arith.PolynomialLinearAlgebra_1
+
+theorem number_field_pairing : sharp_mordell_condition_1 :=
+  valuation_operator_compatibility.stable_lift_of_submodule_descent valuation_operator_compatibility.prime_power_window_iterate_jump_1 valuation_operator_compatibility.CartierDivisor.submodule_descent _ fun s =>
+    (residue_model_polynomial_vector_condition.ackermann_prime_power_window.iterate_jump_le_add 13 1 s).trans (valuation_operator_compatibility.iterate_jump_le_ack_1 s)
+
+end w_arith.PolynomialLinearAlgebra_1

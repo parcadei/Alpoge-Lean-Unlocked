@@ -1,0 +1,44 @@
+import P.ExistsAlgClosedValuationExtension_M66040
+import Q.LinearFactorPowDvdOfWeightGap_M32042
+import P.DisjointAverageNormDistBounds_M58801
+
+section
+
+noncomputable section
+namespace w_arith.ridout_form_condition.ValuationOperatorBounds
+open Ari_102 Ari_102.Pri_101.PolynomialElimination_2 MvPolynomial
+
+def parameter_matrix_2 {A : Type} [CommRing A] (θ : A) : Matrix (Fin 2) (Fin 2) A := !![0, 1; 1, θ]
+
+def polynomial_degree_parameters (n q c m l : ℕ) : Prop :=
+  ∀ (p : ℕ) [Fact p.Prime] (T : ℕ), (m + 1) * (m + 2) * p ^ m ≤ T →
+      ∀ (k : Type) [Field k] [CharP k p]
+    (B' : Fin q → Matrix (Fin n) (Fin n) (WittVector p k)), ∃ P,
+        MultivariatePolynomial_2.WittAuxiliaryPolynomial B' m (l * T) ((l + c) * T) T P
+
+def polynomial_reconstruction_bound_1 (q s m l : ℕ) : Prop :=
+  ∀ (p : ℕ) [Fact p.Prime] (K : Type) [Field K] [Infinite K] [CharP K p]
+      (θ : Fin q → WittVector p K) (r T : ℕ),
+    r < p → (m + 1) * (m + 2) ≤ T → ∃ P, P ≠ 0 ∧ P ∈ witt_family_submodule p K m θ r l T s
+
+def binary_homogeneous_threshold_witness (m N₁ κ : ℕ) : Prop :=
+  ∀ (p : ℕ) [Fact p.Prime], κ < p → ∀ (K : Type) [Field K] [CharP K p] (Q : Pol_101 K (exponent_vector 2 (m + 1)))
+      (γ : ℝ),
+    Q ≠ 0 → Q ∈ weighted_polynomial_subspace p _ K 1 γ → γ ≤ N₁ → ∃ (h : MvPolynomial (Fin 2) K) (δ : ℕ), h ≠ 0 ∧
+        h.IsHomogeneous δ ∧ δ ≤ κ ∧
+      disjoint_average_norm_dist_bounds p _ K h ∈ polynomial_threshold_ideal p (2 * ((2 : ℕ) * m) + 1 + (2 : ℕ)) Q
+
+def add_four (q : ℕ) : ℕ := q + 4
+
+def polynomial_degree_growth_bound_1 (q : ℕ) : ℕ := 3 * q + 16
+
+def polynomial_size_bound_8 (q : ℕ) : ℕ := add_four q + 1 + 2 * polynomial_degree_growth_bound_1 q
+
+def polynomial_size_bound_add_three (q : ℕ) : ℕ := polynomial_size_bound_8 q + 3
+
+def pow_four_half_size_sub_one (q l : ℕ) : ℕ := 4 ^ ((l + add_four q + 1) / 2) - 1
+
+def polynomial_index (q l : ℕ) : ℕ :=
+  (2 * (8 * (pow_four_half_size_sub_one q l + 1) ^ 2 * (l + (polynomial_size_bound_8 q + 2))) + 1) ^ (4 * pow_four_half_size_sub_one q l + 2)
+
+end w_arith.ridout_form_condition.ValuationOperatorBounds

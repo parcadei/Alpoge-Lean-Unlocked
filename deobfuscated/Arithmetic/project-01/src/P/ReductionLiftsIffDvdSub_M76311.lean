@@ -1,0 +1,44 @@
+import P.NormKroneckerEqMul_M88583
+import P.PolynomialMatrixComplexityBounds_M66687
+import P.FiniteTypeConditionOfWittHypotheses_M90238
+import P.CommutingNilpotentDerivationReduction_M32933
+import P.LogAbsDiscrNonneg_M55154
+set_option autoImplicit false
+
+namespace CanonicalHeights_1.GradedFractionGenerators
+open w_arith.NatBounds.projective_height_bound NumberFieldEmbeddings_1.RelativeForm_1
+
+theorem reduction_lifts_iff_dvd_sub : PolynomialMatrixComplexityBounds where
+  dual_matrix_algebra := Poly.reduction_lifts_iff_dvd_sub.dual_matrix_algebra
+  dual_intermediate_polynomials := Poly.reduction_lifts_iff_dvd_sub.dual_intermediate_polynomials
+  dual_integrality := Poly.reduction_lifts_iff_dvd_sub.dual_integrality
+  dual_matrix_condition := Poly.reduction_lifts_iff_dvd_sub.dual_matrix_condition
+  dual_matrix_valuation := Poly.reduction_lifts_iff_dvd_sub.dual_matrix_valuation
+  dual_dedekind_data := Poly.reduction_lifts_iff_dvd_sub.dual_dedekind_data
+  dual_finite_continuity := Poly.reduction_lifts_iff_dvd_sub.dual_finite_continuity
+  dual_polynomial_condition := Poly.reduction_lifts_iff_dvd_sub.dual_polynomial_condition
+  dual_intermediate_field_1 := Poly.reduction_lifts_iff_dvd_sub.dual_intermediate_field_1
+  dual_matrix_family := Poly.reduction_lifts_iff_dvd_sub.dual_matrix_family
+  dual_dedekind_arithmetic := Poly.reduction_lifts_iff_dvd_sub.dual_dedekind_arithmetic
+  dual_polynomial_differential := Poly.reduction_lifts_iff_dvd_sub.dual_polynomial_differential
+  dual_geometric_continuity := Poly.reduction_lifts_iff_dvd_sub.dual_geometric_continuity
+  finite_valuation_data_2 := bound_index.finite_valuation_data
+  torsion_matrix_condition_1 := Poly.reduction_lifts_iff_dvd_sub.torsion_matrix_condition_1
+  torsion_absolute_value := Poly.reduction_lifts_iff_dvd_sub.torsion_absolute_value
+  torsion_matrix_condition_3 := Poly.reduction_lifts_iff_dvd_sub.torsion_matrix_condition_3
+  torsion_index_condition := Poly.reduction_lifts_iff_dvd_sub.torsion_index_condition
+  finite_fiber_closure_1 := Poly.reduction_lifts_iff_dvd_sub.finite_fiber_closure_1
+  torsion_matrix_condition_6 := Poly.reduction_lifts_iff_dvd_sub.torsion_matrix_condition_6
+  number_field_matrix_condition_50 := Poly.reduction_lifts_iff_dvd_sub.number_field_matrix_condition_50
+  backward_orbit_weight := Poly.reduction_lifts_iff_dvd_sub.backward_orbit_weight
+  integral_matrix_condition_18 := commuting_nilpotent_derivation_reduction.integral_matrix_property_3
+  relative_integrality_2 := commuting_nilpotent_derivation_reduction.clear
+  relative_form_geometry := commuting_nilpotent_derivation_reduction.arithmetic_geometry_criterion_1
+  relative_polynomial_condition := commuting_nilpotent_derivation_reduction.geometric_polynomial_criterion_1
+  relative_integrality := commuting_nilpotent_derivation_reduction.integrality_of_number_field_condition commuting_nilpotent_derivation_reduction.clear
+  embedding_field_condition := NumberFieldEmbeddings_1.polynomial_specialization_condition_holds_9
+
+theorem _root_.CanonicalHeights_1.Poly.canonical_height_is_period_pairing : Poly.is_period_pairing :=
+  number_field_valuation_of_matrix_complexity reduction_lifts_iff_dvd_sub (fun _ _ _ _ _ _ _ _ _ _ _ _ c g _ _ r s => c.invariant_family_regular_bound bound_index g r s) Poly.field_tower_derivation_property_of_uniformity
+
+end CanonicalHeights_1.GradedFractionGenerators

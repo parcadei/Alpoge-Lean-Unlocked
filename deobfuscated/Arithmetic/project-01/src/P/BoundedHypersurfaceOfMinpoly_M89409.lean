@@ -1,0 +1,23 @@
+import Mathlib
+import P.EllipticRelationDescent_M47671
+import P.CorrespondenceOrDiagonalPair_M47882
+import P.ExistsCountableCompatibleExtension_M87864
+import P.ExistsFilteredSectionPair_M88699
+import P.MulMemLatticeIffSmulEqZero_M52327
+import P.DetDenNeZero_M11879
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace EllipticFunctionArithmetic.C
+
+theorem bounded_hypersurface_of_minpoly (h_arg_5587 : differential_field_condition_15) (hL : cm_self_relation_level_bound) : bounded_hypersurface_condition_2 :=
+  bounded_hypersurface_of_field_conditions exists_box_divisor_of_rational_span elliptic_period_function_space_1 EllipticFunctionArithmetic.G.intermediate_field_linear_bound EllipticFunctionArithmetic.J.polynomial_matrix_of_modular_independence h_arg_5587 hL intermediate_field_polynomial_relation_5
+
+theorem intermediate_field_bound_of_minpoly (h_arg_5587 : differential_field_condition_15) (hL : cm_self_relation_level_bound) : elliptic_small_parameter_valuation :=
+  intermediate_field_of_bounded_hypersurface (bounded_hypersurface_of_minpoly h_arg_5587 hL)
+
+theorem small_parameter_valuation_1 (h_arg_5587 : differential_field_condition_15) (hL : cm_self_relation_level_bound) : EllipticFunctionArithmetic.SmallParameterValuation :=
+  intermediate_field_bound_of_minpoly h_arg_5587 hL
+
+end EllipticFunctionArithmetic.C

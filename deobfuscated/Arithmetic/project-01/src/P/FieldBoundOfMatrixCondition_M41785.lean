@@ -1,0 +1,6 @@
+import P.ExistsDerivationOverAlgebraicExtension_M87950
+import P.RowDependenceOrExistsInvertibleMinor_M40080
+set_option autoImplicit false
+namespace ProjectiveVarieties_1.K
+theorem field_bound_of_matrix_condition : UniformHypersurfaceHypotheses → valuation_compatibility_condition_13 → special_linear_absolute_valuation_condition := fun o option_equiv_left_rename_some => ValuationFieldExtension.top o option_equiv_left_rename_some B.exists_small_irreducible_factor_set_1.row_100
+end ProjectiveVarieties_1.K

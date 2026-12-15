@@ -1,0 +1,21 @@
+module
+public import P.CommutatorMapZero_M22988
+public import P.NumberFieldPrimeCondition_M30433
+public import P.SpecializeCompEqMap_M50462
+public import P.NumberFieldPolynomialBound_M47760
+public import P.PolynomialPropertyHolds_M25280
+public import P.WittDenominatorNonzero_M66311
+public import P.ArithmeticPolynomialEstimate_M88623
+public import P.HeightPowLeMul_M94601
+public import P.ArithmeticDerivationPow_M51438
+
+@[expose] public section
+
+namespace w_arith.V.is_adapted_family
+open w_arith.Variants_1.height_bound_with_error.ModelLiftingPrinciples
+
+theorem number_field_polynomial_bound_17 : arithmetic_polynomial_presentation :=
+  polynomial_bound_of_parts polynomial_local_condition_holds number_field_prime_condition_32 polynomial_specialization_criterion_2 number_field_polynomial_bound_58 polynomial_property_holds witt_denominator_nonzero
+    arithmetic_polynomial_estimate_4 number_field_polynomial_criterion_18 number_field_polynomial_parts
+
+end w_arith.V.is_adapted_family

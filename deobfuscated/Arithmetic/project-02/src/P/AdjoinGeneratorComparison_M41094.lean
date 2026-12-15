@@ -1,0 +1,14 @@
+import P.ModelLiftingPrinciples_M89399
+import P.LinearIndependentSmulGenerator_M38126
+import P.ModelLiftingPrinciples_M35828
+import P.ModelLiftingPrinciples_M09580
+import P.ModelLiftingPrinciples_M61551
+
+namespace w_arith.PolynomialLinearAlgebra_1.Field.IntegralFieldExtensions_1
+open Genus_1.OppositeUnipotentFactorization (eli_100)
+
+theorem local_section_differential : is_compatible_complex_structure := model_lifting_principles_1.top eli_100 Field.model_lifting_principles_1.closure (Field.model_lifting_principles_1.absolute_value_extension_laws Field.model_lifting_principles_1.closure)
+
+theorem adjoin_generator_comparison : exists_function_field_with_good_reduction_bound := number_field_of_complex_structure eli_100 (Genus_1.DerivationEmbeddingInvariance.model_lifting_principles_1.pow_dvd_of_mem_sup_span eli_100) local_section_differential
+
+end w_arith.PolynomialLinearAlgebra_1.Field.IntegralFieldExtensions_1

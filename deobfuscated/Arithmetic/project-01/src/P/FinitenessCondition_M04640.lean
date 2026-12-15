@@ -1,0 +1,8 @@
+import P.FiniteRelationWitnesses_M99403
+import P.ExistsJointModularModel_M91539
+
+namespace SmoothHypersurfaces_1.EffectiveForm_1
+
+def finiteness_condition : Prop := w_arith.dyadic_derivation_condition.global_valuation_condition → w_arith.dyadic_derivation_condition.bombieri_lang_conjecture → CoreHypotheses
+
+end SmoothHypersurfaces_1.EffectiveForm_1

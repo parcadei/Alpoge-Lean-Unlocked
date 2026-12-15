@@ -1,0 +1,33 @@
+import P.ExistsUniformGrowthExponent_M67765
+import P.Count_M25012
+import P.MemWeightFiltrationMono_M96506
+import P.MulMemMulWeightFiltration_M20409
+import P.EvalMonomialMemWeightFiltration_M46103
+import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
+import Mathlib.Analysis.SpecialFunctions.Complex.Log
+import Mathlib.Algebra.Order.Round
+import Mathlib.Algebra.BigOperators.Field
+import Mathlib.Data.Fintype.Pi
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.GCongr
+import Mathlib.Tactic.Positivity
+import Mathlib.LinearAlgebra.Matrix.Gershgorin
+import P.WeightFiltrationMulLeAddIndex_M37712
+import P.ExistsBoundedCounterexampleCondition_M94384
+import P.ExistsBoundedLocalIdealExpansion_M62936
+import P.PolynomialFiltrationMonotone_M19514
+import P.ConstantDepthWeightFiltrationMono_M59981
+import P.OneMemWeightFiltration_M60250
+
+namespace w_arith.V
+
+open w_arith.exists_symplectic_action_with_shift.IndicatorDecomposition in
+theorem growth_duality : w_arith.exists_symplectic_action_with_shift.cartier_image_condition.GrowthDualityHypotheses :=
+  valuation_criterion_of_polynomial_bounds_1 (polynomial_relation_in_prime_char prime_ring_indicator monomial_relation_condition_holds polynomial_size_majorant prime_field_polynomial_property_2
+      polynomial_substitution_condition_holds_1
+    polynomial_indicator witt_polynomial_condition_holds_2 witt_coordinate_condition_holds polynomial_elimination_property_holds polynomial_reduction_bound) integral_witt_polynomial_model
+        cartier_image_property
+    cartier_image_condition_1 clear
+
+end w_arith.V

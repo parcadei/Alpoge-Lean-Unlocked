@@ -1,0 +1,25 @@
+module
+public import P.FiniteTypeFieldCondition_M09392
+public import P.IntermediateFieldFinsetCriteria_M99751
+public import P.PlaceValZero_M98532
+public import P.RelativeHeightConditionHolds_M05229
+public import P.DedekindPolynomialProperty_M16771
+public import P.ExistsNonzeroMaximalMinor_M20187
+public import P.SumSmulDerivationApply_M64585
+public import P.FiniteDerivationApply_M12284
+public import P.CoordinateMemAdjoinCoordinates_M97080
+public import P.RationalPlaceNormNonneg_M58020
+public import P.CoordinateNeZeroOfJacobian_M99372
+
+@[expose] public section
+
+namespace w_arith.V.weighted_order_bound.chart_gluing_field_extension_condition
+open directional_derivative_nonneg_criterion
+
+theorem extension_condition_of_prime_gate (product : rational_log_product_formula_and_height_bound) (gate : weighted_jacobian_log_norm_bound) : chart_gluing_field_extension_condition :=
+  prime_extension_transport_condition FieldExtensionData.valuation_compatibility_holds_1 FieldExtensionData.finite_type_field_condition dual_integrality_2 (relative_height_condition_holds dual_integrality_2)
+    (dedekind_polynomial_property_1 FieldExtensionData.integral_extension_principle).1 (dedekind_polynomial_property_1 FieldExtensionData.integral_extension_principle).2
+    bombieri_lang_height_hypothesis.intermediate_field_finset_criteria.1 gate product number_field_prime_condition_24 polynomial_criterion_holds_1 polynomial_matrix_property_1 mvpoly_specialization_holds
+    height_polynomial_estimate sum_of_terms_decomposition
+
+end w_arith.V.weighted_order_bound.chart_gluing_field_extension_condition

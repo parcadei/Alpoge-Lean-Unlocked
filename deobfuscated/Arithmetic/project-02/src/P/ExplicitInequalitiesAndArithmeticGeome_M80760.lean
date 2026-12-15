@@ -1,0 +1,18 @@
+import P.ExistsChartForParameterFiber_M53953
+import P.ComputabilityPrinciple_M64258
+import P.PolynomialLiftingPrinciples_M69451
+import P.EffectiveFormBombieriLangHeight_M29224
+import P.BombieriLangHeightConjectureHolds_M88644
+
+namespace w_arith.ExtensionMatrices
+
+open w_arith.V.EffectiveForm_1 w_arith.V.EffectiveHeightBounds w_arith.Variants_1.residue_model_polynomial_vector_condition
+
+theorem uniform_arithmetic_conditions (s : ModelLiftingPrinciples) : StableLiftFamily const fun H =>
+    absolute_value_condition_13 H ∧ number_field_local_estimate_2 H ∧ height_comparison_property H ∧ absolute_value_extension_bound H :=
+  degree_height_condition_mono s AlgebraicComputation.bound_index AlgebraicComputation.polynomial_lifting_principles AlgebraicComputation.adjoin_height_bounds MinimalPolynomial_1.computability_principle_1.1 MinimalPolynomial_1.computability_principle_1.2.2
+
+theorem explicit_inequalities_and_arithmetic_geometry (s : ModelLiftingPrinciples) : ExplicitInequalities_1 :=
+  explicit_inequalities_of_lifting s AlgebraicComputation.bound_index AlgebraicComputation.polynomial_lifting_principles AlgebraicComputation.adjoin_height_bounds effective_form_bombieri_lang_height MinimalPolynomial_1.computability_principle_1
+
+end w_arith.ExtensionMatrices

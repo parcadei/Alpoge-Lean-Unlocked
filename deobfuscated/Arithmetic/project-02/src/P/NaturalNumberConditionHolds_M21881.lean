@@ -1,0 +1,17 @@
+import P.SlopeTwoOfModelLifting_M97438
+import P.ConductorRingHypotheses_M60278
+import P.ModelLiftingPrinciples_M41233
+import P.TraceEqSumInfinitePlaces_M15296
+
+namespace w_arith.Flat
+open w_arith.AllDegreesForm_1
+
+theorem natural_number_condition_holds : natural_number_condition :=
+  nat_bound_of_height_and_frame ring_property_1 (arithmetic_polynomial_condition_holds_2 number_field_ideal_principle_1 number_field_bound_condition_holds_1) exists_bounded_basis_of_multiples
+
+theorem logarithmic_height_estimate_1 : SlopeTwoWith_1 LieFactorIsomorphism.diagonal_quadratic_sequence_bound (AllDegreesForm_1.LieFactorIsomorphism.polynomial_height_bound_2 2) :=
+  (slope_two_of_model_lifting natural_number_condition_holds conductor_ring_hypotheses LieFactorIsomorphism.model_lifting_principles_1).1
+
+theorem explicit_slope_two : SlopeTwoExplicit_1 := (slope_two_of_model_lifting natural_number_condition_holds conductor_ring_hypotheses LieFactorIsomorphism.model_lifting_principles_1).2
+
+end w_arith.Flat

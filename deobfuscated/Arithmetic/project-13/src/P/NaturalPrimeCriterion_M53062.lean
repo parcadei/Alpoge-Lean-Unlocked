@@ -1,0 +1,15 @@
+import P.FinitePolynomialSystemEstimate_M15566
+import P.NumberFieldMeasureTheorem_M59795
+import P.PrimeMapInf_M81962
+import P.SumIocSplit_M41450
+import P.EqZeroOfDerivationRelation_M15042
+import P.MaskedCoefficientBot_M14609
+
+namespace w_arith.AllDegreesForm_1.EquivariantRadialContraction.ArithmeticPrimeBounds
+
+theorem natural_prime_criterion : residue_value_join_meet_inequality :=
+  number_field_prime_condition_of_measure prime_measure_theorem number_field_measure_theorem prime_bound_holds
+
+theorem prime_local_weight_increment_le : arithmetic_prime_bound_1 := prime_bound_of_finite_splitting finite_prime_splitting_estimate
+
+end w_arith.AllDegreesForm_1.EquivariantRadialContraction.ArithmeticPrimeBounds

@@ -1,0 +1,24 @@
+module
+
+public import P.FiniteGroupProperty_M76918
+public import P.TraceMulVecMulVecStar_M33210
+public import P.SkewPairingOfTendsto_M16789
+public import P.ValuationGroupCondition_M65693
+public import P.FiniteFamilyConditionHolds_M05021
+public import P.FiniteIndexConditionHolds_M03761
+public import P.TraceFinsetProperty_M75350
+public import P.PairedFrameBoundOfDet_M30687
+
+@[expose] public section
+
+namespace ExtendedRiemannHypothesis_1
+
+open scoped Classical
+
+open Module
+
+
+theorem character_invariance_condition_holds : character_invariance_condition :=
+  ⟨finite_group_property_1, finite_group_matrix_estimate, finite_polynomial_condition_6, valuation_group_condition, finite_family_condition_holds_3, finite_index_condition_holds_2, trace_finset_property, finite_group_induction_principle⟩
+
+end ExtendedRiemannHypothesis_1

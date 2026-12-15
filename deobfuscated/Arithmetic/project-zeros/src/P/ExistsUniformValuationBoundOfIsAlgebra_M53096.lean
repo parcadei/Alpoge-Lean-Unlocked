@@ -1,0 +1,134 @@
+module
+
+public import P.WeightedSumOnCountFibre_M27089
+
+@[expose] public section
+
+open Finset
+noncomputable section
+namespace Ari_102.FiniteConfigurations
+variable {V : Type} {X Y Z : V → Type} [Fintype V] [DecidableEq V] [∀ v, Fintype (X v)]
+  [∀ v, Fintype (Y v)] [∀ v, Fintype (Z v)]
+
+set_option linter.unusedSectionVars false
+
+def weighted_polynomial_sum (A : ∀ v, X v → Y v → Polynomial ℤ) (T : (∀ v, Y v) → ℚ) (x : ∀ v, X v) :
+    Polynomial ℚ :=
+  ∑ z : ∀ v, Y v, (∏ v, (A v (x v) (z v)).map (Int.castRingHom ℚ)) * Polynomial.C (T z)
+
+theorem exists_factor_weighted_sum {A : ∀ v, X v → Y v → Polynomial ℤ} {e : ℕ} {S : (∀ v, X v) → ℚ}
+    {T : (∀ v, Y v) → ℚ} : weighted_integer_polynomial_family_condition A e S T ↔
+      ∀ x, ∃ q : Polynomial ℚ, weighted_polynomial_sum A T x = Polynomial.X ^ e * q ∧ q.coeff 0 = S x := by
+  change (∀ x, ∀ i ≤ e, (weighted_polynomial_sum A T x).coeff i = if i = e then S x else 0) ↔ _
+  refine forall_congr' fun x => ⟨fun h => ?_, fun ⟨q, hq, h0⟩ i hi => ?_⟩
+  · obtain ⟨q, hq⟩ := Polynomial.X_pow_dvd_iff.2 fun d (hd : d < e) => by
+      simpa [hd.ne] using h d hd.le
+    exact ⟨q, hq, by simpa [hq, Polynomial.coeff_X_pow_mul'] using h e le_rfl⟩
+  rw [hq, Polynomial.coeff_X_pow_mul']
+  rcases hi.lt_or_eq with hi | rfl
+  · simp [hi.ne, not_le.2 hi]
+  · simp [h0]
+
+theorem weighted_integer_polynomial_family_condition.weight_condition_of_sum_eq {A : ∀ v, X v → Y v → Polynomial ℤ}
+    {B : ∀ v, X v → Z v → Polynomial ℤ} {e : ℕ} {S : (∀ v, X v) → ℚ} {T : (∀ v, Y v) → ℚ}
+    {U : (∀ v, Z v) → ℚ} (h : weighted_integer_polynomial_family_condition A e S T) (hB : ∀ x, weighted_polynomial_sum B U x = weighted_polynomial_sum A T x) :
+    weighted_integer_polynomial_family_condition B e S U :=
+  fun x i hi => (congrArg (Polynomial.coeff · i) (hB x)).trans (h x i hi)
+
+theorem weighted_integer_polynomial_family_condition.local_factor_congruence {A : ∀ v, X v → Y v → Polynomial ℤ} {e : ℕ} {S : (∀ v, X v) → ℚ}
+    {T : (∀ v, Y v) → ℚ} (h : weighted_integer_polynomial_family_condition A e S T) (h0 : S ≠ 0) : T ≠ 0 := by
+  rintro rfl
+  exact h0 (funext fun x => by simpa using (h x e le_rfl).symm)
+
+theorem weighted_sum_eq_product (A : ∀ v, X v → Y v → Polynomial ℤ) (T : (∀ v, Y v) → ℚ) (n : ℕ)
+    (x : ∀ v, Fin n → X v) :
+    weighted_polynomial_sum (fun v (a : Fin n → X v) (b : Fin n → Y v) => ∏ i, A v (a i) (b i)) (exists_uniform_valuation_bound_of_is_algebraic n T) x =
+      ∏ i, weighted_polynomial_sum A T fun v => x v i := by
+  simp only [weighted_polynomial_sum]
+  rw [Fintype.prod_sum]
+  refine Fintype.sum_equiv (Equiv.piComm fun (v : V) (_ : Fin n) => Y v) _ _ fun z => ?_
+  simp only [Polynomial.map_prod, exists_uniform_valuation_bound_of_is_algebraic, map_prod, prod_mul_distrib]
+  rw [prod_comm]
+  rfl
+
+theorem weighted_integer_polynomial_family_condition.exists_uniform_valuation_bound_of_is_algebraic {A : ∀ v, X v → Y v → Polynomial ℤ} {e : ℕ} {S : (∀ v, X v) → ℚ}
+    {T : (∀ v, Y v) → ℚ} (h : weighted_integer_polynomial_family_condition A e S T) (n : ℕ) :
+    weighted_integer_polynomial_family_condition (fun v (a : Fin n → X v) (b : Fin n → Y v) => ∏ i, A v (a i) (b i)) (e * n)
+      (exists_uniform_valuation_bound_of_is_algebraic n S) (exists_uniform_valuation_bound_of_is_algebraic n T) := by
+  choose q hq h0 using exists_factor_weighted_sum.1 h
+  refine exists_factor_weighted_sum.2 fun x => ⟨∏ i, q fun v => x v i, ?_, ?_⟩
+  · simp only [weighted_sum_eq_product, hq, prod_mul_distrib, prod_const, card_univ, Fintype.card_fin,
+      pow_mul]
+  · simp [Polynomial.coeff_zero_prod, h0, Ari_102.exists_uniform_valuation_bound_of_is_algebraic]
+
+def weighted_polynomial_relation_1 (S : (∀ v, X v) → ℚ) (ws : (∀ v, X v) → ℝ) (T : (∀ v, Y v) → ℚ) (wt : (∀ v, Y v) → ℝ) :
+    Prop :=
+  ∃ (A : ∀ v, X v → Y v → Polynomial ℤ) (e : ℕ), weighted_integer_polynomial_family_condition A e S T ∧
+    ∀ x z, T z ≠ 0 → (∀ v, A v (x v) (z v) ≠ 0) → ws x ≤ wt z
+
+namespace weighted_polynomial_relation_1
+variable {S : (∀ v, X v) → ℚ} {ws : (∀ v, X v) → ℝ} {T : (∀ v, Y v) → ℚ} {wt : (∀ v, Y v) → ℝ}
+
+theorem tensor_comparison_of_product_expansion (A : ∀ v, X v → Y v → ℤ) (h : ∀ x, S x = map_sum_bilinear_columns (fun v a b => (A v a b : ℚ)) T x)
+    (hw : ∀ x z, T z ≠ 0 → (∀ v, A v (x v) (z v) ≠ 0) → ws x ≤ wt z) : weighted_polynomial_relation_1 S ws T wt := by
+  refine ⟨fun v a b => Polynomial.C (A v a b), 0, exists_factor_weighted_sum.2 fun x => ⟨_, (one_mul _).symm, ?_⟩,
+    fun x z hz hA => hw x z hz fun v => by simpa using hA v⟩
+  simp [weighted_polynomial_sum, h, map_sum_bilinear_columns, Polynomial.coeff_zero_prod]
+
+theorem exists_root_reflection_matrix (T : (∀ v, Y v) → ℚ) (wt : (∀ v, Y v) → ℝ) : weighted_polynomial_relation_1 T wt T wt := by
+  classical
+  refine tensor_comparison_of_product_expansion (fun v a b => if a = b then 1 else 0) (fun x => ?_) fun x z _ hA => ?_
+  · simp [map_sum_bilinear_columns, Fintype.prod_boole, ← funext_iff]
+  · obtain rfl : x = z := funext fun v => by simpa using hA v
+    exact le_rfl
+
+theorem exists_uniform_valuation_bound_of_is_algebraic (h : weighted_polynomial_relation_1 S ws T wt) (n : ℕ) :
+    weighted_polynomial_relation_1 (exists_uniform_valuation_bound_of_is_algebraic n S) (fun x => ∑ i, ws fun v => x v i) (exists_uniform_valuation_bound_of_is_algebraic n T) fun z => ∑ i, wt fun v => z v i := by
+  obtain ⟨A, e, hL, hw⟩ := h
+  exact ⟨_, e * n, hL.exists_uniform_valuation_bound_of_is_algebraic n, fun x z hz hA => sum_le_sum fun i _ =>
+    hw _ _ (prod_ne_zero_iff.1 hz i (mem_univ _)) fun v => prod_ne_zero_iff.1 (hA v) i (mem_univ _)⟩
+
+theorem exi_108 (h : weighted_polynomial_relation_1 S ws T wt) (f : ∀ v, Z v → X v) (p : ∀ v, Z v → Prop)
+    {R : (∀ v, Z v) → ℚ} {wr : (∀ v, Z v) → ℝ}
+    (hR : ∀ x, (∀ v, p v (x v)) → R x = S fun v => f v (x v))
+    (hlo_118 : ∀ x, ¬(∀ v, p v (x v)) → R x = 0)
+    (hr : ∀ x, (∀ v, p v (x v)) → wr x ≤ ws fun v => f v (x v)) : weighted_polynomial_relation_1 R wr T wt := by
+  classical
+  obtain ⟨A, e, hL, hw⟩ := h
+  choose q hq h0 using exists_factor_weighted_sum.1 hL
+  refine ⟨fun v c b => if p v c then A v (f v c) b else 0, e, exists_factor_weighted_sum.2 fun x => ?_,
+    fun x z hz hB => ?_⟩
+  · by_cases hx : ∀ v, p v (x v)
+    · exact ⟨q fun v => f v (x v), by rw [← hq]; simp [weighted_polynomial_sum, hx], by rw [h0, hR x hx]⟩
+    refine ⟨0, ?_, by simp [hlo_118 x hx]⟩
+    obtain ⟨v, wed_100⟩ := not_forall.1 hx
+    rw [mul_zero]
+    exact sum_eq_zero fun z _ => by rw [prod_eq_zero (mem_univ v) (by simp [wed_100]), zero_mul]
+  have hx : ∀ v, p v (x v) := fun v => by_contra fun wed_100 => hB v (by simp [wed_100])
+  exact (hr x hx).trans (hw _ z hz fun v => by simpa [hx v] using hB v)
+
+theorem rename (h : weighted_polynomial_relation_1 S ws T wt) (e : ∀ v, Z v ≃ Y v) {U : (∀ v, Z v) → ℚ}
+    {mem_weight_of_fixed_of_mem_weight : (∀ v, Z v) → ℝ} (hU : ∀ z, U z = T fun v => e v (z v))
+    (hu : ∀ z, (wt fun v => e v (z v)) ≤ mem_weight_of_fixed_of_mem_weight z) : weighted_polynomial_relation_1 S ws U mem_weight_of_fixed_of_mem_weight := by
+  obtain ⟨A, k, hL, hw⟩ := h
+  refine ⟨fun v a b => A v a (e v b), k, hL.weight_condition_of_sum_eq fun x => ?_, fun x z hz hA =>
+    (hw x _ (by rwa [← hU]) hA).trans (hu z)⟩
+  exact Fintype.sum_equiv (Equiv.piCongrRight e) _ _ fun z => by rw [hU]; rfl
+
+theorem mat_100 {w : ℝ} (h : weighted_polynomial_relation_1 S (fun _ => w) T wt) {U : (∀ v, Y v) → ℚ}
+    (hU : ∀ z, w ≤ wt z → U z = T z) (h_loc_10578 : ∀ z, wt z < w → U z = 0) :
+    ∃ (A : ∀ v, X v → Y v → Polynomial ℤ) (e : ℕ), weighted_integer_polynomial_family_condition A e S U := by
+  obtain ⟨A, k, hL, hw⟩ := h
+  refine ⟨A, k, hL.weight_condition_of_sum_eq fun x => sum_congr rfl fun z _ => ?_⟩
+  rcases le_or_gt w (wt z) with hz | hz
+  · rw [hU z hz]
+  by_cases hT : T z = 0
+  · simp [h_loc_10578 z hz, hT]
+  obtain ⟨v, wed_100⟩ : ∃ v, A v (x v) (z v) = 0 := by
+    by_contra! hA; exact (hw x z hT hA).not_gt hz
+  have : ∏ u, (A u (x u) (z u)).map (Int.castRingHom ℚ) = 0 :=
+    prod_eq_zero (mem_univ v) (by simp [wed_100])
+  simp [h_loc_10578 z hz, this]
+
+end weighted_polynomial_relation_1
+end Ari_102.FiniteConfigurations

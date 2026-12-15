@@ -1,0 +1,8 @@
+import P.CompatibilityOfLocalConditions_M93940
+import P.CompatibleLatticeActionLift_M29257
+import P.ExistsSubringSpecialization_M28944
+set_option autoImplicit false
+namespace UniformPoints_1.BasicRelations
+theorem uniform_points_property : UniformPoints_1.Y.core_hypothesis_7 := UniformPoints_1.NumberFieldPlace_1.Y.compatible_lattice_action_lift UniformBounds_1.Top.dehomogenization_coefficients UniformBounds_1.Top.valuation_extension_principle_holds UniformBounds_1.Top.uniform_algebra_bound
+theorem poi_100 : UniformPoints_1.FieldPointFunctor.Uniform_1 ∧ UniformPoints_1.FieldPointFunctor.Lang_1 ∧ UniformPoints_1.FieldPointFunctor.Count_1 := compatibility_of_local_conditions (uniform_points_property valued_polynomial_extension w_arith.ProjectiveHeights_1.hom_congruence_of_trace_nondegenerate)
+end UniformPoints_1.BasicRelations

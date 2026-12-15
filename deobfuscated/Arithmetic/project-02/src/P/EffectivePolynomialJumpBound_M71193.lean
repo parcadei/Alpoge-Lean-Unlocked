@@ -1,0 +1,29 @@
+import P.IndexBoundOfTwoLt_M77578
+import P.IntegralExtensionConditionIterateJump_M44805
+import P.NumberFieldPolynomialEstimate_M54063
+import P.AlgOfSizeMono_M63316
+import P.ReduceJacobianFiniteness_M22763
+import P.ReductionConditionHolds_M57713
+
+namespace AbelianSetting_1
+
+open w_arith.V.EffectiveForm_1 w_arith.VojtaEffective_1 Corollaries_1.LogCotangent_1 w_arith.NatBounds.LogCotangent_1
+
+theorem effective_polynomial_jump_bound : coordinate_growth_condition (w_arith.V.EffectiveForm_1.jump_1^[11] vojtaConst_1) :=
+  regularity_criterion abelian_coordinate_compatibility_holds (polynomial_derivation_rank polynomial_factorization_condition_1 has_elimination_polynomial_holds polynomial_identity_valid) geometric_polynomial_criterion _ _ (prime_power_window_iterate_jump_1 10 11)
+    (index_bound_of_two_lt 10) multivariate_jump_bound
+
+theorem effective_finset_jump_bound : geometric_degree_bound_1 (w_arith.V.EffectiveForm_1.jump_1^[10] vojtaConst_1) :=
+  reduce_jacobian_finiteness abelian_coordinate_compatibility_holds projective_equation_criterion_holds (polynomial_derivation_rank polynomial_factorization_condition_1 has_elimination_polynomial_holds polynomial_identity_valid) geometric_polynomial_criterion
+    effective_coset_bound_holds _ multivariate_jump_bound
+
+theorem SemiAbelianExtension.effective_coset_jump_bound :
+    SemiAbelianExtension.geometric_degree_height_bound (w_arith.V.EffectiveForm_1.jump_1^[6] vojtaConst_1) (faltings_coset_bound (w_arith.V.EffectiveForm_1.jump_1^[6] vojtaConst_1)) :=
+  SemiAbelianExtension.reduction_condition_holds number_field_condition_holds_1 abelian_coordinate_compatibility_holds (polynomial_derivation_rank polynomial_factorization_condition_1 has_elimination_polynomial_holds polynomial_identity_valid) geometric_polynomial_criterion
+    number_field_valuation_condition_2 SemiAbelianExtension.dedekind_field_condition_holds_10 effective_coset_bound_holds _ _ vojta_iterate_coset_bound
+
+end AbelianSetting_1
+
+theorem w_arith.NatBounds.LogCotangent_1.effective_form_jump_bound :
+    Corollaries_1.LogCotangent_1.polynomial_height_growth_bound_1 (w_arith.V.EffectiveForm_1.jump_1^[11] w_arith.VojtaEffective_1.vojtaConst_1) :=
+  Corollaries_1.LogCotangent_1.number_field_polynomial_estimate_57 _ _ (prime_power_window_iterate_jump_1 10 11) multivariate_jump_bound

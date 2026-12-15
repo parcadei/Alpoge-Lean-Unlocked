@@ -1,0 +1,11 @@
+import P.FinitePrefixPermutation_M38921
+import P.ScalePowEqHalfPow_M17560
+import P.PairMaxEntryEstimate_M66553
+import P.MinorOneEqDet_M01092
+
+namespace w_arith.ValueGroupArithmetic
+
+theorem integer_condition : residue_set_of_interpolation_and_comparison :=
+  integer_condition_of_norm_bounds scaled_corrections_integral_2 binary_polynomial_property_1 norm_field_property complex_norm_estimate_1 finite_prefix_permutation complex_norm_estimate complex_norm_bound
+
+end w_arith.ValueGroupArithmetic

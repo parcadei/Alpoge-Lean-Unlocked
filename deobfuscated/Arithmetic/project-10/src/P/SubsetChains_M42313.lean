@@ -1,0 +1,24 @@
+module
+public import P.ExistsValuationAdaptedCoordinates_M65150
+public import P.PolynomialParametrizationConditionHold_M24940
+public import P.ModularMatrixCountBound_M00111
+public import P.CompEvalNested_M19180
+public import P.EvVariable_M60047
+public import P.FinitePlaceEvalBound_M56388
+public import P.WittEvaluationSubmoduleMono_M41555
+public import P.CoeffAddIterateVerschiebung_M67488
+public import P.WittEvaluationSubmoduleLaws_M67324
+public import P.ExistsRationalShiftDiagonal_M40197
+public import P.MapWeightedExpression_M03421
+public import P.PolynomialSpecializationBoundHolds_M61282
+
+@[expose] public section
+
+namespace w_arith.V.SeparatingFormFamily
+
+theorem subset_chains : separated_basis_arithmetic_scheme_condition :=
+  arithmetic_scheme_of_form_and_lift specialization_property polynomial_identity_condition_holds
+    (polynomial_denominator_bound witt_evaluation_submodule_laws (multivariate_polynomial_reduction witt_evaluation_submodule_laws prime_field_condition_6 polynomial_parametrization_condition_holds prime_field_polynomial_bound) modular_matrix_count_bound polynomial_specialization_bound_holds augmented_substitution)
+    polynomial_lifting_condition_22
+
+end w_arith.V.SeparatingFormFamily

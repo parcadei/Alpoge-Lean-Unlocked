@@ -1,0 +1,88 @@
+import P.ScalarTowerPolynomialComparison_M95160
+import P.LieWordBoundOfInjectiveSumElim_M25148
+import P.SplitNormSumEstimate_M33337
+import P.ExistsPrimeOverDiscriminantDivisor_M74148
+import P.ReductionCompatible_M14549
+import P.IntegralFieldRealization_M00248
+import P.FinrankAdjoinLeCardOfGaloisLabels_M46813
+import P.IndependentEvaluationCriterion_M82352
+import P.AffineLieMorphism_M65221
+import P.ContDiffAtComplexLinearApply_M52077
+import P.ExistsContinuousPolynomialDividedDiffe_M08910
+import P.ExistsScaledComparisonMaps_M84831
+import P.ExistsBoundedLocalIdealExpansion_M57123
+import P.AdditionFormulaDerivatives_M15745
+import P.HermitianPairingEqTwiceNormSq_M53950
+import P.ValuationNatEqOneOfComapEq_M36188
+import P.ExistsNonnegErrorBound_M80257
+import P.ConvexEquivariantParametrization_M66845
+import P.IntegralCentroidExtension_M38524
+import P.LocalExponentMono_M38864
+import P.ExponentialCoordinateListHolds_M29842
+import P.MemPullIff_M27611
+import P.EvalAddEqMul_M02929
+import P.IntegerBoxCard_M20704
+import P.ExistsPolynomialMobiusTransform_M96209
+import P.FinrankAdjoinLeCardOfGaloisLabels_M99563
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace AnalyticFieldExtensions_1.local_derivation_condition
+
+theorem analytic_polynomial_hypothesis_holds_2 : AnalyticFieldExtensions_1.F.integral_lift_analytic_polynomial_hypothesis := by
+  have analytic_condition := AnalyticFieldExtensions_1.B.NormContinuity_1.analytic_field_polynomial_condition_holds
+  have matrix_entry_continuity := AnalyticFieldExtensions_1.B.NormContinuity_1.power_series_norm_mul_le
+  have matrix_map_continuity := AnalyticFieldExtensions_1.B.NormContinuity_1.power_series_norm_mono_radius
+  have local_analytic_condition_holds := AnalyticFieldExtensions_1.B.NormContinuity_1.analytic_extension_finiteness
+  have h_loc_14900 := AnalyticFieldExtensions_1.B.NormContinuity_1.proof_of_analytic_polynomial_condition
+  have h_loc_12487 := AnalyticFieldExtensions_1.B.NormContinuity_1.finite_variable_analyticity
+  have h_loc_3079 := AnalyticFieldExtensions_1.B.NormContinuity_1.multivariate_polynomial_analyticity
+  have continuity_condition_5 := AnalyticFieldExtensions_1.B.FiniteSupport_5.finite_subset_extension_condition
+  have finite_family_condition_32 := AnalyticFieldExtensions_1.B.FiniteSupport_5.analytic_polynomial_hypothesis_holds_1
+  have h_loc_656 := AnalyticFieldExtensions_1.B.FiniteSupport_5.finite_index_extension_condition
+  have h_loc_14109 := AnalyticFieldExtensions_1.B.FiniteSupport_3.finite_support_extension
+  have par_102 := AnalyticFieldExtensions_1.B.FiniteSupport_6.coordinate_norm_bound
+  have h_loc_24290 := AnalyticFieldExtensions_1.B.FiniteSupport_6.finite_type_criterion_2
+  have h_loc_2741 := AnalyticFieldExtensions_1.B.FiniteSupport_6.finite_support_criterion_1
+  have h_loc_10662 := AnalyticFieldExtensions_1.B.PrimeIdeal_3.finite_coordinate_estimate analytic_condition matrix_entry_continuity matrix_map_continuity par_102
+  have h_loc_9910 := AnalyticFieldExtensions_1.B.PrimeIdeal_3.finite_subset_estimate_1 analytic_condition matrix_entry_continuity matrix_map_continuity par_102
+  have ideal_polynomial_data := AnalyticFieldExtensions_1.B.PrimeIdeal_3.analytic_estimate_of_finite_bounds analytic_condition matrix_entry_continuity matrix_map_continuity finite_family_condition_32 h_loc_10662 h_loc_9910
+  have hlo_149 := AnalyticFieldExtensions_1.B.analytic_polynomial_bound_12
+  have h_loc_4464 := AnalyticFieldExtensions_1.B.AnalyticDifferentiability_1.analytic_finite_family_extension
+  have adjoint_commutator_estimate := AnalyticFieldExtensions_1.B.InvariantPairHypotheses.analytic_field_polynomial_criterion
+  obtain ⟨polynomial_division_evaluation, adjoin_embedding_of_generators, exists_unique_power_series_lift, h_arg_7107, -⟩ := AnalyticFieldExtensions_1.B.analytic_image_condition_1 analytic_condition matrix_entry_continuity matrix_map_continuity local_analytic_condition_holds h_loc_14900 h_loc_12487 h_loc_3079 continuity_condition_5 finite_family_condition_32 h_loc_656 h_loc_14109
+    par_102 h_loc_24290 h_loc_2741 h_loc_10662 h_loc_9910 ideal_polynomial_data hlo_149 h_loc_4464 adjoint_commutator_estimate
+  have h_loc_10334 : AnalyticFieldExtensions_1.F.analytic_polynomial_and_relation_conditions := ⟨polynomial_division_evaluation, adjoin_embedding_of_generators, exists_unique_power_series_lift, h_arg_7107⟩
+  have pf := AnalyticFieldExtensions_1.F.AnalyticDifferential_3.analytic_polynomial_regularity_holds
+  have pc := AnalyticFieldExtensions_1.F.AnalyticDifferential_3.analytic_extension_finset_condition
+  have h_loc_4945 := AnalyticFieldExtensions_1.F.AnalyticDifferential_3.analytic_polynomial_extension_3
+  have h_loc_17732 := AnalyticFieldExtensions_1.F.AnalyticDifferential_3.analytic_polynomial_specialization_1
+  have h_loc_464 := AnalyticFieldExtensions_1.F.AnalyticDifferential_3.analytic_polynomial_continuation
+  have h_loc_23361 := AnalyticFieldExtensions_1.F.AnalyticDifferential_3.analytic_polynomial_relation_8
+  have h_loc_19257 := AnalyticFieldExtensions_1.F.AnalyticDifferential_3.finite_coordinate_extension
+  have h_loc_18706 := AnalyticFieldExtensions_1.F.AnalyticDifferential_3.finite_coordinate_specialization
+  have h_loc_1574 := AnalyticFieldExtensions_1.F.AnalyticDifferential_3.finite_coordinate_relation
+  have h_loc_9536 := AnalyticFieldExtensions_1.F.AnalyticDifferential_3.finite_coordinate_reduction
+  have h_loc_19984 := AnalyticFieldExtensions_1.F.AnalyticDifferential_3.finite_coordinate_compatibility
+  have h_loc_18804 := AnalyticFieldExtensions_1.F.MetricLimit.analytic_polynomial_holds
+  have h_loc_5936 := AnalyticFieldExtensions_1.F.MetricLimit.analytic_field_extension_property_3
+  have h_loc_21206 := AnalyticFieldExtensions_1.F.MetricLimit.analytic_extension_polynomial_condition_holds
+  have h_loc_151 := AnalyticFieldExtensions_1.F.MetricLimit.analytic_field_polynomial_condition
+  have h_loc_13437 := AnalyticFieldExtensions_1.F.MetricLimit.finite_parameter_condition_holds
+  have h_loc_4876 := AnalyticFieldExtensions_1.F.analytic_elimination_condition_holds
+  have f2 := AnalyticFieldExtensions_1.F.joint_observable_filtration_1
+  have h_loc_3306 := AnalyticFieldExtensions_1.F.AnalyticNeighborhoods.analytic_condition_of_finite_family polynomial_division_evaluation
+  have h_loc_5412 := AnalyticFieldExtensions_1.F.AnalyticNeighborhoods.analytic_coordinates_of_finite_family polynomial_division_evaluation
+  have norm : AnalyticFieldExtensions_1.F.uniform_polynomial_bound_2 := AnalyticFieldExtensions_1.F.polynomial_property_of_regularity f2 h_loc_4945 h_loc_19257 h_loc_19984 pf
+  have quadratic_sum_le_dyadic := AnalyticFieldExtensions_1.F.AnalyticConcatenation.analytic_polynomial_extension_condition_1 f2 h_loc_3306 h_loc_5412 norm h_loc_10334
+  have ga := AnalyticFieldExtensions_1.F.analytic_coordinate_extension
+  have gb := AnalyticFieldExtensions_1.F.finite_index_extension
+  have exists_square_decomposition_of_quartic := AnalyticFieldExtensions_1.F.AnalyticContinuity_3.nondegenerate_matrix_of_analytic_condition h_loc_3306
+  have h_loc_18896 := AnalyticFieldExtensions_1.F.RootContinuity.analytic_implies_finite_condition h_loc_5412
+  have h_loc_9915 := AnalyticFieldExtensions_1.F.RootContinuity.elliptic_extension_of_matrix_conditions h_loc_5412
+  have tower_1 := AnalyticFieldExtensions_1.F.analytic_image_condition_1 h_loc_10334 pf pc h_loc_4945 h_loc_17732 h_loc_464 h_loc_23361 h_loc_19257 h_loc_18706 h_loc_1574 h_loc_9536
+    h_loc_18804 h_loc_5936 h_loc_21206 h_loc_151 h_loc_13437 h_loc_4876 quadratic_sum_le_dyadic ga gb exists_square_decomposition_of_quartic h_loc_18896 h_loc_9915
+  exact tower_1
+
+end AnalyticFieldExtensions_1.local_derivation_condition

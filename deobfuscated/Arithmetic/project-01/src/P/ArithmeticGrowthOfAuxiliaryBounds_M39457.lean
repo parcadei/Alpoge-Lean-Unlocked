@@ -1,0 +1,88 @@
+import P.ExistsBoundedDegreeMap_M97223
+import P.PolynomialSizeBounds_M82975
+
+namespace SmoothHypersurfaces_1
+
+structure ValuationExtensionAxioms : Prop where
+  hypersurface_valuation_condition_4 : valuation_subring_finite_subcover
+  hypersurface_valuation_condition_2 : log_deriv_linear_combination
+  number_field_valuation_condition_18 : log_height_ratio_bound_by_discriminant
+  chart_submodule_1 : finite_log_jacobian_valuation_cover
+  finite_valuation_condition_15 : translated_threshold_valuation_condition
+
+structure DedekindValuationImplications : Prop where
+  valuation_integrality_4 : arithmetic_action_intermediate_valuation
+  multivariate_polynomial_condition_12 : substitution_and_coefficient_derivation_laws
+  valuation_of_polynomial_condition : substitution_and_coefficient_derivation_laws → valuation_restriction_condition_88
+  smooth_hypersurface_condition_1 : valuation_comparison_condition_8
+  der_100 : UniformTestBounds
+  polynomial_reduction_4 : substitution_and_coefficient_derivation_laws → exists_trans_det_ne_zero_of_smooth_form
+  lift : Lift
+  valuation_of_hypersurface_lift : substitution_and_coefficient_derivation_laws → exists_trans_det_ne_zero_of_smooth_form → Lift → intermediate_valuation_condition_1
+  polynomial_valuation_condition_7 : substitution_and_coefficient_derivation_laws → valued_field_extension_condition_3
+  base : substitution_and_coefficient_derivation_laws → valuation_comparison_condition_8 → intermediate_valuation_condition_1 → valued_field_extension_condition_3 → Base
+  desc : valuation_comparison_condition_8 → polynomial_system_over_subfield
+  hypersurface_valuation_condition_1 : polynomial_system_over_subfield → exists_frame_with_integral_products
+  flow : RegularDerivation
+  matrix_independence : vector_family_size_laws_and_bound
+  positive : substitution_and_coefficient_derivation_laws → vector_family_size_laws_and_bound → point_family_bound
+  ring_condition_of_analytic : substitution_and_coefficient_derivation_laws → bounded_degree_map_invariant_under_gl
+  matrix_condition_of_independence : vector_family_size_laws_and_bound → valuation_growth_condition_10
+  log_two_mul_prod_max_inv_rpow : substitution_and_coefficient_derivation_laws → RegularDerivation → log_derivative_valuation_condition
+  dedekind_ideal_condition_holds_4 : arithmetic_action_intermediate_valuation → substitution_and_coefficient_derivation_laws → vector_family_size_laws_and_bound → log_derivative_valuation_condition → dedekind_ideal_condition_13
+  polynomial_of_intermediate_valuation : arithmetic_action_intermediate_valuation → substitution_and_coefficient_derivation_laws → finite_valuation_bound_condition
+  core : rational_matrix_bound → arithmetic_action_intermediate_valuation → substitution_and_coefficient_derivation_laws → valuation_restriction_condition_88 → valuation_comparison_condition_8 → UniformTestBounds → point_family_bound → bounded_degree_map_invariant_under_gl → valuation_growth_condition_10 →
+    dedekind_ideal_condition_13 → finite_valuation_bound_condition → finite_log_jacobian_valuation_cover → translated_threshold_valuation_condition → Core
+  valuation_matrix_of_core : arithmetic_action_intermediate_valuation → substitution_and_coefficient_derivation_laws → valuation_restriction_condition_88 → valuation_comparison_condition_8 → Core → matrix_action_coefficient_derivation_formula
+  dyadic_power_le_rpow : arithmetic_action_intermediate_valuation → substitution_and_coefficient_derivation_laws → valuation_restriction_condition_88 → intermediate_valuation_condition_1 → valued_field_extension_condition_3 → valuation_subring_finite_subcover → number_field_valuation_bound_3
+  valuation_condition_of_geometric_reduction : substitution_and_coefficient_derivation_laws → valuation_comparison_condition_8 → valued_field_extension_condition_3 → Base → exists_frame_with_integral_products → log_deriv_linear_combination → matrix_action_coefficient_derivation_formula → number_field_valuation_bound_3 → PointSubgroupData
+  eventually_transfer_to_alg_closed_fields : IntegralZeroSetBounds
+  height_one_condition_4 : polynomial_size_local_condition
+  logarithmic_height_condition_8 : polynomial_size_dedekind_prime_condition
+  sizeRoot_1 : specialized_root_polynomial_size_bound
+  specialise_1 : substitution_and_coefficient_derivation_laws → IntegralZeroSetBounds → polynomial_size_dedekind_prime_condition → specialized_root_polynomial_size_bound → local_dedekind_condition
+  intermediate_field_of_log_bound : arithmetic_action_intermediate_valuation → substitution_and_coefficient_derivation_laws → valuation_restriction_condition_88 → PointSubgroupData → log_height_ratio_bound_by_discriminant → polynomial_size_dedekind_prime_condition → local_dedekind_condition → bounded_weighted_eval_of_theta_compatibility
+  exists_iterate_stable_prime_subset : bounded_weighted_eval_of_theta_compatibility → TranslatedThresholdFamily
+  exists_scaled_form_with_bounded_sum : arithmetic_action_intermediate_valuation → substitution_and_coefficient_derivation_laws → polynomial_size_local_condition → dedekind_extension_condition
+  valuation_of_polynomial : substitution_and_coefficient_derivation_laws → homogeneous_polynomial_valuation_tests
+  matrix_of_polynomial_condition : substitution_and_coefficient_derivation_laws → dedekind_extension_property_6
+  reduced : Med_100
+  traceDual : polynomial_size_local_condition → dedekind_extension_property
+  number_field_condition_36 : dedekind_arithmetic_condition_35
+  dualBasis : Med_100 → adapted_derivation_basis
+  exists_supported_symplectic_reduction : polynomial_size_local_condition → adapted_derivation_basis → dedekind_extension_property → dedekind_arithmetic_condition_35 → polynomial_relation_condition_1
+  galois_condition_2 : dedekind_factorization_property
+  glue : PoleBoundData
+  integer_ring_data : dedekind_ideal_condition_11
+  bounded_representation_of_valuation_tests : substitution_and_coefficient_derivation_laws → polynomial_size_local_condition → polynomial_size_dedekind_prime_condition → dedekind_extension_condition → homogeneous_polynomial_valuation_tests → dedekind_extension_property_6 → polynomial_relation_condition_1 → dedekind_factorization_property → TranslatedThresholdFamily → ideal_parameter_bound
+  effective_shafarevich_finiteness : substitution_and_coefficient_derivation_laws → polynomial_size_local_condition → polynomial_size_dedekind_prime_condition → ideal_parameter_bound → shafarevich_finiteness_condition_2
+  effective_hypersurface_shafarevich_finiteness : substitution_and_coefficient_derivation_laws → polynomial_size_local_condition → dedekind_extension_condition → homogeneous_polynomial_valuation_tests → dedekind_extension_property_6 → Med_100 → ideal_parameter_bound → shafarevich_finiteness_2
+  finiteness : substitution_and_coefficient_derivation_laws → polynomial_size_local_condition → dedekind_extension_condition → homogeneous_polynomial_valuation_tests → dedekind_ideal_condition_11 → ideal_parameter_bound → polynomial_degree_condition_1
+  OverField_1 : arithmetic_action_intermediate_valuation → substitution_and_coefficient_derivation_laws → valuation_restriction_condition_88 → polynomial_size_local_condition → polynomial_size_dedekind_prime_condition → PoleBoundData → ideal_parameter_bound → Szpiro_1
+  quantitative_smooth_hypersurfaces : Szpiro_1 → shafarevich_finiteness_3
+
+theorem point_subgroup_of_valuation_conditions (hm : rational_matrix_bound) (l : DedekindValuationImplications) (x : ValuationExtensionAxioms) : PointSubgroupData :=
+  have exists_subst_hom_preserving_constant := l.multivariate_polynomial_condition_12
+  have gi := l.valuation_of_polynomial_condition exists_subst_hom_preserving_constant
+  have matrix_transform_bound_mono_1 := l.valuation_of_hypersurface_lift exists_subst_hom_preserving_constant (l.polynomial_reduction_4 exists_subst_hom_preserving_constant) l.lift
+  have sl := l.polynomial_valuation_condition_7 exists_subst_hom_preserving_constant
+  have co := l.core hm l.valuation_integrality_4 exists_subst_hom_preserving_constant gi l.smooth_hypersurface_condition_1 l.der_100 (l.positive exists_subst_hom_preserving_constant l.matrix_independence) (l.ring_condition_of_analytic exists_subst_hom_preserving_constant)
+    (l.matrix_condition_of_independence l.matrix_independence) (l.dedekind_ideal_condition_holds_4 l.valuation_integrality_4 exists_subst_hom_preserving_constant l.matrix_independence (l.log_two_mul_prod_max_inv_rpow exists_subst_hom_preserving_constant l.flow))
+    (l.polynomial_of_intermediate_valuation l.valuation_integrality_4 exists_subst_hom_preserving_constant) x.chart_submodule_1 x.finite_valuation_condition_15
+  l.valuation_condition_of_geometric_reduction exists_subst_hom_preserving_constant l.smooth_hypersurface_condition_1 sl (l.base exists_subst_hom_preserving_constant l.smooth_hypersurface_condition_1 matrix_transform_bound_mono_1 sl) (l.hypersurface_valuation_condition_1 (l.desc l.smooth_hypersurface_condition_1)) x.hypersurface_valuation_condition_2
+    (l.valuation_matrix_of_core l.valuation_integrality_4 exists_subst_hom_preserving_constant gi l.smooth_hypersurface_condition_1 co) (l.dyadic_power_le_rpow l.valuation_integrality_4 exists_subst_hom_preserving_constant gi matrix_transform_bound_mono_1 sl x.hypersurface_valuation_condition_4)
+
+theorem arithmetic_growth_of_auxiliary_bounds (hm : rational_matrix_bound) (l : DedekindValuationImplications) (x : ValuationExtensionAxioms) :
+    polynomial_degree_condition_1 ∧ shafarevich_finiteness_condition_2 ∧ shafarevich_finiteness_2 ∧ Szpiro_1 ∧ shafarevich_finiteness_3 :=
+  have exists_subst_hom_preserving_constant := l.multivariate_polynomial_condition_12
+  have gi := l.valuation_of_polynomial_condition exists_subst_hom_preserving_constant
+  have ge := l.exists_iterate_stable_prime_subset (l.intermediate_field_of_log_bound l.valuation_integrality_4 exists_subst_hom_preserving_constant gi (point_subgroup_of_valuation_conditions hm l x) x.number_field_valuation_condition_18 l.logarithmic_height_condition_8
+    (l.specialise_1 exists_subst_hom_preserving_constant l.eventually_transfer_to_alg_closed_fields l.logarithmic_height_condition_8 l.sizeRoot_1))
+  have ta := l.exists_scaled_form_with_bounded_sum l.valuation_integrality_4 exists_subst_hom_preserving_constant l.height_one_condition_4
+  have map_tensor_action_1 := l.bounded_representation_of_valuation_tests exists_subst_hom_preserving_constant l.height_one_condition_4 l.logarithmic_height_condition_8 ta (l.valuation_of_polynomial exists_subst_hom_preserving_constant) (l.matrix_of_polynomial_condition exists_subst_hom_preserving_constant)
+    (l.exists_supported_symplectic_reduction l.height_one_condition_4 (l.dualBasis l.reduced) (l.traceDual l.height_one_condition_4) l.number_field_condition_36) l.galois_condition_2 ge
+  have sz := l.OverField_1 l.valuation_integrality_4 exists_subst_hom_preserving_constant gi l.height_one_condition_4 l.logarithmic_height_condition_8 l.glue map_tensor_action_1
+  ⟨l.finiteness exists_subst_hom_preserving_constant l.height_one_condition_4 ta (l.valuation_of_polynomial exists_subst_hom_preserving_constant) l.integer_ring_data map_tensor_action_1, l.effective_shafarevich_finiteness exists_subst_hom_preserving_constant l.height_one_condition_4 l.logarithmic_height_condition_8 map_tensor_action_1,
+    l.effective_hypersurface_shafarevich_finiteness exists_subst_hom_preserving_constant l.height_one_condition_4 ta (l.valuation_of_polynomial exists_subst_hom_preserving_constant) (l.matrix_of_polynomial_condition exists_subst_hom_preserving_constant) l.reduced map_tensor_action_1, sz, l.quantitative_smooth_hypersurfaces sz⟩
+
+end SmoothHypersurfaces_1

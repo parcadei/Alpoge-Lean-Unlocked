@@ -1,0 +1,21 @@
+module
+public import P.PolynomialEvaluationCondition_M79366
+public import P.SmulEqOfSameCoset_M87221
+public import P.WeightedPolynomialHomSlash_M41811
+public import P.EvaluateEisensteinPair_M66225
+public import P.ExistsBoundedNonzeroPolynomial_M87959
+public import P.TranslatedFrameEstimateOfSeparation_M95118
+public import P.AevalRenameAugmentedFamily_M27038
+public import P.CoeAevalIntermediateField_M90332
+
+@[expose] public section
+
+namespace Corollaries_1
+
+theorem weierstrass_reduction_condition_holds_1 : modular_form_conjugation_condition :=
+  w_arith.Variants_1.is_surjective_mod_prime.polynomial_evaluation_condition_44 w_arith.Variants_1.is_surjective_mod_prime.exists_translate_of_invariant_agreement_1 w_arith.Variants_1.is_surjective_mod_prime.modular_span_stable
+    (w_arith.Variants_1.is_surjective_mod_prime.polynomial_substitution_criterion w_arith.Variants_1.is_surjective_mod_prime.exists_weighted_eisenstein_polynomial
+      w_arith.Variants_1.is_surjective_mod_prime.specialization_degree_bound_3)
+    (w_arith.Variants_1.is_surjective_mod_prime.polynomial_specialization_condition_78 w_arith.Variants_1.is_surjective_mod_prime.polynomial_substitution_identity_1)
+
+end Corollaries_1

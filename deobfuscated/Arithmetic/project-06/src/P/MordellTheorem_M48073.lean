@@ -1,0 +1,8 @@
+import P.UniformBoundOfParameterBounds_M55606
+import P.FourDimensionalMomentBound_M89969
+
+namespace w_arith.IntegralPoints_1.AllDegrees_1
+
+theorem mordell_theorem : Mordell_1 := mordell_of_polynomial_bound uniform_coordinate_bound_holds
+
+end w_arith.IntegralPoints_1.AllDegrees_1

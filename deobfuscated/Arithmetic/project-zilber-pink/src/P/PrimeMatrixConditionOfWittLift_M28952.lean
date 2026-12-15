@@ -1,0 +1,13 @@
+import P.ValuationConditionOfTraceBounds_M39587
+import P.ExistsBoundedAnnihilatorOfAeval_M86607
+import P.WeightedPullbackIntertwining_M31634
+import P.ExistsIntertwiningMatrix_M89441
+set_option synthInstance.maxSize 9999
+set_option exponentiation.threshold 999
+set_option linter.all false
+variable [PolynomialMethods.ArithmeticPolynomial_4.LocalScaleSystem]
+set_option autoImplicit false
+noncomputable section
+namespace finite_scale_index.RankedValueSpace.B
+theorem prime_matrix_condition_of_witt_lift (wei_130 : growth_subalgebra.witt_coordinate_lift_condition) (homogeneous_triple_comparison : polynomial_matrix_condition_1) (norm_lt_one_of_trace_bounds : growth_group_powers_conjugates_and_classes) : A.weighted_pullback_intertwining := uniform_prime_matrix_condition_1.up (uniform_prime_matrix_of_trace_bounds wei_130 homogeneous_triple_comparison norm_lt_one_of_trace_bounds)
+end finite_scale_index.RankedValueSpace.B

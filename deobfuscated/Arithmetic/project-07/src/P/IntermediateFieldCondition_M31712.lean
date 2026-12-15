@@ -1,0 +1,19 @@
+module
+public import P.MajorantIterateMono_M36800
+public import P.FiniteDerivationApply_M91551
+public import P.ResidueCongrMul_M18712
+public import P.ExistsPowerSeriesRootLift_M88382
+public import P.RationalEvalOfProjectiveValuation_M94172
+public import P.NumberFieldValuationBound_M11814
+public import P.ExtendValuationHomApply_M22428
+
+@[expose] public section
+
+namespace Corollaries_1.Curves_1
+
+theorem intermediate_field_condition_69 : intermediate_field_condition_4 :=
+  extension_valuation_estimate_1 number_field_polynomial_condition_179 series_coefficients_specialize
+    finite_field_ideal_condition field_polynomial_condition_15 number_field_valuation_bound_19
+    valued_field_criterion_1
+
+end Corollaries_1.Curves_1

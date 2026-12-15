@@ -1,0 +1,28 @@
+import P.OrderAndLeadingCoeff_M30847
+import P.LaurentSeriesEvaluationHolds_M79763
+import P.ValuationAbsoluteValueBound_M35390
+import P.LogarithmicBoundMono_M25624
+import P.NumberFieldConditionOfModelLifting_M39348
+import P.LocalAbsoluteValueBoundHolds_M50827
+import P.CoeffMapAddHom_M99861
+import P.DetComplexMulReal_M61699
+import P.MarkedSubalgebraFamilyOfReduction_M95138
+import P.ProjectiveMatrixCriterion_M43147
+import P.LaurentSeriesParameterEq_M02827
+
+namespace w_arith.PolynomialLinearAlgebra_1.DifferentialExactness
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  prime_eq := local_absolute_value_bound_holds_1
+  convergent := laurent_series_evaluation_holds
+  real_nat_eq := laurent_series_parameter_eq
+  valuation_matrix_of_block_normal_form := matrix_valuation_estimate
+  exists_finsupp_finite_place_exponents := marked_subalgebra_family_of_reduction
+  pull := projective_matrix_criterion
+  number_field_valuation_eq_2 := valuation_absolute_value_bound
+  algebra_eq_1 := differential_absolute_value_bound
+  baseChange := number_field_absolute_value_estimate
+  absolute_value_comparison_of_valuation_growth := number_field_condition_of_model_lifting
+  number_field_log_eq := log_absolute_value_bound
+
+end w_arith.PolynomialLinearAlgebra_1.DifferentialExactness

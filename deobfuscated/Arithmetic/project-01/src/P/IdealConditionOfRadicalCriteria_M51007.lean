@@ -1,0 +1,6 @@
+import P.RadicalModuleHypotheses_M20782
+import P.PrimeSpecializationOfUniformizer_M95558
+
+namespace ProjectiveVarieties_1
+theorem ideal_condition_of_radical_criteria : RadicalIdealCriteria → local_ideal_condition_of_flat_projective_family := fun k => adjoint_mem_and_neg_eigenvalue.prime_specialization_of_uniformizer k.sat
+end ProjectiveVarieties_1

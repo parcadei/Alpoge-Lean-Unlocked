@@ -1,0 +1,46 @@
+import P.CoordinateFactorMap_M82529
+import P.EffectiveFormBoundMono_M70034
+import P.FixedPairDecompositionExt_M01484
+import P.EffectiveFormBoundMono_M41388
+import P.MapAevalInt_M13127
+import P.ValEqHomOfMem_M67407
+import P.CoordinateFactorMap_M45073
+import P.LaurentConditionOfNotMem_M53222
+import P.MajorantIterateMono_M68683
+import P.MapInjective_M20049
+import P.ValueDerivationAdd_M34026
+import P.EvalWeightedHomogeneousScale_M55793
+import P.CoreReductionPrinciple_M93074
+import P.ValueDerivationAdd_M38239
+import P.IterateDominatesQuadratic_M00770
+import P.RingMapCompCompatible_M88064
+import P.RemainingSizeBounds_M46629
+import P.EffectiveFormBoundMono_M75412
+import P.LocalSeriesGrowthOfCharacter_M83877
+import P.MapAevalInt_M01174
+
+namespace w_arith.PolynomialLinearAlgebra_1.valuation_operator_compatibility.DerivationEmbeddingInvariance
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  finite_valuation_data := finite_submodule_ring_criterion
+  auxiliary_condition_16 := integral_submodule_criterion_2
+  linear := polynomial_jet_compatibility_of_pos
+  admissibility_condition_2 := finite_integrality_criterion
+  initial_condition_2 := field_ring_condition_holds
+  base_hypothesis_2 := valuation_ideal_criterion_6
+  polynomial_of_jet_compatibility := weighted_series_criterion
+  transfer := height_transfer_of_proper_reduction
+  polynomial_reduction := multivariate_polynomial_criterion_19
+  polynomial_of_finite_data := integral_polynomial_criterion_1
+  polynomial_of_height_transfer := standard_monomial_condition
+  exists_universal_chart_overlap := polynomial_system_reduction
+  table := polynomial_valuation_criterion
+  abs_val_of_signed_pairing := polynomial_valuation_criterion_11
+  field_of_signed_pairing := arithmetic_valuation_principle
+  abs_val_of_ring_condition := core_reduction_principle
+  compatibility_hypothesis_5 := base_condition_holds_1
+  structural_hypothesis_12 := intermediate_field_comparison_3
+  valuation_differential_of_coordinates := number_field_polynomial_reduction_4
+  valuation_differential_condition_6 := differential_valuation_criterion_1
+
+end w_arith.PolynomialLinearAlgebra_1.valuation_operator_compatibility.DerivationEmbeddingInvariance

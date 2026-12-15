@@ -1,0 +1,24 @@
+module
+public import P.StableLiftResolutionOfSectionFrames_M44547
+public import P.ExistsDenseRationalPlaceSystem_M20829
+public import P.GaloisConditionOfSubspaceDegree_M43707
+public import P.ArithmeticPlaceHypotheses_M66326
+public import P.DedekindZetaOfPlaceHypotheses_M13249
+
+namespace Ari_102.CompatibleLevelOperators
+end Ari_102.CompatibleLevelOperators
+open Ari_102.CompatibleLevelOperators
+
+@[expose] public section
+
+noncomputable section
+namespace com_125.Field.Quantitative_1
+
+theorem arithmetic_place_hypotheses : ArithmeticPlaceHypotheses :=
+  ⟨com_125.exists_dense_rational_place_system, com_125.stable_lift_resolution_of_section_frames.degree, com_125.stable_lift_resolution_of_section_frames.exists_bihomogeneous_coordinates, com_125.stable_lift_resolution_of_section_frames.exists_int_of_linear_tests,
+    com_125.Field.galois_condition_of_subspace_degree com_125.stable_lift_resolution_of_section_frames.degree⟩
+
+theorem _root_.com_125.dedekind_zeta_condition : com_125.dedekind_zeta_condition_1 :=
+  dedekind_zeta_of_place_hypotheses arithmetic_place_hypotheses
+
+end com_125.Field.Quantitative_1

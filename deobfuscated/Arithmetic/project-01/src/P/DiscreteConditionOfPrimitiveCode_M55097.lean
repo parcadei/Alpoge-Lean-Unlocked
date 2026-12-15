@@ -1,0 +1,10 @@
+import P.ExistsLimitPolynomialSystem_M85051
+import P.ValuationTransferOfEffectiveHeight_M75542
+
+namespace ProjectiveVarieties_1.E
+open SmoothHypersurfaces_1.EffectiveForm_1
+
+theorem discrete_condition_of_primitive_code : ReductionAndAtlasHypotheses → EffectiveHeightTransferHypotheses → cone_transform_iff_weighted_fiber_estimates → dedekind_domain_condition → matrix_polynomial_height_from_uniform_data → primitive_recursive_relation_height_bound → has_primitive_code modular_divisibility_condition → ideal_arithmetic_condition :=
+  fun o e => binary_polynomial_absolute_value_condition.log_height_ratio_le o e (valuation_transfer_of_effective_height o e)
+
+end ProjectiveVarieties_1.E

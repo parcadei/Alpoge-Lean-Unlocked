@@ -1,0 +1,12 @@
+import P.FiniteSystemOfValuationConditions_M60439
+import P.HeightEstimateOfQuarticDuplication_M32720
+import P.SubgroupOfCoordinatePolynomial_M83988
+
+set_option autoImplicit false
+
+namespace differentiable_function_integral_estimate.J
+open SiegelGeometry BasicData
+
+theorem finite_system_of_polynomial_conditions (e : finite_polynomial_family_for_frames) (t : bounded_equivariant_filtration_presentation) : FiniteSystemHypotheses := finite_system_of_valuation_conditions e t height_estimate_of_quartic_duplication subgroup_of_coordinate_polynomial
+
+end differentiable_function_integral_estimate.J

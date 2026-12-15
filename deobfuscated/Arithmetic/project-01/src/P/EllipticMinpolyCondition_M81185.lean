@@ -1,0 +1,13 @@
+import Mathlib
+import P.MinimalPolynomialOfIntegralCoordinates_M81040
+import P.GaloisCoordinateIntegrality_M68300
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace EllipticFunctionArithmetic.C
+
+theorem elliptic_minpoly_condition : EllipticFunctionArithmetic.C.cm_self_relation_level_bound :=
+  EllipticFunctionArithmetic.C.minimal_polynomial_of_integral_coordinates EllipticFunctionArithmetic.G.galois_coordinate_integrality
+
+end EllipticFunctionArithmetic.C

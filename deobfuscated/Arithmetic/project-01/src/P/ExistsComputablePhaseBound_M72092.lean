@@ -1,0 +1,4 @@
+import P.AlgebraicRelationOfCofiniteSpecializat_M03087
+
+set_option autoImplicit false
+theorem UniformBounds_1.IndependentFieldGenerators.exists_computable_phase_bound : UniformBounds_1.subfield_ideal_condition := UniformBounds_1.IndependentFieldGenerators.taylor_coeff_vanishing_transfer

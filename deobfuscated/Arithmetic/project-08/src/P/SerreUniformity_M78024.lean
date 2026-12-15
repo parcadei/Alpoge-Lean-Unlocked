@@ -1,0 +1,4 @@
+import P.SerreUniformity_M48430
+import P.WeierstrassIndexMono_M66409
+
+theorem SerreUniformity_2 : SerreUniformity_1 := w_arith.siegel_family_valued_extension_condition.dimension_one_bound.uniform_curve_bound_degree_budget

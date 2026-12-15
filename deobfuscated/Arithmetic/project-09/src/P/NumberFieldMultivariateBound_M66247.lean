@@ -1,0 +1,18 @@
+import P.MultivariateSolutionCriterion_M81068
+import P.AevalChartOverlap_M05654
+import P.NumberFieldEvaluation_M24754
+import P.NumberFieldMultivariateCriterion_M70642
+import P.KernelGeneratorBound_M83869
+import P.StableRankExists_M70850
+import P.ProjectivePointConditionMono_M31116
+import P.LocalCoordinateHeightLeSucc_M47148
+import P.CoeffHeightNonneg_M68886
+
+namespace w_arith.witt_homogeneous_certificate
+open polynomial_relation_condition_1
+
+theorem number_field_multivariate_bound_2 : number_field_polynomial_condition_129 := fun dual vertical relation simple pow_dvd_of_mem_sup_span fibre minimal_polynomial_condition =>
+  number_field_polynomial_solution_exists dual vertical pow_dvd_of_mem_sup_span fibre minimal_polynomial_condition multivariate_solution_criterion multivariate_derivative_condition number_field_evaluation (number_field_multivariate_criterion number_field_evaluation)
+    exists_algebraic_point stable_rank_exists (number_field_evaluation_criterion relation (number_field_polynomial_property_6 relation simple))
+
+end w_arith.witt_homogeneous_certificate

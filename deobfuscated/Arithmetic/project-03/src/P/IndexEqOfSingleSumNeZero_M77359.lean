@@ -1,0 +1,136 @@
+import P.ThetaValueFactorization_M02744
+import P.PeriodMatrixNormBound_M82744
+
+namespace NumberFieldEmbeddings_1
+
+open ComplexArithmetic.K Matrix Complex w_arith.AbelianHeights_1
+
+private theorem index_eq_of_single_sum_ne_zero {g : ℕ} {j k i : Fin g}
+    (h : (Pi.single j 1 + Pi.single k 1 : Fin g → ℝ) i ≠ 0) : i = j ∨ i = k := by
+  by_contra! n
+  simp [n.1, n.2] at h
+
+theorem quadratic_eval_det_ne_zero (g : ℕ) : (of fun s t : Option (upper_triangular_indices g) =>
+    matrix_quadratic_poly t (s.elim 0 fun p => Pi.single p.1.1 1 + Pi.single p.1.2 1)).det ≠ 0 := by
+  intro h
+  obtain ⟨x, x₀, hx⟩ := exists_mulVec_eq_zero_iff.2 h
+  have h₀ : x none = 0 := by simpa [mulVec, dotProduct, matrix_quadratic_poly] using congrFun hx none
+  have key (s : upper_triangular_indices g) (d : s.1.1 ≠ s.1.2 → ∀ p : upper_triangular_indices g, p.1.1 = p.1.2 → x (some p) = 0) :
+      x (some s) = 0 := by
+    have e := congrFun hx (some s)
+    simp only [mulVec, dotProduct, of_apply, Fintype.sum_option, h₀, mul_zero, zero_add, matrix_quadratic_poly,
+      Option.elim, Pi.zero_apply] at e
+    rw [Finset.sum_eq_single_of_mem s (Finset.mem_univ s) fun p _ ne => ?_] at e
+    · refine (mul_eq_zero.1 e).resolve_left
+        (mul_ne_zero (ofReal_ne_zero.2 (ne_of_gt ?_)) (ofReal_ne_zero.2 (ne_of_gt ?_))) <;>
+        simp only [Pi.add_apply, Pi.single_apply, ite_true] <;> split_ifs <;> norm_num
+    · by_contra n
+      have a := index_eq_of_single_sum_ne_zero (ofReal_ne_zero.1 (left_ne_zero_of_mul (left_ne_zero_of_mul n)))
+      have b := index_eq_of_single_sum_ne_zero (ofReal_ne_zero.1 (right_ne_zero_of_mul (left_ne_zero_of_mul n)))
+      have c : ¬(p.1.1 = s.1.1 ∧ p.1.2 = s.1.2) := fun c => ne (Subtype.ext (Prod.ext c.1 c.2))
+      have u := p.2
+      have v := s.2
+      exact right_ne_zero_of_mul n (d (by omega) p (by omega))
+  refine x₀ (funext fun s => ?_)
+  obtain _ | s := s
+  exacts [h₀, key s fun _ p e => key p fun n => (n e).elim]
+
+private theorem eventually_matrix_decay_bounds (g n : ℕ) {C d r : ℝ} (hd : 0 < d) (hr : 0 < r) : ∃ N : ℕ, ∀ M, N ≤ M →
+    matrix_dimension_bound_1 g ≤ M ∧ (2 : ℝ) ≤ M ∧ C * Real.exp (-((g + 2) * M)) ≤ d * (1 / M ^ 2) ^ n ∧
+      n * (Real.pi * (g ^ 2 * (2 / M) ^ 2)) ≤ r := by
+  have h₁ := ((Real.tendsto_pow_mul_exp_neg_atTop_nhds_zero (2 * n)).comp tendsto_natCast_atTop_atTop).const_mul |C|
+  have h₂ := ((((tendsto_const_div_atTop_nhds_zero_nat (2 : ℝ)).pow 2).const_mul ((g : ℝ) ^ 2)).const_mul
+    Real.pi).const_mul (n : ℝ)
+  rw [mul_zero] at h₁
+  rw [zero_pow two_ne_zero, mul_zero, mul_zero, mul_zero] at h₂
+  refine Filter.eventually_atTop.1 ?_
+  filter_upwards [Filter.eventually_ge_atTop (matrix_dimension_bound_1 g), Filter.eventually_ge_atTop 2,
+    h₁.eventually (ge_mem_nhds hd), h₂.eventually (ge_mem_nhds hr)] with M a b c e
+  have b' : (2 : ℝ) ≤ M := by exact_mod_cast b
+  refine ⟨a, b', ?_, e⟩
+  rw [one_div, inv_pow, ← pow_mul, ← div_eq_mul_inv, le_div_iff₀ (by positivity), mul_assoc, mul_comm (Real.exp _)]
+  refine le_trans ?_ c
+  have : (0 : ℝ) ≤ (g + 1) * M := by positivity
+  simp only [Function.comp]
+  gcongr
+  exacts [le_abs_self C, by linarith]
+
+theorem period_matrix_norm_lower_bound (g : ℕ) {r : ℝ} (hr : 0 < r) : ∃ N : ℕ, ∀ M, N ≤ M → ∃ c > (0 : ℝ),
+    ∀ Ω : Matrix (Fin g) (Fin g) ℂ, Med_100 Ω → ∃ f : Frame g M,
+      c * Real.exp (-(r * period_matrix_bound Ω)) ≤ ‖period_coordinate_expression Ω fun i => field_range_le_of_ratios_generate (f i)‖ := by
+  let y : Option (upper_triangular_indices g) → Fin g → ℝ := fun s => s.elim 0 fun p => Pi.single p.1.1 1 + Pi.single p.1.2 1
+  let m : Option (upper_triangular_indices g) → Fin g → ℤ := fun s => s.elim 0 fun p => Pi.single p.1.1 1 + Pi.single p.1.2 1
+  have hm : ∀ k i, (m k i : ℝ) = y k i ∧ |y k i| ≤ 2 := by
+    rintro (_ | k) i
+    · simp [m, y]
+    · simp only [m, y, Option.elim, Pi.add_apply, Pi.single_apply]
+      split_ifs <;> norm_num
+  let n := Fintype.card (Option (upper_triangular_indices g))
+  let d := ‖(of fun s t => matrix_quadratic_poly t (y s)).det‖
+  have hd : 0 < d / 2 := half_pos (norm_pos_iff.2 (quadratic_eval_det_ne_zero g))
+  obtain ⟨N, hN⟩ := eventually_matrix_decay_bounds g n (C := n.factorial * (n * 2 ^ n)) hd hr
+  refine ⟨N, fun M hM => ?_⟩
+  obtain ⟨M₁, M₂, M₃, M₄⟩ := hN M hM
+  have M₀ : (0 : ℝ) < M := by linarith
+  have := NeZero.mk (Nat.cast_pos.1 M₀).ne'
+  refine ⟨d / 2 * (1 / M ^ 2) ^ n, by positivity, fun Ω h => ?_⟩
+  let v : Option (upper_triangular_indices g) → Fin g → ℝ := fun k i => y k i / M
+  have wed_100 : ∀ k i, |v k i| ≤ 2 / M := fun k i => by
+    rw [abs_div, abs_of_pos M₀]
+    exact div_le_div_of_nonneg_right (hm k i).2 M₀.le
+  choose c hc hc' using fun k => coordinate_sum_eq_period_sum (NeZero.ne M) 0 (m k)
+  simp only [zero_add, Prod.fst_zero, Prod.snd_zero, Pi.zero_apply, fun k i => (hm k i).1] at hc'
+  let A : Matrix (FiniteRelationWitnesses (Fin g) M) (Option (upper_triangular_indices g)) ℂ := of fun b j => period_matrix_entry_1 Ω (field_range_le_of_ratios_generate b) j
+  obtain ⟨I, hI⟩ := Finite.exists_max fun I : Option (upper_triangular_indices g) → FiniteRelationWitnesses (Fin g) M => ‖(A.submatrix I id).det‖
+  let γ := fun k => theta_phase_1 Ω 0 (v k)
+  have γ₀ : ∀ k, γ k ≠ 0 := fun k => ex_ne_zero_2 _
+  let B : Matrix (Option (upper_triangular_indices g)) (Option (upper_triangular_indices g)) ℂ := of fun k j => (of c * A) k j / γ k
+  let S : Matrix (Option (upper_triangular_indices g)) (Option (upper_triangular_indices g)) ℂ := of fun k j => matrix_quadratic_poly j (v k)
+  have hS : d * (1 / M ^ 2) ^ n ≤ ‖S.det‖ := by
+    have e := det_mul_row (fun j : Option (upper_triangular_indices g) => j.elim (1 : ℂ) fun _ => 1 / M ^ 2)
+      (of fun s t => matrix_quadratic_poly t (y s))
+    rw [show S = _ from ?_, e, norm_mul, mul_comm, norm_prod]
+    · refine mul_le_mul_of_nonneg_right ?_ (norm_nonneg _)
+      rw [show n = Finset.univ.card from rfl, ← Finset.prod_const]
+      refine Finset.prod_le_prod₀ (fun _ _ => by positivity) ?_
+      rintro (_ | j) -
+      · simpa using inv_le_one_of_one_le₀ (one_le_pow₀ (by linarith))
+      · simp
+    · ext k (_ | j)
+      · simp [S, matrix_quadratic_poly]
+      · simp only [S, v, matrix_quadratic_poly, of_apply, Option.elim]
+        push_cast
+        ring
+  have hB := norm_det_sub_le (A := S) (B := B) (δ := Real.exp (-((g + 2) * M))) (fun k j => by
+      obtain _ | j := j
+      · simp [S, matrix_quadratic_poly]
+      · have le := fun i => (wed_100 k i).trans ((div_le_one M₀).2 M₂)
+        simpa [S, matrix_quadratic_poly] using (mul_le_of_le_one_left (abs_nonneg _) (le j.1.1)).trans (le j.1.2))
+    (fun k j => by
+      have e := h.period_sum_error_le M₁ (wed_100 k) (quadratic_poly_analytic_weight j) 0
+      rw [← hc' k Ω _ _ h.exists_field_extension_of_integral (quadratic_poly_analytic_weight j)] at e
+      simp only [B, S, A, of_apply, mul_apply, period_matrix_entry_1]
+      rwa [div_sub' (γ₀ k), norm_div, div_le_iff₀ (norm_pos_iff.2 (γ₀ k)), mul_comm (γ k)])
+    (Real.exp_pos _).le (Real.exp_le_one_iff.2 (neg_nonpos.2 (by positivity)))
+  have hB' : d / 2 * (1 / M ^ 2) ^ n ≤ ‖B.det‖ := by
+    have e := norm_sub_norm_le S.det B.det
+    rw [norm_sub_rev] at e
+    rw [← mul_assoc] at hB
+    linarith
+  have hγ : Real.exp (-(r * period_matrix_bound Ω)) ≤ ‖∏ k, γ k‖ := by
+    simp only [norm_prod, γ, norm_theta_phase, ← Real.exp_sum, Real.exp_le_exp]
+    refine le_trans ?_ (Finset.sum_le_sum fun k _ =>
+      neg_le_neg (mul_le_mul_of_nonneg_left (h.period_quadratic_value_le (wed_100 k)) Real.pi_pos.le))
+    rw [Finset.sum_const, Finset.card_univ, nsmul_eq_mul, mul_neg, neg_le_neg_iff, ← mul_assoc, ← mul_assoc,
+      mul_assoc _ Real.pi]
+    exact mul_le_mul_of_nonneg_right M₄ (Finset.sum_nonneg fun i _ => le_trans (by norm_num) (h.half_add_le_of_le i))
+  have e : (of c * A).det = (∏ k, γ k) * B.det := by
+    rw [← det_mul_column]
+    congr 1
+    ext k j
+    simp only [B, of_apply, mul_div_cancel₀ _ (γ₀ k)]
+  have le := norm_det_mul_le_of_row_sums (of c) A hc hI (norm_nonneg _)
+  rw [e, norm_mul, mul_comm] at le
+  exact ⟨I, (mul_le_mul hB' hγ (Real.exp_pos _).le (norm_nonneg _)).trans le⟩
+
+end NumberFieldEmbeddings_1

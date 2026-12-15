@@ -1,0 +1,24 @@
+import P.FiniteIndexExtensionProperty_M58972
+import P.NumberFieldPrime_M59010
+import P.NumberFieldGeometry_M66255
+import P.NormalizedCoeffAutomorphism_M69896
+import P.TorsionActionFixed_M84135
+import P.ExistsTorsionScalarTranslate_M21970
+import P.NormEmbeddingLeMulHeightOfNeZero_M79756
+import P.ArithmeticGeometryCriterion_M75931
+import P.EvalSmulOfHomogeneousTernary_M35453
+import P.IntegralityOfNumberFieldCondition_M81904
+import P.ExistsDenominatorOfPolynomialRelation_M14165
+import P.SelectedMonomialTransformIsHomogeneous_M85338
+import P.UltrascaleBounds_M96131
+
+namespace NumberFieldEmbeddings_1.RelativeForm_1
+
+theorem commuting_nilpotent_derivation_reduction : ParameterFamilyControl :=
+  ⟨finite_index_extension_property, number_field_prime_1, number_field_geometry, derivation_constants_2, arithmetic_geometry_property_1, integral_matrix_property_3, clear, arithmetic_geometry_criterion_1,
+    geometric_polynomial_criterion_1, integrality_of_number_field_condition, exists_denominator_of_polynomial_relation, augmented_substitution, subset_chains⟩
+
+theorem integer_ring_of_bounds : separated_basis_arithmetic_scheme_condition :=
+  commuting_nilpotent_derivation_reduction.integer_ring_of_bounds
+
+end NumberFieldEmbeddings_1.RelativeForm_1

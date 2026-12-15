@@ -1,0 +1,48 @@
+import P.MatrixChoicePrinciples_M86003
+import P.PowLeGeneratorStep_M32267
+import P.MulPowLePowHundred_M61246
+import P.AddTwoLeMajorant_M51248
+import P.HeightBoundOfDegreewiseEstimate_M51978
+import P.FourMulLeMajorant_M71134
+import P.AbsoluteValueOfGaloisModel_M87661
+import P.EffectiveFormBoundMono_M42166
+import P.MajorantIterateMono_M98289
+import P.PolynomialHeightConditionHolds_M51552
+import P.NumberFieldEvaluationConditionHolds_M44235
+import P.ArithmeticTupleBoundMono_M98324
+import P.TotalDegreeSubstLe_M50164
+import P.AbsoluteValueBoundConditionHolds_M54065
+import P.EmbeddingMatrixMulLeftMul_M98794
+import P.AbsoluteValueExtensionEstimate_M07990
+import P.ExistsIndependentMinor_M29403
+import P.PrimesOverCorrespondence_M74606
+import P.ValuationEqExpNegOfOrderEq_M79472
+import P.LogProductFormulaOfMulSupportSubset_M99406
+import P.CoeffZeroAeval_M90953
+import P.AevalSubstitution_M73026
+import P.ContDiffClmApplyOfContDiff_M03428
+import P.EffectiveFormBoundMono_M12554
+import P.EffectiveFormBoundMono_M53870
+import P.ArithmeticPolynomialBoundHolds_M52942
+import P.NumberFieldPolynomialConditionHolds_M83484
+import P.NumberFieldEliminationConditionHolds_M69517
+import P.ArithmeticPolynomialConditionHolds_M85893
+import P.EffectiveFormBoundMono_M36005
+import P.EffectiveFormBoundMono_M90142
+import P.FourDimensionalMomentBound_M89817
+
+namespace w_arith.RelativeForm_1
+
+theorem relative_bounds_and_relative_abc : (∀ r n, RelativeAt_1 r n (polynomial_degree_bound_two_params r n) (polynomial_size_bound_of_degree_and_dimension r n)) ∧ relative_abc_condition :=
+  relative_at_bounds_and_relative_abc
+    ⟨arithmetic_polynomial_condition_1, growth_bound_lift, number_field_polynomial_condition_proof, number_field_polynomial_condition_11, siegel_prime_bound, ParameterFamilyControl.polynomial_height_condition_holds_12, arithmetic_polynomial_condition_holds_12,
+      relative_form_arithmetic_polynomial_condition⟩
+    ⟨polynomial_height_condition_holds_13, number_field_evaluation_condition_holds, uniform_height_condition_holds, trace_bound_reduction_holds⟩
+    ⟨absolute_value_bound_condition_holds_2, arithmetic_absolute_value_bound_holds, absolute_value_compatibility_of_extension, absolute_height_condition_holds_5, number_field_absolute_value_condition_holds_1, absolute_value_comparison_holds, modular_matrix_weight,
+      ParameterFamilyControl.absolute_value_field_condition_holds, ParameterFamilyControl.absolute_value_of_galois_model, place_absolute_value_condition_holds⟩
+    ⟨derivation_basis_indexed_by_triple_card, has_integral_solution_holds, effective_coset_condition_holds, factorial_growth_transfer_holds, arithmetic_polynomial_bound_holds_4, number_field_polynomial_condition_holds_18, number_field_elimination_condition_holds, arithmetic_polynomial_condition_holds_5,
+      relative_abc_fixed_degree_reduction_holds, polynomial_relation_of_witt_and_dedekind, number_field_polynomial_condition_holds_13⟩
+
+theorem relative_abc_condition_holds : relative_abc_condition := relative_bounds_and_relative_abc.2
+
+end w_arith.RelativeForm_1

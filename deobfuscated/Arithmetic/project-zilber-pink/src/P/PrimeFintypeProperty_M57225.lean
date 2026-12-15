@@ -1,0 +1,4 @@
+import P.ExistsPolynomialRelationOfFinrankLt_M75036
+import P.NormSqMulPowLeSumOfSquares_M43018
+
+theorem PolynomialMethods.prime_measure_bound_condition_1.prime_fintype_property : PolynomialMethods.NumberFieldPolynomials_5.matrix_norm_mul_pow_sum_bound := fun _ => PolynomialMethods.prime_measure_bound_condition_1.exists_polynomial_matrix_complexity_bound

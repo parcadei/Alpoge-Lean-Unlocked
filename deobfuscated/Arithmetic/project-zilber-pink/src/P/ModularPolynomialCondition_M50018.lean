@@ -1,0 +1,19 @@
+import Mathlib
+import P.ExistsDerivationOverAlgebraicExtension_M35506
+import P.ExistsQuarticDuplicationMatrix_M96336
+import P.FiniteScaleIndexExists_M36368
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace residue_matrix_condition_6.M
+
+theorem modular_polynomial_condition_6 : residue_matrix_condition_6.M.cyclotomic_coordinates_mem_differential_system := residue_matrix_condition_6.M.modular_polynomial_of_auxiliary_condition residue_matrix_condition_6.E.polynomial_relation_principle_1
+
+end residue_matrix_condition_6.M
+
+namespace residue_matrix_condition_6.X
+
+theorem modular_finite_field_criterion : residue_matrix_condition_6.X.dedekind_extension_hypothesis_4 := residue_matrix_condition_6.X.finite_field_condition_of_modular_data residue_matrix_condition_6.E.arithmetic_valuation_condition_holds_3
+
+end residue_matrix_condition_6.X

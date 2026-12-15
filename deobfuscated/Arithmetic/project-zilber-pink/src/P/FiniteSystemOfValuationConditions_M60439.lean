@@ -1,0 +1,19 @@
+import P.LieWordBoundOfInjectiveSumElim_M39211
+import P.MatrixBoundOfLatticeData_M92410
+import P.ExistsExtensionOfBasisAgreement_M98401
+import P.ExistsUniformIntegralSpanBound_M39648
+import P.InvProductPosAndLeInvMulPow_M81930
+import P.FiniteSetConditionOfPolynomial_M30978
+import P.ExistsUniformTraceBound_M23491
+import P.Core_M30635
+import P.SymplecticSimilitudeProductTransport_M84563
+
+set_option autoImplicit false
+
+namespace differentiable_function_integral_estimate.J
+open SiegelGeometry BasicData
+
+theorem finite_system_of_valuation_conditions (e : finite_polynomial_family_for_frames) (t : bounded_equivariant_filtration_presentation) (s : rational_local_matrix_span_bound) (n : is_admissible_matrix.galois_equivariant_correspondence_growth.lattice_spanning_of_ratio_criterion) : FiniteSystemHypotheses :=
+  ⟨K.symplectic_similitude_product_transport, e, lie_102, finite_set_condition_of_polynomial lie_102, hb e, inv_product_pos_and_le_inv_mul_pow n e, matrix_bound_of_lattice_data, s, exi_114 t, exists_uniform_integral_span_bound, exists_extension_of_basis_agreement, size⟩
+
+end differentiable_function_integral_estimate.J

@@ -1,0 +1,21 @@
+import P.CoordinateGrowthCompSevenIndex_M11387
+import P.ArithmeticPolynomialFamilyHolds_M15069
+import P.TotalDegreeMulVarsLeTwo_M55661
+import P.ModularSizeMulLe_M89165
+import P.WittCoeffZeroNeZeroOfMulEqOne_M17778
+import P.DerivativeBezoutConstantBound_M78639
+import P.PolynomialEvaluationEstimate_M71446
+import P.PolynomialConditionOfIndependence_M72455
+import P.NumberFieldPolynomialPrimeEstimate_M33522
+import P.RecursiveDegreeEstimate_M16624
+import P.ComputablePolynomialDegreeEstimate_M90615
+
+noncomputable section
+namespace w_arith.AllDegreesForm_1.CommonFormallyEtaleHypersurfaceChart
+open w_arith.ridout_form_condition w_arith.ridout_form_condition.ValuationOperatorBounds
+
+theorem weighted_eval_linear (hT : dedekind_factorial_bound_context_condition) (h_loc_14001 : integral_basis_linear_independence_condition) (hSR : integral_basis_independence_condition) : uniform_polynomial_growth computable_iteration_bound_1 :=
+  fun B hB q n hq => number_field_polynomial_bound_18 arithmetic_polynomial_family_holds cone_polynomial_height_bound prime_norm_bound_holds_1 unit_power_eval_nonvanishing derivative_bezout_constant_bound polynomial_evaluation_estimate_1
+    (Data_1.polynomial_condition_of_independence h_loc_14001 hSR) NaturalScalarFamilyCondition.number_field_polynomial_prime_estimate hT B _ _ _ q n hq (computable_polynomial_degree_estimate q) hB
+
+end w_arith.AllDegreesForm_1.CommonFormallyEtaleHypersurfaceChart

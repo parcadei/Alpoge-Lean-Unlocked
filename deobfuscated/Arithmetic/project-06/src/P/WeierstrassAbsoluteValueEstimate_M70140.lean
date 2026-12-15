@@ -1,0 +1,38 @@
+module
+public import P.LocalPointHeightNeg_M51331
+public import P.DedekindWeierstrassProperty_M19061
+public import P.WeierstrassAbsBound_M82741
+public import P.EllipticAbsEstimate_M82045
+public import P.WeierstrassAbsoluteValueEstimate_M41374
+public import P.AbsMulEntryLe_M08786
+public import P.WeierstrassRealBound_M42527
+public import P.NormAddCircleEq_M94160
+public import P.TrivialAbsoluteValueNonarchimedean_M82802
+public import P.NumberFieldHeightOneProperty_M37328
+public import P.DiscriminantPowLeTorsionInvariantAbs_M76565
+public import P.WeierstrassAbsoluteEstimate_M56848
+public import P.WeierstrassFiniteBound_M96011
+public import P.SerreUniformityStatementHolds_M45854
+public import P.WeierstrassAlgebraicBound_M67608
+public import P.WeierstrassReductionConditionHolds_M58345
+
+@[expose] public section
+
+namespace Corollaries_1
+
+
+
+theorem weierstrass_absolute_value_estimate_1 : serre_uniformity_4 :=
+  local_height_estimate_4 (dedekind_weierstrass_property weierstrass_absolute_value_estimate_2)
+    (weierstrass_abs_bound weierstrass_absolute_value_estimate_2) (elliptic_abs_estimate weierstrass_absolute_value_estimate_2)
+
+theorem weierstrass_local_height_estimate : torsion_invariant_abs_value_dichotomy :=
+  weierstrass_absolute_value_condition weierstrass_absolute_value_estimate_1 (weierstrass_real_bound prime_sum_bound_1)
+
+theorem arithmetic_curve_condition_1 : serre_uniformity_question_3 :=
+  weierstrass_algebraic_bound weierstrass_reduction_condition_holds_5
+    (elliptic_prime_estimate number_field_height_one_property_2 discriminant_pow_le_torsion_invariant_abs
+      (weierstrass_absolute_estimate (weierstrass_finite_bound_2 serre_uniformity_statement_holds)
+        weierstrass_local_height_estimate discriminant_pow_le_torsion_invariant_abs))
+
+end Corollaries_1

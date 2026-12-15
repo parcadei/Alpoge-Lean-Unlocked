@@ -1,0 +1,25 @@
+import P.SignedPairingIdentities_M66533
+import P.ModelLiftingPrinciples_M95348
+import P.ModelLiftingPrinciples_M09580
+import P.ValuationIdealStatement_M50354
+import P.LocalComponentLifting_M72276
+import P.IntegralOutsideOfPow_M93757
+import P.PrimeSpecializationOfUniformizer_M33104
+import P.FiniteResidueProperty_M54124
+import P.TenVariableDegreeInduction_M47561
+import P.RingMapCompCompatible_M08953
+import P.ModelLiftingPrinciples_M07434
+import P.ValuationGrowthOfAuxiliaryBounds_M36876
+
+namespace w_arith.PolynomialLinearAlgebra_1.valuation_operator_compatibility
+open Genus_1.PowerSeriesIntegralModel Genus_1.OppositeUnipotentFactorization
+
+theorem differential_valuation_of_metric_compatibility (r : IntegralDerivationHypotheses) (differential_family_estimate_2 : germ_derivation_compatibility.ModelLiftingPrinciples) (tower_1 : ResidueMetricCompatibility → projective_family_differential_condition)
+    (size : ResidueMetricCompatibility → effective_form_and_divisor_rigidity) : sharp_mordell_bound_of_prime_power_window := by
+  obtain ⟨point, -, exists_integral_tuple_of_valuation_bounds, -, exists_universal_chart_overlap, base_hypothesis_5, height, weights, last, -⟩ := r
+  exact valuation_differential_criterion_1 exists_universal_chart_overlap base_hypothesis_5 Cone.genus_algebra_criterion (differential_family_estimate_2.top ⟨(FiltrationBreakpoints.polynomial_and_valuation_bounds exists_bihomogeneous_coordinates).analytic_at_orbit_coordinates, eli_100, point, exists_integral_tuple_of_valuation_bounds,
+    valuation_ideal_statement, analytic_section_property_1, continuous_bound_of_local_data analytic_section_property_1, finite_residue_property, finite_nat_result eli_100,
+    integral_cell_reduction eli_100 (core_property_of_analytic_valuation BoxMeasureSpace.model_lifting_principles_1.analytic_continuity_eq_1 BoxMeasureSpace.analytic_fin_spec analytic_section_property_1)⟩) (tower_1 point)
+    (size point) weights Cone.valuation_subfield_criterion_1 height last
+
+end w_arith.PolynomialLinearAlgebra_1.valuation_operator_compatibility

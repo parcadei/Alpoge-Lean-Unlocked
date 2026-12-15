@@ -1,0 +1,28 @@
+import P.PropertyOfIntegralMatrixWitness_M55621
+import P.AbsoluteSizeEqSumOfSupportSubset_M90675
+import P.PolynomialParameterBoundOfPowLe_M67307
+import P.LeMajorantOfLePow_M57866
+import P.BoundedOfVariableOrConstant_M64810
+import P.DegreeCoeffBoundVariable_M45624
+import P.LocalSqErrorCutoffEstimate_M67582
+import P.SubstRenameSumMap_M94513
+import P.ExistsHomogeneousDotProduct_M16090
+import P.EvalTwoOptionEquivLeftEqAeval_M67999
+import P.ScaledSpanPowMulMem_M41290
+import P.StableLiftOfTraceCongruence_M08687
+
+namespace ExplicitBounds_1.NumberFieldPolynomials_7.DifferentialMatrixModel
+open NumberFieldPolynomials_7.FiltrationBreakpoints
+
+theorem bihomogeneous_height_bounds (exists_bihomogeneous_coordinates : siegel_generator_iteration_bounds) : BihomogeneousHeightBounds where
+  exists_bihomogeneous_coordinates := exists_bihomogeneous_coordinates
+  height := arithmetic_reduction_principle
+  root := arithmetic_lifting_principle
+  kernel := basic_polynomial_hypothesis_1
+  inverse := polynomial_comparison_principle_2
+  parameters := number_field_polynomial_hypothesis_holds_2
+  factor := arithmetic_polynomial_estimate_holds_1
+  generator := integral_of_differential_matrix_model graded_polynomial_property multivariate_polynomial_bound_holds bounded_monic_presentation_holds
+  model := NumberFieldPolynomials_7.DifferentialMatrixModel.stable_lift_of_trace_congruence
+
+end ExplicitBounds_1.NumberFieldPolynomials_7.DifferentialMatrixModel

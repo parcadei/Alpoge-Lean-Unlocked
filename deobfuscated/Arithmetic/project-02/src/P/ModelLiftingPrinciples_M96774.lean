@@ -1,0 +1,171 @@
+import P.ModelLiftingPrinciples_M84305
+import P.AbsoluteValuationConditionHolds_M02669
+import P.ValuationExtensionProperty_M69350
+import P.PolynomialValuationExtension_M52770
+import P.ValuationRestrictionProperty_M82599
+import P.RootEqOfPowEq_M82501
+import P.ExistsValueOfPowMemRange_M06352
+import P.ValuationExtensionOfAdjoin_M36365
+import P.AbsoluteValueApproximation_M51993
+import P.ValuedExtensionConditionHolds_M25348
+import P.AdjoinValuationProperty_M98014
+import P.ValuationFieldImageEqResidue_M06628
+import P.PolynomialPlaceEstimate_M98127
+import P.ValuationRestrictionConditionHolds_M33015
+import P.ValuedSubfieldConditionHolds_M20559
+import P.PolynomialValuationResult_M47306
+import P.ValuationComparisonProperty_M95650
+import P.ValuationDescentConditionHolds_M29762
+import P.ValuationTowerProperty_M74925
+import P.ValuationPolynomialEvalLe_M18718
+import P.DerivationAevalChainRule_M02282
+import P.IntermediateFieldIdealCriterion_M26063
+import P.PolynomialPlaceCompatibility_M59589
+import P.ValuationSubfieldProperty_M34151
+import P.IntermediatePolynomialValuation_M95549
+import P.ValuedIntermediateFieldConditionHolds_M28060
+import P.IntegralExtensionValuation_M94956
+import P.MemValuationSubringOfMonicRelation_M02214
+import P.PolynomialFiberEstimate_M00380
+import P.ValuationMatrixComparison_M58738
+import P.AdjoinPlaceCompatibility_M89869
+import P.LinearIndependenceModPrime_M58248
+import P.PolynomialValuationExtensionCriterion_M26726
+import P.OrderPosIffMemAndInvNotMem_M58800
+import P.WeightedValuationMul_M41484
+import P.FinsumSigmaOfFiniteSupport_M08663
+import P.InverseOrderEqMaxNeg_M18879
+import P.ValuationRestrictionHolds_M48853
+import P.PolynomialSpecializationProperty_M75230
+import P.ValuationExtensionLaw_M42225
+import P.IntermediateFieldValuationLaw_M42789
+import P.ValuationPolynomialReduction_M06624
+import P.IntegralPairConditionHolds_M86942
+import P.ValuationSpecializationProperty_M72819
+import P.ValuationSumSmulLeOne_M16798
+import P.PoleWeightEqNegMin_M32021
+import P.PoleMultipleEqNegMin_M31344
+import P.PolynomialRestrictionProperty_M90577
+import P.PolynomialPlaceReduction_M78810
+import P.SubfieldValuationCriterionHolds_M25289
+import P.PolynomialFieldPrinciple_M25957
+import P.PolynomialExtensionProperty_M77350
+import P.IntermediateValuationLaw_M46132
+import P.ValuedExtensionHypothesisHolds_M16667
+import P.ValuationProductResult_M49005
+import P.PolynomialPlaceExtension_M73756
+import P.PolynomialPlaceComparison_M99195
+import P.ArithmeticSchemeConditionHolds_M85381
+import P.PolynomialPlaceTransfer_M76632
+import P.AdditionFormulaDerivatives_M62606
+import P.AffineRescalingIdentity_M63164
+import P.FiniteSumNormEstimate_M73021
+import P.LocalBoundOfApproximation_M01014
+import P.ValuedIntermediateFieldPrinciple_M20813
+import P.PlaceValZero_M31577
+import P.CoreValuationHypothesis_M73439
+import P.CoefficientEqMulExp_M02809
+import P.PlaceValZero_M23818
+import P.PlaceValZero_M49586
+import P.PlaceValZero_M38031
+import P.PlaceValZero_M79705
+import P.PlaceValZero_M88071
+import P.PolynomialValuationTransfer_M60547
+import P.PlaceValZero_M03720
+import P.PlaceValZero_M76966
+import P.HeightInterpolationAtPlace_M89832
+import P.IndexedConfigurationOfHeightInterpolat_M20308
+import P.IntermediateValuationTests_M12037
+import P.GaussNormOfUnitCoeff_M98754
+import P.ExistsExtensionTrivialOnFinset_M53509
+import P.PolynomialNormMapEq_M40532
+import P.IntermediateFieldPolynomialPrinciple_M74038
+
+namespace w_arith.IntermediateFieldIndependence_2.TranscendentalPlaceData
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  absolute_value_lifting := absolute_valuation_condition_holds_2
+  integral_presentation_affine := valuation_extension_property_27
+  valuation_presentation_transfer := polynomial_valuation_extension_2
+  valuation_extension_step := valuation_restriction_property_7
+  exists_valuation_extension := polynomial_valuation_property_9
+  valuation_condition_of_restriction := valuation_extension_condition_holds_18
+  valuation_extension_compatibility_2 := valuation_extension_of_adjoin
+  weighted_fiber_estimate := absolute_value_approximation
+  weighted_fiber_transfer := valued_extension_condition_holds_3
+  fiber_valuation_comparison := adjoin_valuation_property
+  modular_independence := modular_independence_condition_holds
+  of_weighted_fiber_estimate := polynomial_place_estimate
+  valuation_bound_transfer := valuation_restriction_condition_holds_10
+  valuation_group_comparison := valued_subfield_condition_holds_2
+  valuation_comparison_step := polynomial_valuation_result
+  valuation_group_lifting := valuation_comparison_property_1
+  local_valuation_transfer_1 := valuation_descent_condition_holds_3
+  extension_comparison := valuation_tower_property
+  valuation_reduction_step := polynomial_eval_valued_extension_condition
+  matrix_valuation_estimate_2 := valuation_matrix_condition_holds
+  ideal_lifting := intermediate_field_ideal_criterion
+  bounded_fiber_interpolation := polynomial_place_compatibility
+  valuation_group_condition_1 := valuation_subfield_property
+  interpolation_transfer := intermediate_polynomial_valuation
+  group_valuation_bound := valued_intermediate_field_condition_holds
+  interpolation_comparison := integral_extension_valuation_2
+  interpolation_reduction := valued_field_extension_estimate
+  polynomial_interpolation_lift := polynomial_fiber_estimate
+  norm_pi_eq_prod := valuation_matrix_comparison_1
+  norm_transfer := adjoin_place_compatibility
+  residue_independence_1 := linear_independence_mod_prime_2
+  valuation_model_construction := polynomial_valuation_extension_criterion
+  valuation_of_interpolation := place_interpolation_property
+  valuation_model_transfer := local_polynomial_reduction_law
+  differential_matrix_model := valuation_field_principle
+  of_differential_matrix_model := inverse_order_valued_subfield_condition
+  polynomial_lifting_2 := valuation_restriction_holds_1
+  subfield_valuation_condition := polynomial_specialization_property_7
+  valuation_level_transfer := valuation_extension_law_2
+  interpolated_valuation_bound := intermediate_field_valuation_law
+  prime_measure_of_interpolation := valuation_polynomial_reduction_2
+  valuation_subgroup_condition := integral_pair_condition_holds_1
+  valuation_atlas_transfer := valuation_specialization_property_1
+  local_model_transfer := valued_extension_estimate_holds
+  interpolated_place_condition := valued_extension_hypothesis_holds
+  place_model_lifting := intermediate_valuation_reduction
+  place_comparison := polynomial_restriction_property
+  place_reduction := polynomial_place_reduction
+  integral_place_lifting := subfield_valuation_criterion_holds
+  auxiliary_model_lifting := polynomial_field_principle
+  place_bound_of_interpolation := polynomial_extension_property_5
+  place_extension_1 := intermediate_valuation_law
+  local_interpolation := valued_extension_hypothesis_holds_1
+  place_valuation_transfer := valuation_product_result
+  tuple_reduction := polynomial_place_extension
+  tuple_compatibility_transfer := polynomial_place_comparison
+  geometric_condition_3 := arithmetic_scheme_condition_holds_1
+  invariant_family_estimate := polynomial_place_transfer
+  exists_place_for_finset := finite_set_valuation_estimate
+  finite_place_transfer := intermediate_valuation_bound_1
+  place_condition_transfer := finite_sum_norm_estimate
+  interpolation_specialization := valued_germ_condition_holds
+  specialization_transfer := valued_intermediate_field_principle
+  graded_coefficient_lifting := valued_extension_auxiliary_condition_holds
+  height_transfer_1 := core_valuation_hypothesis
+  valuation_of_height_transfer := valuation_reduction_condition_holds_1
+  interpolation_height_bound_1 := real_valuation_principle
+  polynomial_model_transfer := finite_valuation_result_1
+  weierstrass_model_lifting := szpiro_conjecture_condition_holds_1
+  tuple_interpolation := finitely_supported_valuation_bound_1
+  valuation_tuple_transfer := finite_norm_sum_bound
+  tuple_model_lifting := polynomial_valuation_transfer
+  tuple_comparison := finite_valuation_estimate
+  local_place_interpolation := real_norm_valuation_bound
+  global_place_interpolation := intermediate_field_valuation_criterion_6
+  valuation_restriction_condition_15 := indexed_configuration_of_height_interpolation
+  group_place_transfer := intermediate_valuation_tests
+  group_interpolation := intermediate_place_estimate
+  group_place_bound := integral_valuation_extension_4
+  group_model_lifting := gauss_extension_property
+  group_extension_transfer := intermediate_field_polynomial_principle_1
+
+theorem done : Bou_101 → ValuationNormMeanHypotheses → simultaneous_model_existence_condition ∧ presentation_parameter_condition ∧ compatible_valuation_reductions_exist := block_evaluation_bound model_lifting_principles_1
+
+end w_arith.IntermediateFieldIndependence_2.TranscendentalPlaceData

@@ -1,0 +1,8 @@
+import P.ExistsBihomogeneousCoordinates_M26710
+import P.PolynomialDualSubmodule_M31840
+
+namespace w_arith.PolynomialLinearAlgebra_1
+
+theorem polynomial_dual_submodule : HomogeneousCoefficientSystem := DenseRationalPlaceSystem.polynomial_dual_submodule exists_bihomogeneous_coordinates finite_ennreal_property positivity
+
+end w_arith.PolynomialLinearAlgebra_1

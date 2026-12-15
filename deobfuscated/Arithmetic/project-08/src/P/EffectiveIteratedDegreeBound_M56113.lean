@@ -1,0 +1,9 @@
+import P.Core_M51242
+import P.PolynomialLiftingPrinciples_M69451
+
+namespace w_arith.BasicFacts
+
+theorem effective_iterated_degree_bound : w_arith.V.EffectiveHeightBounds.minimal_polynomial_growth_condition w_arith.V.EffectiveHeightBounds.iterated_degree_bound_2 :=
+  w_arith.Variants_1.residue_model_polynomial_vector_condition.AlgebraicComputation.minimal_polynomial_degree_bound w_arith.VojtaEffective_1.Closed_1.effective_faltings_coset_bound_holds_1
+
+end w_arith.BasicFacts

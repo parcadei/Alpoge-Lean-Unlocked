@@ -1,0 +1,27 @@
+module
+public import P.ValEqHom_M03476
+public import P.ValuationCompatibilityHolds_M74125
+public import P.IntegralExtensionPrinciple_M51805
+public import P.IntegralValuationConditionHolds_M36050
+public import P.MemOfIntegralFraction_M90050
+public import P.AevalMemIntermediateField_M37839
+public import P.IsIntegralOfSubalgebraInclusion_M70224
+public import P.SumSmulDerivationApply_M19191
+public import P.LinearMatrixProperty_M67892
+public import P.SumSmulDerivationApply_M09180
+public import P.MonicRootAbsoluteValueLe_M46418
+public import P.TranscendenceBasisDerivationEstimate_M66667
+
+@[expose] public section
+
+namespace w_arith.V.FieldExtensionData
+
+theorem tower_parameter : jacobian_absolute_value_comparison :=
+  absolute_extension_of_valuation_frames valuation_compatibility_holds_1 integral_extension_principle integral_valuation_condition_holds integral_extension_condition_iterate_jump absolute_value_valuation_condition_holds_3 linear_matrix_property affine_recursive_degree_bound
+    absolute_value_valuation_condition_holds_1 absolute_value_valuation_condition_holds_2 absolute_value_valuation_extension valuation_frame_condition_2
+
+theorem finite_type_field_condition : number_field_arithmetic_condition_7 := number_field_of_valuation_compatibility valuation_compatibility_holds_1
+
+theorem injective_commuting_contraction : w_arith.V.InjectiveCommutingContraction := commuting_contraction_of_absolute_value tower_parameter
+
+end w_arith.V.FieldExtensionData

@@ -1,0 +1,77 @@
+module
+public import P.Kappa30_M50334
+
+@[expose] public section
+
+namespace w_arith.Roth_1.Subspace_1
+
+theorem one_le_packing_index {N : ℕ} {r : ℕ} (hr : 2 ≤ r) (a : Fin N → ℕ) : 1 ≤ packing_index r a := by
+  unfold packing_index
+  split_ifs with h
+  · exact le_rfl
+  · rw [not_le] at h
+    exact Nat.div_pos (by nlinarith) (by omega)
+
+theorem packing_index_mul_le_sup {N : ℕ} (r : ℕ) (a : Fin N → ℕ) :
+    (packing_index r a - 1) * r ≤ Finset.univ.sup a := by
+  unfold packing_index
+  split_ifs with h
+  · simp
+  · calc (Finset.univ.sup a / r - 1) * r ≤ Finset.univ.sup a / r * r :=
+          Nat.mul_le_mul_right _ (Nat.sub_le _ _)
+      _ ≤ Finset.univ.sup a := Nat.div_mul_le_self _ _
+
+theorem sup_le_sum_nat {N : ℕ} (a : Fin N → ℕ) : Finset.univ.sup a ≤ ∑ i, a i :=
+  Finset.sup_le fun i _ => Finset.single_le_sum (fun j _ => Nat.zero_le (a j)) (Finset.mem_univ i)
+
+theorem packing_coordinate_le_sq {N : ℕ} {r : ℕ} (hr : 2 ≤ r) (a : Fin N → ℕ) (i : Fin N) :
+    packing_coordinate r a i ≤ r ^ 2 := by
+  have hai : a i ≤ Finset.univ.sup a := Finset.le_sup (Finset.mem_univ i)
+  unfold packing_coordinate packing_index
+  split_ifs with h
+  · simpa using hai.trans h
+  · rw [not_le] at h
+    set M := Finset.univ.sup a
+    have hr0 : 0 < r := by omega
+    have hk : 1 ≤ M / r := Nat.div_pos (by nlinarith) hr0
+    have hlt : M < M / r * r + r := Nat.lt_div_mul_add hr0
+    have hM : M ≤ M / r * r ^ 2 := by nlinarith
+    calc a i / (M / r) ≤ M / (M / r) := Nat.div_le_div_right hai
+      _ ≤ r ^ 2 := Nat.div_le_of_le_mul (by linarith)
+
+theorem coordinate_le_packing_bound {N : ℕ} {r : ℕ} (hr : 2 ≤ r) (a : Fin N → ℕ) (i : Fin N) :
+    a i + 1 ≤ packing_index r a * packing_coordinate r a i + packing_index r a := by
+  have hk := one_le_packing_index hr a
+  have h1 := Nat.div_add_mod (a i) (packing_index r a)
+  have h2 := Nat.mod_lt (a i) (show 0 < packing_index r a by omega)
+  unfold packing_coordinate
+  omega
+
+theorem packing_coordinate_and_index_bounds : packing_coordinate_and_index_bounds_1 := by
+  intro N r a hr
+  have hk := one_le_packing_index hr a
+  have hsum : (∑ i, a i) + N ≤ packing_index r a * (∑ i, packing_coordinate r a i) + N * packing_index r a := by
+    have := Finset.sum_le_sum fun i (_ : i ∈ Finset.univ) => coordinate_le_packing_bound hr a i
+    simpa [Finset.sum_add_distrib, Finset.mul_sum] using this
+  have h_le_3296 : (packing_index r a - 1) * r ≤ ∑ i, a i :=
+    (packing_index_mul_le_sup r a).trans (sup_le_sum_nat a)
+  refine ⟨packing_coordinate_le_sq hr a, ?_, hk, fun h1 => ?_⟩
+  · set A := ∑ i, a i
+    set E := ∑ i, packing_coordinate r a i
+    set k := packing_index r a
+    have h_loc_9983 : ((k : ℝ) - 1) * r ≤ A := by
+      have : ((k - 1 : ℕ) : ℝ) = (k : ℝ) - 1 := by push_cast [Nat.cast_sub hk]; ring
+      rw [← this]; exact_mod_cast h_le_3296
+    have hsum' : (A : ℝ) + N ≤ k * E + N * k := by exact_mod_cast hsum
+    have h_loc_24420 : (0 : ℝ) < r := by exact_mod_cast (show 0 < r by omega)
+    have height_ratio_le : (k : ℝ) - 1 ≤ A / r := by rw [le_div_iff₀ h_loc_24420]; exact h_loc_9983
+    have hN : (0 : ℝ) ≤ (N : ℝ) + 1 := by positivity
+    have := mul_le_mul_of_nonneg_left height_ratio_le hN
+    rw [mul_div_assoc]
+    nlinarith
+  · unfold packing_index
+    split_ifs with h
+    · exact h1
+    · exact (Nat.div_le_self _ _).trans (sup_le_sum_nat a)
+
+end w_arith.Roth_1.Subspace_1

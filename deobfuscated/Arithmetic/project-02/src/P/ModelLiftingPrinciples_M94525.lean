@@ -1,0 +1,165 @@
+import P.AbsoluteValueBoundHolds_M60484
+import P.MonicIrreducibleFractionFieldCriterion_M53037
+import P.PolynomialReconstructionOfExtension_M82572
+import P.BoundaryPotentialCriterion_M93502
+import P.SumMemPowBound_M01215
+import P.CompatibilityConditionHolds_M32207
+import P.PrimeSpecializationOfUniformizer_M51444
+import P.AdjoinEqTopOfConsecutiveOrders_M19256
+import P.MapCoefficientsOfAlgebraCompatibility_M47285
+import P.PlaceConditionMulUnit_M31806
+import P.ExistsCommonPolynomialDenominator_M95286
+import P.DerivationBoundOfGaussValuation_M36566
+import P.ExistsCountableCompatibleExtension_M43418
+import P.AdditionFormulaDerivatives_M37709
+import P.ExistsChartForParameterFiber_M85301
+import P.ExistsClearDenominatorsOfLocalization_M03279
+import P.InvMaxSqLePowerProduct_M62541
+import P.RingAlgebraProperty_M94314
+import P.AdjoinProperty_M45592
+import P.AuxiliarySizeBoundsMono_M43409
+import P.ExistsHomogeneousDenominator_M33502
+import P.AlgebraicReductionCriterion_M45834
+import P.ExistsValuationExtensionAdjoin_M67514
+import P.ModelPointEqGenericImage_M62560
+import P.HasRationalFunctionValueMul_M95969
+import P.SectionValueExtension_M49827
+import P.ExistsNormalizedGenericPoint_M92577
+import P.MulLeOne_M14009
+import P.WeightedOrderOfShafarevich_M05291
+import P.RingAuxiliaryCriterion_M21929
+import P.AevalPderivPolynomialAeval_M61138
+import P.PowMemWittEvaluationSubmodule_M72016
+import P.AdjoinTopOfBaseExtension_M18869
+import P.MulMonoMemSpan_M57167
+import P.UltrafilterIdealIsMaximal_M84418
+import P.AlgebraicAdjoinTransitive_M59625
+import P.UltralimitCongr_M65155
+import P.FiniteBivariateExponentsOfDegreeLe_M87390
+import P.DerivEqSumOfWeightedSum_M07018
+import P.UltrafilterMapInv_M14639
+import P.ValuationIdealOfReduction_M24052
+import P.NumberFieldCoordinateConditions_M59974
+import P.TensorPowerSmul_M55126
+import P.ParameterInequality_M58973
+import P.PrimeSpecializationOfUniformizer_M88687
+import P.ExistsCountableCompatibleExtension_M57297
+import P.PrimeIdealExtensionStep_M30966
+import P.MordellFamilySchemeConstruction_M26549
+import P.NatFieldProperty_M25522
+import P.SmallRangeSpecialization_M20246
+import P.PolynomialTransformRenameEquiv_M42320
+import P.PolynomialRelationOfIndependentSubfami_M10310
+import P.PowerQuotientRescaling_M47007
+import P.AuxiliaryPrinciple_M14561
+import P.GermClosedPointComp_M93050
+import P.PolynomialConditionOfAtlasAndValuation_M53939
+import P.Value_M15363
+import P.AdditionFormulaDerivatives_M97355
+import P.FinrankAdjoinEq_M61950
+import P.NnrealLogOfData_M47627
+import P.FiniteSpecializedZeroSet_M55435
+import P.PeriodCorrespondenceMap_M52164
+import P.NumberFieldExtensionHolds_M30524
+import P.IdempotentGlueMul_M93577
+import P.RationalUltrascale_M23990
+import P.OpenSectionEvaluationHolds_M71277
+import P.PairedBoundsOfParityReduction_M47576
+import P.IsUnitAtDiv_M33094
+import P.ExistsContinuousLinearEquivUniformizat_M90481
+import P.PrimeSpecializationOfUniformizer_M84223
+import P.SmoothRestrictionOfStandardSmooth_M14825
+import P.ValuationOfIntegralZeroSetBounds_M48548
+import P.DerivationAevalMemIdeal_M46252
+import P.ScaledMinorFormula_M12289
+import P.FinCastInjective_M06959
+import P.PrimeSpecializationOfUniformizer_M07206
+import P.AnalyticFamilySpecialization_M15792
+import P.ValuationBaseChangeOfOrderOne_M99774
+import P.SharpMordellConjectureHolds_M75129
+
+namespace w_arith.SmoothCurve_1.witt_homogeneous_certificate
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  structural_condition_5 := aeval_surjective_of_generators_1
+  finite_index_condition_66 := mv_polynomial_identity_3
+  multivariate_polynomial_data := core_compatibility_condition_2
+  finite_coordinate_condition_10 := multivariate_polynomial_identity_5
+  ring_algebra_of_coordinates := ring_algebra_property
+  intermediate_integrality_3 := projective_polynomial_bound
+  auxiliary_bound_3 := exists_nonzero_specialization
+  tangent_data := tangent_of_radical_and_chart_polynomial
+  base_compatibility := core_comparison_criterion
+  comparison_condition_4 := geometric_absolute_value_condition
+  base_condition_26 := ideal_submodule_criterion
+  dedekind_of_ring_algebra := polynomial_conversion_property
+  field_ring_condition_6 := integral_extension_condition_5
+  absolute_value_of_polynomial := transfer_hypothesis_holds
+  valuation_ideal_condition_13 := valuation_ideal_of_reduction
+  auxiliary_field_condition := ultraproduct_field_property
+  witt_polynomial_data := polynomial_core_criterion
+  intermediate_integer_condition := core_auxiliary_condition
+  algebra_condition_9 := adjoin_property_1
+  intermediate_integral_data := integral_extension_criterion_2
+  finite_algebra_of_intermediate := intermediate_field_integer_condition_3
+  compatibility_1 := integral_extension_condition_23
+  intermediate_polynomial_data := arithmetic_condition_holds_2
+  polynomial_of_finite_algebra := integral_extension_principle_1
+  galois_data := polynomial_relation_over_intermediate_field
+  admissibility_2 := adjoin_property
+  valuation_of_galois := valuation_of_reduction_and_atlas
+  clearS := chart_good_locus_holds
+  normalization_1 := core_compatibility_condition_holds
+  polynomial_of_finite_set := number_field_extension_holds
+  polynomial_of_valuation := number_field_subextension
+  number_field_valuation_7 := arithmetic_place_principle
+  field_valuation_data := valuation_filter_principle
+  finite_field_data_1 := finite_type_result
+  consistency := intermediate_number_field_result
+  extended_nonnegative_bound_3 := integral_estimate_1
+  analytic_bound_of_absolute_value := intermediate_field_measure
+  absolute_value_valuation := field_finset_property
+  number_field_matrix_1 := number_field_abs_value_property
+  compatibility_condition_1 := scheme_stalk_condition
+  analytic_differential_data_4 := open_section_evaluation_holds_1
+  auxiliary_bound_2 := scheme_criterion_2
+  scheme_integral_of_dedekind := ring_auxiliary_criterion
+  integrality_of_scheme_field := scheme_localization_theorem
+  valuation_of_scheme_field := valuation_of_integral_zero_set_bounds
+  scheme_integral_of_valuation := boundary_potential_criterion
+  polynomial_of_integral_scheme := polynomial_condition_of_atlas_and_valuation
+  field_of_scheme_polynomial := scheme_condition_holds_3
+  place_bound_5 := nnreal_log_of_data
+  initial_condition_4 := curve_function_field_criterion
+  auxiliary_condition_7 := dedekind_condition_of_sections
+  number_field_data := nat_field_property
+  scheme_integral_of_ideal := scheme_property_1
+  number_field_polynomial_5 := uniform_comparison_condition_holds
+  ultrascale_of_field := rational_ultrascale
+  finite_set_of_ultrascale := number_field_finset_property_5
+  auxiliary_number_field := compatibility_condition_holds
+  initial_condition_10 := stability_condition_holds
+  number_field_of_integral_scheme := core_auxiliary_bound
+  finite_family_of_scheme := finite_field_condition_of_reduction_atlas
+  polynomial_reconstruction := polynomial_reconstruction_of_extension
+  closure_condition_1 := generic_point_criterion_1
+  valuation_of_tangent_bound := scheme_construction_criterion
+  geometry_of_valuation := intermediate_field_geometric_property
+  valuation_of_ring_algebra := valuation_property_of_algebra
+  number_field_of_geometry := geometric_criterion
+  valuation_of_prime_ideal := scheme_smoothness_principle
+  field_of_prime_valuation := algebraic_reduction_criterion
+  field_algebra_of_scheme := geometric_extension_principle
+  valuation_of_field_algebra := generic_point_criterion
+  weighted_polynomial_bound_1 := weighted_order_of_shafarevich
+  valuation_of_integral_scheme := integer_field_criterion
+  field_of_dedekind := auxiliary_principle
+  geometry_of_local_bounds := arithmetic_geometry_condition_1
+  polynomial_of_reconstruction := arithmetic_geometry_height_condition
+  field_of_weighted_bound := arithmetic_geometry_property_2
+  dedekind_of_polynomial := arithmetic_bound_of_generators
+
+theorem independence_bounds_of_model_lifting_jump : GeometricAuxiliaryHypotheses := model_lifting_principles_1.top (core_data_of_valuation_growth prime_block_hypotheses (integral_matrix_field_laws.valuation_growth_of_auxiliary_bounds (SmoothCurve_1.model_lifting_principles_1.before unipotent_cell_hypotheses))
+  PolynomialLinearAlgebra_1.DenseRationalPlaceSystem.absolute_value_bound_holds_3)
+
+end w_arith.SmoothCurve_1.witt_homogeneous_certificate

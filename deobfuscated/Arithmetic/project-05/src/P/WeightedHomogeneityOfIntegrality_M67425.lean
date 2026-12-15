@@ -1,0 +1,73 @@
+module
+public import P.PolynomialBoundOfTailEstimate_M29776
+public import P.MultivariatePolynomialProperty_M89557
+public import P.MultivariateEliminationBound_M57239
+public import P.FiniteTupleBound_M09831
+public import P.PolynomialAtlasCriterion_M22015
+public import P.BinaryPolynomialFieldCriterion_M27169
+public import P.PrimePowerRootCountLeNatDegree_M64760
+public import P.UniformPrimeEstimateHolds_M78011
+public import P.FiniteIntegerBound_M36870
+public import P.AbsEvalLeOfCoeffBound_M73895
+public import P.CardShiftedRootsLe_M99916
+public import P.CardFilterFinOneInterval_M59203
+public import P.PrimePowerRatioBounds_M72170
+public import P.PolynomialDensityEstimate_M56415
+public import P.MultivariatePolynomialCriterion_M35757
+public import P.PolynomialCountingCondition_M08912
+public import P.PolynomialFamilyBound_M31630
+public import P.EvalIntCastMap_M59439
+public import P.FinSuccEquivRenameSucc_M66989
+public import P.AbsEvalLeOfCoeffBound_M62743
+public import P.FinSuccEquivRenameSucc_M98105
+public import P.ExistsNeZeroOfSystem_M76002
+public import P.AnalyticBidiscBound_M96077
+public import P.IntNotMemPrimeAbove_M41960
+public import P.LogHeightNatCastLeFinrankMulLog_M39614
+public import P.AbsIntCastLe_M85981
+public import P.IntermediateNumberRingCondition_M80336
+public import P.HeightSubLe_M93953
+public import P.CardShiftedRootsLe_M21556
+public import P.FinSuccEquivRenameSucc_M46537
+public import P.FinSuccEquivRenameSucc_M59622
+public import P.AbsEvalLeOfCoeffBound_M67297
+public import P.PolynomialConditionZero_M79118
+public import P.DedekindArithmeticEstimate_M15730
+
+@[expose] public section
+
+namespace Corollaries_1
+
+theorem weighted_homogeneity_of_integrality (h : separable_polynomial_radical_lower_bound_1) :
+    weighted_homogeneity_condition_1 :=
+  polynomial_bound_of_tail_estimate multivariate_polynomial_property_2 multivariate_elimination_bound
+    finite_tuple_bound polynomial_atlas_criterion_1 binary_polynomial_field_criterion prime_power_root_count_le_nat_degree
+    uniform_prime_estimate_holds finite_integer_bound_1 polynomial_prime_system_bound
+    polynomial_prime_system_estimate multivariate_polynomial_estimate_7 multivariate_polynomial_criterion_53 h
+
+theorem polynomial_relation_criterion_5 : multivariate_polynomial_relation_condition :=
+  polynomial_relation_of_roots binary_polynomial_field_criterion prime_power_root_count_le_nat_degree
+    polynomial_prime_system_condition
+
+theorem mvpoly_condition_of_integrality (h : separable_polynomial_radical_lower_bound_1) :
+    infinite_power_free_values_of_local_conditions :=
+  specialization_of_polynomial_relation (fun h' => weighted_homogeneity_of_integrality h')
+    polynomial_relation_criterion_5 polynomial_counting_condition h
+
+theorem dedekind_condition_of_integrality (h : separable_polynomial_radical_lower_bound_1) :
+    squarefree_count_short_interval_asymptotic :=
+  number_ring_bound_of_square_condition (fun h' => weighted_homogeneity_of_integrality h')
+    polynomial_density_estimate polynomial_family_bound_16 h
+
+theorem mvpoly_condition_of_dedekind (h : differential_exactness_dedekind_prime_condition) : squarefree_polynomial_power_free_asymptotic :=
+  dedekind_bound_of_polynomial_data multivariate_polynomial_property_2 multivariate_elimination_bound
+    finite_tuple_bound polynomial_atlas_criterion_1 binary_polynomial_field_criterion prime_power_root_count_le_nat_degree
+    uniform_prime_estimate_holds finite_integer_bound_1 multivariate_polynomial_criterion_4
+    mv_polynomial_criterion_1 dedekind_integral_estimate dedekind_multivariate_bound
+    dedekind_multivariate_estimate height_one_ideal_criterion_1 height_one_prime_assertion
+    dedekind_field_comparison finite_absolute_value_condition_2 intermediate_number_ring_condition
+    dedekind_field_estimate_1 dedekind_polynomial_condition_7 primitive_polynomial_criterion
+    dedekind_field_estimate_6 dedekind_polynomial_condition_8 dedekind_polynomial_bound_1
+    dedekind_arithmetic_estimate_3 h
+
+end Corollaries_1

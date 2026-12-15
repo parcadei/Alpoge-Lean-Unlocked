@@ -1,0 +1,12 @@
+module
+public import P.ResidueCongrMul_M36935
+public import P.ResidueCongrMul_M10010
+public import P.SmoothOfParametrization_M73915
+
+@[expose] public section
+
+namespace w_arith.tower_pairing_criterion
+
+theorem curve_absolute_value_bound : Corollaries_1.Curves_1.absolute_value_height_condition_4 := polynomial_tower_condition_1 basis_preserved_by_specialization exists_regular_specialization_of_hypotheses
+
+end w_arith.tower_pairing_criterion

@@ -1,0 +1,50 @@
+import P.PadicComplexValuationPartialDeriv_M86033
+import P.LevelDisplacement_M26727
+import P.InterfieldBoundOfSmoothEstimates_M12875
+import P.ValuationExtensionOfHypersurfaceEstima_M40268
+import P.ExponentialEstimateOfSmoothHypersurfac_M57081
+import P.ContinuousPolynomialEstimateOfSmooth_M08214
+import P.NormKroneckerEqMul_M33656
+import P.MeasureBoundOfSmooth_M69500
+import P.AdmissibleWeightOfLocalFactorization_M85899
+import P.FgAdjoinAndIsTranscendenceBasis_M87006
+import P.ValuationEstimateOfLocalCoordinates_M95442
+import P.AnalyticOfContinuousPolynomialData_M81343
+import P.WedgeDerivativePullbackSmul_M26325
+import P.DehomogenizationCoefficients_M30292
+
+open w_arith.Hyperbolic_1
+
+namespace ProjectiveVarieties_1
+
+theorem smooth_resolution_principles : SmoothResolutionPrinciples where
+  resolve := interfield_bound_of_smooth_estimates
+  projective_valuation_data := valuation_extension_of_hypersurface_estimates
+  exp_bound_of_dedekind := exponential_estimate_of_smooth_hypersurface
+  continuity_of_operator_compatibility := continuous_polynomial_estimate_of_smooth
+  real_bound_of_dedekind := real_bound_of_smooth_hypersurface_estimates
+  nonnegative_bound_of_dedekind := measure_bound_of_smooth
+  relative_characters := log_estimate_of_smooth_hypersurface
+  continuity_of_log_bound := continuous_bound_of_hypersurface_estimates
+  continuity_of_dedekind := smooth_hypersurface_implies_continuity_criterion
+  analytic_of_continuity := analytic_of_continuous_polynomial_data
+
+theorem smooth_hypersurface_estimates : SmoothHypersurfaceEstimates :=
+  have z := SmoothHypersurfaces_1.explicit_bounds
+  have s := model_lifting_principles_1
+  have zero_free_polydisc_iff_ring_bifiltration := s.structural_condition_22 z.analytic_matrix_condition_11
+  have cont_diff_at_smul_fderiv_apply := s.scaled_weight_operator zero_free_polydisc_iff_ring_bifiltration
+  ⟨z, zero_free_polydisc_iff_ring_bifiltration, s.polynomial_measure_data, s.auxiliary_condition_11 z.analytic_matrix_condition_11 z.analytic_measure_law cont_diff_at_smul_fderiv_apply (s.differential_data_2 z.analytic_matrix_condition_11 (s.auxiliary_condition_12 z.analytic_matrix_condition_11
+    (s.base_condition_8 z.analytic_matrix_condition_11 s.real_exp_condition) (s.compatibility_condition z.analytic_measure_law cont_diff_at_smul_fderiv_apply))), s.exists_real_pair_transform_of_imaginary_part z.analytic_matrix_condition_11,
+    s.pointwise z.analytic_measure_law z.local_trivialization_of_constant_fibers, s.polynomial_differential_data z.analytic_measure_law z.local_trivialization_of_constant_fibers,
+    SmoothHypersurfaces_1.atlas_reduction.matrix_submodule_structure z.local_trivialization_of_constant_fibers z.analytic_measure_law z.continuous_polynomial_condition_33 z.polynomial_condition_8 SmoothHypersurfaces_1.radical_properties.smooth_hypersurface_condition_1⟩
+
+theorem uniform_dehomogenization_bounds_hold : UniformDehomogenizationBounds :=
+  ⟨UniformBounds_1.Top.dehomogenization_coefficients, UniformBounds_1.Top.valuation_comparison_principle_holds, UniformBounds_1.Top.valuation_extension_principle_holds, UniformBounds_1.Top.uniform_finite_type_bound, UniformBounds_1.Top.uniform_bounds_number_field_valuation_condition, UniformBounds_1.Top.uniform_number_field_polynomial_condition,
+    UniformBounds_1.Top.uniform_finite_group_bound, UniformBounds_1.Top.uniform_number_field_valuation_condition, UniformBounds_1.Top.uniform_valuation_extension_hypothesis_holds, UniformBounds_1.Top.uniform_valuation_comparison_1, UniformBounds_1.Top.minor_function_space_holds⟩
+
+theorem uniform_bound_at_transcendental_place : local_expansion_over_valuation_subrings ∧ intermediate_field_valuation_condition_64 := valuation_conditions_of_continuity padic_complex_valuation_partial_deriv uniform_dehomogenization_bounds_hold level_displacement wed_100 smooth_hypersurface_estimates smooth_resolution_principles
+
+theorem saturation_and_local_expansion_control : intermediate_field_valuation_condition_64 := uniform_bound_at_transcendental_place.2
+
+end ProjectiveVarieties_1

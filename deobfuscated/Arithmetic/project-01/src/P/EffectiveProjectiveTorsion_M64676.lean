@@ -1,0 +1,7 @@
+import P.TorsionCardLeDegreePow_M62514
+import P.TorsionCardLeDegreePow_M57740
+
+namespace ProjectiveTorsion
+theorem effective_projective_torsion : ProjectiveVarieties_1.EffectiveCase_1.Torsion_1 := ProjectiveVarieties_1.EffectiveCase_1.torsion_card_le_degree_pow
+theorem shafarevich_projective_torsion : ProjectiveVarieties_1.ShafarevichVarieties_2.Torsion_1 := ProjectiveVarieties_1.ShafarevichVarieties_2.torsion_card_le_degree_pow
+end ProjectiveTorsion

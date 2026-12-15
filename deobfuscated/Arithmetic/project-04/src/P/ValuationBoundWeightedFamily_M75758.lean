@@ -1,0 +1,5 @@
+import P.ScaleDominates_M61470
+import P.ValuationPropertyOfWeightedRelations_M83751
+
+set_option autoImplicit false
+theorem UniformPoints_1.FiniteFieldGenerators_1.C.valuation_bound_weighted_family (exi_138 : UniformBounds_1.eventual_linear_change_height_criterion) : UniformPoints_1.C.valuation_extension_of_weighted_sequences := UniformPoints_1.FiniteFieldGenerators_1.C.valuation_property_of_weighted_relations exi_138

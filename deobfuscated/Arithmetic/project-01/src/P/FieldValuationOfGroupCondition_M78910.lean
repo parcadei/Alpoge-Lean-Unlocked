@@ -1,0 +1,16 @@
+import Mathlib
+import P.MatrixMeasureMulLe_M78186
+import P.ExistsUniformTraceBound_M54329
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace residue_matrix_condition_6.C.EllipticFunctionFields
+
+theorem field_valuation_of_group_condition (h3 : weierstrass_torsion_valuation_bound_1) : weierstrass_number_field_condition_14 := valuation_field_condition_of_group_condition h3
+
+theorem valuation_extension_of_group_condition (h3 : weierstrass_torsion_valuation_bound_1) : torsion_point_valuation_eq_one := valuation_field_of_group h3 field_lifting_criterion
+
+theorem valuation_bound_of_group_condition (h3 : weierstrass_torsion_valuation_bound_1) : torsion_difference_valuation_eq_one := valuation_condition_of_field_data h3 field_lifting_criterion weierstrass_arithmetic_condition_holds_4
+
+end residue_matrix_condition_6.C.EllipticFunctionFields

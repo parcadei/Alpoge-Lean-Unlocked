@@ -1,0 +1,10 @@
+import P.FilteredPieceLeHomogeneousImage_M76554
+import P.AbsoluteValueAckermannBound_M13897
+
+namespace w_arith.PolynomialLinearAlgebra_1
+
+theorem genus_valuation_integrality : Genus_1.sharp_mordell_bound_with_ack :=
+  (Genus_1.polynomial_and_valuation_bounds.2.2.2 DenseRationalPlaceSystem.absolute_value_condition_6 Genus_1.real_matrix_finite_family_condition.exists_universal_chart_overlap Genus_1.polynomial_and_valuation_bounds.1 Genus_1.filtered_piece_le_homogeneous_image Cone.absolute_value_ackermann_bound
+    Genus_1.polynomial_and_valuation_bounds.2.1).1
+
+end w_arith.PolynomialLinearAlgebra_1

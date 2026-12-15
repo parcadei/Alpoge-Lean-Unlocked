@@ -1,0 +1,64 @@
+import P.ResidueMeasureEstimate_M06163
+import P.ResidueMeasureTheorem_M77512
+import P.PrimeResidueConditionHolds_M03349
+import P.AuxiliaryProductPowLeExp_M03142
+import P.FinitePrimePrinciple_M75531
+import P.SiegelUniformizationCoordinate_M18023
+import P.WeightLeOfValuationLe_M72367
+import P.PairedWeightConditionHolds_M60342
+import P.CompatibleFieldSectionOne_M70352
+import P.PrimeCongruenceOfCoordinateDistanceBou_M11536
+import P.FiniteTypeTheorem_M36131
+import P.CoreComparison_M53353
+import P.FiniteSetEstimate_M87947
+import P.WeightSumEstimateOfHeightTransfer_M87892
+import P.RealComparisonTheorem_M79714
+import P.CoreExistenceProperty_M00386
+import P.OutsideSmallExceptionAnd_M08720
+import P.NaturalBoundProperty_M32689
+import P.PrimeCongruence_M81756
+import P.FiltrationAndDegreePermute_M47076
+import P.ResiduePolynomialEstimate_M83151
+
+namespace w_arith.E.SubmoduleLimitModel
+
+theorem prime_residue_condition_of_measure_estimate : prime_residue_class_condition_1 :=
+  residue_measure_estimate_1 residue_measure_theorem prime_residue_condition_holds_4
+    InseparableResidueComparison.Inv_100.prime_modular_criterion_2
+    InseparableResidueComparison.Inv_100.compatibility_condition_holds_2
+    InseparableResidueComparison.Inv_100.modular_arithmetic_condition
+    InseparableResidueComparison.HeightTransfer_1.finite_prime_principle
+    InseparableResidueComparison.height_transfer_prime_residue_bound.prime_measure_condition_holds
+    InseparableResidueComparison.FiniteFamilies_3.finite_family_theorem
+    InseparableResidueComparison.FiniteFamilies_3.finite_index_theorem_3
+    InseparableResidueComparison.paired_weight_condition_1.core_reduction_criterion_1
+    InseparableResidueComparison.prime_power_coordinate_dist_bound.primary_condition_holds
+    InseparableResidueComparison.exists_bounded_backward_orbit_witness.prime_congruence_of_coordinate_distance_bound
+    InseparableResidueComparison.ArithmeticCore.basic_condition_holds
+    InseparableResidueComparison.ArithmeticCore.auxiliary_condition_holds
+    InseparableResidueComparison.backward_orbit_bound_permute.core_comparison_2
+    InseparableResidueComparison.backward_orbit_bound_permute.core_extension_1
+    InseparableResidueComparison.ArithmeticCore.comparison_property_holds
+    InseparableResidueComparison.ArithmeticCore.compatibility_property_holds
+    InseparableResidueComparison.ArithmeticCore.extension_property_holds
+    InseparableResidueComparison.backward_orbit_bound_of_composition.finite_set_estimate_3
+    InseparableResidueComparison.weight_sum_estimate.nonnegative_sum_bound
+    InseparableResidueComparison.weight_sum_estimate.nonnegative_family_estimate
+    InseparableResidueComparison.NonnegativeRealBounds.real_comparison_theorem
+    InseparableResidueComparison.NonnegativeRealBounds.real_bound_theorem
+    InseparableResidueComparison.ResidueSet_2.core_existence_property
+    InseparableResidueComparison.ResidueSet_2.core_comparison_property
+    InseparableResidueComparison.prime_place_bound.residue_compatibility_of_weight_sum_estimate
+    InseparableResidueComparison.NonnegativeRealBounds.nonnegative_real_inequality
+    InseparableResidueComparison.prime_place_bound.prime_modulus_condition_of_height_transfer
+    InseparableResidueComparison.prime_place_bound.prime_selection_condition
+    InseparableResidueComparison.NonnegativeRealBounds.real_estimate_theorem
+    InseparableResidueComparison.backward_orbit_bound_map.core_existence
+    InseparableResidueComparison.modular_solution_condition.natural_bound_property
+    InseparableResidueComparison.wit_100.real_majorant_bound
+    InseparableResidueComparison.wit_100.real_comparison_estimate
+
+theorem prime_residue_condition_holds_13 : derivative_support_and_expansion :=
+  derivative_support_and_expansion_of_residue residue_measure_theorem prime_residue_condition_holds_4 prime_residue_condition_of_measure_estimate InseparableResidueComparison.FiniteScaleParameters.finite_set_principle InseparableResidueComparison.FiniteScaleParameters.finite_type_principle
+
+end w_arith.E.SubmoduleLimitModel

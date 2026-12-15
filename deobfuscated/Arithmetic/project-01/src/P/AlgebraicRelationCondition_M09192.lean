@@ -1,0 +1,14 @@
+import Mathlib
+import P.ExistsFiniteFieldParameters_M45035
+import P.MulMemLatticeIffSmulEqZero_M52327
+import P.ExistsCountableCompatibleExtension_M87864
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace EllipticFunctionArithmetic.C
+
+theorem algebraic_relation_condition : EllipticFunctionArithmetic.C.intermediate_polynomial_condition_46 :=
+  EllipticFunctionArithmetic.C.algebraic_relation_of_integral_finset EllipticFunctionArithmetic.G.intermediate_field_linear_bound EllipticFunctionArithmetic.C.exists_box_divisor_of_rational_span
+
+end EllipticFunctionArithmetic.C

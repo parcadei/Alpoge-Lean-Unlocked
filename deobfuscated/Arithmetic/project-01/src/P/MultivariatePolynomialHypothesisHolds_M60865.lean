@@ -1,0 +1,13 @@
+import P.PolynomialBoundOfPrimeMatrix_M49230
+import P.MapNeZeroAndDegreeEq_M48601
+import P.EffectiveFormBoundMono_M49431
+import P.EqZeroOfGridVanishing_M61765
+import P.AevalSupportPolynomial_M30436
+import P.PrimeMatrixStatementHolds_M61951
+
+namespace w_arith.FixedDegree_1
+
+theorem multivariate_polynomial_hypothesis_holds_1 : phase_action_mv_polynomial_hypothesis :=
+  polynomial_bound_of_prime_matrix witt_polynomial_support_bound support_weight_ge_bound homogeneous_relation_holds prime_submodule_condition_holds prime_matrix_statement_holds
+
+end w_arith.FixedDegree_1

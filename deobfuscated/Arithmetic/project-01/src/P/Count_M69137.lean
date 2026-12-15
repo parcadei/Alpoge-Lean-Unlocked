@@ -1,0 +1,108 @@
+import P.WeightedFiltrationOfSharpConductor_M57976
+import P.DedekindBoundOfWeightedFiltration_M25021
+import P.ValuationOfSharpConductor_M85171
+import P.DedekindBoundOfConductorFiltration_M39582
+import P.ExistsComputablePhaseBound_M95457
+import P.PolynomialBoundOfExtension_M44764
+import P.DefinableFormulaExistsArrays_M95583
+import P.FiniteConditionOfPolynomialExtension_M12483
+import P.PolynomialBoundOfFiniteBounds_M71788
+import P.FiniteValuationBoundOfConductor_M56016
+import P.AlgHomEqOfSeparablePow_M74334
+import P.ContDiffAtSmulFderivApply_M03705
+import P.FiniteFieldOfSharpConductor_M67520
+import P.FiniteBoundOfSharpConductor_M61339
+import P.TendstoOfFlatValuationTransfer_M63923
+import P.MonotoneChainCompleteOfValuation_M63009
+import P.TranscendenceUnderAlgebraicExtension_M86479
+import P.HeightOneOfSharpConductor_M76767
+import P.AdmissibleWeightValuationBound_M45428
+import P.AdditionFormulaDerivatives_M91868
+import P.PrimeSpecializationOfUniformizer_M24418
+import P.SubfieldOfSharpConductor_M74526
+import P.ValuationSubfieldOfSharpConductor_M92347
+import P.LiftUniqueOfJacobian_M39305
+import P.GeneralTypeOfValuedCoordinates_M49771
+import P.RelativeFunctionFieldIffValuationPatch_M72069
+import P.DefinableOfPrimePresentations_M57036
+import P.ExistsIterateStablePrimeSubset_M75734
+import P.RingRelation_M52016
+import P.Count_M03098
+import P.NormKroneckerEqMul_M33702
+import P.IntegralConditionOfValuationSubalgebra_M24069
+
+open SmoothHypersurfaces_1.EffectiveForm_1
+
+namespace ProjectiveVarieties_1.K
+
+theorem weighted_gauge_construction : C.WeightedGaugeConstruction where
+  gauge := C.weighted_filtration_of_sharp_conductor
+  dedekind_of_filtration := C.dedekind_bound_of_weighted_filtration
+  genus_bound_4 := C.valuation_of_sharp_conductor
+  dedekind_of_filtration_and_valuation := C.dedekind_bound_of_conductor_filtration
+  prime_of_polynomial_data := C.prime_of_sharp_conductor
+  polynomial_criterion := C.polynomial_bound_of_extension_1
+  finite_condition_of_polynomial_data := C.finite_bound_of_polynomial_extension
+  finite_index_criterion_5 := C.finite_condition_of_polynomial_extension
+  polynomial_of_finite_conditions := C.polynomial_bound_of_finite_bounds
+  finite_valuation_of_polynomial_data := C.finite_valuation_bound_of_conductor
+  finite_field_condition_of_polynomial_data_2 := C.finite_field_of_sharp_conductor
+  abs_value_of_polynomial_data := C.absolute_value_bound_of_sharp_conductor
+  finite_field_criterion_5 := C.finite_field_of_sharp_conductor_1
+  finite_number_field_data := C.finite_bound_of_sharp_conductor
+  valuation_of_polynomial_data_1 := C.valuation_bound_of_sharp_conductor
+  monotone_chain_completeness_1 := C.monotone_chain_complete_of_valuation
+  log_bound_of_number_field_data := C.log_bound_of_primitive_code
+  height_one_criterion_2 := C.height_one_of_sharp_conductor
+  ideal_of_log_and_height_one := C.ideal_bound_of_sharp_conductor_1
+  finite_ideal_family := C.ideal_finset_of_sharp_conductor
+  ideal_index_condition := C.ideal_bound_of_sharp_conductor
+  intermediate_field_condition_82 := C.subfield_of_sharp_conductor
+  intermediate_valuation_criterion_3 := C.valuation_subfield_of_sharp_conductor
+  effective := C.polynomial_system_of_conductor
+  inst := C.general_type_of_valued_coordinates
+
+theorem sharp_conductor_hypotheses : C.SharpConductorHypotheses :=
+  have o := padic_complex_valuation_partial_deriv
+  have e := E.effective_height_transfer
+  have l := E.conductor_level_reduction
+  have b := B.radical_properties
+  have permuted_coordinate_valuation_gap := B.arithmetic_atlas_hypotheses
+  have padic_value_prime_zpow := l.ideal_field_condition_2 o e
+  have admissible_polynomial_family_estimate := b.finite_field_condition_10 permuted_coordinate_valuation_gap
+  have ib := b.intermediate_valuation_condition_60 permuted_coordinate_valuation_gap
+  have ge := UniformPoints_1.Top.compatible_threshold_extension_of_integrality (UniformPoints_1.integral_condition_of_valuation_subalgebra SmoothHypersurfaces_1.explicit_bounds.scheme_criterion_1)
+  ⟨permuted_coordinate_valuation_gap, e, padic_value_prime_zpow, l.conductor o e padic_value_prime_zpow (l.core_result o e), l.is_smooth_iff o e, l.intermediate_valuation_condition_42 o e, l.finite_field_condition_11 o e padic_value_prime_zpow,
+    l.number_field_matrix_condition_14 o e (l.number_field_ideal_condition_5 o e), l.number_field_ideal_condition_5 o e, l.computability_condition_14 o e, l.number_field_condition_3 o e, ib, admissible_polynomial_family_estimate, b.finite_prime_condition_9 permuted_coordinate_valuation_gap, b.exists_quotient_derivation_det permuted_coordinate_valuation_gap,
+    b.height_one_condition permuted_coordinate_valuation_gap admissible_polynomial_family_estimate (b.finite_prime_condition_9 permuted_coordinate_valuation_gap) (b.dual_analytic_derivative_bound permuted_coordinate_valuation_gap) (b.matrix_identity permuted_coordinate_valuation_gap (b.finite_submodule_identity permuted_coordinate_valuation_gap ib)) (b.valuation_identity_1 permuted_coordinate_valuation_gap),
+    level_displacement.polynomial_valuation_condition_holds_4 o uniform_dehomogenization_bounds_hold permuted_coordinate_valuation_gap.finite_ring_of_reduction, level_displacement.polynomial_valuation_condition_63 o uniform_dehomogenization_bounds_hold (level_displacement.witt_coordinate_lift_with_extra_var o) permuted_coordinate_valuation_gap.finite_ring_of_reduction,
+    SmoothHypersurfaces_1.radical_properties.traceDual o.height_one_condition_4, SmoothHypersurfaces_1.valuation_hull_hypotheses.hull SmoothHypersurfaces_1.valuation_hull_hypotheses.structural_compatibility, ge.1, ge.2.2⟩
+
+theorem polynomial_extension_axioms : C.PolynomialExtensionAxioms :=
+  have f := E.effective_level_hypotheses
+  have l := E.conductor_level_reduction
+  ⟨f, l.auxiliary_polynomial_condition_5 f, l.polynomial_family_condition_6 f, l.multivariate_polynomial_condition_23 f (l.auxiliary_polynomial_condition_5 f) (l.polynomial_family_condition_6 f)⟩
+
+theorem dedekind_extension_condition_holds_5 : eventually_bounded_parameters_uniformly :=
+  interfield_of_core_hypotheses E.effective_height_transfer.sized E.effective_height_transfer.finite_valuation_condition_30 (analytic_of_regularity w_arith.dyadic_derivation_condition.global_valuation_condition_holds SmoothHypersurfaces_1.explicit_bounds.compactness)
+
+theorem dedekind_place_condition_holds : primitive_recursive_relation_height_bound := valuation_of_dedekind_polynomial matrix_submodule_of_algebra_and_matrix continuous_of_matrix_condition (polynomial_bound_of_arithmetic_condition_1 continuous_of_matrix_condition) (valuation_of_abs_finite E.effective_height_transfer.finite_abs_value_condition) w_arith.FieldPointFunctor.arithmetic_polynomial_principle
+
+end ProjectiveVarieties_1.K
+
+namespace ProjectiveVarieties_1.ExtensionData
+
+theorem exists_taylor_dominance : polynomial_jet_compatibility :=
+  have z := SmoothHypersurfaces_1.explicit_bounds
+  K.ParameterIdentities.polynomial_jet_compatibility_add padic_complex_valuation_partial_deriv E.effective_height_transfer E.effective_level_hypotheses E.conductor_level_reduction (irreducible_of_reduction_atlas padic_complex_valuation_partial_deriv) (radical_derivation_hypotheses.exists_semisimple_nilpotent_decomposition padic_complex_valuation_partial_deriv.matrix_action_on_polynomial)
+    (radical_derivation_hypotheses.submodule_valuation_of_radical padic_complex_valuation_partial_deriv.toRadicalModuleHypotheses padic_complex_valuation_partial_deriv.polynomial_continuity_7) ⟨rational_matrix_bound_zero, analytic_differential_of_ideal_conditions SmoothHypersurfaces_1.radical_properties (atlas_reduction.prime_ideal_of_polynomial_conditions z.continuous_polynomial_condition_33
+      (w_arith.Hyperbolic_1.model_lifting_principles_1.polynomial_differential_data z.analytic_measure_law z.local_trivialization_of_constant_fibers)) radical_ideal_criterion radical_properties,
+      point_subgroup_of_valuation_conditions SmoothHypersurfaces_1.radical_properties ProjectiveVarieties_1.valuation_axioms_hold.1 (SmoothHypersurfaces_1.centralizes_rational_vector.continuity_of_analytic_condition SmoothHypersurfaces_1.centralizes_rational_vector.analytic_derivative_closure_properties) ProjectiveVarieties_1.valuation_axioms_hold.2 radical_ideal_criterion radical_properties, K.dedekind_extension_condition_holds_5⟩
+    uniform_bound_at_transcendental_place.1 K.absolute_valuation_condition_holds K.dedekind_place_condition_holds B.arithmetic_atlas_hypotheses.ideal_condition_of_weight_cut B.arithmetic_atlas_hypotheses.exists_bihomogeneous_coordinates F.ring_relation
+
+theorem projective_valuation_criterion : FieldCase_1.projective_valuation_matrix_condition := (F.arithmetic_growth_of_auxiliary_bounds B.arithmetic_atlas_hypotheses.exists_bihomogeneous_coordinates F.ring_relation).2.2
+  (K.GeneralPosition_1.polynomial_system_of_valuation_bounds K.sharp_conductor_hypotheses K.polynomial_extension_axioms K.weighted_gauge_construction (E.conductor_level_reduction.search E.effective_level_hypotheses) B.valuation_condition_of_geometric_reduction K.absolute_valuation_condition_holds K.dedekind_extension_condition_holds_5 K.dedekind_place_condition_holds)
+
+theorem count_1 : GeneralTypeCase_1.Count_1 := (G.arithmetic_growth_of_auxiliary_bounds K.valued_polynomial_conditions K.valuation_chart_hypotheses).1 projective_valuation_criterion
+
+end ProjectiveVarieties_1.ExtensionData

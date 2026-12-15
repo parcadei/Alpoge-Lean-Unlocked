@@ -1,0 +1,121 @@
+import P.ModelLiftingPrinciples_M72559
+import P.ModelLiftingPrinciples_M34809
+import P.GrowthExponentUnique_M86971
+import P.PlaneInterpolationBound_M38612
+import P.ComparisonBoundConditionHolds_M71609
+import P.WeierstrassCoefficientsOfFrame_M68047
+import P.NonsingularCoordinateInjective_M61804
+import P.IndexedCoordinateData_M13342
+import P.PermEqOfLtIff_M85131
+import P.NormRootLeOfEvalCoeffBounds_M97366
+import P.ExpNatMulAddTwoPi_M99895
+import P.ContinuousPolynomialEstimate_M92103
+import P.IsCoveringMapOnSeparableRoots_M66041
+import P.ValuationComparisonOfLinearForms_M84013
+import P.ContinuousComplexMk_M67117
+import P.EventuallyBallSubsetRectangle_M98078
+import P.ContinuousHorizontalLine_M95010
+import P.WeightedScaleEval_M80797
+import P.IsOpenMeromorphicDomain_M03039
+import P.ProjectionIsCoveringMap_M05061
+import P.MonotoneSubadditivePullback_M15196
+import P.ListProductAppend_M40662
+import P.EventuallyPrescribedLocalFactors_M72539
+import P.EventuallyPrescribedLocalFactors_M13123
+import P.FinitePolynomialReduction_M05039
+import P.AnalyticOrderUnique_M10620
+import P.ContinuityOnFiniteConfiguration_M50437
+import P.SumPullbackEqOfBilinearFormEq_M95357
+import P.PolynomialContinuityResult_M39730
+import P.NotClosedOfNotClosed_M09283
+import P.ComplexContinuityCondition_M64677
+import P.PolynomialContinuityCondition_M81530
+import P.EventuallySmallCircles_M20107
+import P.EventuallySmallCircles_M49576
+import P.AnalyticContinuityCriterion_M79988
+import P.GrowthExponentUnique_M95831
+
+namespace w_arith.PolynomialLinearAlgebra_1.BoxMeasureSpace
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  real_spec := real_continuity_estimate
+  geometric_matrix_result := comparison_bound_condition_holds
+  analytic_continuity_eq_1 := analytic_differential_estimate
+  polynomial_finset_eq_1 := finite_polynomial_bound_5
+  indexed_block_matrix := indexed_coordinate_data
+  finite_index_eq_3 := finite_coordinate_continuity_1
+  analytic_fin_spec := analytic_derivative_estimate_2
+  nested := polynomial_continuity_bound_2
+  infinity := continuous_polynomial_estimate_1
+  complex_real_eq := differential_continuity_estimate
+  continuous_polynomial_eq := uniform_arithmetic_estimate_holds
+  polynomial_continuity_spec := polynomial_continuity_criterion
+  polynomial_continuity_6 := continuous_polynomial_bound_6
+  continuous_polynomial_law := polynomial_continuity_principle
+  valued_polynomial_data := valued_ring_property
+  continuous_polynomial_of_radial_contraction := multivariate_continuity_estimate
+  real_continuity := real_continuity_bound
+  filter_continuity := filter_continuity_criterion
+  polynomial_property := finite_polynomial_estimate_2
+  continuous_finset_eq := finite_family_continuity
+  finite_index_condition_6 := continuous_finite_set_condition
+  residue_fiber_index := finite_polynomial_reduction
+  polynomial_finset_spec := polynomial_finset_bound_1
+  finite_continuity_eq := continuity_on_finite_configuration
+  generated_cotangent_of_homogeneous_system := arithmetic_differential_estimate
+  separated := polynomial_continuity_result
+  finite_index_law := auxiliary_estimate_holds
+  continuity_eq := complex_continuity_condition_1
+  polynomial_continuity_11 := polynomial_continuity_condition_7
+  continuous_map_condition_3 := continuous_polynomial_family_1
+  complex_identity := analytic_continuation_condition_33
+  analytic_property := analytic_continuity_criterion_3
+  log_continuity := logarithmic_continuity_condition_1
+
+theorem analytic_fin_spec : analytic_splitting_after_power_substitution := model_lifting_principles_1.analytic_fin_spec model_lifting_principles_1.analytic_continuity_eq_1
+
+theorem continuous_polynomial_of_radial_contraction (exists_bihomogeneous_coordinates : EquivariantRadialContraction) : analytic_order_by_discriminant_vanishing :=
+  model_lifting_principles_1.continuous_polynomial_of_radial_contraction exists_bihomogeneous_coordinates (model_lifting_principles_1.complex_real_eq model_lifting_principles_1.analytic_continuity_eq_1 (model_lifting_principles_1.infinity model_lifting_principles_1.analytic_continuity_eq_1))
+
+theorem continuity_of_equivariant_radial_contraction (exists_bihomogeneous_coordinates : EquivariantRadialContraction) : continuity_condition_2 := by
+  have real_spec : commute_and_diagonal_germ := model_lifting_principles_1.real_spec Order.model_lifting_principles_1.group_condition_2
+  have geometric_matrix_result : dedekind_prime_ideal_condition_2 := model_lifting_principles_1.geometric_matrix_result Order.model_lifting_principles_1.finite_index_condition_8 Order.model_lifting_principles_1.finite_coordinate_condition_6
+  have analytic_continuity_eq_1 : analytic_differentiation_condition := model_lifting_principles_1.analytic_continuity_eq_1
+  have polynomial_finset_eq_1 : analytic_function_condition_3 := model_lifting_principles_1.polynomial_finset_eq_1 geometric_matrix_result analytic_continuity_eq_1
+  have indexed_block_matrix : IndexedCoordinateData := model_lifting_principles_1.indexed_block_matrix
+  have finite_index_eq_3 : rotating_roots_preserve_coloring := model_lifting_principles_1.finite_index_eq_3
+  have analytic_fin_spec : analytic_splitting_after_power_substitution := model_lifting_principles_1.analytic_fin_spec analytic_continuity_eq_1
+  have nested : differentiability_condition_4 := model_lifting_principles_1.nested real_spec analytic_continuity_eq_1 indexed_block_matrix finite_index_eq_3
+  have infinity : analytic_derivative_condition_9 := model_lifting_principles_1.infinity analytic_continuity_eq_1
+  have complex_real_eq : IndexedResidueComparison := model_lifting_principles_1.complex_real_eq analytic_continuity_eq_1 infinity
+  have continuous_polynomial_eq : frame_nonempty_of_pos := model_lifting_principles_1.continuous_polynomial_eq infinity complex_real_eq
+  have polynomial_continuity_spec : small_range_local_constancy := model_lifting_principles_1.polynomial_continuity_spec complex_real_eq
+  have polynomial_continuity_6 : same_cycle_connected_component := model_lifting_principles_1.polynomial_continuity_6 complex_real_eq polynomial_continuity_spec
+  have continuous_polynomial_law : exists_locally_constant_label_extension := model_lifting_principles_1.continuous_polynomial_law complex_real_eq polynomial_continuity_spec
+  have valued_polynomial_data : divisor_space_polynomial_system_condition := model_lifting_principles_1.valued_polynomial_data analytic_continuity_eq_1
+  have real_continuity : prime_power_window_differential_condition := model_lifting_principles_1.real_continuity
+  have filter_continuity : subadditive_functional_transfer := model_lifting_principles_1.filter_continuity
+  have polynomial_property : analytic_extension_condition_5 := model_lifting_principles_1.polynomial_property FiniteGroupBounds.group_bound_data complex_real_eq polynomial_continuity_spec polynomial_continuity_6
+  have continuous_finset_eq : analytic_differential_condition_1 := model_lifting_principles_1.continuous_finset_eq FiniteGroupBounds.group_bound_data complex_real_eq polynomial_continuity_spec
+  have finite_index_condition_6 : analytic_differentiability_condition_7 := model_lifting_principles_1.finite_index_condition_6 FiniteGroupBounds.group_bound_data Order.model_lifting_principles_1.group_condition_2 continuous_finset_eq
+  have residue_fiber_index : differential_extension_condition := model_lifting_principles_1.residue_fiber_index analytic_continuity_eq_1 complex_real_eq valued_polynomial_data
+  have polynomial_finset_spec : analytic_growth_estimate_2 := model_lifting_principles_1.polynomial_finset_spec FiniteGroupBounds.group_bound_data analytic_continuity_eq_1 complex_real_eq polynomial_continuity_spec polynomial_continuity_6
+  have finite_continuity_eq : analytic_derivative_bound_1 := model_lifting_principles_1.finite_continuity_eq indexed_block_matrix
+  have generated_cotangent_of_homogeneous_system : analytic_regularity_hypothesis_2 := model_lifting_principles_1.generated_cotangent_of_homogeneous_system complex_real_eq
+  have separated : dis_100 := model_lifting_principles_1.separated
+    FiniteGroupBounds.group_bound_data analytic_continuity_eq_1 complex_real_eq polynomial_continuity_spec polynomial_continuity_6 continuous_polynomial_law generated_cotangent_of_homogeneous_system
+  have finite_index_law : analytic_derivative_comparison := model_lifting_principles_1.finite_index_law FiniteGroupBounds.group_bound_data polynomial_finset_spec separated
+  have continuity_eq : analytic_derivative_extension := model_lifting_principles_1.continuity_eq
+    FiniteGroupBounds.group_bound_data real_spec valued_polynomial_data real_continuity continuous_finset_eq residue_fiber_index polynomial_finset_spec finite_continuity_eq
+  have polynomial_continuity_11 : analytic_derivative_identity_1 := model_lifting_principles_1.polynomial_continuity_11 analytic_continuity_eq_1 real_continuity (FiltrationBreakpoints.polynomial_and_valuation_bounds exists_bihomogeneous_coordinates).topological_group_condition (FiltrationBreakpoints.polynomial_and_valuation_bounds exists_bihomogeneous_coordinates).family continuity_eq
+  have continuous_map_condition_3 : analytic_regularity_5 := model_lifting_principles_1.continuous_map_condition_3
+    real_spec analytic_continuity_eq_1 indexed_block_matrix finite_index_eq_3 valued_polynomial_data real_continuity residue_fiber_index polynomial_finset_spec finite_continuity_eq finite_index_law
+  have complex_identity : differentiability_condition_3 := model_lifting_principles_1.complex_identity
+    FiniteGroupBounds.group_bound_data real_spec analytic_fin_spec nested valued_polynomial_data real_continuity residue_fiber_index polynomial_finset_spec
+  have analytic_property : analytic_derivative_regular := model_lifting_principles_1.analytic_property
+    valued_polynomial_data real_continuity continuity_eq polynomial_continuity_11 continuous_map_condition_3 complex_identity
+  have log_continuity : analytic_continuity_bound := model_lifting_principles_1.log_continuity
+    polynomial_finset_eq_1 continuous_polynomial_eq polynomial_property filter_continuity finite_index_condition_6 analytic_property
+  exact continuity_of_monotone_normalization polynomial_finset_eq_1 continuous_polynomial_eq polynomial_property filter_continuity finite_index_condition_6 analytic_property log_continuity
+
+end w_arith.PolynomialLinearAlgebra_1.BoxMeasureSpace

@@ -1,0 +1,17 @@
+module
+public import P.AevalVarsEqMap_M98018
+public import P.IntegralPolynomialCriterion_M94094
+public import P.DualMatrixCriterion_M04757
+public import P.TotalDegreePderivAddOneLe_M92665
+
+@[expose] public section
+
+noncomputable section
+
+namespace w_arith.AbelianHeights_1.GradedOperatorExpansion
+
+public theorem local_relation_le : local_relation_bound :=
+  local_relation_bound.local_relation_bound_of_integrality local_relation_bound.integral_polynomial_criterion_8 local_relation_bound.dual_matrix_criterion
+    local_relation_bound.polynomial_auxiliary_condition_3
+
+end w_arith.AbelianHeights_1.GradedOperatorExpansion

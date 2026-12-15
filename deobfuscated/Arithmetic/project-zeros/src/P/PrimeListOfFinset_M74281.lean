@@ -1,0 +1,13 @@
+module
+
+public import P.ExistsTeichmullerExpansionModPow_M89365
+public import P.LocalPrimeConditionOfGluing_M26387
+
+@[expose] public section
+
+noncomputable section
+namespace ExtendedRiemannHypothesis_1.PrimeReduction_3.ExactFibreBounds.discriminant_error_bound
+
+def prime_list_of_finset : Prop := exists_teichmuller_expansion_mod_pow → prime_family_condition_4
+
+end ExtendedRiemannHypothesis_1.PrimeReduction_3.ExactFibreBounds.discriminant_error_bound

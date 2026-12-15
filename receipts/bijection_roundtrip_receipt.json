@@ -1,0 +1,16 @@
+{
+  "lean_toolchain": "leanprover/lean4:v4.34.1",
+  "mathlib_rev": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "files_total": 100481,
+  "files_ok": 100481,
+  "distinct_ident_mappings": 282309,
+  "distinct_module_mappings": 35420,
+  "import_rewrites": 272067,
+  "ident_rewrites": 16196203,
+  "residual_obf_tokens": 0,
+  "roundtrip_byte_failures": 0,
+  "status": "PASS",
+  "statement_files_verbatim": 53,
+  "total_files_unchanged_bytes": 84,
+  "verbatim_scope_note": "53 unchanged statement-file copies across the 15 projects (41 distinct conjectures); 84 total .lean files have identical bytes before and after mapping when including 31 files without scrambled tokens."
+}

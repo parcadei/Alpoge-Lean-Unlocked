@@ -1,0 +1,58 @@
+import P.ValuationGrowthOfAuxiliaryBounds_M15194
+import P.ValuationBoundOfGrowthDuality_M43305
+import P.ThetaRelationsOfBase_M77754
+import P.AbsoluteValueBoundOfPolynomialConditio_M48619
+import P.ConePolynomialInterpolation_M12923
+import P.FiniteDimensionalReduction_M53771
+import P.ExistsFinsuppFinitePlaceExponents_M72071
+import P.HeightOnePlaceBound_M25446
+
+namespace w_arith.ValuedFieldExtensions_5
+
+open valued_extension_condition SmoothCenterResolutionWithNormalizedGap
+
+theorem ring_expr_equivariant_radial_contraction : RingExpr.EquivariantRadialContraction :=
+  RingExpr.exists_bihomogeneous_coordinates exists_map_of_projective_relations.valuation_group_data exists_map_of_projective_relations.transcendental_place_valuation (pointwise_stabilizer_1.exists_bihomogeneous_coordinates exists_map_of_projective_relations) absolute_value_extension_laws
+    (ValuativeSubspaces.dedekind_arithmetic_condition.done exists_map_of_projective_relations.valuation_group_data exists_map_of_projective_relations.has_100 exists_map_of_projective_relations.transcendental_place_valuation)
+
+theorem equivariant_radial_contraction_holds : IntegralZeroSetBounds.EquivariantRadialContraction := IntegralZeroSetBounds.exists_bihomogeneous_coordinates exists_map_of_projective_relations.has_100 exists_map_of_projective_relations.place_algebra_condition (pointwise_stabilizer_1.exists_bihomogeneous_coordinates exists_map_of_projective_relations)
+
+theorem finite_of_valuation_degree_bound (s : respects_degree_bound.padic_complex_valuation_condition) : lower_bound_of_linear_form_bounds :=
+  ValuedSubspaces.AdmissibleScale.done exists_map_of_projective_relations (discriminant_error_bound.done exists_map_of_projective_relations) s valuation_submodule_group_conditions.1 valuation_submodule_group_conditions.2.1 valuation_submodule_group_conditions.2.2
+
+theorem absolute_value_bound_of_ideal_bound (f : lower_bound_of_linear_form_bounds) (d : ideal_bound_condition_2) : number_field_absolute_value_bound_4 :=
+  have v := pointwise_stabilizer_1.exists_bihomogeneous_coordinates exists_map_of_projective_relations
+  absolute_value_bound_of_polynomial_condition_1 exists_map_of_projective_relations.has_100 v d (Data_1.AdmissibleScale.done exists_map_of_projective_relations (IntermediateFieldIndependence_2.Variants_1.done IntermediateFieldIndependence_2.auxiliary_polynomial_bounds_pow).2.2.1 v absolute_value_extension_laws ring_expr_equivariant_radial_contraction
+    equivariant_radial_contraction_holds (Loc.valuation_bound_of_growth_duality (Loc.growth_duality_hypotheses_of_size_bounds exists_map_of_projective_relations (discriminant_error_bound.done exists_map_of_projective_relations) v)) f)
+
+open Data_1 in
+theorem ideal_multiplicity_le : Data_1.cone_system_linear_height_bound :=
+  have v := pointwise_stabilizer_1.exists_bihomogeneous_coordinates exists_map_of_projective_relations
+  have re := polynomial_elimination_condition_holds exists_map_of_projective_relations.has_100 v.relation_of_nonmembership
+  have chart_linear_comp_eq_transition := intermediate_valuation_law_1 exists_map_of_projective_relations.has_100 v.valuation_compatibility_16 re (absolute_value_restriction_law exists_map_of_projective_relations.has_100 v re)
+    (absolute_value_comparison_law exists_map_of_projective_relations.has_100 v v.absolute_value_compatibility_18 (absolute_value_extension_law v.poly) re)
+  have en := real_absolute_value_estimate exists_map_of_projective_relations.has_100 v.relation_of_nonmembership
+  have exists_injective_matrix_extension := height_sum_condition_holds v.valuation_compatibility_16 absolute_value_extension_laws
+  have exists_uniform_exponent_for_matrix_coefficients := global_height_condition_of_filtration exists_map_of_projective_relations.has_100 v.relation_of_nonmembership ring_expr_equivariant_radial_contraction.exists_complementary_rank_minor
+  global_absolute_value_criterion_holds absolute_value_extension_laws ring_expr_equivariant_radial_contraction.exists_complementary_rank_minor chart_linear_comp_eq_transition en exists_injective_matrix_extension (number_field_absolute_value_principle absolute_value_extension_laws exists_injective_matrix_extension) exists_uniform_exponent_for_matrix_coefficients
+    (generator_index ring_expr_equivariant_radial_contraction equivariant_radial_contraction_holds en (nonnegative_absolute_value_estimate ring_expr_equivariant_radial_contraction (global_height_condition_holds ring_expr_equivariant_radial_contraction)) exists_uniform_exponent_for_matrix_coefficients)
+
+open ConePolynomialSystem in
+theorem height_one_of_absolute_value_bound (g : ConePolynomialSystem.ValuationGrowthHypotheses) (p : ∀ g, 2 ≤ g → SmoothCurve_1.sharp_mordell_conjecture_for_genus g) (b : number_field_absolute_value_bound_4) : ConePolynomialSystem.curve_estimate_shift_by_log_norms :=
+  have tr := number_field_abs_value_estimate g.has_100 g.val g.extend_absolute_value.eq local_norm_condition_of_archimedean_bound
+  have lo := valued_cone_place_bound g.place (absolute_value_integrality g.val g.valuation_finset_condition_2 tr)
+    (absolute_value_of_subextension g.val (annulus_decay_of_witt_growth_and_angle g.val tr (number_field_absolute_value_law_holds g.has_100 g.val) intermediate_ring_property) complex_integral_bound) absolute_value_restriction_1 (exists_uniform_place_bound_3 g.place)
+    (local_bound_of_norm_estimates_holds g.has_100 g.extend_absolute_value.eq (subfield_absolute_value_1 g.has_100 g.val) arithmetic_absolute_value)
+  have mul_idempotent_both := scheme_property_of_intermediate_field g.scheme_absolute_value_data
+  have tendsto_coeff_sum_smul := ring_property_of_valuation g.has_100 g.place g.scheme_absolute_value_data g.place_condition_1 g.exists_galois_extension_of_solution g.number_field_abs_value_condition_3 g.submodule_independence_1 g.finite_submodule_data g.number_field_extension_condition_157 mul_idempotent_both
+  have ex := scheme_property_of_subfield g.scheme_absolute_value_data g.place
+  lattice_convolution_bound g.place g.scheme_valuation_property_1 (scheme_criterion g.has_100 g.scheme_absolute_value_data g.place_condition_1 g.field_algebra_condition_17 mul_idempotent_both) tendsto_coeff_sum_smul
+    (intermediate_field_degree_condition_holds g.scheme_absolute_value_data g.place_condition_1 g.exists_galois_extension_of_solution g.submodule_independence_1 g.scheme_polynomial_condition g.tower_1) (Scheme.cone_polynomial_interpolation g.scheme_absolute_value_data g.has_100) ex
+    (core_hypothesis_holds_4 g.change g.place lo tendsto_coeff_sum_smul ex) ideal_multiplicity_le p b
+
+theorem height_one_bounds_of_ideal_bound (k : Scheme.Ari_101) (w : SmoothCurve_1.curve_base_change_condition) (p : ∀ g, 2 ≤ g → SmoothCurve_1.sharp_mordell_conjecture_for_genus g)
+    (s : respects_degree_bound.padic_complex_valuation_condition) (d : ideal_bound_condition_2) : dedekind_field_condition_6 ∧ weighted_log_norm_discriminant_estimate :=
+  have m := height_one_of_absolute_value_bound (valuation_growth_of_auxiliary_bounds k w) p (absolute_value_bound_of_ideal_bound (finite_of_valuation_degree_bound s) d)
+  ⟨ConePolynomialSystem.height_one_bound_of_local_bound m, ConePolynomialSystem.height_one_of_field_condition m (affine_local_scheme_criterion k w)⟩
+
+end w_arith.ValuedFieldExtensions_5

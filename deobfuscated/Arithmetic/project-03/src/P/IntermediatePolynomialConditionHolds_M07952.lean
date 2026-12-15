@@ -1,0 +1,17 @@
+module
+public import P.AevalProductMulPow_M72339
+public import P.AevalScaledAlgebraMapOfHomogeneous_M28587
+public import P.ComplexMatrixBound_M13320
+public import P.IntermediatePolynomialOfFiniteSize_M27648
+
+@[expose] public section
+
+namespace w_arith.AbelianHeights_1
+
+theorem intermediate_polynomial_condition_holds_5 : eventual_level_conditions_at_multiples_of_four := intermediate_polynomial_of_complex_matrix complex_matrix_bound_3
+
+theorem exists_divisible_level_uniform_real_growth : uniform_real_growth_on_level_multiples :=
+  number_field_matrix_of_polynomial_conditions (finite_matrix_of_complex_matrix complex_matrix_bound_3)
+    (polynomial_condition_of_intermediate_field intermediate_polynomial_condition_holds_5)
+
+end w_arith.AbelianHeights_1

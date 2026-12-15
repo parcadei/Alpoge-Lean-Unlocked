@@ -1,0 +1,6 @@
+import P.IsTermGroupedCoefficients_M97021
+import P.CurvePointVanishingOfFiberHypotheses_M64646
+import P.PairingBoundOfGeometricDecay_M50220
+
+theorem CoreConstructions.polynomial_criterion_of_valuation_reduction : ArithmeticDifferential.FiniteScaleHypotheses → finite_scale_index.integral_extension_absolute_height_bound ∧ finite_scale_index.polynomial_degree_condition_1 := fun h =>
+  ⟨BasicConstructions.box_divisibility_of_separation (CoreConstructions.theta_system_admissible h), BasicConstructions.is_term_grouped_coefficients (CoreConstructions.theta_system_admissible h)⟩

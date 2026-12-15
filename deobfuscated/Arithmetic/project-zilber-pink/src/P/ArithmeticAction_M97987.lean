@@ -1,0 +1,23 @@
+import P.ExistsRealInvertibleIntertwiner_M42178
+import P.ExistsExponentialCountingParameters_M95184
+import P.ExistsBaseCoordinatesOfGaloisStableLin_M69505
+import P.AlgebraicAdjoinOfDimensionGap_M06903
+import P.SumMulVecSmul_M27221
+import P.MatrixMulActionEqCompApply_M87801
+import P.HomogeneousVanishingBound_M68019
+import P.IsIntegralOfPrimeLocalTests_M87970
+import P.GermValueMul_M71076
+
+set_option autoImplicit false
+namespace differential_continuity_condition.local_derivation_condition
+open PairedCoreConstructions
+
+theorem arithmeticAction_1 : complex_tuple_arithmetic_condition := AdmissibleSubobjectAction.upper_half_plane_action_of_period_eq (coefficient_norm_of_paired_core ⟨⟩)
+theorem filtered_independent_frame : matrix_norm_bound_1 := matrix_norm_bound_1.matrix_norm_bound_of_irreducible_chart ⟨coefficient_norm_of_paired_core ⟨⟩, nondegenerate_matrix_conditions_of_core ⟨⟩, mv_polynomial_matrix_of_core ⟨⟩, binary_relation_polynomials_of_paired_core ⟨⟩, lie_comparison_of_paired_core ⟨⟩, binary_map_property_of_paired_core ⟨⟩, polynomial_relation_of_paired_core_1 ⟨⟩,
+  SiegelGeometry.multivariate_polynomial_condition_holds_4, arithmeticAction_1⟩
+theorem matrix_norm_bound_of_independence : rational_box_matrix_norm_bound := rational_box_matrix_norm_bound.matrix_norm_bound_of_independence arithmeticAction_1 (coefficient_norm_of_paired_core ⟨⟩) (binary_map_property_of_paired_core ⟨⟩) (polynomial_relation_of_paired_core_1 ⟨⟩) (dependence_and_separation_of_paired_core ⟨⟩) (analytic_independence_of_paired_core_1 ⟨⟩)
+theorem prime_specialization_of_uniformizer : Quantitative_1 := FermionicVacuumRelations.shafarevich_finiteness_of_radical_derivation (is_regular_within_at.sum_mul_vec_smul (siegel_differential_condition_of_core ⟨⟩)) filtered_independent_frame matrix_norm_bound_of_independence matrix_descent_1.isi_100
+theorem logarithmic_size_estimate : siegel_action_translation_condition := prime_valuation_condition_2.statement_proved_2 (coefficient_norm_of_paired_core ⟨⟩) arithmeticAction_1 (exists_graph_coordinates_intertwining.statement_proved_2 (coefficient_norm_of_paired_core ⟨⟩) (fixed_subfield_of_paired_core ⟨⟩))
+theorem admissible_matrix_height_bound_and_comparison : matrix_differential_hypothesis_1 := ⟨prime_specialization_of_uniformizer, logarithmic_size_estimate⟩
+
+end differential_continuity_condition.local_derivation_condition

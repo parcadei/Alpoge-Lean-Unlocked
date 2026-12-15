@@ -1,0 +1,2 @@
+'ExtendedRiemannHypothesisProofB.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExtendedRiemannHypothesisProofB.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,37 @@
+import P.FieldExtensionOfAnalyticCoordinates_M85789
+import P.DedekindOfValuationIndependence_M91356
+import P.LaurentMapSingle_M28337
+import P.DedekindNumberFieldCriterion_M84581
+import P.GeometricReductionOfSzpiro_M68787
+import P.NumberFieldAbsoluteValueCriterion_M00950
+import P.DedekindPlaceConditionHolds_M72581
+import P.SpecializationOrSwapOfOrderOne_M46098
+import P.IdealFactorizationCondition_M98281
+import P.FiniteDimensionalOfFiniteOrders_M03501
+import P.ExistsCompositeLaurentValuation_M65487
+import P.AbsoluteValueExtensionLaws_M40726
+import P.DedekindNumberFieldBound_M27035
+import P.IsUnitIffFinitePlaceEqOne_M85660
+import P.OrderAlgebraMapEqZero_M26786
+import P.IsIntegralIffMemAddClosure_M95463
+import P.CoefficientsEqZeroOfSumMem_M41344
+
+namespace w_arith.PolynomialLinearAlgebra_1.Field
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  closure := field_extension_of_analytic_coordinates
+  regular := polynomial_property_of_differentiability
+  number_field_condition_5 := number_field_absolute_value_criterion_1
+  absolute_value_extension_laws := absolute_value_extension_laws_1
+  dedekind_condition_6 := dedekind_number_field_condition_32
+  card_mul_error_le := dedekind_number_field_criterion_11
+  pointwise_stabilizer_1 := geometric_reduction_of_szpiro
+  dimension := dedekind_of_valuation_independence
+  exists_theta_mem_mul_with_smul_identity := ideal_factorization_condition_8
+  parameter := ideal_factorization_theorem
+  expansion := dedekind_number_field_estimate_2
+  model := dedekind_place_condition_holds_1
+  uniform_bound_of_projective_generators_1 := dedekind_number_field_criterion_4
+  dedekind_number_field_condition_15 := dedekind_number_field_bound_6
+
+end w_arith.PolynomialLinearAlgebra_1.Field

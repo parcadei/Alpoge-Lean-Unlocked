@@ -1,0 +1,14 @@
+module
+public import P.DirectionalValuationBoundOfTop_M28809
+public import P.HeightOnePrimeEstimate_M90969
+public import P.ValuationGroupConditionHolds_M98676
+public import P.ExistsPolynomialCommonDenominator_M09260
+
+@[expose] public section
+
+namespace w_arith.AbelianHeights_1.Neron_1
+
+public theorem affine_function_field_property : affine_function_field_condition :=
+  affine_function_field_condition.directional_valuation_bound_of_top affine_function_field_condition.height_one_prime_estimate_10 affine_function_field_condition.valuation_group_condition_holds affine_function_field_condition.number_field_intermediate_extension_1
+
+end w_arith.AbelianHeights_1.Neron_1

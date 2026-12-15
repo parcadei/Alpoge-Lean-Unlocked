@@ -1,0 +1,22 @@
+module
+public import P.IntermediateFieldConditionHolds_M56805
+public import P.ExistsHomogeneousRelation_M34213
+public import P.NumberFieldExtensionConditionHolds_M32410
+public import P.MultidegreeRename_M55728
+public import P.MulLePrimePowerWindow_M00919
+public import P.HeightZero_M11140
+public import P.AlgOfSizeMono_M78763
+public import P.EffectiveFormBoundMono_M75228
+public import P.EffectiveFormBoundMono_M12467
+public import P.ExistsChartForParameterFiber_M74435
+
+@[expose] public section
+
+namespace w_arith.V.EffectiveHeightBounds.exponential_integrability_inequality
+
+theorem field_lifting_and_degree : section_frame_intermediate_field_condition ∧ subfield_descent_condition ∧ intermediate_field_condition_of_lift ∧ arithmetic_subfield_condition_1 ∧ intermediate_number_field_condition ∧ intermediate_number_field_generator_bound ∧
+    algebraic_bound_lifting ∧ number_field_extension_property_1 ∧ section_frame_number_field_adjoin_condition ∧ exists_section_with_wronskian_product_bounds :=
+  ⟨intermediate_field_condition_holds_4, subfield_descent_1, number_field_extension_condition_holds_11, number_field_specialization_bound_2, intermediate_number_field_1, number_field_generator_estimate, algebraic_bound_lifting_holds,
+    intermediate_field_degree_estimate, number_field_intermediate_result, subfield_degree_condition_holds_1⟩
+
+end w_arith.V.EffectiveHeightBounds.exponential_integrability_inequality

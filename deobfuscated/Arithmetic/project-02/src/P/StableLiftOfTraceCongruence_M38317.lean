@@ -1,0 +1,14 @@
+module
+public import P.AevalSubstitution_M45523
+public import P.AbsIntCastLe_M60546
+public import P.AevalScaledAlgebraMapOfHomogeneous_M78791
+public import P.ResidueCongrMul_M48459
+
+@[expose] public section
+
+namespace w_arith.Variants_1.PrimeFamilyCompatibility.DifferentialMatrixModel
+
+theorem stable_lift_of_trace_congruence : w_arith.V.CoprimeSumHypotheses.arithmetic_polynomial_of_siegel_step :=
+  w_arith.V.CoprimeSumHypotheses.arithmetic_condition_of_tangent_rank number_field_polynomial_condition_holds_12 arithmetic_polynomial_condition_proved tangent_finrank_eq_trdeg
+
+end w_arith.Variants_1.PrimeFamilyCompatibility.DifferentialMatrixModel

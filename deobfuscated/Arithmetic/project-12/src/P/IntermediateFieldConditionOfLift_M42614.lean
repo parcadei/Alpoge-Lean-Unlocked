@@ -1,0 +1,21 @@
+module
+public import P.NumberFieldExtensionConditionProved_M37512
+public import P.AevalMatrixDet_M62920
+public import P.EffectiveFormBoundMono_M23526
+public import P.EffectiveFormBoundMono_M89437
+public import P.AlgOfSizeMono_M62263
+public import P.ValEqHomOfMem_M96831
+public import P.ExistsAlgebraicallyClosedLift_M24542
+public import P.ValEqHomOfMem_M53488
+public import P.EffectiveFormBoundMono_M45659
+
+@[expose] public section
+
+namespace w_arith.V.EffectiveForm_1.Field
+open w_arith.Variants_1.residue_model_polynomial_vector_condition.Field.SiegelGeneratorStep
+
+theorem intermediate_field_condition_of_lift_1 : coset_growth_of_vojta_and_lift :=
+  number_field_extension_criterion_13 number_field_extension_condition_proved number_field_embedding_condition_holds_2 finite_field_theorem finite_family_theorem_1 polynomial_operator_theorem number_field_descent_condition_holds number_field_base_change_condition_holds
+    effective_approximation_of_vojta
+
+end w_arith.V.EffectiveForm_1.Field

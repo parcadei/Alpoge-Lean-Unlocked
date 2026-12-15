@@ -1,0 +1,110 @@
+import P.MatrixImplicationChain_M24358
+import P.FiniteMatrixSubspaceProperty_M63820
+import P.ValuationOfLieReduction_M18732
+import P.DistLeOfRareResidueError_M72390
+import P.MatrixBoundsOfEntrywiseApprox_M80036
+import P.ExistsUniformTraceBound_M07346
+import P.MatrixSubmoduleBoundCombined_M95602
+import P.IntegralBaseOfPositiveLevel_M92028
+import P.MapZetaRatioInvAction_M57996
+import P.EvalAddEqMul_M59845
+import P.BinaryMapSpec_M69186
+import P.NormQParam_M98710
+import P.WeierstrassDerivativeIndependence_M72897
+import P.MixedCoordinateZero_M96713
+import P.Tower_M37260
+import P.DifferentialFieldConditionHolds_M83026
+import P.BlockMatrixData_M60247
+import P.PrimeMatrixVectorCriterion_M82125
+import P.DifferentialFieldOfCoordinateBound_M32164
+import P.UniformizedTorsionSubgroup_M90350
+import P.ExistsBoxDivisorOfRationalSpan_M32496
+import P.EvalAddEqMul_M43675
+import P.NumberFieldCoordinateConditions_M74953
+import P.AdditionLawSubstitutionBound_M59653
+import P.ResidueReductionAdd_M86839
+import P.VanishingOfManyCurvePoints_M37098
+import P.SmallKernelVectorOfIndependence_M48063
+import P.SemilinearDegreeTransfer_M36310
+import P.MatrixPropertyOfCurveBound_M29768
+import P.IsTermConditionalProd_M33718
+import P.EmbeddingNormBoundOfGaloisBounds_M46177
+import P.IsAlgebraicOfMemAdjoin_M34981
+import P.MapBilinearExpression_M85870
+import P.FinitePrimeConditionOfMaxValuationDiff_M86707
+import P.ExistsComplexAutomorphismExtending_M52192
+import P.PowerBasisDifferentBound_M17474
+
+set_option autoImplicit false
+namespace SiegelGeometry.finite_place_chordal_distance_properties
+
+theorem complex_matrix_reduction_consequences : MatrixImplicationChain where
+  hA1 := MatrixSubmoduleGeometry.uniform_lie_comparison_holds
+  hA2 := MatrixSubmoduleGeometry.binary_map_spec
+  complex_derivative_eq := MatrixSubmoduleGeometry.root_pairing_of_binary_map
+  matrix_differential_eq := MatrixSubmoduleGeometry.weierstrass_derivative_independence
+  matrix_submodule_law := MatrixSubmoduleGeometry.differential_independence_of_derivative
+  hB1 := MatrixSubmoduleGeometry.matrix_vector_submodule_1
+  submodule_independence := MatrixSubmoduleGeometry.differential_field_condition_holds_2
+  finite_module_eq := MatrixSubmoduleGeometry.block_matrix_data_1
+  finsupp_identity := MatrixSubmoduleGeometry.coordinate_norm_bound
+  matrix_submodule_bound := MatrixSubmoduleGeometry.differential_field_of_coordinate_bound
+  analytic_geometry := MatrixSubmoduleGeometry.uniformized_torsion_subgroup_1
+  integral_finset := MatrixSubmoduleGeometry.exists_box_divisor_of_rational_span
+  submodule_geometry_condition := MatrixSubmoduleGeometry.differential_extension_of_lie_comparison
+  analytic_continuity_24 := MatrixSubmoduleGeometry.differential_extension_of_torsion
+  residue_submodule_spec_1 := MatrixSubmoduleGeometry.differential_subfield_criterion
+  finite_group_eq := MatrixSubmoduleGeometry.common_zeros_bound_of_relations
+  matrix_geometry_identity := MatrixSubmoduleGeometry.vanishing_of_many_curve_points
+  submodule_geometry_eq := MatrixSubmoduleGeometry.small_kernel_vector_of_independence
+  submodule_geometry := MatrixSubmoduleGeometry.curve_point_bound_of_matrix_identity
+  finite_geometry_identity := MatrixSubmoduleGeometry.matrix_property_of_curve_bound
+  hD0 _ := MatrixSubmoduleGeometry.adjoin_right_coordinate_eq_one
+  matrix_geometry_eq := MatrixSubmoduleGeometry.D.incompatible_normalized_graphs
+  matrix_submodule_geometry := MatrixSubmoduleGeometry.valuation_bound_of_zero_free_polydisc
+  hR1 := MatrixSubmoduleGeometry.intertwine_and_conjugate_hom
+  map_zeta_ratio := MatrixSubmoduleGeometry.Z.map_zeta_ratio_inv_action
+  hZ2 := MatrixSubmoduleGeometry.Z.determinant_product_equations_of_fintype
+  hK0 _ := MatrixSubmoduleGeometry.com_109
+  submodule_integer_eq := MatrixSubmoduleGeometry.finite_matrix_subspace_property
+  number_field_polynomial_4 := MatrixSubmoduleGeometry.map_bilinear_expression
+  double_block_equiv_1 _ _ := MatrixSubmoduleGeometry.e2
+  specialize_rename_eq_aeval := MatrixSubmoduleGeometry.spe_100
+  submodule_criterion_eq := MatrixSubmoduleGeometry.finite_prime_condition_of_max_valuation_diff
+  submodule_criterion := MatrixSubmoduleGeometry.integral_polynomial_hypothesis_of_aux_conditions
+  hF0 := MatrixSubmoduleGeometry.pair_eq_code_of_equality
+  dimension_eq := MatrixSubmoduleGeometry.coordinate_reduction_hom
+  dimension_eq_1 := MatrixSubmoduleGeometry.coordinate_reduction_map
+  hD1 := is_term_conditional_prod
+  finite_index_identity_1 := finite_bound_of_coefficient_norm
+  analytic_norm_bound_eq := valuation_bound_mapped_linear_sum
+  continuous_matrix_eq := pow_ratio_bounds_of_mul_eq
+  differential_eq := prod_ratio_le_of_pointwise_le
+  lift_compatibility_1 := lift_compatibility_of_intertwining
+  integral_extension_eq := level_subgroup_of_matrix_and_polynomial
+  real_log_identity := polynomial_bound_of_joint_filtration
+  intermediate_field_integrality_33 := determinant_bounds_of_local_subgroups
+  rational_field_compatibility := local_valuation_bound_holds_2
+  polynomial_matrix_identity_2 := T.continuous_polynomial_of_lie_reduction
+  polynomial_matrix_identity := T.matrix_bound_of_auxiliary_estimates
+  pol_110 := T.affine_height_le_of_pullback_vanishes
+  hK1 := T.shifted_commutator_sandwich_eq_zero
+  polynomial_relation_iff := T.homogeneous_quotient_span_eq_iff
+  finite_family_condition_37 := T.integral_relation_of_submodule_bounds
+  continuous_matrix_eq_1 := T.integral_relation_of_continuity
+  combined_bound_eq := T.matrix_submodule_bound_combined
+  integral_base_eq := T.integral_base_of_positive_level
+  continuous_matrix_eq_2 := T.valuation_of_lie_reduction_1
+  matrix_submodule_eq := T.polynomial_criterion_of_valuation_reduction
+  matrix_submodule_eq_1 := polynomial_growth_integrality_theorem
+  matrix_submodule_aux_eq := analytic_vanishing_condition_holds
+  hCX := analytic_graph_vanishing
+
+theorem exists_uniform_rep_norm_bound (f : Frame) : is_admissible_theta_system ∧ even_theta_relations_condition_4 ∧ (weighted_degree_sequence_condition → theta_relations_field_condition) := polynomial_matrix_induction_step complex_matrix_reduction_consequences f
+
+theorem matrix_submodule_property_2 : MatrixSubmoduleGeometry.differential_field_condition_16 := complex_matrix_reduction_consequences.finite_geometry_identity complex_matrix_reduction_consequences.hA1 (complex_matrix_reduction_consequences.finite_group_eq complex_matrix_reduction_consequences.hA1 (complex_matrix_reduction_consequences.complex_derivative_eq complex_matrix_reduction_consequences.hA2)
+  (complex_matrix_reduction_consequences.matrix_submodule_bound complex_matrix_reduction_consequences.hB1 complex_matrix_reduction_consequences.submodule_independence complex_matrix_reduction_consequences.finite_module_eq complex_matrix_reduction_consequences.finsupp_identity) complex_matrix_reduction_consequences.integral_finset (complex_matrix_reduction_consequences.submodule_geometry_condition complex_matrix_reduction_consequences.hA1)
+  (complex_matrix_reduction_consequences.analytic_continuity_24 complex_matrix_reduction_consequences.analytic_geometry (complex_matrix_reduction_consequences.submodule_geometry_condition complex_matrix_reduction_consequences.hA1)) complex_matrix_reduction_consequences.residue_submodule_spec_1) complex_matrix_reduction_consequences.matrix_geometry_identity
+  (complex_matrix_reduction_consequences.submodule_geometry_eq complex_matrix_reduction_consequences.hA1 (complex_matrix_reduction_consequences.matrix_submodule_law complex_matrix_reduction_consequences.matrix_differential_eq)) (complex_matrix_reduction_consequences.submodule_geometry complex_matrix_reduction_consequences.hA1)
+
+end SiegelGeometry.finite_place_chordal_distance_properties

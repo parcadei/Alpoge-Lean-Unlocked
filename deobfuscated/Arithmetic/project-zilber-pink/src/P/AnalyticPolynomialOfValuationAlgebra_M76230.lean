@@ -1,0 +1,12 @@
+import Mathlib
+import P.MemFixedSpaceIff_M11653
+import P.DistLeOfRareResidueError_M42609
+
+set_option autoImplicit false
+
+namespace finite_scale_index.indexed_polynomial_row
+
+theorem analytic_polynomial_of_valuation_algebra (weighted_projectors_mul_inverse : SiegelGeometry.F.complex_automorphism_orbit_laws) (polynomial_continuity_condition_holds_1 : finite_scale_index.F.polynomial_continuity_condition_4) (polynomial_elimination_of_local_criteria : finite_scale_index.F.polynomial_elimination_condition_11) (re : valuation_reduction_principle) (bs : fib_100.series_evaluation_algebra) (S : DerivationEmbeddingInvariance) : polynomial_hypothesis_of_group_and_derivative S :=
+  analytic_polynomial_of_height_bounds S weighted_projectors_mul_inverse polynomial_continuity_condition_holds_1 polynomial_elimination_of_local_criteria (PolynomialMatrix_1.block_perturbation_estimate re bs)
+
+end finite_scale_index.indexed_polynomial_row

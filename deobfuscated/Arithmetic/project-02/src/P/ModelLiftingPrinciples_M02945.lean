@@ -1,0 +1,18 @@
+import P.CoordinateDerivativeOfSimpleRoot_M52516
+import P.InertiaActionOfFiniteOrder_M97472
+import P.NormSqLowerBoundNear_M39715
+import P.MeromorphicMeasureEstimate_M94582
+import P.WittCoordinateLift_M97231
+import P.DifferentialIntegralOfFiniteSum_M34088
+
+namespace w_arith.PolynomialLinearAlgebra_1.valuation_operator_compatibility.Pol_100
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  iterated_degree_bound := differentiation_integral
+  polynomial_level_bound_1 := analytic_differentiation
+  exists_large_parameter_threshold := meromorphic_measure_estimate
+  exi_138 := contains_special_linear
+  constant := finite_ideal_property_of_radical
+  integral_finset_of_finite_data := differential_integral_of_finite_sum
+
+end w_arith.PolynomialLinearAlgebra_1.valuation_operator_compatibility.Pol_100

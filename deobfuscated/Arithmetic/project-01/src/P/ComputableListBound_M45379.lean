@@ -1,0 +1,51 @@
+module
+public import P.TotalDegreeXLeOne_M46994
+public import P.TotalDegreeMonomialLe_M20577
+public import P.AevalIntEqSmulOfMapEq_M93732
+public import P.AevalMapIntCast_M75629
+public import P.TotalDegreePderivLeOfLeSucc_M28085
+public import P.PrimrecBinaryNatPow_M00043
+public import P.GetDefaultOfFnExponent_M70053
+public import P.ExistsMemNotMemMinimalPrime_M66886
+public import P.PolynomialRelationTheorem_M46059
+public import P.IntermediateFieldFinsetCondition_M28335
+public import P.MemIffExistsPolynomialDenominator_M31238
+public import P.RenamedVarsAvoidLastAndComplement_M23595
+public import P.AugmentedVarsSatisfyCondition_M53489
+public import P.PowMulMemOfLe_M48383
+public import P.ExistsListForallZip_M77778
+public import P.ExistsListLeadingData_M42446
+public import P.NestedMonomialSumExpansion_M38121
+public import P.PolynomialCriterionOfSparseRules_M37899
+
+@[expose] public section
+
+namespace w_arith.AbelianHeights_1
+
+theorem polynomial_pair_condition_9 :
+    polynomial_growth_condition_10 scale_bound_1 polynomial_degree_scale :=
+  polynomial_encoding_spec polynomial_relation_condition_holds_2 polynomial_coefficient_bound_holds
+    polynomial_degree_condition_holds_6 polynomial_growth_of_degree_and_coeff_bounds
+
+theorem polynomial_relation_holds_5 : polynomial_relation_14 :=
+  polynomial_relation_of_bounds polynomial_relation_condition_holds_2 polynomial_coefficient_bound_holds
+    polynomial_degree_condition_holds_6 polynomial_growth_of_degree_and_coeff_bounds
+
+theorem polynomial_zero_family_condition :
+    polynomial_parameter_bounds (iterated_degree_bound_of_nat_map scale_bound_1)
+      (two_function_iteration_bound scale_bound_1 polynomial_degree_scale) (fun _ _ => 0) :=
+  polynomial_recursion_zero polynomial_relation_condition_holds_2 polynomial_coefficient_bound_holds
+    polynomial_degree_condition_holds_6 polynomial_growth_of_degree_and_coeff_bounds mv_polynomial_principle
+
+theorem computable_list_bound_3 : exists_computable_polynomial_parameters :=
+  computable_bound_of_polynomial_hypotheses polynomial_relation_condition_holds_2 polynomial_coefficient_bound_holds
+    polynomial_degree_condition_holds_6 polynomial_growth_of_degree_and_coeff_bounds mv_polynomial_principle
+
+theorem list_bound : polynomial_specialization_condition_44 :=
+  polynomial_criterion_of_sparse_rules sparse_polynomial_rules_hold multivariate_polynomial_bound_5
+    prime_ideal_criterion_2 polynomial_relation_theorem intermediate_field_finset_condition
+    polynomial_field_property intermediate_field_polynomial_property_4 polynomial_relation_condition_holds_2
+    polynomial_coefficient_bound_holds intermediate_field_reduction_5 intermediate_field_generation_3
+    intermediate_field_extension intermediate_field_polynomial_condition_50
+
+end w_arith.AbelianHeights_1

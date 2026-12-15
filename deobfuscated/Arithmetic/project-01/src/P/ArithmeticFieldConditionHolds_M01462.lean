@@ -1,0 +1,16 @@
+import P.ComputableFieldBoundOfComponents_M65116
+import P.ExistsLipschitzRemainder_M72744
+import P.EvalWeightedHomogeneousScale_M62457
+import P.ExistsAnalyticInverseAdd_M06739
+import P.TenVariableDegreeInduction_M84801
+import P.AuxiliaryPolynomialBoundsPow_M60051
+import P.TorsionLatticeCriterion_M37848
+import P.ExistsAuxiliaryOfOrbitApproximation_M12172
+
+namespace NumberFieldEmbeddings_1
+
+theorem arithmetic_field_condition_holds : arithmetic_field_condition_1 :=
+  computability_of_elimination_and_density number_field_matrix_condition_holds_2 number_field_matrix_condition_holds_3 (polynomial_elimination_of_matrix_cut finite_matrix_identity) number_field_condition_holds_4
+    (effective_density_of_rational_matrix_bound local_exponent_sum_sub_correction)
+
+end NumberFieldEmbeddings_1

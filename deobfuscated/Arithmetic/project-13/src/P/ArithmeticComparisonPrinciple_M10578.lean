@@ -1,0 +1,16 @@
+import P.ShiftedCommutatorSandwichEqZero_M27513
+import P.CoeffOneMul_M48708
+import P.OrthogonalTripotentDecomposition_M94137
+import P.WeightSingle_M81211
+import P.IdealNormConditionHolds_M91635
+import P.PadicInvNormLeOfDvd_M01568
+import P.HP_M82346
+import P.PrimitiveRecursiveConditionHolds_M00499
+import P.ComputableBlockSizeOfPrimitiveRecursio_M27776
+import P.LogarithmicFieldHeight_M41448
+
+namespace w_arith.Variants_1.IntegralVariants
+
+def arithmetic_comparison_principle : Prop := AllDegreesForm_1.number_field_finite_sum_condition
+
+end w_arith.Variants_1.IntegralVariants

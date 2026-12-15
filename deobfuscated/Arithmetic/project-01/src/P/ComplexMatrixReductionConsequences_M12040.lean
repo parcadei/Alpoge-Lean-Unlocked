@@ -1,0 +1,15 @@
+import Mathlib
+import P.AuxiliaryPolynomialConditions_M41481
+import P.TotalDegreeMulLeOfAddLe_M75845
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace AnalyticFieldExtensions_2.local_derivation_condition
+
+theorem complex_matrix_reduction_consequences : MatrixImplicationChain := matrix_chain_of_analytic_subfield C.analytic_subfield_of_theta_compatibility
+theorem polynomial_relation_bound_15 : nat_function_growth_condition_3 := (auxiliary_polynomial_conditions complex_matrix_reduction_consequences).1
+theorem auxiliary_coefficient_polynomial_exists : auxiliary_coefficient_polynomial := (auxiliary_polynomial_conditions complex_matrix_reduction_consequences).2.1
+theorem intermediate_field_polynomial_bound_9 : characteristic_locus_subgroup_growth := (auxiliary_polynomial_conditions complex_matrix_reduction_consequences).2.2
+
+end AnalyticFieldExtensions_2.local_derivation_condition

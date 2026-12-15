@@ -1,0 +1,27 @@
+import P.EffectiveFaltingsCosetBoundFourJumps_M49456
+import P.PrimePowerWindowVojtaConst_M56021
+import P.HomogeneousAdditionBaseChange_M03936
+import P.EvaluationConditionMap_M93926
+import P.PrimeIdealOfPrincipalKernel_M72261
+import P.ValuationAevalMapLeOne_M02457
+import P.ValueDerivationAdd_M94844
+import P.HomogeneousCoeffScalarTower_M70189
+import P.ExistsUniformTraceBound_M96476
+import P.IntermediateFieldSubmoduleCriterion_M36111
+import P.NumberFieldExtensionSpanBound_M28680
+
+namespace w_arith.NatBounds.LogCotangent_1
+
+open w_arith w_arith.V w_arith.V.EffectiveForm_1 w_arith.VojtaEffective_1 Corollaries_1.LogCotangent_1
+
+theorem effective_faltings_coset_estimate_1 :
+    growth_comparison (w_arith.V.EffectiveForm_1.jump_1^[4] vojtaConst_1) (faltings_coset_bound (w_arith.V.EffectiveForm_1.jump_1^[4] vojtaConst_1)) :=
+  subfield_comparison_holds intermediate_field_condition_holds_7 _ _ effective_faltings_coset_bound_four_jumps
+
+theorem exists_edge_representatives : effective_faltings_cosets_3 := number_field_extension_criterion_2 _ _ effective_faltings_coset_estimate_1
+
+theorem dedekind_number_field_principle_1 : empty_family_coset_index_condition :=
+  number_field_extension_span_bound
+    (intermediate_field_submodule_criterion (intermediate_number_field_condition_holds_2 derivation_vanishes_holds) galois_product_coefficient (integer_integrality_condition_holds w_arith.VojtaEffective_1.abc_valuation_condition_holds)) intermediate_field_condition_holds_7
+
+end w_arith.NatBounds.LogCotangent_1

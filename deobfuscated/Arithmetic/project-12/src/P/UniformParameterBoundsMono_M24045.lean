@@ -1,0 +1,2 @@
+module
+public import P.BaseBoundPrimePowerWindow_M33072

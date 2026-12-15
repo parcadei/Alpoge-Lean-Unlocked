@@ -1,0 +1,5 @@
+import P.RationalBoxApproximation_M48317
+import P.ExistsExponentialCountingParameters_M19579
+set_option autoImplicit false
+
+theorem CanonicalHeights_1.P.canonical_heights_of_absolute_bound (canonical_height_bound : CanonicalHeights_1.uniform_height_difference_bound) : CanonicalHeights_1.ackermann_growth_inequalities := CanonicalHeights_1.P.h_arg_9483.exists_exponential_counting_parameters canonical_height_bound.2.1 canonical_height_bound.2.2.1 canonical_height_bound.2.2.2.2.1

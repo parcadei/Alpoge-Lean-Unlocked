@@ -1,0 +1,76 @@
+module
+public import P.WeierstrassPolynomialEstimate_M06297
+public import P.WeierstrassConditionOfPolynomialAndHei_M89754
+public import P.FgAdjoinAndIsTranscendenceBasis_M69143
+public import P.PrimeLogEstimateOfCurveField_M46862
+public import P.WeierstrassPolynomialProperty_M68269
+public import P.AbsMonomialLe_M03600
+public import P.WeierstrassPolynomialSpec_M67055
+public import P.WeierstrassPolynomialConditionHolds_M05036
+public import P.ExistsPrimitivePolynomialPresentation_M37543
+public import P.MemIffCoeffDvd_M50900
+public import P.PrimeLogGrowthConditionHolds_M77647
+public import P.IsHomogeneousOfDegreeEq_M20516
+public import P.LinearFormsDeterminantBound_M06557
+public import P.CoeffEqZeroOfDvdSum_M70022
+public import P.WeierstrassHeightPos_M81837
+public import P.LogInvariantLeHeight_M55236
+public import P.WeierstrassPrimePolynomialIdentity_M92512
+public import P.ExistsAffinePointTransform_M61031
+public import P.SzpiroPointEstimate_M18749
+public import P.SumLogPrimeFactorsLe_M96306
+public import P.DvdConstantOfDvdInvariant_M31783
+public import P.WeierstrassLogEstimate_M84241
+public import P.ExistsSpecializationPreservingInvAndHe_M93296
+public import P.RationalPrimeConditionsOfClear_M99268
+public import P.FieldValuationCriterion_M68699
+public import P.WeierstrassEstimate_M54984
+public import P.WeierstrassMvPolynomialCriterion_M30244
+public import P.WeierstrassPolynomialCriterion_M15405
+public import P.WeierstrassPrimeLogEstimate_M93293
+public import P.DuplicationDenominatorDegreeAndCoeff_M03338
+public import P.WeierstrassInvariantScale_M40670
+public import P.WeierstrassPrimePolynomialBound_M70216
+
+@[expose] public section
+
+namespace Corollaries_1
+
+theorem weierstrass_polynomial_of_local_condition (h : szpiro_conjecture_1) : uniform_nontorsion_height_lower_bound :=
+  weierstrass_polynomial_estimate_1 weierstrass_polynomial_property_3 weierstrass_polynomial_condition_holds_1 weierstrass_polynomial_spec
+    real_log_condition_holds_1 linear_independent_weierstrass_word_polynomials weierstrass_model_of_polynomial_condition
+    prime_coordinate_estimate_3 prime_integer_estimate prime_log_polynomial_bound
+    prime_log_growth_condition_holds prime_log_curve_bound prime_log_estimate_of_curve_field
+    field_valuation_criterion_2 weierstrass_valuation_criterion_1 weierstrass_valuation_bound
+    weierstrass_prime_valuation_criterion curve_mv_polynomial_condition weierstrass_prime_polynomial_identity
+    (weierstrass_condition_of_polynomial_and_height weierstrass_polynomial_property_3.1 weierstrass_height_lower_bound_1) h
+
+theorem log_estimate_of_dedekind_weierstrass (h : szpiro_conjecture_1) : weierstrass_polynomial_condition_5 :=
+  weierstrass_polynomial_log_bound (weierstrass_polynomial_of_local_condition h)
+
+theorem polynomial_condition_of_dedekind_1 (h : szpiro_conjecture_1) : uniform_weierstrass_torsion_order_bound :=
+  integer_estimate_of_weierstrass_bounds_1 weierstrass_polynomial_property_3 weierstrass_polynomial_condition_holds_1 weierstrass_polynomial_spec
+    real_log_condition_holds_1 linear_independent_weierstrass_word_polynomials weierstrass_model_of_polynomial_condition
+    prime_coordinate_estimate_3 prime_integer_estimate prime_log_polynomial_bound
+    prime_log_growth_condition_holds prime_log_curve_bound prime_log_estimate_of_curve_field
+    field_valuation_criterion_2 weierstrass_valuation_criterion_1 weierstrass_valuation_bound
+    weierstrass_prime_valuation_criterion curve_mv_polynomial_condition weierstrass_prime_polynomial_bound
+    weierstrass_polynomial_criterion_1 weierstrass_mv_polynomial_criterion weierstrass_polynomial_theorem h
+
+theorem finite_condition_of_dedekind_curve (h : szpiro_conjecture_1) : uniform_weierstrass_torsion_card_bound :=
+  weierstrass_mv_polynomial_condition weierstrass_polynomial_condition_holds_1 (polynomial_condition_of_dedekind_1 h)
+
+theorem polynomial_relation_of_log_estimate (h : szpiro_conjecture_1) (hL : integral_weierstrass_log_height_bound) :
+    weierstrass_polynomial_relation_5 :=
+  weierstrass_polynomial_modular_identity hL (weierstrass_polynomial_of_local_condition h)
+    (prime_log_estimate_of_curve_field weierstrass_polynomial_property_3.1 weierstrass_polynomial_condition_holds_1 weierstrass_polynomial_spec
+      real_log_condition_holds_1)
+    weierstrass_polynomial_property_3.2.2.1 weierstrass_polynomial_property_3.2.1 (finite_condition_of_dedekind_curve h)
+
+theorem log_bound_of_szpiro (hM : finite_place_order_hypothesis) (h : szpiro_conjecture_1) :
+    weierstrass_log_bound_2 :=
+  weierstrass_log_estimate (weierstrass_polynomial_of_local_condition h)
+    (weierstrass_prime_log_estimate hM weierstrass_estimate_1) weierstrass_polynomial_property_3
+    weierstrass_log_estimate_2
+
+end Corollaries_1

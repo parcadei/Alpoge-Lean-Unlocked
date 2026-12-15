@@ -1,0 +1,23 @@
+module
+public import P.NumberFieldAbsoluteBoundHolds_M55641
+public import P.ExistsPolynomialGlCurveOfNilpotent_M39644
+public import P.AlgOfSizeMono_M82928
+public import P.AlgOfSizeMono_M73624
+public import P.AlgOfSizeMono_M76235
+public import P.AlgOfSizeMono_M16210
+public import P.AlgOfSizeMono_M51208
+public import P.AlgOfSizeMono_M21990
+public import P.AlgOfSizeMono_M66905
+public import P.ProductFormulaConditionHolds_M32334
+public import P.NumberFieldAbsoluteValueLaw_M86457
+
+@[expose] public section
+
+namespace w_arith.V.EffectiveHeightBounds.HeightTransfer_1
+
+theorem absolute_value_bounds : arithmetic_field_condition_3 ∧ number_field_absolute_value_comparison_1 ∧ archimedean_bound_2 ∧ absolute_height_of_theta_locus_and_contraction ∧ local_absolute_value_condition_3 ∧
+    absolute_value_bound_of_lift_and_contraction ∧ absolute_value_condition_of_theta_locus ∧ field_absolute_bound ∧ number_field_absolute_bound_9 ∧ product_formula_condition_2 ∧ global_absolute_value_condition_1 :=
+  ⟨arithmetic_field_condition_holds_1, absolute_value_comparison_of_theta_locus, archimedean_bound_holds_1, number_field_abs_comparison, number_field_abs_estimate_1, absolute_height_condition_holds_1, absolute_value_restriction_2,
+    field_absolute_bound_of_lift, number_field_absolute_bound_holds, product_formula_condition_holds, number_field_absolute_value_law_1⟩
+
+end w_arith.V.EffectiveHeightBounds.HeightTransfer_1

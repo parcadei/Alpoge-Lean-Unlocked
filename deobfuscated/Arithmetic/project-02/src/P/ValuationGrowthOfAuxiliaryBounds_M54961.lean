@@ -1,0 +1,76 @@
+import P.ModelLiftingPrinciples_M09951
+import P.ExistsAlgOfSizeOfBasis_M16693
+import P.CoeffLeDegreeOfNonneg_M92092
+import P.PowMulInvPowAdd_M73233
+import P.ModularIndependenceCondition_M85917
+import P.MemOfIntegralFraction_M76870
+import P.LePowOfLeSq_M95899
+import P.TendstoOfFlatValuationTransfer_M30608
+import P.SharpSzpiroOfTransfer_M29202
+import P.IteratedDerivationProductFormula_M30267
+import P.ExistsClearedNumerator_M67177
+import P.DerivationMvPolynomialAeval_M54200
+import P.LogDerivativeValuationLeOne_M03038
+import P.IsIntegralOfSubalgebraInclusion_M86520
+import P.AlgebraicDependenceOfBasis_M04074
+import P.AlgebraMapMemOfGeneratorMem_M59384
+import P.ComapNeTopOfAlgebraic_M89505
+import P.AbsoluteValueConditionHolds_M97680
+import P.EffectiveFormBoundMono_M40388
+import P.PolynomialSizeSumLe_M91104
+import P.PolynomialSizeSumLe_M36096
+import P.PolynomialSizeNeg_M66481
+import P.MvPolynomialMulBoundedAdd_M46180
+import P.AevalMemIntermediateField_M37839
+import P.HasTrdegOverRatOfNumberField_M98780
+import P.BombieriLangConditionHolds_M31601
+import P.DerivationVanishesOnBaseField_M11986
+import P.ProjectiveHeightFormulaAndNonneg_M27166
+import P.AbsoluteValueValuationTransfer_M60172
+import P.ValuedFieldCriterion_M74520
+import P.ExistsDerivationExtensionToAlgebraicCl_M79550
+import P.ValuationProdCoeffLtOne_M96604
+import P.ValuationPolynomialSpec_M92332
+import P.ArithmeticPolynomialPrinciple_M18308
+
+namespace w_arith.LogarithmicHeights_1
+open AbcStatement_1 w_arith.V w_arith.V.EffectiveForm_1 w_arith.V.SchemeSetting_1 w_arith.V.number_field_polynomial_2 w_arith.MonotoneChainCompleteness
+
+theorem valuation_growth_of_auxiliary_bounds : ValuationGrowthHypotheses where
+  sizes := polynomial_submodule_integrality_condition.common_modulus_approximation
+  valuation_polynomial_data_2 := polynomial_submodule_integrality_condition.exists_simple_residue_equation_1
+  fraction := polynomial_submodule_integrality_condition.integral_denominator_exists
+  relation_of_nonmembership := polynomial_submodule_integrality_condition.modular_independence_condition_1
+  descend := polynomial_submodule_integrality_condition.restricted_valuation_of_arithmetic_atlas
+  integral_submodule_valuation_data := polynomial_submodule_integrality_condition.integrality_of_nonzero_coordinate
+  aeval_unramified_of_derivations_eq_zero := polynomial_submodule_integrality_condition.has_adic_valuation_holds polynomial_submodule_integrality_condition.common_modulus_approximation polynomial_submodule_integrality_condition.integral_denominator_exists polynomial_submodule_integrality_condition.modular_independence_condition_1
+    (polynomial_submodule_integrality_condition.integral_valuation_condition_holds_3 (bombieri_lang_height_hypothesis.absolute_value_valuation_transfer bombieri_lang_height_hypothesis.valuation_polynomial_spec bombieri_lang_height_hypothesis.valued_field_criterion_3 bombieri_lang_height_hypothesis.invariant_complex_weight)
+      bombieri_lang_height_hypothesis.exists_derivation_extension_to_algebraic_closure) polynomial_submodule_integrality_condition.sharp_szpiro_of_transfer
+  integral_submodule_polynomial := polynomial_submodule_integrality_condition.valuation_integrality_condition_holds_1
+  integral_submodule_data := polynomial_submodule_integrality_condition.polynomial_expansion_condition_holds
+  trivial_integrality_condition := log_derivative_unit_det_criterion.number_field_valuation_condition_holds_16 (log_derivative_unit_det_criterion.number_field_valuation_condition_100 FieldExtensionData.absolute_value_valuation_condition_holds_3 log_derivative_unit_det_criterion.log_derivative_valuation_le_one)
+  valuation_polynomial_condition_29 := ArithmeticValuations.absolute_value_condition_holds_5 FieldExtensionData.absolute_value_valuation_condition_holds_3 log_derivative_unit_det_criterion.log_derivative_valuation_le_one ArithmeticValuations.bounded_local_height
+  base := ArithmeticValuations.finite_place_condition_holds
+  closure := bombieri_lang_height_hypothesis.exists_derivation_extension_to_algebraic_closure
+  exists_finsupp_finite_place_exponents := absolute_value_duality_laws.exists_finsupp_finite_place_exponents
+  count := AffineRatioCover.projective_height_formula_and_nonneg
+  trdeg := has_trdeg_over_rat_of_number_field
+  basis := bombieri_lang_condition_holds_1
+  evaluation := bombieri_lang_conjecture_holds_2
+  basic := Pol_100.multivariate_relation_1
+  monic := Pol_100.multivariate_polynomial_law
+  charpoly := Pol_100.polynomial_degree_estimate_11
+  polynomial_size_data := Pol_100.polynomial_relation_condition_holds_13
+  polynomial_bound_data := Pol_100.alg_of_size_of_scaled_root_proof
+  power_growth_bound := height_induction_hypotheses.core_criterion_2
+  root := height_induction_hypotheses.root 0 _ _ ⟨(height_induction_hypotheses.core_criterion_2 0).1, fun _ => le_rfl⟩
+  height := height_induction_hypotheses.quot 0 _ _ ⟨(height_induction_hypotheses.core_criterion_2 0).1, fun _ => le_rfl⟩
+  sized := growth_duality_hypotheses_of_size_bounds.sized
+  reg := growth_duality_hypotheses_of_size_bounds.reg
+  regular := valuation_adjoin growth_duality_hypotheses_of_size_bounds.reg growth_duality_hypotheses_of_size_bounds.dependent
+  transfer := extension_height_bound_2 absolute_value_duality_laws.exists_finsupp_finite_place_exponents growth_duality_hypotheses_of_size_bounds.reg growth_duality_hypotheses_of_size_bounds.exists_local_hypersurface_presentation
+
+theorem degree_growth_estimate : exponent_error_bound (fun n β d => degree_growth_bound (n + d) β) fun n β d L => L + degree_growth_bound (n + d) β :=
+  valuation_upper_bound_holds absolute_value_duality_laws.exists_finsupp_finite_place_exponents growth_duality_hypotheses_of_size_bounds.reg growth_duality_hypotheses_of_size_bounds.linear growth_duality_hypotheses_of_size_bounds.dependent _ _ explicit_arithmetic_specialization_bound
+
+end w_arith.LogarithmicHeights_1

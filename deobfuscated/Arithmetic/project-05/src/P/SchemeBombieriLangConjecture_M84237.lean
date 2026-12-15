@@ -1,0 +1,12 @@
+import P.PolynomialAndComputabilityConditions_M36933
+import P.HeightBoundOfLogEstimate_M43078
+
+namespace w_arith.ArithmeticReduction_1
+
+theorem scheme_computability_and_polynomial_condition : w_arith.V.SchemeSetting_1.exists_passing_height_index_test ∧ ∀ h, w_arith.V.SchemeSetting_1.bombieri_lang_bound_condition h :=
+  w_arith.V.SchemeSetting_1.polynomial_and_computability_conditions w_arith.NaturalNumberBounds.tendsto_inner_completion_zero
+
+theorem scheme_bombieri_lang_conjecture : w_arith.V.SchemeSetting_1.bombieri_lang_conjecture_6 :=
+  w_arith.V.SchemeSetting_1.bombieri_lang_of_derivation_valuation w_arith.NaturalNumberBounds.tendsto_inner_completion_zero
+
+end w_arith.ArithmeticReduction_1

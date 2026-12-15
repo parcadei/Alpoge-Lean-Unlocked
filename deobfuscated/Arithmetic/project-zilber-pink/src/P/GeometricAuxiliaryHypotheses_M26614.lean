@@ -1,0 +1,10 @@
+import P.TorsionConjecture_M65479
+import P.IntegralityAndDegreeGrowthBounds_M11038
+
+structure PolynomialMethods.J.GeometricAuxiliaryHypotheses : Prop where
+  polynomial_condition_of_valuation_growth : PolynomialMethods.genus_bound_core_condition
+  effective_form_of_parameter_identities : PolynomialMethods.residue_model_polynomial_vector_condition
+  uniform_bound_of_projective_generators_1 : PolynomialMethods.zilber_pink_height_condition_1
+  exists_galois_extension_of_solution : PolynomialMethods.torsion_conjecture
+  exists_arithmetic_estimate_threshold : PolynomialMethods.IntegralityAndDegreeGrowthBounds
+  sharp_mordell_all_nested_bound_iff_growth : PolynomialMethods.ExplicitConstantsForm_1

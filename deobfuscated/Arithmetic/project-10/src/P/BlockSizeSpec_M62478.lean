@@ -1,0 +1,32 @@
+module
+public import P.BlockSizeConditionOfPolynomialBounds_M15300
+public import P.IntegerHeightMulLe_M28980
+public import P.SupportPolynomialConstantCoeff_M07721
+public import P.WittCoefficientConditionOfVariables_M50428
+public import P.WittEvalCompCoordinateEndomorphism_M04713
+public import P.WeightedDegreeAddConst_M43809
+public import P.EvEqOfTruncateEq_M96583
+public import P.IntegersCoeEqAlgebraMap_M54797
+public import P.ExistsFieldModelOfSaturation_M81298
+public import P.ArithmeticHeightConditionHolds_M26455
+public import P.AlgebraicRootBasisBound_M40973
+public import P.WittVectorCharZero_M48886
+public import P.PrimeFieldCriterion_M62127
+public import P.ExistsBoundedNatForPowerSumAdjoin_M54439
+public import P.EvalHomogeneousSubstitution_M92411
+public import P.ExistsMonicFieldPresentation_M89042
+public import P.IntegralGeneratorModPrime_M05100
+public import P.TensorPowerHeightLe_M37527
+public import P.NumberFieldCoordinateConditions_M43051
+public import P.AevalMapInt_M62819
+
+@[expose] public section
+
+noncomputable section
+namespace w_arith
+
+theorem block_size_spec :
+    block_size_condition blockSize_1 :=
+  polynomial_system_of_cubic_bound (exists_monic_field_presentation) (exists_bounded_nat_for_power_sum_adjoin) (arithmetic_height_condition_holds_1) (monic_specialization_bound) (coordinate_growth_bound_2) (number_field_norm_form_bound) (bounded_polynomial_family_estimate_1) (number_field_polynomial_criterion_23) (polynomial_prime_ideal_criterion) (number_field_polynomial_estimate_31) (number_field_polynomial_bound_13) (arithmetic_polynomial_condition_holds_9) (witt_eval_comp_coordinate_endomorphism) (prime_finite_type_condition_1) (prime_field_criterion_1) (prime_field_estimate) (prime_field_condition_of_auxiliary_conditions arithmetic_polynomial_condition_holds_9 witt_eval_comp_coordinate_endomorphism) (number_field_multivariate_criterion_3) (number_field_polynomial_specialization_4)
+
+end w_arith

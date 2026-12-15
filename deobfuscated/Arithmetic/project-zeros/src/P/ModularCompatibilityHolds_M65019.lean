@@ -1,0 +1,25 @@
+module
+
+public import P.ResidueMatrixOfModularBounds_M51773
+public import P.LiftedFieldBasisOne_M93918
+public import P.LiftedFieldBasisOne_M67291
+public import P.EqOfSquareCornerBounds_M55935
+public import P.LiftedFieldBasisOne_M86299
+public import P.LiftedBasisOfIsUnitDet_M74115
+public import P.EqOfSquareCornerBounds_M56281
+public import P.UniformizationUpdateAddMul_M95405
+public import P.ConstantRadiusFamilyEstimate_M39815
+public import P.PrimeDvdOfZeroWittCoeff_M51104
+public import P.LeSpanUniqueBoundedVectors_M61361
+public import P.DetElementaryMatrix_M40806
+
+@[expose] public section
+
+namespace ExtendedRiemannHypothesis_1.PrimeReduction_3
+open ExactFibreBounds.Fra_100
+
+theorem modular_compatibility_holds : modular_compatibility :=
+  modular_compatibility_of_rank residue_matrix_condition_holds_3 modular_matrix_bound_holds residue_matrix_relation_holds arithmetic_elimination_holds residue_matrix_criterion modular_matrix_criterion_aux modular_matrix_condition_holds_8 modular_matrix_bound_holds_1 residue_matrix_condition_holds_2
+    residue_matrix_condition_holds_7 modular_rank_estimate
+
+end ExtendedRiemannHypothesis_1.PrimeReduction_3

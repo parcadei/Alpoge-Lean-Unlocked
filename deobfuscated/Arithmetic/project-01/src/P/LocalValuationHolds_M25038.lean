@@ -1,0 +1,7 @@
+import P.RadicalModuleHypotheses_M20782
+import P.ExistsValuationComparisonFamily_M03534
+
+set_option autoImplicit false
+namespace ProjectiveVarieties_1
+theorem local_valuation_holds : adjoint_quadratic_local_valuation_hypothesis := differential_field_condition_11.all
+end ProjectiveVarieties_1

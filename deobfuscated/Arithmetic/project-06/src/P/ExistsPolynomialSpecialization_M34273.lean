@@ -1,0 +1,29 @@
+module
+public import P.ReductionOfCanonicalHeightHypotheses_M13181
+public import P.ExistsQuarticDuplicationMatrix_M44732
+public import P.FinitePlaceSumBound_M99744
+public import P.FiniteSupportMulLogNorm_M92081
+public import P.DerivationCoordinateValuation_M07259
+public import P.WittDiscriminantConditionHolds_M37747
+public import P.ExistsColumnChoiceForDetProduct_M32586
+public import P.PairedRepresentationBounds_M13135
+public import P.SymplecticSimilitudeProductTransport_M67653
+public import P.ExistsNormalizedGenericPoint_M64245
+public import P.NumberFieldCoordinateConditions_M58036
+public import P.ExistsIntegralTupleOfValuationBound_M62158
+public import P.DifferentialBoundOfChartPower_M38249
+public import P.ExistsBoundedIntegerKernelGenerators_M89132
+public import P.AdmissibleSubobjectAction_M86797
+
+@[expose] public section
+
+namespace PrimeValuations
+
+theorem local_exponent_sum_sub_correction : rational_matrix_bound_3 := PrimeValuations.B.rational_matrix_bound_of_local_reduction C.ext F.differential_bound_of_chart_power (PrimeValuations.E.dedekind_prime_condition_of_witt decode_assignment.witt_discriminant_condition_holds) A.exists_column_choice_for_det_product
+
+theorem exists_polynomial_specialization : GaloisImages_1.PolynomialProjectionFamily :=
+  J.projection_family_of_valuation_transfer F.differential_bound_of_chart_power C.ext A.coefficient_property_of_finite_expansion C.conj C.exists_nonzero_generators_with_one (D.exists_balanced_affine_rescaling C.conj C.weierstrass_residue_condition_1 C.ext) (D.exists_dual_coordinate_expansion C.conj C.weierstrass_residue_condition_1)
+    (G.chart_relation_of_vanishing_sum F.differential_bound_of_chart_power C.ext C.conj C.weierstrass_residue_condition_1) (H.prime_bound_of_weierstrass_reduction F.differential_bound_of_chart_power C.ext A.coefficient_property_of_finite_expansion C.conj C.weierstrass_residue_condition_1 D.nonarchimedean_sum_le_of_forall_le F.evaluation_of_pole_order_neg_one local_exponent_sum_sub_correction)
+    (I.local_valuation_transfer_of_bounds F.differential_bound_of_chart_power C.ext C.conj C.weierstrass_residue_condition_1 G.exists_scaled_comparison_maps F.exists_integral_tuple_nonvanishing local_exponent_sum_sub_correction)
+
+end PrimeValuations

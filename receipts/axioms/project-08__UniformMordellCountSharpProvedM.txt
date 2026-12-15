@@ -1,0 +1,8 @@
+'UniformMordellCountSharpProofM.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformMordellCountSharpProofM.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformMordellCountSharpProofM.points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformMordellCountSharpProofM.differential_membership_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformMordellCountSharpProofM.is_model_iff_integral_projective_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformMordellCountSharpProofM.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformMordellCountSharpProofM.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformMordellCountSharpProofM.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]

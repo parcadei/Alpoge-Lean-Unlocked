@@ -1,0 +1,13 @@
+import P.FiberCountRigidity_M41973
+import P.HomCongruenceOfTraceNondegenerate_M42220
+import P.FieldConditionHolds_M06412
+import P.LinearIndependentPowMul_M58621
+
+namespace w_arith.PolynomialLinearAlgebra_1.Field.IntegralFieldExtensions_1
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples where
+  slope := submodule_group_criterion
+  submodule_eq_1 := number_field_intermediate_ideal_criterion
+  local_section_differential := field_condition_holds
+
+end w_arith.PolynomialLinearAlgebra_1.Field.IntegralFieldExtensions_1

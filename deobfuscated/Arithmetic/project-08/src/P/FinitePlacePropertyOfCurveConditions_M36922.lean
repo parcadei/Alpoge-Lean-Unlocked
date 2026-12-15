@@ -1,0 +1,23 @@
+import P.ModularConditionOfWeierstrass_M14937
+import P.InvariantSpanOfBoundedGenerators_M55179
+import P.TorsionCongruenceDivisible_M02981
+import P.StdAddCharMulConj_M74096
+import P.ExistsSurjectiveResidueMap_M70857
+import P.NonarchimedeanFinsetSumLeOfForallLe_M91688
+import P.ValuationSumMulPowLeOne_M07056
+import P.ConjugateDualListCriterion_M52828
+
+namespace w_arith.Variants_1.is_surjective_mod_prime
+
+open Corollaries_1
+
+theorem finite_place_property_of_curve_conditions (h_arg_14764 : dedekind_weierstrass_condition) (h_arg_10781 : weierstrass_character_condition_1)
+    (h_loc_302 : valuation_point_condition) : curve_valuation_principle :=
+  number_field_dedekind_property h_arg_10781 (modular_continuity_property h_arg_10781) h_loc_302
+    (number_field_integer_ideal_property (modular_condition_of_weierstrass h_arg_14764) fractional_ideal_property_1)
+    exists_padic_closure_embedding integer_ring_criterion_1
+
+theorem dedekind_weierstrass_estimate_6 : torsion_reduction_condition :=
+  fun _ h_arg_10781 h_loc_302 => finite_place_property_of_curve_conditions dedekind_weierstrass_condition_holds_3 h_arg_10781 h_loc_302
+
+end w_arith.Variants_1.is_surjective_mod_prime

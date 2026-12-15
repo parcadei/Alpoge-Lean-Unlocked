@@ -1,0 +1,13 @@
+import Mathlib
+import P.MemInteriorClosure_M68902
+import P.RationalBoxApproximationHolds_M29849
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace EllipticFunctionArithmetic.I
+
+theorem two_mul_imaginary_unit_ne_zero : EllipticFunctionArithmetic.I.two_mul_I_ne_zero :=
+  EllipticFunctionArithmetic.I.two_mul_imaginary_unit_ne_zero_1 EllipticFunctionArithmetic.P.rational_box_approximation_holds
+
+end EllipticFunctionArithmetic.I

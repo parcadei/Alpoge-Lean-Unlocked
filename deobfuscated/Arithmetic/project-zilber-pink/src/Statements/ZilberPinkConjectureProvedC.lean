@@ -1,0 +1,6 @@
+import Statements.ZilberPinkConjectureDefinitions
+import P.AdmissibleMatrixHeightBoundAndComparis_M06008
+import P.EventuallyUniformGaloisEstimate_M08372
+
+theorem ZilberPinkConjectureProofC.statement_proved_2 : ZilberPinkConjecture.Statement :=
+  ZilberPink_1.iff.mpr ⟨Closed_1.finite_scale_index.admissible_matrix_height_bound_and_comparison, Closed_1.ArithmeticMatrix.admissible_matrix_height_bound_and_comparison, Closed_1.GaloisExtensionBounds_1.polynomial_core_of_finite_scale, Closed_1.ArithmeticAlgebra.J.polynomial_and_dedekind_conditions_of_lifting⟩

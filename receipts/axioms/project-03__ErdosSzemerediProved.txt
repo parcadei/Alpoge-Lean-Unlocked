@@ -1,0 +1,3 @@
+'ErdosSzemerediProof.definitions_eq_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosSzemerediProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosSzemerediProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]

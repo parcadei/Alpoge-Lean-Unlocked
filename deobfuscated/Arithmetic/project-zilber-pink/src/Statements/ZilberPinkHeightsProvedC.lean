@@ -1,0 +1,5 @@
+import Statements.ZilberPinkHeightsDefinitions
+import P.HomogeneousSumEqModIffAevalEq_M90928
+
+theorem ZilberPinkHeightsProofC.statement_proved_2 : ZilberPinkHeights.Statement :=
+  ZilberPinkHeights_1.of Closed_1.GaloisExtensionBounds_1.unlikely_intersection_height_of_degree_and_zp Closed_1.GaloisExtensionBounds_1.finite_index_condition_of_filtration_breakpoints Closed_1.ArithmeticAlgebra.J.eventually_uniform_galois_estimate

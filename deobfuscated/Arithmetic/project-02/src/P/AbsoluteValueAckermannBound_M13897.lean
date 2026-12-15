@@ -1,0 +1,11 @@
+import P.ArithmeticDimensionLeIterate_M45983
+import P.ModelLiftingPrinciples_M74950
+import P.ModelLiftingPrinciples_M98665
+import P.ArithmeticPolynomialPrinciple_M18308
+
+namespace w_arith.PolynomialLinearAlgebra_1.Cone
+
+theorem absolute_value_ackermann_bound : function_field_height_of_differential_exactness fun s => ack 18 (s + 5) :=
+  absolute_value_bound_of_polynomial_condition residue_model_polynomial_vector_condition.model_lifting_principles_1 model_lifting_principles_1 V.number_field_polynomial_2.arithmetic_polynomial_principle
+
+end w_arith.PolynomialLinearAlgebra_1.Cone

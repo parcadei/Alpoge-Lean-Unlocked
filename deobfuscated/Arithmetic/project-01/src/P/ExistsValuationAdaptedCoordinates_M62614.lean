@@ -1,0 +1,120 @@
+import P.LocalCondition_M43800
+import P.ExistsBoundedIndexSpanningFamily_M02439
+import P.MatrixNormNonneg_M35266
+import P.SubmoduleGroupCondition_M26255
+import P.BombieriLangHeightOfLocal_M38544
+import P.TenVariableDegreeInduction_M77473
+import P.BlockDiagonalMul_M69967
+import P.TrdegOfIndependentCoordinatePolynomial_M78683
+import P.ValuationMatrixOfAbsoluteValue_M48305
+import P.ExistsBoundedLocalIdealExpansion_M38843
+import P.ExistsUniformTraceBound_M05653
+import P.ContDiffClmApplyOfContDiff_M41444
+import P.ExistsQuarticDuplicationMatrix_M62990
+import P.ExistsBoundedRadicalCertificate_M10861
+import P.EtaleSolutionProductRatio_M53630
+import P.BoundedDoubledCoordinates_M89103
+import P.PolynomialReconstructionOfExtension_M57799
+import P.TendstoOfFlatValuationTransfer_M41400
+import P.CoordinateDerivativeOfSimpleRoot_M32681
+import P.GermOfUniformHypersurface_M25358
+import P.FieldConditionOfValuationGerm_M96448
+import P.PolynomialConditionOfSmoothAndAnalytic_M38150
+import P.DerivationExpansionComparison_M73905
+import P.NormalizedMomentsOfUniformHypersurface_M51571
+import P.PowMulMemOfSpanMulLe_M71084
+import P.CountOfUniformHypersurfaces_M17440
+import P.AbsoluteValueCompatibilityOfHeightCond_M84378
+import P.NnrealLogOfData_M42587
+import P.AlgebraicBoundOfUniformHypersurfaces_M17436
+import P.FieldBoundOfUniformHypersurfaces_M46356
+import P.IntegralOfDerivationValuationBounds_M05854
+import P.ValuationBoundOfUniformBounds_M63305
+import P.PairingBoundOfGeometricDecay_M55030
+import P.ValueDirectSumGeLogCard_M79219
+import P.ExistsPrimeLeOfDerivativeDetNotMem_M76421
+import P.ExistsExponentialCountingParameters_M80833
+import P.DedekindConditionOfValuationBounds_M88756
+import P.CoordinatePowMemOfHomogeneousSystem_M19790
+import P.MatrixValuationOfIdealCondition_M31990
+import P.FieldBoundOfMatrixCondition_M41785
+import P.ExtensionConditionOfUniformHypersurfac_M41678
+import P.BaseOfValuationConditions_M94376
+import P.RadicalProperties_M25992
+import P.IntermediateValuationConditionHolds_M06888
+import P.ValuationEstimateOfUniformBounds_M49923
+import P.ExistsFiniteValuationCover_M72442
+import P.ValuationDerivationBasisCriterion_M32272
+
+open UniformBounds_1.Top
+
+namespace ProjectiveVarieties_1.K
+
+theorem local_matrix_criteria : LocalMatrixCriteria where
+  loc := local_condition_5
+  matrix_finset_eq := finite_matrix_property
+  linear_independence_eq_1 := mixed_index_axioms_of_local
+  real_submodule_eq := submodule_group_condition_1
+  extend := bombieri_lang_height_of_local
+  exists_nearest_predecessor_tree := finite_submodule_criterion_4
+  supported_relation_weight := matrix_criterion_of_finite_conditions
+  det_ne_zero_and_exists_bounded_forms := absolute_value_valuation_compatibility_12
+  ring_identity_eq_1 := valuation_matrix_of_absolute_value
+  polynomial_comparison_eq := polynomial_trace_condition_1
+  invariant := orbit_label_of_matrix_valuation_conditions
+  aux_polynomial_identity_eq := mixed_index_polynomial_condition
+  tensor := linear_independence_of_height_conditions
+  split := adjoint_spectral_condition_of_local
+
+theorem field_atlas_principles : FieldAtlasPrinciples where
+  fields := field_extension_of_uniform_hypersurface
+  transform_coordinates := valuation_bound_of_uniform_hypersurfaces
+  atlas := polynomial_reconstruction_of_extension
+  finsupp_of_data := finsupp_property_of_data
+  abs_val_valuation_of_data := absolute_valuation_of_hypersurface
+  germ := germ_of_uniform_hypersurface
+  number_field_polynomial_condition_holds_17 := field_condition_of_valuation_germ
+  positive := polynomial_condition_of_smooth_and_analytic
+  finite_matrix_of_data := matrix_bound_of_uniform_hypersurfaces
+  exists_nonsingular_derivative_matrix := normalized_moments_of_uniform_hypersurfaces
+  submodule_condition_of_data := submodule_condition_of_uniform_hypersurface
+  count := count_of_uniform_hypersurfaces
+  constants := absolute_value_compatibility_of_height_condition
+  restrict := nnreal_log_of_data
+  finite_algebra_of_data := algebraic_bound_of_uniform_hypersurfaces
+  field_algebra_of_data := field_bound_of_uniform_hypersurfaces
+  finite_valuation_of_data := valuation_condition_of_uniform_hypersurfaces
+  valuation_bound_of_uniform_bounds := projective_valuation_of_uniform_hypersurfaces
+  diagonal := elimination_data_of_valuation_bounds
+  contra := field_integer_bound_of_uniform_hypersurfaces
+  subfield_valuation_condition_holds := field_valuation_of_elimination
+  valuation_of_field_extension := valuation_bound_of_extension_principle
+  dedekind_ideal_condition_holds_4 := dedekind_condition_of_valuation_bounds
+  universal_coeff_polynomial := valuation_criterion_of_hypersurfaces
+  matrix_valuation_of_intermediate_field := matrix_valuation_of_ideal_condition
+  toFrame := field_bound_of_matrix_condition
+
+theorem uniform_hypersurface_hypotheses : UniformHypersurfaceHypotheses :=
+  have o := B.arithmetic_atlas_hypotheses
+  ⟨rational_shadow_of_local_matrix_criteria local_matrix_criteria, o.smooth_hypersurface_condition_1, o.der_100, o.hypersurface_valuation_condition_4, o.hypersurface_valuation_condition_2, SmoothHypersurfaces_1.radical_properties.hypersurface_valuation_condition_1 (SmoothHypersurfaces_1.radical_properties.desc o.smooth_hypersurface_condition_1), o.mem_range_of_mem_all_dvr, o.projective_module_condition, o.projective_integrality, o.integral_of_derivation_valuation_bounds, o.rings, o.projective_valuation_data,
+    B.valuation_comparison_of_smoothness SmoothHypersurfaces_1.explicit_bounds.scheme_criterion_1 o.smooth_hypersurface_condition_1, dehomogenization_coefficients, valuation_comparison_principle_holds, valuation_extension_principle_holds, uniform_finite_type_bound, uniform_bounds_number_field_valuation_condition, uniform_finite_group_bound, uniform_number_field_valuation_condition, uniform_differential_measure_bound, theta_integrality, uniform_bounds_analytic_polynomial_bound, finite_type_property_holds, uniform_multivariate_polynomial_condition, intermediate_valuation_condition_holds_1, uniform_finite_valuation_bound, uniform_finite_index_bound_2,
+    root_coordinate_subspace.PolynomialValuations_1.valuation_estimate_of_uniform_bounds (root_coordinate_subspace.ValuationRestriction_16.root_coordinate_subspace_condition dehomogenization_coefficients valuation_extension_principle_holds valuation_comparison_principle_holds uniform_finite_type_bound) uniform_finite_valuation_bound intermediate_valuation_condition_holds_1 root_coordinate_subspace.FiniteGroupOrbits.exists_finite_valuation_cover_2⟩
+
+theorem absolute_valuation_condition_holds : special_linear_absolute_valuation_condition := (arithmetic_growth_of_auxiliary_bounds uniform_hypersurface_hypotheses field_atlas_principles).2
+
+theorem dedekind_valuation_hypotheses : D.DedekindValuationHypotheses :=
+  have o := B.arithmetic_atlas_hypotheses
+  have b := B.radical_properties
+  have admissible_polynomial_family_estimate := b.finite_field_condition_10 o
+  ⟨o, b.intermediate_valuation_condition_60 o, b.ring_compatibility_1 o, admissible_polynomial_family_estimate, b.finite_prime_condition_9 o, b.polynomial_spec o admissible_polynomial_family_estimate (b.prime_ring_identity_1 o admissible_polynomial_family_estimate (b.finite_prime_condition_9 o)), b.exists_quotient_derivation_det o,
+    b.core_spec o, b.natural_valuation_spec o⟩
+
+end ProjectiveVarieties_1.K
+
+namespace ProjectiveVarieties_1.ExtensionData
+
+theorem subfield_valuation_condition_holds : subfield_valuation_condition_2 := K.extension_condition_of_uniform_hypersurfaces K.uniform_hypersurface_hypotheses (K.arithmetic_growth_of_auxiliary_bounds K.uniform_hypersurface_hypotheses K.field_atlas_principles).1
+
+theorem exists_valuation_adapted_coordinates : Base := K.base_of_valuation_conditions K.dedekind_valuation_hypotheses B.valuation_condition_of_geometric_reduction K.absolute_valuation_condition_holds
+
+end ProjectiveVarieties_1.ExtensionData

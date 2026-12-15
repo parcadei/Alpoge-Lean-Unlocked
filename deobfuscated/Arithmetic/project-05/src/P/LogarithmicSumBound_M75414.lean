@@ -1,0 +1,8 @@
+import P.LogarithmicBoundOfFiniteness_M48541
+import P.PolynomialGrowthLePower_M06750
+
+namespace w_arith.ConstantTuple_1.Sized_1
+
+theorem logarithmic_sum_bound_1 : Tow_100.logarithmic_sum_bound := logarithmic_bound_of_finiteness finite_cardinality_condition_holds_1
+
+end w_arith.ConstantTuple_1.Sized_1

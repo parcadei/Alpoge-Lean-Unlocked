@@ -1,0 +1,5 @@
+import P.ThetaLevelHypotheses_M96345
+import P.PrimeDvdOfDerivEqZeroOfResidueEqZero_M69386
+
+set_option autoImplicit false
+theorem finite_scale_index.extended_lie_algebra.R.polynomial_measure_of_estimate (ex : finite_scale_index.matrix_coordinate_polynomial.valuation_polynomial_estimate_7) : finite_scale_index.extended_lie_algebra.theta_division_tower_for_conjugate_orders := finite_scale_index.extended_lie_algebra.R.measure_polynomial_of_prime_valuation ex

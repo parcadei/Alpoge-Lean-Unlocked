@@ -1,0 +1,14 @@
+import Mathlib
+import P.SpecializationComparison_M16558
+import P.FrameGeneratorLiftProperty_M36869
+import P.WeierstrassFieldConditionHolds_M29465
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace residue_matrix_condition_6.F
+
+theorem analytic_polynomial_holds : residue_matrix_condition_6.F.analytic_polynomial_bound_2 := residue_matrix_condition_6.F.analytic_polynomial_of_curve_data residue_matrix_condition_6.F.weierstrass_frame_field_properties residue_matrix_condition_6.F.field_reduction
+theorem dedekind_weierstrass_condition_holds_6 : residue_matrix_condition_6.F.dedekind_weierstrass_condition_1 := residue_matrix_condition_6.F.dedekind_condition_of_curve_data residue_matrix_condition_6.F.weierstrass_frame_field_properties residue_matrix_condition_6.F.field_reduction
+
+end residue_matrix_condition_6.F

@@ -1,0 +1,7 @@
+import P.FieldRangeLeOfRatiosGenerate_M86899
+import P.ExistsEventuallyFullTruncation_M76191
+
+set_option autoImplicit false
+namespace UniformPoints_1.FilteredSubspaces
+theorem uniform_points_estimate : UniformPoints_1.weighted_integrality_of_computability := exists_eventually_full_truncation
+end UniformPoints_1.FilteredSubspaces

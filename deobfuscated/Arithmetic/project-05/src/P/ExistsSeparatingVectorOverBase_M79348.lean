@@ -1,0 +1,271 @@
+module
+public import P.AddLePowAddSucc_M85490
+
+@[expose] public section
+
+noncomputable section
+namespace w_arith.Roth_1.Subspace_1.integral_local_model_condition
+open NumberField Matrix
+
+variable {K : Type} [Field K] [NumberField K] {n : ℕ}
+
+def matrix_vector_set (x : Fin n → Fin n → K) (k : ℕ) : Set (Fin n → K) :=
+  {z | ∃ t : Fin n → K, (∀ i, IsIntegral ℤ (t i)) ∧ (∀ i : Fin n, k ≤ i.val → t i = 0) ∧
+    z = ∑ i, t i • x i}
+
+theorem zero_mem_matrix_vector_set (x : Fin n → Fin n → K) (k : ℕ) : (0 : Fin n → K) ∈ matrix_vector_set x k :=
+  ⟨0, fun _ => isIntegral_zero, fun _ _ => rfl, by simp⟩
+
+theorem add_mem_matrix_vector_set {x : Fin n → Fin n → K} {k : ℕ} {y z : Fin n → K}
+    (hy : y ∈ matrix_vector_set x k) (hz : z ∈ matrix_vector_set x k) : y + z ∈ matrix_vector_set x k := by
+  obtain ⟨t, ht, exc_101, rfl⟩ := hy
+  obtain ⟨u, hu, hu0, rfl⟩ := hz
+  refine ⟨t + u, fun i => (ht i).add (hu i), fun i hi => by simp [exc_101 i hi, hu0 i hi], ?_⟩
+  simp [add_smul, Finset.sum_add_distrib]
+
+theorem integral_smul_mem_matrix_vector_set {x : Fin n → Fin n → K} {k : ℕ} {c : K} (hc : IsIntegral ℤ c)
+    {z : Fin n → K} (hz : z ∈ matrix_vector_set x k) : c • z ∈ matrix_vector_set x k := by
+  obtain ⟨t, ht, exc_101, rfl⟩ := hz
+  refine ⟨c • t, fun i => hc.mul (ht i), fun i hi => by simp [exc_101 i hi], ?_⟩
+  simp [Finset.smul_sum, smul_smul]
+
+theorem sum_mem_matrix_vector_set {x : Fin n → Fin n → K} {k : ℕ} {ι : Type} (s : Finset ι)
+    (f : ι → Fin n → K) (h : ∀ i ∈ s, f i ∈ matrix_vector_set x k) : ∑ i ∈ s, f i ∈ matrix_vector_set x k :=
+  Finset.sum_induction f (· ∈ matrix_vector_set x k) (fun _ _ => add_mem_matrix_vector_set) (zero_mem_matrix_vector_set x k) h
+
+theorem matrix_vector_set_mono {x : Fin n → Fin n → K} {k k' : ℕ} (h : k ≤ k') :
+    matrix_vector_set x k ⊆ matrix_vector_set x k' := by
+  rintro z ⟨t, ht, exc_101, rfl⟩
+  exact ⟨t, ht, fun i hi => exc_101 i (h.trans hi), rfl⟩
+
+theorem vector_mem_successor_span (x : Fin n → Fin n → K) (l : Fin n) : x l ∈ matrix_vector_set x (l.val + 1) := by
+  refine ⟨Pi.single l 1, fun i => ?_, fun i hi => ?_, ?_⟩
+  · by_cases h : i = l
+    · subst h; simpa using isIntegral_one
+    · simpa [Pi.single_apply, h] using isIntegral_zero
+  · have : i ≠ l := by rintro rfl; omega
+    simp [Pi.single_apply, this]
+  · simp [Pi.single_apply, ite_smul]
+
+theorem finite_place_nonneg (v : FinitePlace K) (c : K) : 0 ≤ v c := by
+  rw [← FinitePlace.mk_maximalIdeal v, FinitePlace.mk_apply]; exact norm_nonneg _
+
+theorem finite_place_le_one_of_is_integral (v : FinitePlace K) {c : K} (hc : IsIntegral ℤ c) :
+    v c ≤ 1 := by
+  obtain ⟨r, rfl⟩ : ∃ r : 𝓞 K, (r : K) = c := ⟨⟨c, hc⟩, rfl⟩
+  rw [← FinitePlace.mk_maximalIdeal v, FinitePlace.mk_apply]
+  exact FinitePlace.norm_le_one K v.maximalIdeal r
+
+theorem zero_mem_adelic_lattice (A : DerivationEmbeddingInvariance K n) (a : FinitePlace K → Fin n → ℕ) : (0 : Fin n → K) ∈ exists_kernel_vector_or_bounded_multiplier A a := by
+  refine ⟨fun _ => isIntegral_zero, fun v _ i => ?_⟩
+  simp only [mulVec_zero, Pi.zero_apply, map_zero]
+  exact zpow_nonneg (Nat.cast_nonneg _) _
+
+theorem add_mem_adelic_lattice {A : DerivationEmbeddingInvariance K n} {a : FinitePlace K → Fin n → ℕ} {y z : Fin n → K}
+    (hy : y ∈ exists_kernel_vector_or_bounded_multiplier A a) (hz : z ∈ exists_kernel_vector_or_bounded_multiplier A a) : y + z ∈ exists_kernel_vector_or_bounded_multiplier A a := by
+  refine ⟨fun j => (hy.1 j).add (hz.1 j), fun v wed_100 i => ?_⟩
+  rw [mulVec_add, Pi.add_apply]
+  exact (FinitePlace.add_le v _ _).trans (max_le (hy.2 v wed_100 i) (hz.2 v wed_100 i))
+
+theorem independent_image_criterion {A : DerivationEmbeddingInvariance K n} {a : FinitePlace K → Fin n → ℕ} {c : K} (hc : IsIntegral ℤ c)
+    {z : Fin n → K} (hz : z ∈ exists_kernel_vector_or_bounded_multiplier A a) : c • z ∈ exists_kernel_vector_or_bounded_multiplier A a := by
+  refine ⟨fun j => hc.mul (hz.1 j), fun v wed_100 i => ?_⟩
+  rw [mulVec_smul, Pi.smul_apply, smul_eq_mul, map_mul]
+  calc v c * v ((A.fin v *ᵥ z) i) ≤ 1 * v ((A.fin v *ᵥ z) i) :=
+        mul_le_mul_of_nonneg_right (finite_place_le_one_of_is_integral v hc) (finite_place_nonneg v _)
+    _ ≤ _ := by rw [one_mul]; exact hz.2 v wed_100 i
+
+theorem sum_mem_adelic_lattice {A : DerivationEmbeddingInvariance K n} {a : FinitePlace K → Fin n → ℕ} {ι : Type} (s : Finset ι)
+    (f : ι → Fin n → K) (h : ∀ i ∈ s, f i ∈ exists_kernel_vector_or_bounded_multiplier A a) : ∑ i ∈ s, f i ∈ exists_kernel_vector_or_bounded_multiplier A a :=
+  Finset.sum_induction f (· ∈ exists_kernel_vector_or_bounded_multiplier A a) (fun _ _ => add_mem_adelic_lattice) (zero_mem_adelic_lattice A a) h
+
+def matrix_column_subspace (X : Fin n → Fin n → ℂ) (k : ℕ) : Submodule ℂ (Fin n → ℂ) :=
+  Submodule.span ℂ (X '' {i | i.val < k})
+
+theorem matrix_column_subspace_mono (X : Fin n → Fin n → ℂ) {k k' : ℕ} (h : k ≤ k') :
+    matrix_column_subspace X k ≤ matrix_column_subspace X k' :=
+  Submodule.span_mono (Set.image_mono fun i (hi : i.val < k) => lt_of_lt_of_le hi h)
+
+theorem column_mem_column_subspace_succ (X : Fin n → Fin n → ℂ) (l : Fin n) : X l ∈ matrix_column_subspace X (l.val + 1) :=
+  Submodule.subset_span ⟨l, Nat.lt_succ_self _, rfl⟩
+
+theorem sum_smul_mem_column_subspace (X : Fin n → Fin n → ℂ) {k : ℕ} (c : Fin n → ℂ)
+    (hc : ∀ i : Fin n, k ≤ i.val → c i = 0) : ∑ i, c i • X i ∈ matrix_column_subspace X k := by
+  refine Submodule.sum_mem _ fun i _ => ?_
+  by_cases h : i.val < k
+  · exact Submodule.smul_mem _ _ (Submodule.subset_span ⟨i, h, rfl⟩)
+  · rw [hc i (not_lt.mp h), zero_smul]; exact Submodule.zero_mem _
+
+theorem exists_column_expansion {X : Fin n → Fin n → ℂ} {k : ℕ} {u : Fin n → ℂ}
+    (hu : u ∈ matrix_column_subspace X k) :
+    ∃ c : Fin n → ℂ, (∀ i : Fin n, k ≤ i.val → c i = 0) ∧ u = ∑ i, c i • X i := by
+  obtain ⟨l, hl, rfl⟩ := (Finsupp.mem_span_image_iff_linearCombination ℂ).mp hu
+  refine ⟨l, fun i hi => (Finsupp.mem_supported' ℂ l).mp hl i (by simp; omega), ?_⟩
+  rw [Finsupp.linearCombination_apply, Finsupp.sum_fintype _ _ (by simp)]
+
+theorem column_subspace_le_of_triangular (X Y : Fin n → Fin n → ℂ)
+    (h : ∀ l : Fin n, Y l - X l ∈ matrix_column_subspace X l.val) (k : ℕ) : matrix_column_subspace X k ≤ matrix_column_subspace Y k := by
+  have key : ∀ m, ∀ l : Fin n, l.val = m → X l ∈ matrix_column_subspace Y (l.val + 1) := by
+    intro m
+    induction m using Nat.strong_induction_on with
+    | _ m ih =>
+      intro l hl
+      have hsub : matrix_column_subspace X l.val ≤ matrix_column_subspace Y (l.val + 1) := by
+        refine Submodule.span_le.mpr ?_
+        rintro _ ⟨i, hi, rfl⟩
+        have hi' : i.val < l.val := hi
+        exact matrix_column_subspace_mono Y (by omega) (ih i.val (by omega) i rfl)
+      have hXY : X l = Y l - (Y l - X l) := by abel
+      rw [hXY]
+      exact Submodule.sub_mem _ (column_mem_column_subspace_succ Y l) (hsub (h l))
+  refine Submodule.span_le.mpr ?_
+  rintro _ ⟨i, hi, rfl⟩
+  have hi' : i.val < k := hi
+  exact matrix_column_subspace_mono Y (by omega) (key _ i rfl)
+
+def infinite_place_theta_matrix (A : DerivationEmbeddingInvariance K n) (b : InfinitePlace K → Fin n → ℝ) (w : InfinitePlace K) :
+    Matrix (Fin n) (Fin n) ℂ :=
+  diagonal (fun i => (Real.exp (-b w i) : ℂ)) * (A.inf w).map w.embedding
+
+def infinite_place_vector_1 (w : InfinitePlace K) (z : Fin n → K) : Fin n → ℂ := fun k => w.embedding (z k)
+
+theorem norm_scaled_theta_mul_vec (A : DerivationEmbeddingInvariance K n) (b : InfinitePlace K → Fin n → ℝ)
+    (w : InfinitePlace K) (z : Fin n → K) (i : Fin n) :
+    ‖(infinite_place_theta_matrix A b w *ᵥ infinite_place_vector_1 w z) i‖ = Real.exp (-b w i) * w ((A.inf w *ᵥ z) i) := by
+  have hz : infinite_place_vector_1 w z = w.embedding ∘ z := rfl
+  rw [infinite_place_theta_matrix, ← mulVec_mulVec, mulVec_diagonal, norm_mul, Complex.norm_real,
+    Real.norm_of_nonneg (Real.exp_pos _).le, hz, ← RingHom.map_mulVec,
+    InfinitePlace.norm_embedding_eq]
+
+theorem infinite_vector_add (w : InfinitePlace K) (y z : Fin n → K) :
+    infinite_place_vector_1 w (y + z) = infinite_place_vector_1 w y + infinite_place_vector_1 w z := by
+  funext k; simp [infinite_place_vector_1]
+
+theorem infinite_vector_sub (w : InfinitePlace K) (y z : Fin n → K) :
+    infinite_place_vector_1 w (y - z) = infinite_place_vector_1 w y - infinite_place_vector_1 w z := by
+  funext k; simp [infinite_place_vector_1]
+
+theorem infinite_place_vector_sum_smul (w : InfinitePlace K) (t : Fin n → K) (x : Fin n → Fin n → K) :
+    infinite_place_vector_1 w (∑ i, t i • x i) = ∑ i, w.embedding (t i) • infinite_place_vector_1 w (x i) := by
+  funext k; simp [infinite_place_vector_1, Finset.sum_apply, map_sum]
+
+theorem embedding_im_eq_zero_of_real_1 {w : InfinitePlace K} (hw : w.IsReal) (c : K) :
+    (w.embedding c).im = 0 := by
+  rw [← InfinitePlace.embedding_of_isReal_apply hw]; exact Complex.ofReal_im _
+
+theorem theta_entry_im_eq_zero (A : DerivationEmbeddingInvariance K n) (b : InfinitePlace K → Fin n → ℝ)
+    {w : InfinitePlace K} (hw : w.IsReal) (r k : Fin n) : (infinite_place_theta_matrix A b w r k).im = 0 := by
+  rw [infinite_place_theta_matrix, diagonal_mul, Matrix.map_apply, Complex.mul_im, Complex.ofReal_im,
+    embedding_im_eq_zero_of_real_1 hw]
+  simp
+
+theorem infinite_theta_matrix_is_unit (A : DerivationEmbeddingInvariance K n) (b : InfinitePlace K → Fin n → ℝ) (w : InfinitePlace K)
+    (hA : IsUnit (A.inf w)) : IsUnit (infinite_place_theta_matrix A b w) := by
+  refine IsUnit.mul ?_ (hA.map w.embedding.mapMatrix)
+  rw [isUnit_diagonal, Pi.isUnit_iff]
+  intro i
+  exact isUnit_iff_ne_zero.mpr (Complex.ofReal_ne_zero.mpr (Real.exp_pos _).ne')
+
+theorem linear_independent_infinite_vectors {x : Fin n → Fin n → K} (hx : LinearIndependent K x)
+    (w : InfinitePlace K) : LinearIndependent ℂ fun l => infinite_place_vector_1 w (x l) := by
+  have h1 : IsUnit (Matrix.of x) := Matrix.linearIndependent_rows_iff_isUnit.mp hx
+  exact Matrix.linearIndependent_rows_iff_isUnit.mpr (h1.map w.embedding.mapMatrix)
+
+def permuted_matrix_condition (M : Matrix (Fin n) (Fin n) ℂ) (X : Fin n → Fin n → ℂ) (π : Equiv.Perm (Fin n)) :
+    Prop :=
+  ∀ (k : ℕ) (t : Fin n → ℂ), (∀ i : Fin n, k ≤ i.val → t i = 0) →
+    ∀ j : Fin n, k ≤ j.val → ‖(M *ᵥ ∑ i, t i • X i) (π j)‖ ≤
+      2 ^ (j.val - k) * ∑ i : Fin n, if i.val < k then ‖(M *ᵥ ∑ l, t l • X l) (π i)‖ else 0
+
+theorem permuted_matrix_condition.mul_vec_coordinate_norm_le {M : Matrix (Fin n) (Fin n) ℂ} {X : Fin n → Fin n → ℂ}
+    {π : Equiv.Perm (Fin n)} (h : permuted_matrix_condition M X π) {k : ℕ} {u : Fin n → ℂ}
+    (hu : u ∈ matrix_column_subspace X k) (j : Fin n) (hj : k ≤ j.val) :
+    ‖(M *ᵥ u) (π j)‖ ≤ 2 ^ (j.val - k) * ∑ i : Fin n, if i.val < k then ‖(M *ᵥ u) (π i)‖ else 0 := by
+  obtain ⟨c, hc, rfl⟩ := exists_column_expansion hu
+  exact h k c hc j hj
+
+theorem exists_separating_vector_over_base {M : Matrix (Fin n) (Fin n) ℂ} {X : Fin n → Fin n → ℂ}
+    {π : Equiv.Perm (Fin n)} (hM : IsUnit M) (hX : LinearIndependent ℂ X) (hπ : permuted_matrix_condition M X π)
+    (J : Fin n) {μ : ℝ} (hμ0 : 0 ≤ μ) (hμ : ∀ r, ‖(M *ᵥ X J) r‖ ≤ μ) :
+    ∃ u ∈ matrix_column_subspace X J.val, (∀ i : Fin n, i.val < J.val → (M *ᵥ (X J + u)) (π i) = 0) ∧
+      ∀ i : Fin n, ‖(M *ᵥ (X J + u)) (π i)‖ ≤ (1 + 2 ^ n * n) * μ := by
+  have hj : J.val ≤ n := J.isLt.le
+  let e : Fin J.val → Fin n := Fin.castLE hj
+  let Q : Matrix (Fin J.val) (Fin J.val) ℂ := fun i l => (M *ᵥ X (e l)) (π (e i))
+  have hQ : ∀ (c : Fin J.val → ℂ) (i : Fin J.val),
+      (Q *ᵥ c) i = (M *ᵥ ∑ l, c l • X (e l)) (π (e i)) := by
+    intro c i
+    show ∑ l, Q i l * c l = _
+    rw [Matrix.mulVec_sum, Finset.sum_apply]
+    refine Finset.sum_congr rfl fun l _ => ?_
+    rw [Matrix.mulVec_smul, Pi.smul_apply, smul_eq_mul, mul_comm]
+  have hmem : ∀ c : Fin J.val → ℂ, ∑ l, c l • X (e l) ∈ matrix_column_subspace X J.val := fun c =>
+    Submodule.sum_mem _ fun l _ =>
+      Submodule.smul_mem _ _ (Submodule.subset_span ⟨e l, l.isLt, rfl⟩)
+  have hz : ∀ c : Fin J.val → ℂ, Q *ᵥ c = 0 → c = 0 := by
+    intro c hc
+    set u := ∑ l, c l • X (e l)
+    have h0 : ∀ i : Fin n, i.val < J.val → (M *ᵥ u) (π i) = 0 := by
+      intro i hi
+      have five_dimensional_bracket : e ⟨i.val, hi⟩ = i := Fin.ext rfl
+      rw [← five_dimensional_bracket, ← hQ, hc, Pi.zero_apply]
+    have h1 : ∀ i : Fin n, (M *ᵥ u) (π i) = 0 := by
+      intro i
+      by_cases hi : i.val < J.val
+      · exact h0 i hi
+      · have hle := hπ.mul_vec_coordinate_norm_le (hmem c) i (not_lt.mp hi)
+        have hs : (∑ i' : Fin n, if i'.val < J.val then ‖(M *ᵥ u) (π i')‖ else 0) = 0 :=
+          Finset.sum_eq_zero fun i' _ => by by_cases h : i'.val < J.val <;> simp [h, h0]
+        rw [hs, mul_zero] at hle
+        exact norm_le_zero_iff.mp hle
+    have h2 : M *ᵥ u = 0 := by
+      funext r
+      rw [← π.apply_symm_apply r]
+      exact h1 _
+    have h3 : u = 0 := (Matrix.mulVec_injective_iff_isUnit.mpr hM) (by rw [h2, mulVec_zero])
+    funext i
+    exact Fintype.linearIndependent_iff.mp (hX.comp e (Fin.castLE_injective hj)) c h3 i
+  have hinj : Function.Injective Q.mulVec := fun c c' h =>
+    sub_eq_zero.mp (hz _ (by rw [mulVec_sub, h, sub_self]))
+  obtain ⟨c, hc⟩ := (Matrix.mulVec_surjective_iff_isUnit.mpr
+    (Matrix.mulVec_injective_iff_isUnit.mp hinj)) (fun i => -(M *ᵥ X J) (π (e i)))
+  set u := ∑ l, c l • X (e l)
+  have hei_109 : ∀ i : Fin n, i.val < J.val → (M *ᵥ (X J + u)) (π i) = 0 := by
+    intro i hi
+    have five_dimensional_bracket : e ⟨i.val, hi⟩ = i := Fin.ext rfl
+    have h := congr_fun hc ⟨i.val, hi⟩
+    rw [hQ, five_dimensional_bracket] at h
+    rw [mulVec_add, Pi.add_apply, h, add_neg_cancel]
+  refine ⟨u, hmem c, hei_109, fun i => ?_⟩
+  have hC : 0 ≤ (1 + 2 ^ n * n : ℝ) * μ := by positivity
+  by_cases hi : i.val < J.val
+  · rw [hei_109 i hi, norm_zero]; exact hC
+  have hs : (∑ i' : Fin n, if i'.val < J.val then ‖(M *ᵥ u) (π i')‖ else 0) ≤ n * μ := by
+    calc (∑ i' : Fin n, if i'.val < J.val then ‖(M *ᵥ u) (π i')‖ else 0)
+        ≤ ∑ _i' : Fin n, μ := by
+          refine Finset.sum_le_sum fun i' _ => ?_
+          split_ifs with h
+          · have h' := hei_109 i' h
+            rw [mulVec_add, Pi.add_apply, add_eq_zero_iff_neg_eq] at h'
+            rw [← h', norm_neg]; exact hμ _
+          · exact hμ0
+      _ = n * μ := by simp
+  have hp : (2 : ℝ) ^ (i.val - J.val) ≤ 2 ^ n :=
+    pow_le_pow_right₀ (by norm_num) (by omega)
+  have hu' := hπ.mul_vec_coordinate_norm_le (hmem c) i (not_lt.mp hi)
+  rw [mulVec_add, Pi.add_apply]
+  calc ‖(M *ᵥ X J) (π i) + (M *ᵥ u) (π i)‖ ≤ μ + 2 ^ n * (n * μ) := by
+        refine (norm_add_le _ _).trans (add_le_add (hμ _) (hu'.trans ?_))
+        exact mul_le_mul hp hs (Finset.sum_nonneg fun _ _ => by split_ifs <;> simp)
+          (by positivity)
+    _ = (1 + 2 ^ n * n) * μ := by ring
+
+theorem real_part_matrix_combination {M : Matrix (Fin n) (Fin n) ℂ} {Y : Fin n → ℂ} {V : Fin n → Fin n → ℂ}
+    (τ : Fin n → ℂ) (hM : ∀ r k, (M r k).im = 0) (hY : ∀ k, (Y k).im = 0)
+    (hV : ∀ l k, (V l k).im = 0) (r : Fin n) :
+    (M *ᵥ (Y + ∑ l, ((τ l).re : ℂ) • V l)) r = (((M *ᵥ (Y + ∑ l, τ l • V l)) r).re : ℂ) := by
+  apply Complex.ext <;>
+    simp [Matrix.mulVec, dotProduct, Finset.sum_apply, Complex.mul_re, Complex.mul_im, hM, hY, hV,
+      Complex.re_sum, Complex.im_sum]
+
+end w_arith.Roth_1.Subspace_1.integral_local_model_condition

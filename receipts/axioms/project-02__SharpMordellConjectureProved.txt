@@ -1,0 +1,2 @@
+'SharpMordellConjectureProof.sta_101' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharpMordellConjectureProof.statement_proved_2' depends on axioms: [propext, Classical.choice, Quot.sound]

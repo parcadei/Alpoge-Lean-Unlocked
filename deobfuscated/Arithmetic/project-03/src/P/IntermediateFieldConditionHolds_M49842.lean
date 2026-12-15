@@ -1,0 +1,91 @@
+module
+public import P.DedekindIntegralityCriterion_M56487
+public import P.EmbeddingBoundOfBoundedValues_M30019
+public import P.NumberFieldIntermediateFieldCriterion_M47973
+public import P.IntegralPolynomialExtensionLemma_M99269
+public import P.LogHeightNatCastLeFinrankMulLog_M05677
+public import P.DedekindFieldCriterion_M63987
+public import P.ExistsSubstitutionDifference_M37244
+public import P.IsUnitOfIsUnitConstantCoeff_M38565
+public import P.WeightEqSumCoordinates_M98037
+public import P.LogHeightNatCastLeFinrankMulLog_M30963
+public import P.IntegerHeightMulLe_M42121
+public import P.EmbeddingBoundOfBoundedValues_M06290
+public import P.NumberFieldPrimeCondition_M35881
+public import P.DedekindFieldStatement_M44026
+public import P.BinaryRelationMemWeightSpace_M06475
+public import P.LiftedVariableMemWeightFiltrationOne_M66205
+public import P.EmbeddingBoundOfBoundedValues_M72855
+public import P.RealParameterBound_M02064
+public import P.PolynomialBranchSpec_M45214
+public import P.WittValuationCriterion_M71302
+public import P.CoeffMonicCompletion_M98228
+public import P.ArithmeticProductLeDegreeBound_M00744
+public import P.DedekindUnivariateCondition_M70856
+public import P.AbsIntCastLe_M96508
+public import P.LogHeightIntLeOfAbsLe_M88579
+public import P.ValuationAevalMapLeOne_M31168
+public import P.MinkowskiBoundLe_M81109
+public import P.LogHeightBaseChange_M41315
+public import P.EvEqOfTruncateEq_M94756
+public import P.MultivariatePolynomialIdentity_M23755
+public import P.ExistsGeometricBoundOfGenerators_M43436
+public import P.EvalWittVariable_M94076
+public import P.PolynomialBranchSpec_M15889
+public import P.MulMemWeightFiltrationAdd_M99933
+public import P.PderivAevalOfDelta_M44800
+public import P.LiftedVariableMemWeightFiltrationOne_M71929
+public import P.MapAevalInt_M86468
+public import P.PrimeProductPos_M79942
+public import P.AevalDerivativeMinpolyNeZero_M03492
+public import P.FgAdjoinAndIsTranscendenceBasis_M42780
+public import P.CoeffMapPolynomial_M22804
+public import P.CastFinsuppWeight_M24768
+
+@[expose] public section
+
+noncomputable section
+
+namespace w_arith.AbelianHeights_1
+
+theorem core_polynomial_condition : bounded_degree_equation_expansion :=
+  multivariate_polynomial_identity_19 polynomial_lifting_theorem polynomial_saturation_criterion
+    polynomial_reduction_condition_33
+
+theorem finite_prime_condition_14 : bounded_weight_coefficient_expansion :=
+  multivariate_polynomial_estimate_10 core_polynomial_condition
+
+theorem prime_condition_of_finite_core (hC : w_arith.exists_symplectic_action_with_shift.Core.finite_family_finiteness_condition) : padic_derivation_product_bound :=
+  multivariate_polynomial_criterion_30 hC finite_prime_condition_14 prime_indexed_polynomial_condition
+
+theorem intermediate_field_condition_holds_5 : intermediate_field_condition_2 := intermediate_field_extension_property_holds witt_valuation_criterion
+
+theorem core_prime_condition : field_generation_condition_3 := polynomial_field_extension_criterion prime_field_polynomial_condition_1
+
+theorem prime_field_condition_20 : field_extension_condition_1 :=
+  polynomial_subfield_criterion prime_field_polynomial_condition_1 intermediate_field_condition_holds_5
+
+theorem core_number_field_extension : intermediate_field_degree_condition_1 :=
+  dedekind_polynomial_criterion exists_normalized_cone_log_height_bound
+    (dedekind_integrality_criterion_1 number_field_intermediate_field_criterion_2 number_field_integrality_27
+      finite_number_field_family_condition dedekind_extension_condition_holds_4 log_discr_bound_of_cone_generators)
+    (dedekind_number_field_condition_18 uniform_primitive_element_estimates local_absolute_value_bound_holds_2)
+    (dedekind_extension_condition_30 local_absolute_value_bound_holds_2)
+    (dedekind_arithmetic_bound number_field_extension_property_18 dedekind_number_field_condition_38
+      dedekind_field_criterion_15 dedekind_extension_condition_holds_4 log_discr_bound_of_cone_generators)
+    (dedekind_number_field_property_7 uniform_primitive_element_estimates local_absolute_value_bound_holds_2)
+    (dedekind_number_field_condition_33 local_absolute_value_bound_holds_2) dedekind_extension_condition_holds_3
+    (dedekind_univariate_condition local_absolute_value_bound_holds_2) number_field_prime_condition_1 number_field_finset_estimate_1
+
+theorem number_field_polynomials_of_finite_core (hC : w_arith.exists_symplectic_action_with_shift.Core.finite_family_finiteness_condition) : coordinate_extension_polynomial_condition_1 :=
+  number_field_subfield_criterion (prime_condition_of_finite_core hC) jacobian_cover_theorem intermediate_field_condition_holds_5
+    core_prime_condition prime_field_condition_20 prime_index_condition_4
+    prime_ring_statement core_number_field_extension dedekind_field_statement
+    exists_normalized_cone_log_height_bound
+
+theorem matrix_condition_of_theta_data (hC : w_arith.exists_symplectic_action_with_shift.Core.finite_family_finiteness_condition) (hθ : exists_theta_cone_with_affine_chart) :
+    number_field_matrix_condition_11 :=
+  matrix_condition_of_field_condition hθ (number_field_polynomials_of_finite_core hC) number_field_matrix_condition_42
+    integer_ring_field_criterion
+
+end w_arith.AbelianHeights_1

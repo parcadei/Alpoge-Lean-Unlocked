@@ -1,0 +1,19 @@
+module
+public import P.ModularResidueValue_M31420
+import P.CoeInvMulEqOne_M93743
+import P.PrimePolynomialIdentity_M62135
+import P.TorsionSeriesTerm_M22564
+import P.ThetaSeriesPolynomialExpansion_M48811
+import P.MapStdAddCharEqMul_M07035
+import P.LevelMemStrictPeriods_M22880
+
+@[expose] public section
+
+namespace Corollaries_1
+
+theorem elliptic_reduction_condition_holds : elliptic_reduction_condition_2 :=
+  w_arith.Variants_1.is_surjective_mod_prime.galois_action_on_q_expansion_1 w_arith.Variants_1.is_surjective_mod_prime.eisenstein_series_exists
+    (w_arith.Variants_1.is_surjective_mod_prime.prime_polynomial_condition_40 w_arith.Variants_1.is_surjective_mod_prime.prime_polynomial_identity w_arith.Variants_1.is_surjective_mod_prime.torsion_series_term)
+    w_arith.Variants_1.is_surjective_mod_prime.fourier_coeff_galois_action
+
+end Corollaries_1

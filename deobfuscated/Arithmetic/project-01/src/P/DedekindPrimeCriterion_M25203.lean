@@ -1,0 +1,15 @@
+module
+public import P.FieldRingCriterion_M14524
+public import P.GeometricValuationCondition_M99720
+public import P.NumberFieldValuationProperty_M23090
+
+@[expose] public section
+
+noncomputable section
+namespace w_arith.AbelianHeights_1.Neron_1
+
+public theorem dedekind_prime_criterion : equivariant_family_dedekind_prime_condition :=
+  equivariant_family_dedekind_prime_condition.directional_valuation_bound_of_top equivariant_family_dedekind_prime_condition.field_ring_criterion_1 equivariant_family_dedekind_prime_condition.geometric_valuation_condition_6
+    (equivariant_family_dedekind_prime_condition.number_field_valuation_property_4 equivariant_family_dedekind_prime_condition.number_field_finite_set_condition_1)
+
+end w_arith.AbelianHeights_1.Neron_1

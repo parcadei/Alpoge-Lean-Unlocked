@@ -1,0 +1,14 @@
+import P.ModularTransferOfReduction_M01190
+import P.PrimeSetConditionHolds_M36253
+import P.ExistsIndependentSubfamilySpanEq_M99294
+import P.LiftedBasisOfCoeffZeroNeZero_M51129
+import P.BoundedFamilyComparison_M09823
+import P.DistLeOfApproxMinimizers_M85173
+
+namespace w_arith.AllDegreesForm_1
+open ExactFibreBounds ExactFibreBounds.Fra_100
+
+theorem prime_residue_property_holds : modular_prime_condition_1 :=
+  modular_transfer_of_reduction prime_set_condition_holds prime_residue_holds residue_entropy_distance_bound existence_condition_holds_2 modular_transfer_finite
+
+end w_arith.AllDegreesForm_1

@@ -1,0 +1,23 @@
+import P.ModelLiftingPrinciples_M14803
+import P.ModelLiftingPrinciples_M12618
+import P.BoundedOfVariableOrConstant_M91943
+import P.ValuationBoundOfCurveExpansion_M21606
+import P.ExceptionalMono_M37392
+import P.PolynomialParameterBoundOfPowLe_M20535
+import P.HeightParameterEstimate_M77342
+import P.ValuationDescentOfReduction_M03273
+
+namespace w_arith.NumberFieldNorms
+open w_arith.MonotoneChainCompleteness.ArithmeticValuations
+
+theorem model_lifting_principles_1 : ModelLiftingPrinciples :=
+  ⟨LogarithmicHeights_1.model_lifting_principles_1, number_field_valuation_estimate_15, number_field_valuation_reduction_holds, polynomial_valuation_reduction_1, norm_valuation_extension,
+    number_field_valuation_criterion_3, valued_extension_transfer_holds⟩
+
+theorem number_field_finset_condition_holds : effective_vojta_with_index_bound := (sharp_abc_reduction model_lifting_principles_1).1
+
+theorem geometric_valuation_condition_8 : algebraic_place_condition genus_tower_bound := (sharp_abc_reduction model_lifting_principles_1).2
+
+theorem number_field_finset_conditions : height_place_sum_discriminant_inequality ∧ weighted_divisor_discriminant_inequality := ⟨(combined_number_field_bounds model_lifting_principles_1).1, (combined_number_field_bounds model_lifting_principles_1).2.1⟩
+
+end w_arith.NumberFieldNorms

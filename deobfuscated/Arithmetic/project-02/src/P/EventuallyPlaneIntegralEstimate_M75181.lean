@@ -1,0 +1,34 @@
+import P.HeightOneOfFieldCondition_M49834
+import P.ValuationBoundsOfExtension_M18803
+import P.HeightOneOfGrowthBounds_M26991
+
+namespace w_arith.ValuedFieldExtensions_5
+
+open SmoothCenterResolutionWithNormalizedGap
+
+theorem valuation_bounds_of_substitution : valuation_coefficient_bound ∧ matrix_family_valuation_condition :=
+  valuation_bounds_of_extension scheme_absolute_value_data change polynomial_bound_of_height_one (EquivariantVectorCovectorFamily.geometric_valuation_extension exists_marked_curve_family.2.2.1 exists_marked_curve_family.2.2.2.1 exists_marked_curve_family.2.2.2.2)
+
+theorem eventually_plane_integral_estimate : valuation_coefficient_bound := valuation_bounds_of_substitution.1
+
+theorem matrix_family_valuation : matrix_family_valuation_condition := valuation_bounds_of_substitution.2
+
+theorem OverField_1 : Szpiro_1 := wit_100.OverField_1 eventually_plane_integral_estimate height_one_of_field_condition
+
+theorem ideal_norm_of_number_field_data : ideal_norm_condition_2 := wit_100.ideal_norm_of_number_field_data eventually_plane_integral_estimate exists_residue_degree_bound arithmetic_ideal_condition_of_centered_valuation
+
+theorem dedekind_bound_of_height_one : smooth_curve_linear_bound := wit_100.dedekind_bound_of_height_one matrix_family_valuation height_one_of_field_condition
+
+theorem ideal_norm_bound_of_field_bound : smooth_curve_discr_prime_sum_bound := wit_100.ideal_norm_bound_of_field_bound matrix_family_valuation exists_residue_degree_bound arithmetic_ideal_condition_of_centered_valuation
+
+theorem field_bound_of_ideal_norm : finite_uniform_curve_bound_family := wit_100.field_bound_of_ideal_norm ideal_norm_of_number_field_data arithmetic_ideal_condition_of_centered_valuation SmoothCurve_1.uniform_mordell_bound_holds
+
+theorem field_bound_of_arithmetic_estimate : prime_ideal_height_condition := wit_100.field_bound_of_arithmetic_estimate field_bound_of_ideal_norm
+
+theorem height_one_of_witt_certificate : exists_curve_over_rat_with_index_condition :=
+  wit_100.height_one_of_witt_certificate valued_extension_condition.absolute_value_extension_laws exists_marked_curve_family.1 exists_marked_curve_family.2.1 exists_marked_curve_family.2.2.1 exists_marked_curve_family.2.2.2.1 exists_marked_curve_family.2.2.2.2
+
+theorem height_one_of_growth_bounds : exists_curve_with_reciprocal_threshold :=
+  wit_100.height_one_of_growth_bounds (valuation_growth_of_auxiliary_bounds scheme_absolute_value_data change) exists_map_of_projective_relations.place_algebra_condition exists_marked_curve_family.1 exists_marked_curve_family.2.1 exists_marked_curve_family.2.2.1 exists_marked_curve_family.2.2.2.1 exists_marked_curve_family.2.2.2.2
+
+end w_arith.ValuedFieldExtensions_5

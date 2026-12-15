@@ -1,0 +1,16 @@
+import P.ScaledWittCoeffMemEvaluationSubmodule_M01594
+import P.WeightEqSumCoordinates_M48950
+import P.BoundedAdjoinRepresentationPow_M25781
+import P.PowMemWittEvaluationSubmodule_M98199
+import P.WittEvaluationSubmoduleMono_M24447
+
+namespace w_arith.FixedDegree_1
+
+theorem prime_support_bound_of_compact_estimate (diagonal : diagonal_index_lower_bound) (quotient : scaled_witt_coeff_mem_evaluation_submodule)
+    (monomial : polynomial_embedding_condition) (holomorphic_family_compact_estimate : polynomial_height_condition_5) : phase_action_polynomial_atlas_condition :=
+  holomorphic_family_compact_estimate diagonal (monomial quotient)
+
+theorem polynomial_atlas_condition_holds_2 : phase_action_polynomial_atlas_condition :=
+  prime_support_bound_of_compact_estimate prime_exponent_estimate prime_field_condition_holds_1 monomial_estimate polynomial_weight_condition_holds
+
+end w_arith.FixedDegree_1

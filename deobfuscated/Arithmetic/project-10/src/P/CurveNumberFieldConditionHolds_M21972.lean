@@ -1,0 +1,36 @@
+module
+public import P.FiniteIndexCondition_M01118
+public import P.IntegralCurveLogEstimate_M36988
+public import P.CurveFieldMatrixMeasureEstimate_M40947
+public import P.ComplexCurveHeightPos_M97112
+public import P.WeierstrassBoundOfNaturalInequality_M33618
+public import P.WeierstrassBoundOfIntegralEstimates_M38146
+public import P.LogOneAddLeSq_M38176
+public import P.NumberFieldEstimateOfMeasureBound_M19689
+public import P.ExpNatLeThreePow_M56895
+public import P.CardDivisorsLeTwiceSqrt_M59204
+public import P.CardDivisorsLeTwiceSqrt_M29232
+
+@[expose] public section
+
+namespace Corollaries_1
+
+theorem integer_weierstrass_condition : period_vanishing_order_bound := integral_weierstrass_bound_of_measure integral_curve_log_estimate curve_field_matrix_measure_estimate
+
+theorem curve_number_field_condition_holds : szpiro_condition_1 := number_field_estimate_of_measure_bound curve_field_matrix_measure_estimate
+
+theorem weierstrass_arithmetic_condition_33 : szpiro_condition_6 := weierstrass_bound_of_integral_estimates integer_weierstrass_condition integral_curve_bound
+
+theorem szpiro_conjecture_4 : point_height_bound_in_terms_of_regulator := szpiro_of_l_series_estimates curve_field_derivative_estimate curve_number_field_condition_holds complex_exp_derivative_estimate
+
+theorem szpiro_variant : period_ratio_numerator_bound :=
+  szpiro_variant_of_l_series_estimates curve_field_derivative_estimate curve_number_field_condition_holds complex_exp_derivative_estimate
+
+theorem weierstrass_properties :
+    szpiro_condition_5 ∧ exists_period_pair_with_log_bound ∧ cusp_form_size_bound_of_admissible_coeffs ∧ period_vanishing_order_bound ∧ weierstrass_size_twelfth_root_bound ∧ szpiro_condition_6 ∧ cusp_form_derivative_bound_at_one ∧
+      szpiro_condition_1 ∧ entire_derivative_bound_at_one ∧ point_height_bound_in_terms_of_regulator ∧ period_ratio_numerator_bound :=
+  ⟨finite_index_condition_1, integral_curve_log_estimate, curve_field_matrix_measure_estimate, integer_weierstrass_condition, integral_curve_bound,
+    weierstrass_arithmetic_condition_33, curve_field_derivative_estimate, curve_number_field_condition_holds, complex_exp_derivative_estimate, szpiro_conjecture_4,
+    szpiro_variant⟩
+
+end Corollaries_1

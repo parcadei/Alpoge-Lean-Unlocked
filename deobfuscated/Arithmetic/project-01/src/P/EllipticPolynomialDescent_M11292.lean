@@ -1,0 +1,13 @@
+import Mathlib
+import P.AlgebraicIndependentOfAdjoinEqTop_M18001
+import P.ModularAffineSamplesInjective_M17113
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace EllipticFunctionArithmetic.H
+
+theorem elliptic_polynomial_descent : EllipticFunctionArithmetic.H.polynomial_descent_property :=
+  EllipticFunctionArithmetic.H.polynomial_descent_of_finite_condition EllipticFunctionArithmetic.H.finite_descent_criterion
+
+end EllipticFunctionArithmetic.H

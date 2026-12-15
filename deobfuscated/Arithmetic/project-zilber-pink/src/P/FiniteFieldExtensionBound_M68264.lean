@@ -1,0 +1,48 @@
+import P.AnalyticImageCondition_M85757
+import P.DifferentialMemClosureOfUniformizer_M04783
+import P.MapCoefficientsOfAlgebraCompatibility_M30864
+import P.AdjoinBoundOfPolynomialRelation_M13191
+import P.ExistsMonicDivisionDegreeBound_M96430
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace AnalyticFieldExtensions_1.local_derivation_condition
+
+open AnalyticFieldExtensions_1.S
+
+theorem finite_field_extension_bound : AnalyticFieldExtensions_1.analytic_polynomial_condition_local := by
+  have h_loc_5987 := AnalyticFieldExtensions_1.S.IntermediateFieldPolynomial.analytic_field_extension_property_1
+  have h_loc_19836 := AnalyticFieldExtensions_1.S.IntermediateFieldPolynomial.intermediate_field_integer_property_2
+  have h_loc_3094 := AnalyticFieldExtensions_1.S.IntermediateFieldPolynomial.intermediate_field_bound_holds_1
+  have h_loc_22680 := AnalyticFieldExtensions_1.S.IntermediateFieldPolynomial.analytic_field_algebra_theorem
+  have h_loc_14429 := AnalyticFieldExtensions_1.S.IntermediateFieldPolynomial.intermediate_field_polynomial_condition_holds_8
+  have h_loc_17354 := AnalyticFieldExtensions_1.S.IntermediateFieldPolynomial.analytic_polynomial_extension_property
+  have quadratic_form_seminorm_estimate := AnalyticFieldExtensions_1.S.intermediate_field_integral_extension
+  have h_loc_24549 := AnalyticFieldExtensions_1.S.analytic_field_algebra_condition_1
+  have h_loc_4058 := AnalyticFieldExtensions_1.S.integral_extension_criterion
+  have h_loc_22262 := AnalyticFieldExtensions_1.S.analytic_intermediate_field_integer_condition
+  have h_loc_2495 := AnalyticFieldExtensions_1.S.intermediate_field_integrality_3
+  have h_loc_6543 := AnalyticFieldExtensions_1.S.field_algebra_compatibility_1
+  have h_loc_12109 := AnalyticFieldExtensions_1.S.FieldDerivation.analytic_field_algebra_condition
+  have h_loc_10460 := AnalyticFieldExtensions_1.S.FieldDerivation.ramanujan_cubic_root_differential_identities
+  have h_loc_4683 := AnalyticFieldExtensions_1.S.FieldDerivation.finite_field_family_criterion
+  have h_loc_7513 := AnalyticFieldExtensions_1.S.FieldDerivation.intermediate_field_derivation_theorem
+  have h_loc_17135 := AnalyticFieldExtensions_1.S.FieldDerivation.finite_field_condition_of_polynomial h_loc_6543 h_loc_14429
+  have h_loc_24357 := AnalyticFieldExtensions_1.S.FieldDerivation.analytic_extension_algebraicity
+  have h_loc_15304 := AnalyticFieldExtensions_1.S.FieldDerivation.field_extension_algebraic_bound
+  have h_loc_19841 := AnalyticFieldExtensions_1.S.FieldDerivation.analytic_field_extension_property_2
+  have h_loc_6685 := AnalyticFieldExtensions_1.S.FieldDerivation.analytic_field_compatibility
+  have h_loc_9964 := AnalyticFieldExtensions_1.S.FieldDerivation.algebraic_extension_condition_4
+  have h_loc_3998 := AnalyticFieldExtensions_1.S.FieldDerivation.analytic_extension_algebraic_relation
+  have h_loc_16802 := AnalyticFieldExtensions_1.S.finite_field_family_of_algebra h_loc_4058 h_loc_24357 h_loc_3998
+  have h_loc_1643 := AnalyticFieldExtensions_1.S.submodule_bound_of_algebra h_loc_24357 h_loc_15304 h_loc_3998
+  have h_loc_12951 := AnalyticFieldExtensions_1.S.finite_field_bound_of_algebra h_loc_15304 h_loc_3998
+  have h_loc_12113 := AnalyticFieldExtensions_1.S.finite_field_family_extension h_loc_16802
+  have det_102 := AnalyticFieldExtensions_1.S.arithmetic_bound_of_field_estimates quadratic_form_seminorm_estimate h_loc_19841 h_loc_9964 h_loc_12951
+  have dominates_ackermann_of_graded_generators := AnalyticFieldExtensions_1.S.dominates_ackermann_1
+  have inv_seven_mem_valuation_subring := AnalyticFieldExtensions_1.S.lie_comparison_of_field_estimates quadratic_form_seminorm_estimate h_loc_19841 h_loc_6685 h_loc_9964
+  exact AnalyticFieldExtensions_1.S.analytic_image_condition_1 h_loc_5987 h_loc_19836 h_loc_3094 h_loc_22680 h_loc_14429 h_loc_17354 quadratic_form_seminorm_estimate h_loc_24549 h_loc_4058 h_loc_22262 h_loc_2495 h_loc_6543
+    h_loc_12109 h_loc_10460 h_loc_4683 h_loc_7513 h_loc_17135 h_loc_24357 h_loc_15304 h_loc_19841 h_loc_6685 h_loc_9964 h_loc_3998 h_loc_16802 h_loc_1643 h_loc_12951 h_loc_12113 det_102 dominates_ackermann_of_graded_generators inv_seven_mem_valuation_subring
+
+end AnalyticFieldExtensions_1.local_derivation_condition

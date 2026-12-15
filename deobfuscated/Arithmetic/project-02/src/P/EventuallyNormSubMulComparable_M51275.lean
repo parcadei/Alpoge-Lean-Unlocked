@@ -1,0 +1,81 @@
+import P.LeadingTermEqNegSumOfRoot_M15463
+
+noncomputable section
+
+open NumberField Module Polynomial
+
+namespace w_arith.PolynomialLinearAlgebra_1.weighted_order_bound
+open DenseRationalPlaceSystem
+
+namespace number_field_integrality_condition_10
+
+theorem eventually_norm_sub_mul_comparable (a : ℂ) {b : ℂ} (hb : b ≠ 0) :
+    ∃ c ≥ (1 : ℝ), ∀ t : ℝ, c ≤ t → t ≤ c * ‖a - t * b‖ ∧ ‖a - t * b‖ ≤ c * t := by
+  have analytic_polynomial_condition_of_special_linear : 0 < ‖b‖ := norm_pos_iff.2 hb
+  have ha0 : 0 ≤ ‖a‖ := norm_nonneg a
+  have h1 : 0 ≤ 2 * ‖a‖ / ‖b‖ := by positivity
+  have h2 : 0 ≤ 2 / ‖b‖ := by positivity
+  refine ⟨1 + 2 * ‖a‖ / ‖b‖ + 2 / ‖b‖ + (‖a‖ + ‖b‖), by linarith, fun t ht => ?_⟩
+  have mem_base_of_mem_dvr_localizations : 1 ≤ t := by linarith
+  have hn : ‖(t : ℂ) * b‖ = t * ‖b‖ := by rw [norm_mul, Complex.norm_real, Real.norm_of_nonneg (by linarith)]
+  have hei_109 : t * ‖b‖ - ‖a‖ ≤ ‖a - t * b‖ := by
+    rw [← hn, norm_sub_rev]
+    exact norm_sub_norm_le _ _
+  have height_linear_forms_le : ‖a - t * b‖ ≤ ‖a‖ + t * ‖b‖ := hn ▸ norm_sub_le _ _
+  have h3 : 2 * ‖a‖ ≤ t * ‖b‖ := (div_le_iff₀ analytic_polynomial_condition_of_special_linear).1 (by linarith)
+  have h4 : t ≤ 2 / ‖b‖ * ‖a - t * b‖ := by
+    rw [div_mul_eq_mul_div, le_div_iff₀ analytic_polynomial_condition_of_special_linear]
+    linarith
+  have h5 := norm_nonneg (a - t * b)
+  constructor
+  · exact h4.trans (mul_le_mul_of_nonneg_right (by linarith) h5)
+  · nlinarith
+
+theorem exists_quadratic_factorization {n : ℕ} (hn : 0 < n) :
+    ∃ r s : ℂ, r ≠ 1 ∧ s ≠ 1 ∧ ∀ x : ℂ, n + 2 * x - n * x ^ 2 = -n * ((r - x) * (s - x)) := by
+  obtain ⟨q, hq⟩ := IsAlgClosed.exists_pow_nat_eq (1 + (n : ℂ) ^ 2) two_pos
+  have hn' : (n : ℂ) ≠ 0 := by exact_mod_cast hn.ne'
+  have h : ∀ x : ℂ, n + 2 * x - n * x ^ 2 = -n * (((1 + q) / n - x) * ((1 - q) / n - x)) := by
+    intro x
+    field_simp
+    linear_combination -hq
+  refine ⟨(1 + q) / n, (1 - q) / n, fun h1 => ?_, fun h1 => ?_, h⟩ <;>
+  · have := h 1
+    rw [h1] at this
+    norm_num at this
+
+theorem quadratic_product_comparable_to_square {n : ℕ} (hn : 0 < n) : ∃ B ≥ (1 : ℝ), ∀ t : ℝ, B ≤ t → ∀ z : Fin (n + 1) → ℂ,
+    lift n t = ∏ i, (X - C (z i)) → t ^ 2 ≤ B * ∏ i, ‖n + 2 * z i - n * z i ^ 2‖ ∧
+      ∏ i, ‖n + 2 * z i - n * z i ^ 2‖ ≤ B * t ^ 2 := by
+  obtain ⟨r, s, hr, hs, h⟩ := exists_quadratic_factorization hn
+  obtain ⟨c, hc, hc'⟩ := eventually_norm_sub_mul_comparable (r ^ n * (1 + r)) (sub_ne_zero.2 hr.symm)
+  obtain ⟨c', hd, hd'⟩ := eventually_norm_sub_mul_comparable (s ^ n * (1 + s)) (sub_ne_zero.2 hs.symm)
+  have hN : (1 : ℝ) ≤ (n : ℝ) ^ (n + 1) := one_le_pow₀ (by exact_mod_cast hn)
+  have hcc : 1 ≤ c * c' := one_le_mul_of_one_le_of_one_le hc hd
+  have hle : c * c' ≤ (n : ℝ) ^ (n + 1) * (c * c') := le_mul_of_one_le_left (by linarith) hN
+  refine ⟨n ^ (n + 1) * (c * c'), hcc.trans hle, fun t ht z hz => ?_⟩
+  obtain ⟨h1, h2⟩ := hc' t ((le_mul_of_one_le_right (by linarith) hd).trans (hle.trans ht))
+  obtain ⟨h3, h4⟩ := hd' t ((le_mul_of_one_le_left (by linarith) hc).trans (hle.trans ht))
+  have hQ : ∏ i, ‖n + 2 * z i - n * z i ^ 2‖ =
+      n ^ (n + 1) * (‖r ^ n * (1 + r) - t * (1 - r)‖ * ‖s ^ n * (1 + s) - t * (1 - s)‖) := by
+    rw [← prod_sub_eq_lift_eval hz, ← prod_sub_eq_lift_eval hz]
+    simp [h, Finset.prod_mul_distrib]
+  rw [hQ]
+  generalize ‖r ^ n * (1 + r) - t * (1 - r)‖ = x at *
+  generalize ‖s ^ n * (1 + s) - t * (1 - s)‖ = y at *
+  generalize (n : ℝ) ^ (n + 1) = N at *
+  have exc_101 : 0 ≤ t := by linarith
+  have hx : 0 ≤ x := le_of_mul_le_mul_left (by linarith : c * 0 ≤ c * x) (by linarith)
+  have hy : 0 ≤ y := le_of_mul_le_mul_left (by linarith : c' * 0 ≤ c' * y) (by linarith)
+  constructor
+  · calc t ^ 2 = t * t := sq t
+      _ ≤ (c * x) * (c' * y) := mul_le_mul h1 h3 exc_101 (by positivity)
+      _ = c * c' * (x * y) := by ring
+      _ ≤ N * (c * c') * (N * (x * y)) :=
+        mul_le_mul hle (le_mul_of_one_le_left (by positivity) hN) (by positivity) (by positivity)
+  · calc N * (x * y) ≤ N * ((c * t) * (c' * t)) := by gcongr
+      _ = N * (c * c') * t ^ 2 := by ring
+
+end number_field_integrality_condition_10
+
+end w_arith.PolynomialLinearAlgebra_1.weighted_order_bound

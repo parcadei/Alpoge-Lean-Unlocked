@@ -1,0 +1,8 @@
+import P.RadicalMapMaximalIdealOfReducedFibers_M20961
+
+namespace w_arith.FixedDegree_1
+open w_arith.V.CoprimeSumHypotheses
+
+def arithmetic_polynomial_evaluation_of_core : Prop := siegel_generator_iteration_bounds → arithmetic_polynomial_evaluation_condition
+
+end w_arith.FixedDegree_1

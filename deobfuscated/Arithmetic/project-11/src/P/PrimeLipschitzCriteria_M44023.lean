@@ -1,0 +1,14 @@
+import P.UniformPolynomialPrimeEstimate_M80180
+import P.InvariantFamilyOfCoefficientBounds_M71080
+import P.PrimeNormConditionHolds_M33969
+import P.ComparisonLeWeightedDiscrepancySum_M87996
+import P.SumIocSplit_M67521
+import P.AbsBSubLe_M10438
+
+namespace ExplicitBounds_1.PrimeCounting_1
+
+theorem prime_lipschitz_criteria : PrimeLipschitzCriteria :=
+  ⟨finite_prime_condition_24, finite_prime_bound_6, prime_norm_condition_holds_1, prime_measure_condition_15, natural_prime_criterion,
+    prime_residual_independence_condition_holds, prime_parameter_estimate, finite_prime_property, prime_size_estimate, prime_range_estimate⟩
+
+end ExplicitBounds_1.PrimeCounting_1

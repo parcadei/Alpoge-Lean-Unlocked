@@ -1,0 +1,22 @@
+import P.PrimeConditionOfFiniteSupport_M00404
+import P.PrimeNaturalBound_M44846
+import P.AverageBoundsSup_M63768
+import P.PrimeSetOfMeasureCondition_M65892
+import P.RelativeRankDecomposition_M60467
+import P.PrimeOperatorSupBound_M14738
+import P.RelInfLeAdd_M49793
+import P.RelativeRankDecomposition_M20353
+import P.PrimeFactorSumEqLogNatAbs_M18458
+import P.LocalPrimeEstimates_M51671
+import P.LogWeightedCauchySchwarz_M93381
+
+namespace w_arith.AllDegreesForm_1.EquivariantRadialContraction.CompleteStrictRank
+open w_arith.AllDegreesForm_1.EquivariantRadialContraction
+
+theorem logarithmic_partition_size : prime_pair_weight_bound_1 :=
+  prime_condition_of_finite_support local_prime_estimates finite_prime_support finite_prime_weight
+
+theorem number_field_prime_property : number_field_prime_hypothesis_2 :=
+  prime_hypothesis_of_good_reduction reduce_prime_degree prime_natural_bound_1 number_field_measure_theorem prime_set_of_measure_condition unramified_of_measure_condition ramified_of_measure_condition good_reduction_of_measure finite_prime_weight
+
+end w_arith.AllDegreesForm_1.EquivariantRadialContraction.CompleteStrictRank

@@ -1,0 +1,7 @@
+import P.ReductionBounds_M55320
+import P.MatrixReductionOfHeightBounds_M90645
+
+set_option autoImplicit false
+namespace finite_scale_index.fib_100.bounded_integral_flat_relation
+theorem integral_degree_bound_8 : PolynomialMethods.number_field_polynomial_bound.field_integral_degree_bound_condition := fun _ _ b l => PolynomialMethods.NumberFieldPolynomials_5.affine_lie_morphism_of_torsion_fixed (centralizer_mem_span b l)
+end finite_scale_index.fib_100.bounded_integral_flat_relation

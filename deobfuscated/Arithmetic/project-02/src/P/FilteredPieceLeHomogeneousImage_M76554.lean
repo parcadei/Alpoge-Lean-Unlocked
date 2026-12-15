@@ -1,0 +1,21 @@
+import P.ContinuousRingOfFiniteData_M33952
+import P.ModelLiftingPrinciples_M65790
+import P.ModelLiftingPrinciples_M81532
+import P.ModelLiftingPrinciples_M61551
+import P.ValuationGrowthOfAuxiliaryBounds_M36876
+import P.AbsoluteValueCondition_M11845
+
+namespace w_arith.PolynomialLinearAlgebra_1.Genus_1
+open Cone
+
+theorem polynomial_and_valuation_bounds : IntegralDerivationHypotheses := DerivationEmbeddingInvariance.model_lifting_principles_1.top exists_bihomogeneous_coordinates (FiltrationBreakpoints.polynomial_and_valuation_bounds exists_bihomogeneous_coordinates).analytic_at_orbit_coordinates DenseRationalPlaceSystem.absolute_value_condition_6 OppositeUnipotentFactorization.eli_100
+
+theorem valuation_differential_system_principle : system_principle System.system_admissible :=
+  polynomial_and_valuation_bounds.2.2.1 exists_bihomogeneous_coordinates (FiltrationBreakpoints.polynomial_and_valuation_bounds exists_bihomogeneous_coordinates).analytic_at_orbit_coordinates OppositeUnipotentFactorization.eli_100 polynomial_and_valuation_bounds.1 genus_algebra_criterion
+    (PowerSeriesIntegralModel.algebra_condition_of_core_hypotheses (FiltrationBreakpoints.polynomial_and_valuation_bounds exists_bihomogeneous_coordinates).analytic_at_orbit_coordinates OppositeUnipotentFactorization.eli_100 BoxMeasureSpace.model_lifting_principles_1.analytic_continuity_eq_1 BoxMeasureSpace.analytic_fin_spec) continuous_ring_of_finite_data
+    integral_finset_of_finite_data
+
+theorem filtered_piece_le_homogeneous_image : system_principle System.DifferentialExactness := fun g S Q co cell pos h =>
+  valuation_subfield_criterion_1 Q (polynomial_and_valuation_bounds.1 g S Q co cell pos h) (valuation_differential_system_principle g S Q co cell pos h)
+
+end w_arith.PolynomialLinearAlgebra_1.Genus_1

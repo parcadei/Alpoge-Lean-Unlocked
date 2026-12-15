@@ -1,0 +1,22 @@
+import P.ModelLiftingPrinciples_M47711
+import P.ModelLiftingPrinciples_M37723
+import P.InterfieldRelationOfDenseComponents_M11928
+import P.ExistsHomogeneousSubstitution_M68833
+import P.FgTopOfFiniteExtension_M33116
+
+namespace w_arith.Hyperbolic_1
+
+theorem intermediate_field_polynomial_bound_8 : field_polynomial_generation :=
+  intermediate_field_polynomial_relation_2 dyadic_derivation_condition.number_field_valuation_condition_holds_9 bombieri_lang_condition_holds bombieri_lang_reduction_holds
+
+theorem hyperbolic_finiteness : HyperbolicFinite_1 := by
+  intro k _ _ _ N G hG h F _ _ _
+  have : FiniteDimensional k F := Module.Finite.of_restrictScalars_finite ℚ k F
+  exact intermediate_field_polynomial_bound_8 k N G (IntermediateField.fg_of_noetherian _) hG h F
+
+theorem intermediate_polynomial_property_1 : finite_projective_locus_over_finite_extensions :=
+  intermediate_field_polynomial_descent dyadic_derivation_condition.number_field_valuation_condition_holds_9 bombieri_lang_condition_holds bombieri_lang_height_bound_holds
+
+theorem intermediate_polynomial_bound_9 : finite_projective_prime_coordinate_fields_locus := interfield_relation_of_dense_components dyadic_derivation_condition.intermediate_field_integer_relation bombieri_lang_condition_holds
+
+end w_arith.Hyperbolic_1

@@ -1,0 +1,8 @@
+import P.FiniteConditionOfIntegerRing_M85102
+import P.IntegerRingOfBounds_M38145
+
+namespace NumberFieldEmbeddings_1
+
+theorem finite_coordinate_condition_holds : finite_family_and_uniform_binary_implications := finite_condition_of_integer_ring integer_ring_of_bounds
+
+end NumberFieldEmbeddings_1

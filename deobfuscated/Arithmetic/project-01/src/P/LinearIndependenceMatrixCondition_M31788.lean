@@ -1,0 +1,8 @@
+import P.ExistsBoundedReductionOfLocalBounds_M42699
+import P.ExistsUniformTraceBound_M46510
+
+namespace SmoothHypersurfaces_1.centralizes_rational_vector
+
+theorem linear_independence_matrix_condition : exists_spanning_family_with_det_norm_sq := fun _ _ _ _ x => ⟨FreeGradedGenerators.polynomial_system_bounds x, FreeGradedGenerators.nonneg_of_invariant_approximation x, FreeGradedGenerators.hadamard_space_projective_chain x, FreeGradedGenerators.exists_simultaneous_valuation_witness x, FreeGradedGenerators.exi_114 x, FreeGradedGenerators.valuation_comparison_of_linear_forms x⟩
+
+end SmoothHypersurfaces_1.centralizes_rational_vector

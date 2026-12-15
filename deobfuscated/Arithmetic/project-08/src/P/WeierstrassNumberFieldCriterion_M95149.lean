@@ -1,0 +1,22 @@
+import P.WeierstrassConditionOfIndependence_M09005
+import P.RelativeDegreeBound_M25982
+import P.WeightedNormMulLe_M75174
+import P.ExistsRankBoundOfValuationLe_M17827
+import P.FirstPeriodNeZero_M61217
+import P.MemResidueLineIff_M46032
+import P.DerivationComplementOfBracket_M37439
+import P.ResidueMatrixFiberSmul_M88416
+import P.FirstPeriodNeZero_M00558
+import P.ResidueMatrixFiberSmul_M62223
+import P.PrimeQuarticMulSqLe_M60094
+
+namespace Corollaries_1.zilber_pink_conjecture_1
+
+open ResidueLinearAlgebra_1
+
+theorem weierstrass_number_field_criterion_1 : elliptic_uniformity_of_root_translation :=
+  weierstrass_condition_of_independence relative_degree_bound prime_linear_independence_property
+    prime_linear_independence_1 prime_linear_independence_bound equivariant_disjoint_family_1 prime_matrix_property_3
+    prime_linear_independence_10 prime_period_independence linear_independence_prime_criterion prime_independence_condition_9
+
+end Corollaries_1.zilber_pink_conjecture_1

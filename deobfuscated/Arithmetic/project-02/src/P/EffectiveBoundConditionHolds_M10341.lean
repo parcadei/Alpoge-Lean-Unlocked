@@ -1,0 +1,36 @@
+module
+public import P.PolynomialSizeBounds_M51912
+public import P.EffectiveFormBoundMono_M55636
+public import P.AlgOfSizeMono_M31518
+public import P.CoeffNatAbsSumAddLe_M55359
+public import P.EffectiveFormBoundMono_M68574
+public import P.AlgOfSizeMono_M85732
+public import P.NatAbsCoeffLeOfUnitTorusBound_M57370
+public import P.EffectiveFormBoundMono_M20992
+public import P.AlgOfSizeMono_M99342
+public import P.AlgOfSizeMono_M82603
+public import P.EffectiveFormBoundMono_M12989
+public import P.MultivariatePolynomialConditionHolds_M60818
+public import P.PolynomialSizeSumLe_M52258
+public import P.EffectiveFormBoundMono_M92417
+public import P.EffectiveFormBoundMono_M15695
+public import P.PrimePowerWindowBounds_M56796
+public import P.BoundedOfCoeffReindex_M20268
+public import P.EffectiveFormBoundMono_M99776
+public import P.AlgOfSizeMono_M80889
+public import P.EvalTwoOptionEquivLeftEqAeval_M25757
+public import P.EffectiveFormBoundMono_M86504
+public import P.AlgOfSizeMono_M92035
+public import P.MajorantIterateMono_M60981
+
+@[expose] public section
+
+namespace w_arith.V.EffectiveForm_1
+
+theorem effective_bound_condition_holds : effective_bound_condition_9 := fun G G' h =>
+  Pol_100.integral_field_principle Pol_100.intermediate_field_integrality_criterion_1 Pol_100.integral_extension_property_3 Pol_100.height_bound_succ_pow_genus_succ Pol_100.polynomial_jet_space_of_integrality_conditions Pol_100.interfield_integrality Pol_100.interfield_integral_transfer
+    Pol_100.intermediate_field_integrality_holds Pol_100.polynomial_size_integrality_bound Pol_100.interfield_integral_bound Pol_100.intermediate_field_integrality_condition_holds Pol_100.multivariate_polynomial_condition_holds_8 Pol_100.intermediate_field_integrality_holds_3 Pol_100.intermediate_field_integrality_reduction Pol_100.integral_extension_condition_holds_3
+    Pol_100.interfield_integral_criterion Pol_100.specialize_to_univariate_1 Pol_100.interfield_integral_comparison Pol_100.integral_size_bound_1 Pol_100.exists_monic_relation_with_degree_bounds_1 Pol_100.integral_extension_law
+    Pol_100.interfield_integral_extension G G' h
+
+end w_arith.V.EffectiveForm_1

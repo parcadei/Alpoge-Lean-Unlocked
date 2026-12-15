@@ -1,0 +1,25 @@
+import P.PolynomialCostLeIterate_M39474
+import P.PackingBoundLePowTwo_M42443
+import P.AbsoluteValueExtensionConditionHolds_M37498
+import P.ExistsSiegelCombinationMatrix_M46592
+import P.ArithmeticTupleBoundMono_M12647
+import P.SharpInequalityAllDegrees_M66801
+import P.ExistsBoundedCounterexampleCondition_M45937
+import P.IntegralExtensionReductionHolds_M61604
+import P.NatCastLePowOfTwoLe_M89140
+import P.LocalTaylorCongruence_M95730
+
+namespace ExplicitBounds_1.NumberFieldPolynomials_7.dedekind_domain_field_condition_2
+open NumberFieldPolynomials_7.FiltrationBreakpoints
+
+theorem matrix_choice_of_model (model : siegel_generator_step_growth_transfer) : MatrixChoicePrinciples :=
+  ⟨exists_small_separating_set, matrix_field_criterion_3, polynomial_height_condition_holds_13, absolute_value_extension_condition_holds_1, model, uniform_height_condition_holds⟩
+
+theorem integral_extension_number_ring_bound : IntegralPolynomialModel.is_number_ring_bound IntegralPolynomialModel.is_number_ring_bound.integral_extension_bound_5 :=
+    fun _ _ _ _ _ _ S hd hX hdb hrel =>
+  IntegralPolynomialModel.is_number_ring_bound.rational_shadow_step IntegralPolynomialModel.polynomial_growth_principle_1 IntegralPolynomialModel.integral_extension_condition_holds_2
+      IntegralPolynomialModel.integral_polynomial_model IntegralPolynomialModel.polynomial_finset_bound IntegralPolynomialModel.local_taylor_congruence_1
+    (IntegralPolynomialModel.integral_polynomial_model_condition_1 IntegralPolynomialModel.integral_extension_condition_holds_2 (IntegralPolynomialModel.integral_extension_reduction_holds
+        IntegralPolynomialModel.integral_polynomial_model)) (fun _ => le_rfl) S hd hX hdb hrel
+
+end ExplicitBounds_1.NumberFieldPolynomials_7.dedekind_domain_field_condition_2

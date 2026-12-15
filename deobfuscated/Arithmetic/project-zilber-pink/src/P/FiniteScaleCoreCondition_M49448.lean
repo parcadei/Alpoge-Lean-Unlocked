@@ -1,0 +1,7 @@
+import P.BoundedWeightedFamilyEstimate_M06019
+import P.SubobjectUltraproduct_M88591
+
+set_option autoImplicit false
+namespace finite_scale_index.period_coordinate_list
+def finite_scale_core_condition : Prop := RankedValueSpace.uniform_matrix_algebra_condition fun e _ => integral_matrix_polynomial_bound.SubobjectUltraproduct e.𝒜
+end finite_scale_index.period_coordinate_list

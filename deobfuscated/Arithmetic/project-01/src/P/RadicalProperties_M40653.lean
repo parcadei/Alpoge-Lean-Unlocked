@@ -1,0 +1,150 @@
+import P.ShafarevichFinitenessOfRadicalDerivati_M69039
+import P.ExistsComplementaryRankMinor_M60323
+import P.ValuationOfRadicalModule_M83853
+import P.ValuationExtension_M58981
+import P.PolynomialValuationOfExtension_M86424
+import P.HypersurfaceValuationComparison_M53797
+import P.UniformTestBounds_M14465
+import P.TransferInvariantValuationPredicate_M31897
+import P.NumberFieldValuationConditionProved_M74209
+import P.MatrixOfPairsMapEval_M73711
+import P.EtaleEvalMemMinimalPrime_M94549
+import P.BaseOfValuationConditions_M29435
+import P.PolynomialSystemOfValuationComparison_M34067
+import P.ValuationOfSubfieldSystem_M52009
+import P.IntegralZeroSetBounds_M39744
+import P.IntermediateFieldOfLocalConditions_M48133
+import P.ExistsBoundedLocalIdealExpansion_M47885
+import P.PrimeSpecializationOfUniformizer_M08067
+import P.TendstoOfFlatValuationTransfer_M90696
+import P.TranslatedThresholdOfRadicalHypotheses_M32939
+import P.SumFiberEqSumSigma_M05034
+import P.DefinableCoordinateBounds_M48942
+import P.ExistsBoundedDegreeMap_M96819
+import P.ShafarevichFinitenessOfValuationExtens_M07902
+import P.RegularDerivation_M75937
+import P.MatrixLinearIndependence_M65910
+import P.PolynomialConditionOfSmoothAndAnalytic_M05680
+import P.ProjectiveFieldOfAnalytic_M76897
+import P.MatrixConditionOfAnalytic_M88930
+import P.AevalPderivPolynomialAeval_M19559
+import P.DedekindConditionOfValuationBounds_M11205
+import P.ExistsMonomialExpansion_M97203
+import P.ExistsChartForParameterFiber_M20595
+import P.TendstoOfFlatValuationTransfer_M96518
+import P.ExistsMapOfAevalEqZeroIff_M77266
+import P.ExistsAnalyticInverseAdd_M14224
+import P.HypersurfacePolynomialOfLocalCondition_M87329
+import P.ValuationBoundOfExtension_M44196
+import P.FinrankAdjoinLeCardOfGaloisLabels_M21621
+import P.AevalMemSpanOfQuotientSpan_M07651
+import P.IntegralOfHeightOne_M66952
+import P.TrdegOfIndependentCoordinatePolynomial_M77705
+import P.PolynomialRelationOfDedekindHypotheses_M74348
+import P.AdaptedBasisOfReducedPeriodMatrix_M99273
+import P.PoleBoundData_M52410
+import P.SmoothHypersurfaceIdealCondition_M28631
+import P.ExistsIntermediateFieldWithIndepGenera_M95000
+import P.ExistsQuarticDuplicationMatrix_M01800
+import P.HeightBoundOfDedekindConditions_M10843
+import P.ShafarevichOfReducedPeriods_M17426
+import P.AdditionFormulaDerivatives_M11662
+import P.ExistsSimultaneousValuationWitness_M32536
+import P.ShafarevichOfGeometricReduction_M58441
+import P.FiniteValuationOfDyadicCondition_M53685
+import P.FieldValuationOfDyadicCondition_M63526
+import P.ExistsFiniteFiberOffExceptionalSet_M69158
+import P.ValuationBoundOfSubalgebraComparison_M12258
+import P.HypersurfaceOfDominatingBasis_M12083
+import P.IntermediateFieldValuationTransfer_M24728
+import P.EquivariantMapOfExtension_M58461
+import P.ValuationIntermediateFieldProperty_M02196
+import P.PolynomialConstraintOfAnalyticBounds_M67181
+import P.AnalyticConditionOfHyperbolic_M24237
+import P.IsAdaptedFamilyOfPolynomialCondition_M30510
+import P.FilteredModelLiftOfAdaptedFamily_M05577
+import P.NumberFieldPolynomialCriterion_M21823
+import P.ValuationBoundOfEquivariance_M23359
+
+namespace SmoothHypersurfaces_1
+
+theorem radical_properties : DedekindValuationImplications where
+  valuation_integrality_4 := valuation_of_radical_module
+  multivariate_polynomial_condition_12 := valuation_extension_3
+  valuation_of_polynomial_condition := polynomial_valuation_of_extension
+  smooth_hypersurface_condition_1 := hypersurface_valuation_comparison
+  der_100 := uniform_test_bounds
+  polynomial_reduction_4 := polynomial_condition_of_valuation_extension
+  lift := number_field_valuation_condition_proved_1
+  valuation_of_hypersurface_lift := valuation_polynomial_condition_of_lift
+  polynomial_valuation_condition_7 := valuation_extension_of_local_hypothesis
+  base := base_of_valuation_conditions
+  desc := polynomial_system_of_valuation_comparison
+  hypersurface_valuation_condition_1 := valuation_of_subfield_system
+  flow := regular_derivation
+  matrix_independence := matrix_linear_independence_2
+  positive := polynomial_condition_of_smooth_and_analytic
+  ring_condition_of_analytic := projective_field_of_analytic
+  matrix_condition_of_independence := matrix_condition_of_analytic
+  log_two_mul_prod_max_inv_rpow := derivation_bound_of_regular
+  dedekind_ideal_condition_holds_4 := dedekind_condition_of_valuation_bounds
+  polynomial_of_intermediate_valuation := polynomial_condition_of_valuations
+  core := core_of_valuation_conditions
+  valuation_matrix_of_core := valuation_matrix_of_comparison
+  dyadic_power_le_rpow := valuation_field_of_hypersurface
+  valuation_condition_of_geometric_reduction := point_subgroup_of_valuation_conditions_1
+  eventually_transfer_to_alg_closed_fields := integral_zero_set_bounds
+  height_one_condition_4 := smooth_hypersurface_local_condition
+  logarithmic_height_condition_8 := smooth_hypersurface_dedekind_prime
+  sizeRoot_1 := smooth_hypersurface_polynomial_condition
+  specialise_1 := valuation_of_integral_zero_set_bounds
+  intermediate_field_of_log_bound := intermediate_field_of_local_conditions
+  exists_iterate_stable_prime_subset := translated_threshold_of_radical_hypotheses
+  exists_scaled_form_with_bounded_sum := hypersurface_polynomial_of_local_condition
+  valuation_of_polynomial := valuation_bound_of_extension_1
+  matrix_of_polynomial_condition := matrix_condition_of_valuation_extension
+  reduced := reduced_period_matrix_exists
+  traceDual := integral_of_height_one
+  number_field_condition_36 := number_field_condition_26
+  dualBasis := adapted_basis_of_reduced_period_matrix
+  exists_supported_symplectic_reduction := polynomial_relation_of_dedekind_hypotheses
+  galois_condition_2 := hypersurface_galois_condition
+  glue := pole_bound_data_1
+  integer_ring_data := smooth_hypersurface_ideal_condition
+  bounded_representation_of_valuation_tests := ideal_parameter_bound_of_valuation
+  effective_shafarevich_finiteness := height_bound_of_dedekind_conditions
+  effective_hypersurface_shafarevich_finiteness := shafarevich_of_reduced_periods
+  finiteness := finite_bound_of_ideal_parameters
+  OverField_1 := szpiro_of_ideal_bound
+  quantitative_smooth_hypersurfaces := shafarevich_of_geometric_reduction
+
+theorem valuation_reduction_laws : ValuationReductionLaws where
+  polynomial_relation_eq := intermediate_polynomial_of_extension_1
+  valuation_polynomial_eq := valuation_of_point_subgroup
+  quantitative_hypersurface_polynomial := shafarevich_finiteness_of_valuation_extension
+
+theorem atlas_reduction : AtlasReductionPrinciple where
+  hypersurface_valuation_condition_4 := finite_valuation_of_dyadic_condition
+  hypersurface_valuation_condition_2 := field_valuation_of_dyadic_condition
+  chart_submodule_1 := valuation_bound_of_subalgebra_comparison
+  reg := equivariant_map_of_extension
+  field_valuation_condition_10 := valuation_intermediate_field_property_2
+  number_field_valuation_condition_18 := number_field_valuation_of_domain_map
+  matrix_submodule_structure := polynomial_constraint_of_analytic_bounds
+  log_continuity_1 := analytic_condition_of_hyperbolic
+  exists_bounded_rational_representation := is_adapted_family_of_polynomial_condition
+  below := filtered_model_lift_of_adapted_family
+  bounded_forms := number_field_polynomial_criterion_22
+  finite_valuation_condition_15 := hypersurface_of_dominating_basis
+  projective_valuation_zero := valuation_bound_of_equivariance
+  intermediate_field_integer_eq := intermediate_field_valuation_transfer
+
+theorem finiteness : polynomial_degree_condition_1 := (shafarevich_finiteness_of_radical_derivation rational_matrix_bound_base radical_properties valuation_reduction_laws atlas_reduction).1
+theorem effective_shafarevich_finiteness : shafarevich_finiteness_condition_2 := (shafarevich_finiteness_of_radical_derivation rational_matrix_bound_base radical_properties valuation_reduction_laws atlas_reduction).2.1
+theorem effective_hypersurface_shafarevich_finiteness : shafarevich_finiteness_2 := (shafarevich_finiteness_of_radical_derivation rational_matrix_bound_base radical_properties valuation_reduction_laws atlas_reduction).2.2.1
+theorem OverField_1 : Quantitative_1.Szpiro_1 := (shafarevich_finiteness_of_radical_derivation rational_matrix_bound_base radical_properties valuation_reduction_laws atlas_reduction).2.2.2.1
+theorem quantitative_smooth_hypersurfaces : Quantitative_1.shafarevich_finiteness_3 := (shafarevich_finiteness_of_radical_derivation rational_matrix_bound_base radical_properties valuation_reduction_laws atlas_reduction).2.2.2.2.1
+theorem quantitative_hypersurface_polynomial : Quantitative_1.shafarevich_finiteness_1 := (shafarevich_finiteness_of_radical_derivation rational_matrix_bound_base radical_properties valuation_reduction_laws atlas_reduction).2.2.2.2.2.1
+theorem projective_valuation_zero : Quantitative_1.valuation_growth_condition_1 := (shafarevich_finiteness_of_radical_derivation rational_matrix_bound_base radical_properties valuation_reduction_laws atlas_reduction).2.2.2.2.2.2
+
+end SmoothHypersurfaces_1

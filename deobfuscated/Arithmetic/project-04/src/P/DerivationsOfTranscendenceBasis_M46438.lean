@@ -1,0 +1,81 @@
+import P.UniformBoundOfGaloisMeasure_M90038
+import P.EtaleAtPlace_M73874
+import P.EtaleValuation_M46079
+import P.PlaceBoundMonoOfDvd_M11604
+import P.ReconstructionWeightLe_M35406
+import P.ExistsAffineSpecPreimage_M08545
+import P.AlgOfSizeMono_M69014
+import P.ExceptionalMono_M41184
+import P.MonomialFamilySpan_M55210
+import P.SpanCotangentEqTop_M94967
+import P.AssociatedOfSpanEq_M14289
+import P.PrimeIdealOfPrincipalKernel_M09386
+import P.IsAlgebraicOverAdjoinTranscendenceBasi_M75650
+import P.MapGermConst_M84072
+import P.RegularFormBaseChange_M20890
+import P.ExistsNonzeroIntegerSpecialization_M73047
+import P.TorsionPhaseScaleComparison_M04131
+import P.NumberFieldIdealEstimate_M90162
+
+namespace w_arith.MonotoneChainCompleteness
+open w_arith.V.SchemeSetting_1 ProperIntegralVariety
+
+theorem valuation_condition_of_derivation_atlas : number_field_valuation_hypothesis_5 :=
+  arithmetic_bounds_of_common_scale.atlas bound_index.exists_relation_nonzero_mod_residue arithmetic_bounds_of_common_scale.exists_derivation_test_family arithmetic_bounds_of_common_scale.exists_affine_denominator (arithmetic_bounds_of_common_scale.scheme_data arithmetic_bounds_of_common_scale.exists_affine_denominator)
+
+theorem derivations_of_transcendence_basis : adapted_derivation_basis := arithmetic_bounds_of_common_scale.dualBasis arithmetic_bounds_of_common_scale.rank bound_index.basis bound_index.dual
+
+theorem number_field_valuation_condition_holds_11 : number_field_valuation_condition_115 := arithmetic_bounds_of_common_scale.number_field_valuation_condition_holds_11 arithmetic_bounds_of_common_scale.exists_finsupp_finite_place_exponents
+
+theorem local_valuation_condition_holds_3 : local_valuation_condition_1 := arithmetic_bounds_of_common_scale.local_valuation_condition_holds_3 arithmetic_bounds_of_common_scale.exists_finsupp_finite_place_exponents number_field_valuation_condition_holds_11 arithmetic_bounds_of_common_scale.scheme_data_1
+
+theorem number_field_log_estimate_2 : divisor_place_condition_of_local_logs := nonarchimedean_place_property arithmetic_bounds_of_common_scale.exists_finsupp_finite_place_exponents number_field_valuation_condition_holds_11 etale_at_place_1 etale_valuation
+
+theorem number_field_valuation_condition_proved : local_number_field_valuation_condition := valuation_condition_of_product_formula valuation_condition_of_derivation_atlas number_field_log_estimate_2
+
+theorem etale_extension_condition_holds : etale_extension_condition :=
+  valuation_normalized arithmetic_bounds_of_common_scale.exists_derivation_test_family arithmetic_bounds_of_common_scale.exists_affine_denominator (arithmetic_bounds_of_common_scale.scheme_data arithmetic_bounds_of_common_scale.exists_affine_denominator) arithmetic_bounds_of_common_scale.rank bound_index.wedge
+
+theorem growth_envelope : uniform_matrix_estimate :=
+  valuation_is_trivial arithmetic_bounds_of_common_scale.exists_finsupp_finite_place_exponents valuation_condition_of_derivation_atlas derivations_of_transcendence_basis number_field_valuation_condition_holds_11 local_valuation_condition_holds_3 arithmetic_bounds_of_common_scale.geometric_field_data _ uniform_bound_of_galois_measure.2.2.2
+
+theorem number_field_logarithmic_estimate : etale_valuation_condition_2 := discrete_place_condition arithmetic_bounds_of_common_scale.exists_finsupp_finite_place_exponents valuation_condition_of_derivation_atlas derivations_of_transcendence_basis
+  number_field_valuation_condition_holds_11 local_valuation_condition_holds_3 arithmetic_bounds_of_common_scale.geometric_field_data _ uniform_bound_of_galois_measure.2.2.2
+
+theorem projective_measure_iff_exists_sections {k : Type} [Field k] [NumberField k] {V : ProperIntegralVariety k} (A : V.CartierDivisor) :
+    A.projective_measure_condition ↔ ∃ m σ, A.divisor_coordinate_condition m σ :=
+  have dim := arithmetic_bounds_of_common_scale.intermediate_natural_condition arithmetic_bounds_of_common_scale.polynomial_valuation_5 arithmetic_bounds_of_common_scale.intermediate_polynomial_condition_51
+  ⟨arithmetic_bounds_of_common_scale.intermediate_number_field_condition_5 dim valuation_condition_of_derivation_atlas derivations_of_transcendence_basis arithmetic_bounds_of_common_scale.centre k V A,
+    fun ⟨m, σ, h⟩ => etale_at_place dim valuation_condition_of_derivation_atlas derivations_of_transcendence_basis arithmetic_bounds_of_common_scale.centre k V A m σ h⟩
+
+theorem number_field_scheme_condition_holds : number_field_scheme_condition_2 :=
+  exists_smooth_model arithmetic_bounds_of_common_scale.exists_affine_denominator valuation_condition_of_derivation_atlas derivations_of_transcendence_basis fun _ _ _ _ A m σ h => (projective_measure_iff_exists_sections A).2 ⟨m, σ, h⟩
+
+theorem ideal_field_property_1 : arithmetic_scheme_condition_9 := arithmetic_model_exists etale_valuation_condition_6
+
+theorem ideal_condition_of_finite_set_condition : finite_arithmetic_condition_2 → arithmetic_scheme_condition :=
+  arithmetic_geometry_reduction_1 arithmetic_bounds_of_common_scale.exists_finsupp_finite_place_exponents number_field_valuation_condition_proved (arithmetic_bounds_of_common_scale.number_field_integrality_8 arithmetic_bounds_of_common_scale.exists_finsupp_finite_place_exponents) etale_extension_condition_holds growth_envelope
+    number_field_logarithmic_estimate arithmetic_bounds_of_common_scale.geometric_field_data arithmetic_bounds_of_common_scale.rank ideal_field_property_1 number_field_scheme_condition_holds arithmetic_scheme_criterion
+    geometric_point_criterion (exists_rational_point arithmetic_bounds_of_common_scale.exists_finsupp_finite_place_exponents geometric_polynomial_estimate number_field_valuation_condition_proved number_field_scheme_condition_holds
+      growth_envelope number_field_logarithmic_estimate arithmetic_bounds_of_common_scale.geometric_field_data)
+
+theorem abc_of_finite_set_condition (h : finite_arithmetic_condition_2) : AbcStatement_1.abc_field_inequality :=
+  intermediate_number_field_property_holds (ideal_condition_of_finite_set_condition h)
+
+theorem abc_of_finset_bound (G : ℕ → ℕ) (h : vojta_bound_condition_2 G) : AbcStatement_1.abc_field_inequality :=
+  abc_of_finite_set_condition ((arithmetic_bounds_of_common_scale.number_field_finset_data arithmetic_bounds_of_common_scale.exists_finsupp_finite_place_exponents valuation_condition_of_derivation_atlas (fun _ _ _ _ A => (projective_measure_iff_exists_sections A).1) derivations_of_transcendence_basis
+    arithmetic_bounds_of_common_scale.rank bound_index.evaluation number_field_valuation_condition_holds_11 local_valuation_condition_holds_3 arithmetic_bounds_of_common_scale.geometric_field_data _ uniform_bound_of_galois_measure.2.2.2 G).1 h)
+
+theorem exists_cartier_divisor_data : ∃ (K D A : (to_proper_integral_variety rational_proper_integral_scheme).CartierDivisor)
+    (h_loc_24946 number_field_log_bound legendre_parameter : (to_proper_integral_variety rational_proper_integral_scheme).local_model), K.ExponentialIntegrabilityBounds ∧ D.vojta_conjecture_for_places ∧ A.projective_measure_condition ∧
+      D.log_has_finite_support_of_finite_ne_one = (arithmetic_ideal_sheaf.support : Set base_scheme_1) ∧ K.divisor_place_condition h_loc_24946 ∧ D.divisor_place_condition number_field_log_bound ∧
+        A.divisor_place_condition legendre_parameter := by
+  obtain ⟨K, hK⟩ := (etale_extension_condition_holds ℚ (to_proper_integral_variety rational_proper_integral_scheme)).2
+  obtain ⟨D, -, hD, supp⟩ := ideal_field_property_1 ℚ (to_proper_integral_variety rational_proper_integral_scheme) _ rational_scheme_ideal_bounds.1
+  obtain ⟨A, -, hA⟩ := number_field_scheme_condition_holds ℚ rational_proper_integral_scheme
+  obtain ⟨h_loc_24946, wK⟩ := number_field_valuation_condition_proved ℚ _ K
+  obtain ⟨number_field_log_bound, block_coordinate_index⟩ := number_field_valuation_condition_proved ℚ _ D
+  obtain ⟨legendre_parameter, h_loc_9225⟩ := number_field_valuation_condition_proved ℚ _ A
+  exact ⟨K, D, A, h_loc_24946, number_field_log_bound, legendre_parameter, hK, hD, hA, supp, wK, block_coordinate_index, h_loc_9225⟩
+
+end w_arith.MonotoneChainCompleteness

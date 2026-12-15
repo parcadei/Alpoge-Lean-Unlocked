@@ -1,0 +1,15 @@
+import P.ExistsAdjoinLift_M29042
+import P.NumberFieldPointBound_M05368
+import P.NumberFieldIdealCondition_M42858
+import P.IntegerIntegralityProperty_M50859
+import P.DiscriminantProperty_M11878
+import P.ModelLiftingPrinciples_M09580
+
+namespace w_arith.PolynomialLinearAlgebra_1
+open valuation_operator_compatibility.uniform_extension_property Genus_1.OppositeUnipotentFactorization
+
+theorem number_field_ideal_criterion_2 : finite_bad_character_and_ideal_places :=
+  ideal_bound_of_projective_generators (number_field_ideal_bound_5 eli_100 (PolynomialHeights_1.discriminant_property_1 eli_100)) number_field_point_bound_1
+    number_field_ideal_condition_10 (valuation_operator_compatibility.CartierDivisor.integer_integrality_property eli_100)
+
+end w_arith.PolynomialLinearAlgebra_1

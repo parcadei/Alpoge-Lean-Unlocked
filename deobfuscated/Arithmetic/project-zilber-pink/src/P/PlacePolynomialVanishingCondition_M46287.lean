@@ -1,0 +1,16 @@
+module
+public import P.PolynomialComplexityBound_M06533
+
+@[expose] public section
+
+noncomputable section
+namespace w_arith.ridout_form_condition.NaturalScalarFamilyCondition
+open Ari_102 Ari_102.Pri_101.PolynomialElimination_2 MvPolynomial w_arith.translated_modular_norm w_arith.ridout_form_condition
+
+def polynomial_elimination_reduction : Prop := witt_atlas_condition → polynomial_relation_hypothesis_3 → multivariate_elimination_condition → multivariate_polynomial_degree_condition → polynomial_expansion_condition → mv_polynomial_coordinate_condition →
+  product_of_powers_dvd → polynomial_atlas_condition → polynomial_relation_condition_7
+
+def place_polynomial_vanishing_condition : Prop := witt_atlas_condition → polynomial_relation_hypothesis_3 → multivariate_elimination_condition → multivariate_polynomial_degree_condition → polynomial_expansion_condition → mv_polynomial_coordinate_condition →
+  product_of_powers_dvd → polynomial_atlas_condition → polynomial_weight_filtration_estimate
+
+end w_arith.ridout_form_condition.NaturalScalarFamilyCondition

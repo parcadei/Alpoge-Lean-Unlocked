@@ -1,0 +1,29 @@
+module
+public import P.PrimeBound_M29757
+
+public section
+
+namespace Corollaries_1
+
+theorem real_prime_polynomial_condition : uniform_prime_estimate_2 := by
+  intro hbound δ hδ
+  obtain ⟨K, hK⟩ := hbound (4 * δ) (by positivity)
+  set s : ℝ := 2 + 4 * δ with hs
+  have hs0 : 0 < s := by positivity
+  have hK1 : 0 < max K 1 := lt_max_of_lt_right one_pos
+  refine ⟨max K 1 ^ (-(1 / s)), by positivity, fun a b ha hb h_loc_1568 => ?_⟩
+  have hc : (1 : ℝ) ≤ ((a + b : ℕ) : ℝ) := by exact_mod_cast Nat.succ_le_of_lt (by omega)
+  have analytic_polynomial_condition_of_special_linear : (0 : ℝ) ≤ b := by positivity
+  have hle : ((a + b : ℕ) : ℝ) ≤ max K 1 * (b : ℝ) ^ s :=
+    (hK a b ha hb h_loc_1568).trans (by gcongr; exact le_max_left _ _)
+  have parabolic_lie_automorphism_exp_of_nilpotent_ad : (1 : ℝ) / 2 - δ ≤ 1 / s := (le_div_iff₀ hs0).2 (by rw [hs]; nlinarith)
+  calc max K 1 ^ (-(1 / s)) * ((a + b : ℕ) : ℝ) ^ ((1 : ℝ) / 2 - δ)
+      ≤ max K 1 ^ (-(1 / s)) * (max K 1 * (b : ℝ) ^ s) ^ (1 / s) := by
+        gcongr
+        exact (Real.rpow_le_rpow_of_exponent_le hc parabolic_lie_automorphism_exp_of_nilpotent_ad).trans
+          (Real.rpow_le_rpow (by positivity) hle (by positivity))
+    _ = b := by
+      rw [Real.mul_rpow hK1.le (by positivity), ← Real.rpow_mul analytic_polynomial_condition_of_special_linear, mul_one_div_cancel hs0.ne',
+        Real.rpow_one, ← mul_assoc, ← Real.rpow_add hK1, neg_add_cancel, Real.rpow_zero, one_mul]
+
+end Corollaries_1

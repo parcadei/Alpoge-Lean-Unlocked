@@ -1,0 +1,12 @@
+import Mathlib
+import P.EqZeroOfInverseEval_M13901
+import P.IsTermGroupedCoefficients_M49122
+
+set_option autoImplicit false
+set_option maxSynthPendingDepth 3
+
+namespace residue_matrix_condition_6.M
+
+theorem modular_analytic_index : residue_matrix_condition_6.M.lie_word_functional_list := residue_matrix_condition_6.M.IntegralGenerators_1.analytic_indices_of_lie_functionals residue_matrix_condition_6.M.modular_lie_word_functionals
+
+end residue_matrix_condition_6.M

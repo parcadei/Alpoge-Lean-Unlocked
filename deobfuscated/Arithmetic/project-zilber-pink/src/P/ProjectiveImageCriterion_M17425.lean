@@ -1,0 +1,125 @@
+import Mathlib
+import P.AnalyticMapProperty_M78324
+import P.AnalyticityConditionHolds_M26196
+import P.ExistsBoundedStabilizerLift_M34019
+import P.AnalyticMatrixGermRelation_M48577
+import P.ReducedPeriodMatrixMonotone_M23513
+set_option autoImplicit false
+set_option linter.deprecated false
+noncomputable section
+namespace SiegelGeometry.holds_for_admissible_forms
+open Matrix Complex Filter Topology Metric
+attribute [local instance] LieRing.ofAssociativeRing LieAlgebra.ofAssociativeAlgebra
+
+structure Core : Prop where
+  u1 : dedekind_valuation_condition_1
+  mem_subfield_of_algebraic_sequence : analytic_differential_of_dedekind_valuation
+  derivation_coordinate_eq_sum : complex_sequence_estimate
+  deriv_eq_sub_base_value : mutual_dependence_and_separation_1
+  analytic_criterion : analytic_continuity_of_dedekind_valuation
+  tensor_valuation_bound : derivative_bound_of_block_matrix
+  coordinate_ratio_bound : differential_condition_of_derivative_bound
+  eventually_det_norm_controls_sum : analytic_regularity_of_differential_condition
+  hsum : block_diagonal_replication_exists
+  translate_bound_of_nilpotent_ad : invariant_image_of_projection_trace_zero
+  shifted_commutator_sandwich_eq_zero : coordinate_field_of_extension_hypotheses
+  differential_norm_bound : smooth_action_condition_2
+  mul_106 : analytic_tangent_condition
+  ring_differentiability : analytic_differential_hypothesis_6
+  ad_mul_vec_eq_inclusion_mul_ad_mul_projection : elliptic_arithmetic_estimate_1
+  c0 : uniformized_torsion_subgroup
+  analytic_finite_family : analytic_local_inverse_criterion
+  analytic_continuity_condition_68 : weierstrass_of_torsion_and_differential
+  matrix_polynomial_condition_7 : analytic_continuity_condition_7
+  analytic_condition_2 : continuous_parameter_condition
+  c1 : analytic_weight_condition
+  polynomial_condition_7 : analytic_differential_hypothesis
+  analytic_map_continuity_4 : differential_extension_of_lie_comparison
+  differential_extension_condition_holds : differential_extension_of_torsion
+  analytic_continuity_13 : differential_subfield_of_analytic_continuity
+  polynomial_condition_after_extension : analytic_continuity_transfer
+  analytic_condition_after_extension : analytic_extension_of_continuity_conditions
+  norm_continuity_condition : differentiability_condition_46
+  matrix_norm_estimate_1 : finite_norm_bound_of_continuous
+  analytic_family_condition_11 : analytic_local_continuity
+  analytic_continuity_20 : analytic_neighborhood_of_height_bound
+  analytic_extension_continuity : continuous_analytic_bound
+  matrix_action_continuity : analytic_uniformity_condition
+  finite_differential_condition_8 : differential_independence_condition_5
+  differential_independence_2 : prime_power_differential_independence_condition
+  analytic_family_continuity : germ_subgroup_scalar_extension
+  analytic_extension_condition_73 : lie_commutator_closure_condition
+  a3 : root_pairing_trichotomy_2
+  submodule_continuity : intersection_finrank_constant
+  matrix_continuity_4 : analytic_continuity_of_sequence_estimate
+  iterate_two_pow_le_ack : differential_independence_3
+  n0 : is_compatible_lie_extension
+  n1 : exists_symplectic_action_with_shift
+  continuity_condition_1 : analytic_chart_condition
+  analytic_condition_3 : analytic_transition_condition_1
+  finite_index_condition_51 : analytic_comparison_property
+  polynomial_compatibility_14 : symplectic_action_continuity_condition
+  eight_mul_sq_le_add_three_cube : analytic_continuity_bound_3
+  mixed_sum_le_cube : analytic_continuity_of_extension_comparison
+  analytic_condition_6 : analytic_continuation_of_torsion_and_action
+  continuity_condition_11 : analytic_continuity_of_valuation_and_differential
+  analytic_map_continuity_1 : analytic_growth_of_lie_extension
+  continuity_condition_9 : analytic_local_condition
+  exi_122 : constantZero_1
+  analytic_condition : analytic_domain_condition_5
+  matrix_entry_continuity : analytic_map_condition_6
+  matrix_map_continuity : analytic_restriction_condition
+  evr_100 : analytic_continuity_condition_16
+  blm_100 : analytic_composition_condition_2
+  continuity_condition_5 : local_analyticity_condition
+  finite_family_condition_32 : analytic_polynomial_hypothesis_7
+  t1 : adjoint_eigenvalue_of_geometry
+  t2 : adjoint_translation_formula
+  matrix_submodule_bound_combined : adjoint_generators_of_polynomial_atlas
+structure ProjectiveImageCriterion : Prop where
+  analytic_norm_condition : analytic_independence_condition
+  analytic_independence_2 : analytic_independence_condition_10
+  analytic_independence_3 : analytic_family_independence_1
+  finite_analytic_condition_3 : analytic_vanishing_of_rat_points
+  analytic_independence : analytic_span_condition_3
+  analytic_independence_1 : analytic_relation_condition_1
+  analytic_independence_condition_9 : analytic_independence_hypothesis
+  matrix_independence_2 : analytic_basis_condition
+  analytic_frame_independence : analytic_rank_condition_3
+  analytic_independence_condition_4 : analytic_dependence_criterion
+  analytic_matrix_independence_1 : analytic_independence_condition_12
+  ad_cube_apply_eq_ad_apply : analytic_linear_relation_condition
+  dot_product_singleton_words : lie_word_functionals_of_exponents
+  full : analytic_independence_criterion
+  matrix_parameter_continuity : analytic_continuation_of_differential_subfield
+  f1 : constraint_indicator_product
+  f2 : joint_observable_filtration
+  map_ring_bifiltration_exp_mul_exp : analytic_parameter_condition
+  bracket_eq_zero_of_fixed : analytic_polynomial_hypothesis_1
+  bracket_map_of_fixed_vector : analytic_polynomial_transfer_of_separation
+
+theorem Core.compare_compatible_matrix_images (r : Core) : lattice_pair_integral_polynomial_condition :=
+  analytic_criterion_of_differential_bounds r.u1 r.mem_subfield_of_algebraic_sequence r.derivation_coordinate_eq_sum r.deriv_eq_sub_base_value r.analytic_criterion r.tensor_valuation_bound r.coordinate_ratio_bound r.eventually_det_norm_controls_sum r.hsum r.translate_bound_of_nilpotent_ad r.shifted_commutator_sandwich_eq_zero r.differential_norm_bound r.mul_106 r.ring_differentiability r.ad_mul_vec_eq_inclusion_mul_ad_mul_projection r.polynomial_condition_7 r.differential_extension_condition_holds r.analytic_continuity_13
+    r.polynomial_condition_after_extension r.analytic_condition_after_extension r.norm_continuity_condition r.matrix_norm_estimate_1 r.analytic_family_condition_11 r.analytic_continuity_20 r.analytic_extension_continuity r.matrix_action_continuity translation_analyticity_over_intermediate_field continuous_norm_property r.finite_differential_condition_8 r.differential_independence_2 r.analytic_family_continuity analytic_regularity_holds_1
+theorem Core.analytic_condition_of_core_2 (r : Core) : analytic_invariant_coordinates_of_nonconstant :=
+  reduction_of_integral_polynomial_data r.compare_compatible_matrix_images r.u1 r.mem_subfield_of_algebraic_sequence r.derivation_coordinate_eq_sum r.deriv_eq_sub_base_value r.analytic_criterion r.tensor_valuation_bound r.c0 r.analytic_finite_family r.analytic_continuity_condition_68 r.matrix_polynomial_condition_7 r.analytic_condition_2 r.c1 r.analytic_map_continuity_4 r.analytic_continuity_13 r.analytic_family_continuity r.analytic_extension_condition_73 r.a3
+    r.submodule_continuity r.matrix_continuity_4 r.n0 r.n1 r.continuity_condition_1 r.analytic_condition_3 r.finite_index_condition_51 r.polynomial_compatibility_14 r.eight_mul_sq_le_add_three_cube r.mixed_sum_le_cube r.analytic_condition_6 r.continuity_condition_11 r.analytic_map_continuity_1 r.continuity_condition_9 r.exi_122 r.analytic_condition r.matrix_entry_continuity r.matrix_map_continuity r.evr_100
+    r.blm_100 r.continuity_condition_5 r.finite_family_condition_32 r.t1 r.t2 r.matrix_submodule_bound_combined arithmetic_polynomial_hypothesis_holds_3 polynomial_auxiliary_theorem arithmetic_analytic_continuity_condition
+theorem Core.eq_zero_of_mem_kernel (r : Core) : siegel_analytic_condition :=
+  have tensor_valuation_bound := r.tensor_valuation_bound r.u1 r.derivation_coordinate_eq_sum r.deriv_eq_sub_base_value
+  analytic_map_property r.derivation_coordinate_eq_sum tensor_valuation_bound (r.coordinate_ratio_bound r.u1 r.derivation_coordinate_eq_sum tensor_valuation_bound) (r.matrix_action_continuity tensor_valuation_bound (r.analytic_continuity_13 (r.analytic_criterion r.u1))) r.analytic_extension_condition_73 r.submodule_continuity r.iterate_two_pow_le_ack
+
+theorem dual_tangent_relation (r : Core) (s : ProjectiveImageCriterion) (exists_independent_descent : height_condition) (field_tower_polynomial_criterion : smoothness_condition) (a2 : SiegelGeometry.binary_lie_comparison_property) (a7 : local_section_differentiability_condition) (loc : signed_level_compact_cover_criterion) (fill : zilber_pink_height_bound_1) :
+    SiegelGeometry.holds_for_admissible_forms ∧ SiegelGeometry.local_approximation_bound :=
+  have tensor_valuation_bound := r.tensor_valuation_bound r.u1 r.derivation_coordinate_eq_sum r.deriv_eq_sub_base_value
+  have h_le_2310 := r.analytic_criterion r.u1
+  have analytic_continuity_condition_68 := r.analytic_continuity_condition_68 r.c0 r.analytic_finite_family
+  have c := differential_reduction_of_height_and_smoothness exists_independent_descent field_tower_polynomial_criterion a2 a7 loc r.u1 r.derivation_coordinate_eq_sum r.deriv_eq_sub_base_value h_le_2310 tensor_valuation_bound r.finite_differential_condition_8 r.differential_independence_2 (r.matrix_continuity_4 r.derivation_coordinate_eq_sum) r.n0 s.analytic_norm_condition s.analytic_independence_2 s.analytic_independence_3
+    s.finite_analytic_condition_3 s.analytic_independence s.analytic_independence_1 s.analytic_independence_condition_9 s.matrix_independence_2 s.analytic_frame_independence s.analytic_independence_condition_4 s.analytic_matrix_independence_1 s.ad_cube_apply_eq_ad_apply s.dot_product_singleton_words s.full analytic_derivative_independence differential_matrix_independence analytic_linear_independence_3
+    analytic_independence_property polynomial_family_independence analytic_polynomial_independence analytic_polynomial_continuity
+  ⟨analytic_continuity_condition_holds_1 field_tower_polynomial_criterion r.deriv_eq_sub_base_value r.analytic_extension_condition_73 (r.matrix_submodule_bound_combined r.derivation_coordinate_eq_sum tensor_valuation_bound r.submodule_continuity) c.1 r.analytic_condition_of_core_2,
+    analytic_criterion_of_field_tower field_tower_polynomial_criterion fill r.deriv_eq_sub_base_value h_le_2310 c.2.2 c.2.1 r.compare_compatible_matrix_images r.eq_zero_of_mem_kernel r.finite_index_condition_51 r.polynomial_compatibility_14 (r.c1 h_le_2310 analytic_continuity_condition_68 (r.analytic_condition_2 analytic_continuity_condition_68 r.matrix_polynomial_condition_7))
+      (r.analytic_condition_2 analytic_continuity_condition_68 r.matrix_polynomial_condition_7) r.polynomial_condition_7 (r.analytic_map_continuity_4 h_le_2310) (r.analytic_continuity_13 h_le_2310) s.matrix_parameter_continuity s.f1 s.f2 s.map_ring_bifiltration_exp_mul_exp analytic_extension_continuous analyticity_condition_holds s.bracket_eq_zero_of_fixed s.bracket_map_of_fixed_vector
+      analytic_continuity_hypothesis_holds⟩
+
+end SiegelGeometry.holds_for_admissible_forms

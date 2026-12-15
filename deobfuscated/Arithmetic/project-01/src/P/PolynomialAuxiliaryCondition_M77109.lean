@@ -1,0 +1,22 @@
+module
+public import P.AevalHomogeneousScale_M28511
+public import P.OrderedProductMulLeft_M20455
+public import P.PolynomialRelationCondition_M86730
+public import P.IdealMembershipOfRenameSpan_M99438
+public import P.AlgebraRingCriterion_M04778
+public import P.SubmoduleLinearIndependence_M85106
+public import P.FinsuppAlgebraCondition_M36472
+public import P.RatioMemCoordinateSubalgebra_M32690
+public import P.InvMemDerivationLocus_M39944
+public import P.MatrixSubmoduleProperty_M21258
+public import P.RingAlgebraProperty_M02902
+
+@[expose] public section
+
+namespace w_arith.AbelianHeights_1.valuation_level_condition
+
+theorem polynomial_auxiliary_condition_2 : polynomial_degree_condition_17 :=
+  polynomial_algebra_property homogeneous_chart_condition ring_algebra_criterion_3
+    algebra_ring_criterion finsupp_algebra_condition
+
+end w_arith.AbelianHeights_1.valuation_level_condition
