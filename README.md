@@ -4,7 +4,7 @@ The MIT archive of the Alpöge–Anonymous–Claude arithmetic formalization shi
 
 **Upstream credit.** All mathematical proofs, formalizations, and original source archives are the work of **Levent Alpöge, Anonymous, and Claude**, mirrored from Andrew Sutherland's MIT release at [`https://math.mit.edu/~drew/alpoge-anon-claude/index.html`](https://math.mit.edu/~drew/alpoge-anon-claude/index.html).
 
-**Where to start reading.** Start with **[`READING_GUIDE.md`](READING_GUIDE.md)** for the shared `Q/`/`P/`/`R/` engine map and 6 headline proof trails, or browse **[`guides/`](guides/README.md)** for standalone, proof-grounded mathematical walkthroughs of all **`41` conjectures** (every step anchored to compiled `.lean#L..` lines).
+**Where to start reading.** Start with **[`READING_GUIDE.md`](READING_GUIDE.md)** for the shared `Q/`/`P/`/`R/` engine map and 6 headline proof trails, or browse **[`guides/`](guides/README.md)** for standalone, proof-grounded mathematical walkthroughs of all **`41` conjectures** (every step anchored to compiled `.lean#L..` lines), or open **[`docs/index.html`](docs/index.html)** locally (or via GitHub Pages) for an interactive KaTeX reader.
 
 ---
 
@@ -155,6 +155,7 @@ Alpoge-Lean-Unlocked/
 ├── READING_GUIDE.md                       # Curated front door: shared engine + 6 clickable five-step proof trails
 ├── MASTER_BLUEPRINT.md                    # Cross-project deduplication map (R/, Q/, P/ layers)
 ├── guides/                                # 41 proof-grounded mathematical walkthroughs (1 per conjecture)
+├── docs/index.html                        # Interactive KaTeX HTML reader for all 41 guides & overviews
 ├── deobfuscated/Arithmetic/
 │   ├── project-01/ ... project-13/        # De-obfuscated Lean v4.34.1 arithmetic projects
 │   ├── project-zeros/                     # ERH, Artin holomorphy, Dedekind conjectures
